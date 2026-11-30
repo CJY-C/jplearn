@@ -1,0 +1,1337 @@
+{
+  "status": "Registered source-checked original trial; independent Japanese review0",
+  "checkedDate": "2026-12-01",
+  "registered": true,
+  "baselineCommit": "3afbf361de500095ca528ff9055a8ad057220525",
+  "manuscriptSHA256": "ac8cc9c575fd517e8c06038ec7aed8b495bd4778db7ee0fbba77d0219fd0b740",
+  "practiceReadings": 8,
+  "assessments": 2,
+  "passageChecks": [
+    {
+      "id": "rn2401",
+      "purpose": "practice",
+      "japaneseCharacters": 509,
+      "annotatedOccurrences": 127,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2402",
+      "purpose": "practice",
+      "japaneseCharacters": 534,
+      "annotatedOccurrences": 137,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2403",
+      "purpose": "practice",
+      "japaneseCharacters": 537,
+      "annotatedOccurrences": 127,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2404",
+      "purpose": "practice",
+      "japaneseCharacters": 531,
+      "annotatedOccurrences": 137,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2405",
+      "purpose": "practice",
+      "japaneseCharacters": 533,
+      "annotatedOccurrences": 132,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2406",
+      "purpose": "practice",
+      "japaneseCharacters": 503,
+      "annotatedOccurrences": 126,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2407",
+      "purpose": "practice",
+      "japaneseCharacters": 542,
+      "annotatedOccurrences": 124,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2408",
+      "purpose": "practice",
+      "japaneseCharacters": 545,
+      "annotatedOccurrences": 134,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2409",
+      "purpose": "assessment",
+      "japaneseCharacters": 533,
+      "annotatedOccurrences": 126,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    },
+    {
+      "id": "rn2410",
+      "purpose": "assessment",
+      "japaneseCharacters": 565,
+      "annotatedOccurrences": 138,
+      "unlinkedOccurrences": 0,
+      "questions": 2
+    }
+  ],
+  "annotatedOccurrences": 1308,
+  "questionEvidence": {
+    "rn2401q1": {
+      "answer": "目前不能外借，但允许在馆内查看，并可另作借用确认",
+      "ability": "scope",
+      "evidenceSentenceIDs": [
+        "rn2401sb",
+        "rn2401sc",
+        "rn2401sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2401sb",
+          "text": "館内で見せる許可しか得ていない"
+        },
+        {
+          "sentenceID": "rn2401sc",
+          "text": "外へ持っていくには、別の確認が必要"
+        }
+      ],
+      "reasoning": "既有许可限于馆内查看，馆外使用需另作确认；かねます不是肯定批准，也不自动等于永久拒绝一切。",
+      "rejectedInferences": [
+        "连在馆内查看都永久禁止，且不再接受任何咨询",
+        "已经批准外借，只是尚未约定归还时间"
+      ]
+    },
+    "rn2401q2": {
+      "answer": "先使用其他资料，获许可后再考虑加入照片",
+      "ability": "inference",
+      "evidenceSentenceIDs": [
+        "rn2401sd",
+        "rn2401sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2401sd",
+          "text": "準備は別の資料でも進める"
+        },
+        {
+          "sentenceID": "rn2401sf",
+          "text": "許可が出たら写真を加えるつもりだが、まだ出てはいない"
+        }
+      ],
+      "reasoning": "作者区分当前许可与未来结果，调整方案并继续准备，而不是把主观难以接受当作已有批准。",
+      "rejectedInferences": [
+        "因难以接受答复而停止全部准备，也不再等候",
+        "已认定必定获准，因此仍把借照当作确定前提"
+      ]
+    },
+    "rn2402q1": {
+      "answer": "担心读者忽略天气等条件，误以为始终可照常通行",
+      "ability": "scope",
+      "evidenceSentenceIDs": [
+        "rn2402sa",
+        "rn2402sb"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2402sb",
+          "text": "読者が誤解しかねない"
+        },
+        {
+          "sentenceID": "rn2402sb",
+          "text": "必ず起こるという意味ではなく"
+        }
+      ],
+      "reasoning": "かねない与恐れ表示所担心的可能；作者明确否定把风险当作必然结果。",
+      "rejectedInferences": [
+        "希望把字号变小，使读者无法发现注意事项",
+        "已证实这条道路在任何天气下都必然发生危险"
+      ]
+    },
+    "rn2402q2": {
+      "answer": "这些试读者较容易找到核实事项，但不足以证明人人现场判断都正确",
+      "ability": "inference",
+      "evidenceSentenceIDs": [
+        "rn2402sd",
+        "rn2402se",
+        "rn2402sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2402sd",
+          "text": "見た人は少なく"
+        },
+        {
+          "sentenceID": "rn2402se",
+          "text": "この評価だけで全員が迷わずに歩けるとは言い得ない"
+        }
+      ],
+      "reasoning": "改善可能、试读反馈与现场普遍效果是不同层次；言い得ない保留了证据范围，最终仍保留核实入口。",
+      "rejectedInferences": [
+        "已经证实所有首次来访者在雨天也不会迷路",
+        "说明册子无须保留调查日期或咨询方式"
+      ]
+    },
+    "rn2403q1": {
+      "answer": "是根据旧地址作出的强烈判断，并非实际核实后的确定结果",
+      "ability": "inference",
+      "evidenceSentenceIDs": [
+        "rn2403sb",
+        "rn2403sc",
+        "rn2403sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2403sb",
+          "text": "弟が実際に確かめたわけではない"
+        },
+        {
+          "sentenceID": "rn2403sc",
+          "text": "その時点では私から連絡のしようがなかった"
+        }
+      ],
+      "reasoning": "っこない加强语气，但弟弟没有核实；ようがない则限定作者当时的信息与方法，后续补充信息改变了条件。",
+      "rejectedInferences": [
+        "已证明朋友本人永久拒收所有来信",
+        "是正式禁止作者继续寻找联系方式的规定"
+      ]
+    },
+    "rn2403q2": {
+      "answer": "已取得新地址，但书尚在作者手边，未报告寄达",
+      "ability": "detail",
+      "evidenceSentenceIDs": [
+        "rn2403sd",
+        "rn2403se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2403se",
+          "text": "住所を改めて教えてもらい"
+        },
+        {
+          "sentenceID": "rn2403se",
+          "text": "本はまだ私の手元にある"
+        }
+      ],
+      "reasoning": "联系成功与物品寄出、寄达是不同事件，e明确书仍在手边，不能由得到地址补出寄达结果。",
+      "rejectedInferences": [
+        "已经寄达且夹在书中的纸也已交回朋友",
+        "因无法联系而取消归还，并永久放弃联系"
+      ]
+    },
+    "rn2404q1": {
+      "answer": "原场地无法继续准备，改期也不合出演者时间，只得在较小场地调整",
+      "ability": "cause",
+      "evidenceSentenceIDs": [
+        "rn2404sa",
+        "rn2404sb",
+        "rn2404sc"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2404sa",
+          "text": "会場を変更せざるを得なかった"
+        },
+        {
+          "sentenceID": "rn2404sb",
+          "text": "出演者の都合が合わなかった"
+        }
+      ],
+      "reasoning": "ざるを得ない与ほかない把选择放在具体限制中；这不表示喜欢变更，也不表示任何条件下都永远只有这一办法。",
+      "rejectedInferences": [
+        "全部准备已完成，因此任何场地和日期都没有区别",
+        "大家一直偏爱狭小房间，所以此前故意弃用原舞台"
+      ]
+    },
+    "rn2404q2": {
+      "answer": "开演临近，处境不容继续拖延，因此需采取行动",
+      "ability": "inference",
+      "evidenceSentenceIDs": [
+        "rn2404sc",
+        "rn2404se",
+        "rn2404sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2404sc",
+          "text": "いつまでも迷ってはいられない"
+        },
+        {
+          "sentenceID": "rn2404se",
+          "text": "全部終わったわけではない"
+        },
+        {
+          "sentenceID": "rn2404sf",
+          "text": "誰が何を確認するかも決めた"
+        }
+      ],
+      "reasoning": "てはいられない及其缩约形否定继续拖延的余地；后文仍有未完核实，但已经分工行动，并非忍不住等待。",
+      "rejectedInferences": [
+        "规章永久禁止任何人在任何事情上犹豫",
+        "因无法抑制等待的冲动，所以一直没有行动"
+      ]
+    },
+    "rn2405q1": {
+      "answer": "听父亲往事后主动产生关切，尚未确认姐姐遇到困难",
+      "ability": "cause",
+      "evidenceSentenceIDs": [
+        "rn2405sd",
+        "rn2405se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2405se",
+          "text": "連絡しないではいられなくなった"
+        },
+        {
+          "sentenceID": "rn2405se",
+          "text": "姉が困っていると分かったわけではない"
+        }
+      ],
+      "reasoning": "ないではいられない表达情感驱动的行动冲动；e明确并未得知姐姐处境，不能补成已确认求助。",
+      "rejectedInferences": [
+        "已经收到姐姐求助并核实所有情况，因规章必须回复",
+        "因不愿联系姐姐，所以决定永不发送消息"
+      ]
+    },
+    "rn2405q2": {
+      "answer": "信触及他当年难以适应的经历，不能仅凭平时坚强外表判断",
+      "ability": "inference",
+      "evidenceSentenceIDs": [
+        "rn2405sb",
+        "rn2405sc",
+        "rn2405sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2405sc",
+          "text": "短い文の前で何度も止まっている"
+        },
+        {
+          "sentenceID": "rn2405sd",
+          "text": "新しい町になじめず、帰りたいと書いた"
+        }
+      ],
+      "reasoning": "后文父亲说明了过去的心情，先前可观察的动作与作者熟悉的外表不足以直接推断全部内心。",
+      "rejectedInferences": [
+        "他已忘记如何读文字，所以完全无法理解信的内容",
+        "他从未在新城镇感到困难，只是在核实纸张尺寸"
+      ]
+    },
+    "rn2406q1": {
+      "answer": "前者是对天气的否定推测，后者是作者不重犯的决意",
+      "ability": "structure",
+      "evidenceSentenceIDs": [
+        "rn2406sa",
+        "rn2406sb",
+        "rn2406sc"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2406sa",
+          "text": "今日はもう降るまい"
+        },
+        {
+          "sentenceID": "rn2406sb",
+          "text": "繰り返すまいと決めていた"
+        }
+      ],
+      "reasoning": "天气发生与个人行动意志的对象不同；決めていた提供决意线索，不能只看まい的相同外形。",
+      "rejectedInferences": [
+        "两者都证明说话人能直接控制天气与所有失误",
+        "前者禁止下雨，后者报告已经永远不会再犯错"
+      ]
+    },
+    "rn2406q2": {
+      "answer": "预测可随条件变化调整，个人决意也需具体步骤支持",
+      "ability": "inference",
+      "evidenceSentenceIDs": [
+        "rn2406sd",
+        "rn2406se",
+        "rn2406sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2406sd",
+          "text": "作業を止め、材料を家の中へ入れた"
+        },
+        {
+          "sentenceID": "rn2406se",
+          "text": "書いた紙を見失った"
+        }
+      ],
+      "reasoning": "父亲调整作业地点，作者仍出失误并改进步骤；两种まい都不是自动保证结果的证据。",
+      "rejectedInferences": [
+        "只要说过不重犯，之后的任何错误都不可能发生",
+        "父亲必须保持室外作业，才算兑现不下雨的承诺"
+      ]
+    },
+    "rn2407q1": {
+      "answer": "另到别家店购买材料，因为修理店已有同色线",
+      "ability": "detail",
+      "evidenceSentenceIDs": [
+        "rn2407sb",
+        "rn2407sd",
+        "rn2407se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2407sb",
+          "text": "別の店へ材料を買いに行かずに済んだ"
+        },
+        {
+          "sentenceID": "rn2407sd",
+          "text": "実際に中身を道へ落としていた"
+        }
+      ],
+      "reasoning": "b报告实际免去购买；d是与过去事实相反的设想，e则带未来可能语气，不可混为已然免除。",
+      "rejectedInferences": [
+        "提手脱落当天物品掉到路上的事情",
+        "以后所有换包与修理的需要"
+      ]
+    },
+    "rn2407q2": {
+      "answer": "前者在此为过去未实现条件下的遗憾，后者为未来可能，均不等于已证实全部免除",
+      "ability": "structure",
+      "evidenceSentenceIDs": [
+        "rn2407sd",
+        "rn2407se",
+        "rn2407sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2407sd",
+          "text": "もっと早く気づいていれば"
+        },
+        {
+          "sentenceID": "rn2407se",
+          "text": "買い替えなくて済むかもしれない"
+        }
+      ],
+      "reasoning": "时态外形不是唯一依据；条件、のに与かもしれない共同限定事实地位，需结合前后事件。",
+      "rejectedInferences": [
+        "两者都证明包中物品从未落地且包将永久不坏",
+        "前者表示禁止修理，后者表示购买新包已完成"
+      ]
+    },
+    "rn2408q1": {
+      "answer": "帮助辨认和整理稿件，不能直接证明作者同意署名公开",
+      "ability": "scope",
+      "evidenceSentenceIDs": [
+        "rn2408sa",
+        "rn2408sb",
+        "rn2408se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2408sb",
+          "text": "印は作業のためのもので、本人の意思を示すものではない"
+        },
+        {
+          "sentenceID": "rn2408se",
+          "text": "分けて尋ねた"
+        }
+      ],
+      "reasoning": "标记的用途不是本人意思的证据；判断しかねます保留缺少信息的范围，不是确认已获许可。",
+      "rejectedInferences": [
+        "已同时证明允许署名、修改文字和使用所有未答复稿件",
+        "证明参与者不需要任何关于公开方式的选择"
+      ]
+    },
+    "rn2408q2": {
+      "answer": "两项意愿并不自动相同，混为一谈可能造成不符合本人希望的处理",
+      "ability": "inference",
+      "evidenceSentenceIDs": [
+        "rn2408sc",
+        "rn2408sd",
+        "rn2408se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2408sd",
+          "text": "書いてもらわなくて済む方法"
+        },
+        {
+          "sentenceID": "rn2408se",
+          "text": "本人の希望と違う扱いになりかねない"
+        }
+      ],
+      "reasoning": "风险表达指向未经核实的扩大推断；选择简短核实以省去重写，并不意味着省去本人意愿确认。",
+      "rejectedInferences": [
+        "因为未回复与明确同意在任何情况下都完全同义",
+        "只有让所有人重写全部稿件，才能证明任意使用均已获准"
+      ]
+    },
+    "rn2409q1": {
+      "answer": "担心把并未说过的话作为祖母原话传出，而想听清本身不能补足证据",
+      "ability": "inference",
+      "evidenceSentenceIDs": [
+        "rn2409sb",
+        "rn2409sc"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2409sc",
+          "text": "祖母が言っていないことまで祖母の言葉として伝えてしまいかねない"
+        },
+        {
+          "sentenceID": "rn2409sb",
+          "text": "記録の欠けた部分が戻るのではない"
+        }
+      ],
+      "reasoning": "风险来自把推测当原话；かねない并不报告这种误传已发生，也不能由记录缺失推断当时未说话。",
+      "rejectedInferences": [
+        "已经证明祖母每次叙述都完全相同，因此猜写必然准确",
+        "认为车声出现就证明祖母没有讲过后面的任何事情"
+      ]
+    },
+    "rn2409q2": {
+      "answer": "帮助理解祖母想继续讲的内容，但未能证明准确恢复第一次失去的原话",
+      "ability": "scope",
+      "evidenceSentenceIDs": [
+        "rn2409sd",
+        "rn2409se",
+        "rn2409sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2409sd",
+          "text": "全部同じかは約束しかねる"
+        },
+        {
+          "sentenceID": "rn2409se",
+          "text": "新しい話には別の思い出も加わり"
+        },
+        {
+          "sentenceID": "rn2409sf",
+          "text": "正確に取り戻したとまでは言えなかった"
+        }
+      ],
+      "reasoning": "約束しかねる限制同字重现的保证；新内容与旧记录分开保留，不能把理解改善扩大成精确恢复。",
+      "rejectedInferences": [
+        "已保证新旧每个字都完全相同，作者无需区分记录来源",
+        "证明祖母拒绝再讲，作者只能以个人想象替代所有叙述"
+      ]
+    },
+    "rn2410q1": {
+      "answer": "“来るまい”是对来店的推测，“聞き忘れまい”是店员自己的决意，均未自动保证结果",
+      "ability": "structure",
+      "evidenceSentenceIDs": [
+        "rn2410sb",
+        "rn2410sc",
+        "rn2410sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2410sb",
+          "text": "もう取りに来るまい"
+        },
+        {
+          "sentenceID": "rn2410sc",
+          "text": "今日こそ名前を聞き忘れまい"
+        },
+        {
+          "sentenceID": "rn2410sd",
+          "text": "入ってきた人は棚の傘を示し"
+        }
+      ],
+      "reasoning": "一个判断他人是否会来，一个指向自身不再忘记的意志；后文实际到来和再次漏问分别显示它们不是既成事实。",
+      "rejectedInferences": [
+        "“来るまい”说明顾客已正式取消，“聞き忘れまい”说明所有登记早已完成",
+        "两者都是对顾客的禁止命令，因此顾客后来并未进店"
+      ]
+    },
+    "rn2410q2": {
+      "answer": "看到店员拿纸核实，但看不清也听不清，不能确认已取得全部必要信息",
+      "ability": "evidence",
+      "evidenceSentenceIDs": [
+        "rn2410se",
+        "rn2410sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2410se",
+          "text": "書かれた内容が見えず"
+        },
+        {
+          "sentenceID": "rn2410se",
+          "text": "何を聞いたかも聞こえなかった"
+        }
+      ],
+      "reasoning": "e限定观察位置和可知范围；可见的核实动作不足以让旁观者断言具体内容已全部确认。",
+      "rejectedInferences": [
+        "确认店员已完整记录姓名、号码及所有修理资料",
+        "得知顾客此后永远不再来店，并已永久取消联系"
+      ]
+    }
+  },
+  "grammarWitnesses": {
+    "rn2401": {
+      "gn433": [
+        {
+          "sentenceID": "rn2401sf",
+          "text": "借りられる"
+        }
+      ],
+      "gn310": [
+        {
+          "sentenceID": "rn2401sc",
+          "text": "断っているわけではない"
+        }
+      ],
+      "gn3b027": [
+        {
+          "sentenceID": "rn2401se",
+          "text": "考え直した"
+        }
+      ],
+      "gn403": [
+        {
+          "sentenceID": "rn2401sd",
+          "text": "見せてもらい"
+        }
+      ],
+      "gn462": [
+        {
+          "sentenceID": "rn2401sb",
+          "text": "許可しか得ていない"
+        }
+      ],
+      "gn2e001": [
+        {
+          "sentenceID": "rn2401sb",
+          "text": "貸しかねます"
+        }
+      ],
+      "gn2e002": [
+        {
+          "sentenceID": "rn2401sc",
+          "text": "受け入れがたかった"
+        }
+      ]
+    },
+    "rn2402": {
+      "gn433": [
+        {
+          "sentenceID": "rn2402sb",
+          "text": "歩ける"
+        }
+      ],
+      "gn466": [
+        {
+          "sentenceID": "rn2402sc",
+          "text": "読みやすさ"
+        }
+      ],
+      "gn487": [
+        {
+          "sentenceID": "rn2402sc",
+          "text": "読みやすさ"
+        }
+      ],
+      "gn305": [
+        {
+          "sentenceID": "rn2402sd",
+          "text": "確認すべき点"
+        }
+      ],
+      "gn419": [
+        {
+          "sentenceID": "rn2402sc",
+          "text": "並べ方"
+        }
+      ],
+      "gn403": [
+        {
+          "sentenceID": "rn2402sd",
+          "text": "見てもらう"
+        }
+      ],
+      "gn2e003": [
+        {
+          "sentenceID": "rn2402sc",
+          "text": "改善し得る"
+        },
+        {
+          "sentenceID": "rn2402se",
+          "text": "言い得ない"
+        }
+      ],
+      "gn2e006": [
+        {
+          "sentenceID": "rn2402sb",
+          "text": "誤解しかねない"
+        },
+        {
+          "sentenceID": "rn2402sb",
+          "text": "使えなくなる恐れもある"
+        }
+      ]
+    },
+    "rn2403": {
+      "gn433": [
+        {
+          "sentenceID": "rn2403sd",
+          "text": "話せる"
+        }
+      ],
+      "gn310": [
+        {
+          "sentenceID": "rn2403sb",
+          "text": "確かめたわけではない"
+        }
+      ],
+      "gn2a004": [
+        {
+          "sentenceID": "rn2403sf",
+          "text": "別の人を通して"
+        }
+      ],
+      "gn2e004": [
+        {
+          "sentenceID": "rn2403sc",
+          "text": "連絡のしようがなかった"
+        }
+      ],
+      "gn2e005": [
+        {
+          "sentenceID": "rn2403sb",
+          "text": "届きっこない"
+        }
+      ]
+    },
+    "rn2404": {
+      "gn433": [
+        {
+          "sentenceID": "rn2404sa",
+          "text": "続けられなくなった"
+        }
+      ],
+      "gn310": [
+        {
+          "sentenceID": "rn2404se",
+          "text": "全部終わったわけではない"
+        }
+      ],
+      "gn2e007": [
+        {
+          "sentenceID": "rn2404sa",
+          "text": "変更せざるを得なかった"
+        },
+        {
+          "sentenceID": "rn2404sb",
+          "text": "変えるほかない"
+        }
+      ],
+      "gn2e009": [
+        {
+          "sentenceID": "rn2404sc",
+          "text": "迷ってはいられない"
+        },
+        {
+          "sentenceID": "rn2404sc",
+          "text": "待っちゃいられない"
+        }
+      ]
+    },
+    "rn2405": {
+      "gn312": [
+        {
+          "sentenceID": "rn2405sb",
+          "text": "勝手に開けるわけにはいかない"
+        }
+      ],
+      "gn310": [
+        {
+          "sentenceID": "rn2405se",
+          "text": "困っていると分かったわけではない"
+        }
+      ],
+      "gn433": [
+        {
+          "sentenceID": "rn2405sd",
+          "text": "新しい町になじめず"
+        }
+      ],
+      "gn341": [
+        {
+          "sentenceID": "rn2405se",
+          "text": "話を聞くうちに"
+        }
+      ],
+      "gn415": [
+        {
+          "sentenceID": "rn2405sa",
+          "text": "ころのものらしく"
+        }
+      ],
+      "gn2e008": [
+        {
+          "sentenceID": "rn2405sc",
+          "text": "見ずにはいられなかった"
+        },
+        {
+          "sentenceID": "rn2405se",
+          "text": "連絡しないではいられなくなった"
+        }
+      ]
+    },
+    "rn2406": {
+      "gn433": [
+        {
+          "sentenceID": "rn2406se",
+          "text": "防げる"
+        }
+      ],
+      "gn310": [
+        {
+          "sentenceID": "rn2406sc",
+          "text": "約束したわけではない"
+        }
+      ],
+      "gn487": [
+        {
+          "sentenceID": "rn2406sb",
+          "text": "長さ"
+        }
+      ],
+      "gn2e010": [
+        {
+          "sentenceID": "rn2406sb",
+          "text": "繰り返すまいと決めていた"
+        }
+      ],
+      "gn2e011": [
+        {
+          "sentenceID": "rn2406sa",
+          "text": "今日はもう降るまい"
+        }
+      ]
+    },
+    "rn2407": {
+      "gn433": [
+        {
+          "sentenceID": "rn2407sf",
+          "text": "避けられた"
+        }
+      ],
+      "gn310": [
+        {
+          "sentenceID": "rn2407sc",
+          "text": "新しくなったわけではない"
+        }
+      ],
+      "gn403": [
+        {
+          "sentenceID": "rn2407se",
+          "text": "直してもらった"
+        }
+      ],
+      "gn3b027": [
+        {
+          "sentenceID": "rn2407sc",
+          "text": "選び直す"
+        }
+      ],
+      "gn411": [
+        {
+          "sentenceID": "rn2407sc",
+          "text": "使う時"
+        }
+      ],
+      "gn455": [
+        {
+          "sentenceID": "rn2407se",
+          "text": "済むかもしれない"
+        }
+      ],
+      "gn2e012": [
+        {
+          "sentenceID": "rn2407sb",
+          "text": "行かずに済んだ"
+        },
+        {
+          "sentenceID": "rn2407sc",
+          "text": "探さないで済んだ"
+        },
+        {
+          "sentenceID": "rn2407se",
+          "text": "買い替えなくて済むかもしれない"
+        }
+      ]
+    },
+    "rn2408": {
+      "gn433": [
+        {
+          "sentenceID": "rn2408sf",
+          "text": "進められる"
+        }
+      ],
+      "gn403": [
+        {
+          "sentenceID": "rn2408sd",
+          "text": "書いてもらわなくて済む"
+        }
+      ],
+      "gn2e001": [
+        {
+          "sentenceID": "rn2408sb",
+          "text": "判断しかねます"
+        }
+      ],
+      "gn2e004": [
+        {
+          "sentenceID": "rn2408sc",
+          "text": "確認のしようがない"
+        }
+      ],
+      "gn2e006": [
+        {
+          "sentenceID": "rn2408sc",
+          "text": "伝わりかねない"
+        }
+      ],
+      "gn2e012": [
+        {
+          "sentenceID": "rn2408sd",
+          "text": "書いてもらわなくて済む"
+        }
+      ]
+    },
+    "rn2409": {
+      "gn3b027": [
+        {
+          "sentenceID": "rn2409sc",
+          "text": "録り直す"
+        }
+      ],
+      "gn426": [
+        {
+          "sentenceID": "rn2409sf",
+          "text": "失われた言葉"
+        }
+      ],
+      "gn2a006": [
+        {
+          "sentenceID": "rn2409sc",
+          "text": "とは限らなかった"
+        }
+      ],
+      "gn433": [
+        {
+          "sentenceID": "rn2409sd",
+          "text": "また話せる"
+        }
+      ],
+      "gn339": [
+        {
+          "sentenceID": "rn2409sf",
+          "text": "分からないままだ"
+        }
+      ],
+      "gn2e001": [
+        {
+          "sentenceID": "rn2409sd",
+          "text": "約束しかねる"
+        }
+      ],
+      "gn2e003": [
+        {
+          "sentenceID": "rn2409sb",
+          "text": "聞きやすくなり得る"
+        }
+      ],
+      "gn2e006": [
+        {
+          "sentenceID": "rn2409sc",
+          "text": "伝えてしまいかねない"
+        }
+      ],
+      "gn2e007": [
+        {
+          "sentenceID": "rn2409sc",
+          "text": "録り直すほかない"
+        }
+      ]
+    },
+    "rn2410": {
+      "gn433": [
+        {
+          "sentenceID": "rn2410se",
+          "text": "断言できない"
+        }
+      ],
+      "gn310": [
+        {
+          "sentenceID": "rn2410sb",
+          "text": "連絡してきたわけではない"
+        }
+      ],
+      "gn2e004": [
+        {
+          "sentenceID": "rn2410sb",
+          "text": "連絡のしようがない"
+        }
+      ],
+      "gn2e010": [
+        {
+          "sentenceID": "rn2410sc",
+          "text": "名前を聞き忘れまい"
+        }
+      ],
+      "gn2e011": [
+        {
+          "sentenceID": "rn2410sb",
+          "text": "もう取りに来るまい"
+        }
+      ]
+    }
+  },
+  "ordinaryNewFunctionWitnesses": {
+    "gn2e001": [
+      {
+        "sentenceID": "rn2401sb",
+        "text": "貸しかねます"
+      }
+    ],
+    "gn2e002": [
+      {
+        "sentenceID": "rn2401sc",
+        "text": "受け入れがたかった"
+      }
+    ],
+    "gn2e003": [
+      {
+        "sentenceID": "rn2402sc",
+        "text": "改善し得る"
+      },
+      {
+        "sentenceID": "rn2402se",
+        "text": "言い得ない"
+      }
+    ],
+    "gn2e004": [
+      {
+        "sentenceID": "rn2403sc",
+        "text": "連絡のしようがなかった"
+      }
+    ],
+    "gn2e005": [
+      {
+        "sentenceID": "rn2403sb",
+        "text": "届きっこない"
+      }
+    ],
+    "gn2e006": [
+      {
+        "sentenceID": "rn2402sb",
+        "text": "誤解しかねない"
+      },
+      {
+        "sentenceID": "rn2402sb",
+        "text": "使えなくなる恐れもある"
+      }
+    ],
+    "gn2e007": [
+      {
+        "sentenceID": "rn2404sa",
+        "text": "変更せざるを得なかった"
+      },
+      {
+        "sentenceID": "rn2404sb",
+        "text": "変えるほかない"
+      }
+    ],
+    "gn2e008": [
+      {
+        "sentenceID": "rn2405sc",
+        "text": "見ずにはいられなかった"
+      },
+      {
+        "sentenceID": "rn2405se",
+        "text": "連絡しないではいられなくなった"
+      }
+    ],
+    "gn2e009": [
+      {
+        "sentenceID": "rn2404sc",
+        "text": "迷ってはいられない"
+      },
+      {
+        "sentenceID": "rn2404sc",
+        "text": "待っちゃいられない"
+      }
+    ],
+    "gn2e010": [
+      {
+        "sentenceID": "rn2406sb",
+        "text": "繰り返すまいと決めていた"
+      }
+    ],
+    "gn2e011": [
+      {
+        "sentenceID": "rn2406sa",
+        "text": "今日はもう降るまい"
+      }
+    ],
+    "gn2e012": [
+      {
+        "sentenceID": "rn2407sb",
+        "text": "行かずに済んだ"
+      },
+      {
+        "sentenceID": "rn2407sc",
+        "text": "探さないで済んだ"
+      },
+      {
+        "sentenceID": "rn2407se",
+        "text": "買い替えなくて済むかもしれない"
+      }
+    ]
+  },
+  "lexicalDecisions": [
+    {
+      "sentenceID": "rn2401sb",
+      "surface": "得",
+      "reading": "え",
+      "itemID": "vn3e019",
+      "decision": "独立动词，获得许可，不是表示可能的后缀"
+    },
+    {
+      "sentenceID": "rn2404sd",
+      "surface": "向き",
+      "reading": "むき",
+      "itemID": "vn6203",
+      "decision": "椅子朝向，不是把向き误接到方向的ほうこう读音"
+    },
+    {
+      "sentenceID": "rn2405sc",
+      "surface": "止",
+      "reading": "と",
+      "itemID": "v0319",
+      "decision": "父亲停下阅读，自身停止，非使动止める"
+    },
+    {
+      "sentenceID": "rn2406se",
+      "surface": "付",
+      "reading": "つ",
+      "itemID": "vn3i084",
+      "decision": "添上记号，不是粘贴物品"
+    },
+    {
+      "sentenceID": "rn2408sa",
+      "surface": "付",
+      "reading": "つ",
+      "itemID": "vn3i084",
+      "decision": "稿件识别记号，不是开电器或物品粘附"
+    },
+    {
+      "sentenceID": "rn2409sa",
+      "surface": "録",
+      "reading": "と",
+      "itemID": "vn4q003",
+      "decision": "录制声音，不是指示位置的指す"
+    },
+    {
+      "sentenceID": "rn2409sd",
+      "surface": "聞き取",
+      "reading": "ききと",
+      "itemID": "vn4875",
+      "decision": "整体动词听清，不用听加物理拿取拼凑词义"
+    },
+    {
+      "sentenceID": "rn2410sc",
+      "surface": "指",
+      "reading": "さ",
+      "itemID": "vn4i171",
+      "decision": "手指指示桌上纸张，不是撑开伞或词语指代"
+    },
+    {
+      "sentenceID": "rn2410sd",
+      "surface": "開",
+      "reading": "あ",
+      "itemID": "v0106",
+      "decision": "门自身打开，非举办活动"
+    },
+    {
+      "sentenceID": "rn2410se",
+      "surface": "得",
+      "reading": "え",
+      "itemID": "vn3e019",
+      "decision": "获得信息，不是可能后缀得る"
+    }
+  ],
+  "boundConstructionAnnotations": [
+    {
+      "readingID": "rn2401",
+      "key": "e",
+      "surface": "直",
+      "reading": "なお"
+    },
+    {
+      "readingID": "rn2402",
+      "key": "b",
+      "surface": "恐れ",
+      "reading": "おそれ"
+    },
+    {
+      "readingID": "rn2402",
+      "key": "c",
+      "surface": "得",
+      "reading": "う"
+    },
+    {
+      "readingID": "rn2402",
+      "key": "c",
+      "surface": "方",
+      "reading": "かた"
+    },
+    {
+      "readingID": "rn2402",
+      "key": "e",
+      "surface": "得",
+      "reading": "え"
+    },
+    {
+      "readingID": "rn2403",
+      "key": "a",
+      "surface": "年",
+      "reading": "ねん"
+    },
+    {
+      "readingID": "rn2403",
+      "key": "f",
+      "surface": "通",
+      "reading": "とお"
+    },
+    {
+      "readingID": "rn2404",
+      "key": "a",
+      "surface": "得",
+      "reading": "え"
+    },
+    {
+      "readingID": "rn2404",
+      "key": "b",
+      "surface": "方",
+      "reading": "かた"
+    },
+    {
+      "readingID": "rn2405",
+      "key": "e",
+      "surface": "方",
+      "reading": "ほう"
+    },
+    {
+      "readingID": "rn2406",
+      "key": "d",
+      "surface": "方",
+      "reading": "ほう"
+    },
+    {
+      "readingID": "rn2407",
+      "key": "b",
+      "surface": "済",
+      "reading": "す"
+    },
+    {
+      "readingID": "rn2407",
+      "key": "c",
+      "surface": "済",
+      "reading": "す"
+    },
+    {
+      "readingID": "rn2407",
+      "key": "c",
+      "surface": "直",
+      "reading": "なお"
+    },
+    {
+      "readingID": "rn2407",
+      "key": "c",
+      "surface": "時",
+      "reading": "とき"
+    },
+    {
+      "readingID": "rn2407",
+      "key": "d",
+      "surface": "済",
+      "reading": "す"
+    },
+    {
+      "readingID": "rn2407",
+      "key": "e",
+      "surface": "済",
+      "reading": "す"
+    },
+    {
+      "readingID": "rn2407",
+      "key": "f",
+      "surface": "済",
+      "reading": "す"
+    },
+    {
+      "readingID": "rn2407",
+      "key": "f",
+      "surface": "済",
+      "reading": "す"
+    },
+    {
+      "readingID": "rn2408",
+      "key": "a",
+      "surface": "一冊",
+      "reading": "いっさつ"
+    },
+    {
+      "readingID": "rn2408",
+      "key": "d",
+      "surface": "済",
+      "reading": "す"
+    },
+    {
+      "readingID": "rn2409",
+      "key": "b",
+      "surface": "得",
+      "reading": "う"
+    },
+    {
+      "readingID": "rn2409",
+      "key": "c",
+      "surface": "直",
+      "reading": "なお"
+    },
+    {
+      "readingID": "rn2409",
+      "key": "c",
+      "surface": "限",
+      "reading": "かぎ"
+    },
+    {
+      "readingID": "rn2410",
+      "key": "f",
+      "surface": "まい",
+      "reading": "まい"
+    }
+  ],
+  "scopeNotes": [
+    "显式标注的实词可学习不是自动分词或假定学生已会；实际已学比例来自自主词义回忆。",
+    "ため息をつく复用既有svn4j002a/b同一搭配，不借用吐くはく的意义或读音。",
+    "散歩道按散歩和道的原义组合标注，不为透明组合新增词根；助词、词尾及注明的结构部分不计作独立实词。",
+    "新词前置补缺含两个旧N3例句的未关联词；登记前仍未改变旧包和学习记录。",
+    "证据与词义判断为编写者核对，不是独立日语审校或实证学习效果证明。"
+  ],
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false
+}

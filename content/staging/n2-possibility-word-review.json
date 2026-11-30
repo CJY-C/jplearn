@@ -1,0 +1,738 @@
+{
+  "status": "Registered source-checked original trial; independent Japanese review0",
+  "checkedDate": "2026-12-01",
+  "registered": true,
+  "baselineCommit": "3afbf361de500095ca528ff9055a8ad057220525",
+  "baselineResourceSHA256": "9371721cb7234c84deb0085b36c326b8fe9555adcab1da56af7592ba41a794c6",
+  "dictionaryDate": "2026-11-16",
+  "dictionarySHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36",
+  "communityReferenceCommit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+  "manuscripts": [
+    "n3-possibility-foundation-words.tsv",
+    "n2-possibility-reading-words.tsv"
+  ],
+  "sourceSHA256": {
+    "n3-possibility-foundation-words.tsv": "1be3b3670f9369b77f8b4522af9d4ef5918b70d7d4cb5150cf0309f72d26529a",
+    "n2-possibility-reading-words.tsv": "3e016e27ed33d81cd61db5ff05862737d94996a82eb304afad2c66f5a5242857"
+  },
+  "wordRoots": 15,
+  "n3FoundationRoots": 2,
+  "n2Roots": 13,
+  "originalContexts": 30,
+  "wordEntries": [
+    {
+      "itemID": "vn3w001",
+      "text": "注意書き",
+      "primaryReading": "ちゅういがき",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "写出的注意事项、说明；提醒使用或处理时留意的文字",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1691980,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "注意書き",
+        "注意書"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ちゅういがき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "oldUses": [
+        {
+          "source": "n3-judgment-and-belief.tsv",
+          "tag": "E",
+          "key": [
+            "vn3b030",
+            "a"
+          ],
+          "surface": "注意書き",
+          "reading": "ちゅういがき",
+          "lemma": "",
+          "old": null,
+          "level": "N3",
+          "markup": "[小|ちい|小さい]さい[注意書き|ちゅういがき]を[見落|みお|見落とす]とし、[日付|ひづけ]を[間違|まちが|間違える]えました。"
+        }
+      ]
+    },
+    {
+      "itemID": "vn3w002",
+      "text": "観客",
+      "primaryReading": "かんきゃく",
+      "acceptedReadings": [
+        "かんかく"
+      ],
+      "level": "N3",
+      "authoredMeaning": "观众；观看比赛、表演等的人",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1214810,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "観客"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かんきゃく",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "かんかく",
+          "restrictions": [],
+          "information": [
+            "rarely used kana form"
+          ]
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N3"
+      ],
+      "oldUses": [
+        {
+          "source": "n3-temporal-and-change-words.tsv",
+          "tag": "E",
+          "key": [
+            "vn3f118",
+            "b"
+          ],
+          "surface": "観客",
+          "reading": "かんきゃく",
+          "lemma": "",
+          "old": null,
+          "level": "N3",
+          "markup": "[観客|かんきゃく]が[続々|ぞくぞく]と[集|あつ|集まる]まっています。"
+        }
+      ]
+    },
+    {
+      "itemID": "vn2j001",
+      "text": "食い違う",
+      "primaryReading": "くいちがう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "互不相符、相矛盾；本组指资料、说法或看法不一致",
+      "authoredPartOfSpeech": "五段自动词",
+      "entryID": 1358110,
+      "senseOrdinals": [
+        2
+      ],
+      "spellings": [
+        "食い違う",
+        "食違う",
+        "くい違う",
+        "食いちがう"
+      ],
+      "readingFacts": [
+        {
+          "reading": "くいちがう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "Godan verb with 'u' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N1"
+      ],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j002",
+      "text": "問い合わせ",
+      "primaryReading": "といあわせ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "咨询、询问；为核实信息提出的问题或联系",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1598590,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "問い合わせ",
+        "問合せ",
+        "問い合せ",
+        "問合わせ",
+        "問合"
+      ],
+      "readingFacts": [
+        {
+          "reading": "といあわせ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j003",
+      "text": "不確か",
+      "primaryReading": "ふたしか",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "不确实、不可靠；信息或记忆尚难确认",
+      "authoredPartOfSpeech": "な形容词",
+      "entryID": 1491600,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "不確か"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ふたしか",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "adjectival nouns or quasi-adjectives (keiyodoshi)",
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j012",
+      "text": "断言",
+      "primaryReading": "だんげん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "断言；以明确而肯定的口吻说出判断",
+      "authoredPartOfSpeech": "名词、する他动词",
+      "entryID": 1419590,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "断言"
+      ],
+      "readingFacts": [
+        {
+          "reading": "だんげん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N1"
+      ],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j004",
+      "text": "弱音",
+      "primaryReading": "よわね",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "泄气、示弱的话；表达缺乏信心或难以坚持的言语",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1324670,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "弱音"
+      ],
+      "readingFacts": [
+        {
+          "reading": "よわね",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j006",
+      "text": "固執",
+      "primaryReading": "こしつ",
+      "acceptedReadings": [
+        "こしゅう"
+      ],
+      "level": "N2",
+      "authoredMeaning": "固守某种看法或做法，不愿轻易改变",
+      "authoredPartOfSpeech": "名词、する动词",
+      "entryID": 1578520,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "固執"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こしつ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "こしゅう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j007",
+      "text": "見込む",
+      "primaryReading": "みこむ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "预期、估计；把可能出现的情况考虑在内",
+      "authoredPartOfSpeech": "五段他动词",
+      "entryID": 1259580,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "見込む"
+      ],
+      "readingFacts": [
+        {
+          "reading": "みこむ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'mu' ending",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j010",
+      "text": "苦笑",
+      "primaryReading": "くしょう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "苦笑；表露为难、无奈等的勉强笑容",
+      "authoredPartOfSpeech": "名词、する自动词",
+      "entryID": 1244500,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "苦笑"
+      ],
+      "readingFacts": [
+        {
+          "reading": "くしょう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j013",
+      "text": "馴染む",
+      "primaryReading": "なじむ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "逐渐熟悉、适应或相契合；人与环境、物件与身体等逐渐相容",
+      "authoredPartOfSpeech": "五段自动词",
+      "entryID": 1459820,
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "spellings": [
+        "馴染む"
+      ],
+      "readingFacts": [
+        {
+          "reading": "なじむ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'mu' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "Godan verb with 'mu' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j005",
+      "text": "寸法",
+      "primaryReading": "すんぽう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "尺寸；长、宽等测量所得的大小",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1373810,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "寸法"
+      ],
+      "readingFacts": [
+        {
+          "reading": "すんぽう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j008",
+      "text": "出費",
+      "primaryReading": "しゅっぴ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "支出、开销；花出去的钱",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1340180,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "出費"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しゅっぴ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N1"
+      ],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j009",
+      "text": "肝心",
+      "primaryReading": "かんじん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "关键、要紧；不可忽略的重要部分或条件",
+      "authoredPartOfSpeech": "な形容词、名词",
+      "entryID": 1590870,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "肝心",
+        "肝腎"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かんじん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "adjectival nouns or quasi-adjectives (keiyodoshi)",
+            "nouns which may take the genitive case particle 'no'",
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N1"
+      ],
+      "oldUses": []
+    },
+    {
+      "itemID": "vn2j011",
+      "text": "長引く",
+      "primaryReading": "ながびく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "拖长、持续较久；事情比预想延续更长时间",
+      "authoredPartOfSpeech": "五段自动词",
+      "entryID": 1610950,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "長引く",
+        "長びく"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ながびく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ku' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "oldUses": []
+    }
+  ],
+  "scopeNotes": [
+    "Community N1 and unlisted labels retained; project reading order is nonofficial, not an official JLPT word-list claim.",
+    "Two earlier N3 roots do not count toward the N2 quota.",
+    "弱音よわね rejects the distinctじゃくおん entry;寸法 is physical dimensions,見込む is expectation.",
+    "固執 acceptsこしゅう;観客 accepts its explicitly rare dictionary alternativeかんかく, without claiming equal frequency.",
+    "馴染む groups becoming familiar/adapted with fitting comfortably; two original contexts cover the shared core.",
+    "The two reviewed old associations are applied; bodies, readings, translations, answers and history identifiers remain unchanged. Seeing those examples does not establish mastery of the newly linked roots."
+  ],
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "reviewedOldAssociations": [
+    {
+      "source": "n3-judgment-and-belief.tsv",
+      "tag": "E",
+      "key": [
+        "vn3b030",
+        "a"
+      ],
+      "surface": "注意書き",
+      "reading": "ちゅういがき",
+      "lemma": "",
+      "old": null,
+      "level": "N3",
+      "markup": "[小|ちい|小さい]さい[注意書き|ちゅういがき]を[見落|みお|見落とす]とし、[日付|ひづけ]を[間違|まちが|間違える]えました。",
+      "new": "vn3w001",
+      "sentenceID": "svn3b030a",
+      "segmentIndex": 2,
+      "decision": "Same concrete contextual meaning; add an association only, never mastery"
+    },
+    {
+      "source": "n3-temporal-and-change-words.tsv",
+      "tag": "E",
+      "key": [
+        "vn3f118",
+        "b"
+      ],
+      "surface": "観客",
+      "reading": "かんきゃく",
+      "lemma": "",
+      "old": null,
+      "level": "N3",
+      "markup": "[観客|かんきゃく]が[続々|ぞくぞく]と[集|あつ|集まる]まっています。",
+      "new": "vn3w002",
+      "sentenceID": "svn3f118b",
+      "segmentIndex": 0,
+      "decision": "Same concrete contextual meaning; add an association only, never mastery"
+    }
+  ],
+  "runtimeAssociationsApplied": true,
+  "communitySnapshotVerification": {
+    "commit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+    "files": {
+      "data/json/vocab/n1.json": {
+        "gitBlobSHA1": "faeea0be53e7d5afaddf169566f5f615ed3d4219",
+        "sha256": "09325eb676ec26044e9019afb5ddd460a394a0d8cb51b0b34d30d03124c131ff"
+      },
+      "data/json/vocab/n2.json": {
+        "gitBlobSHA1": "8f76ba242720799e187a1c3391cee86f06f9e1ae",
+        "sha256": "4c7053d1b61f71ca4004252cafdf89439c65531900e7bab6c53078802acf3c5b"
+      },
+      "data/json/vocab/n3.json": {
+        "gitBlobSHA1": "3a55519824fb7bc272e231c692917c08fb07c3b0",
+        "sha256": "17ca6bcbba9d212c3c9d38c38cecc2adef0fd8718cb7157bb48dd9d3a1724948"
+      },
+      "data/json/vocab/n4.json": {
+        "gitBlobSHA1": "9873762a7852755b46ab3698cc9bec69596137ef",
+        "sha256": "b38512a6dc1e06a3615f377b3e58184c4a85b6f769c2e3f58f2a4ef0e1810927"
+      },
+      "data/json/vocab/n5.json": {
+        "gitBlobSHA1": "21f6716f635a457db42999224c5ed42640a2e7bd",
+        "sha256": "cbb221c9a3a92108fcd02fb088d9afacc70bc8c96570d5730425de0a49dad5f3"
+      }
+    }
+  }
+}

@@ -38,6 +38,21 @@ def previous(path):
     return subprocess.check_output(["git", "show", BASELINE + ":" + path], cwd=ROOT)
 
 
+def handoff_data(path):
+    """Earlier metadata is read from the newer chapter's immutable handoff.
+
+    The compatibility entry point validates that chapter's live course first.
+    Its review also pins all105 preceding manuscript bytes.
+    """
+    handoff = ROOT / "content/source-checks/n2-possibility-chapter.json"
+    if handoff.exists():
+        record = json.loads(handoff.read_text())
+        assert record["baselineCommit"] == "3afbf361de500095ca528ff9055a8ad057220525"
+        assert record["baselineRuntimeSHA256"] == "9371721cb7234c84deb0085b36c326b8fe9555adcab1da56af7592ba41a794c6"
+        return subprocess.check_output(["git", "show", record["baselineCommit"] + ":" + path], cwd=ROOT)
+    return (ROOT / path).read_bytes()
+
+
 def text(sentence):
     return "".join(s["text"] for s in sentence["segments"])
 
@@ -59,8 +74,8 @@ def source_batches():
     manifest = json.loads(previous("content/manuscripts.json"))
     assert not set(FILES) & {r["source"] for r in manifest["entries"]}
     for name in ["catalog.json", "syllabus.json"]:
-        assert (ROOT / "content" / name).read_bytes() == previous("content/" + name)
-    current_manifest = json.loads((ROOT / "content/manuscripts.json").read_text())
+        assert handoff_data("content/" + name) == previous("content/" + name)
+    current_manifest = json.loads(handoff_data("content/manuscripts.json"))
     assert set(FILES) <= {r["source"] for r in current_manifest["entries"]}
     prior = json.loads((ROOT / "content/staging/n2-motion-prior-links-review.json").read_text())
     for entry in manifest["entries"]:
@@ -229,10 +244,15 @@ def check_sources():
 def check_prior_changes(current=None):
     ledger = json.loads((ROOT / "content/source-checks/n2-motion-chapter.json").read_text())
     assert (ledger["baselineCommit"], ledger["baselineRuntimeSHA256"]) == (BASELINE, BASELINE_SHA256)
-    expected, batches, _ = source_batches()
     actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    later = None
+    if (ROOT / "content/source-checks/n2-possibility-chapter.json").exists():
+        from check_n2_possibility import check_prior_changes as check_possibility
+        later = check_possibility(actual)
+        actual = json.loads(handoff_data(RESOURCE))
+    expected, batches, _ = source_batches()
     assert actual == expected, "Motion vocabulary or historical course differs from source reconstruction"
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger["runtimeSHA256"]
+    assert sha(handoff_data(RESOURCE)) == ledger["runtimeSHA256"]
     assert ledger["manuscripts"] == FILES
     for name in FILES:
         assert sha((ROOT / "content/authoring" / name).read_bytes()) == ledger["newSourceSHA256"][name]
@@ -242,11 +262,11 @@ def check_prior_changes(current=None):
     before = json.loads(previous("content/manuscripts.json"))
     additions = [dict(kind="word", source=n, batch=f"{103+i:03}-" + n.removesuffix(".tsv") + ".json") for i,n in enumerate(FILES)]
     assert ledger["manifestAdditions"] == additions
-    assert json.loads((ROOT / "content/manuscripts.json").read_text()) == dict(before, entries=before["entries"] + additions)
+    assert json.loads(handoff_data("content/manuscripts.json")) == dict(before, entries=before["entries"] + additions)
     for record, batch in zip(additions, batches):
         assert json.loads((ROOT / "content/batches" / record["batch"]).read_text()) == batch
     for name in ["catalog.json", "syllabus.json"]:
-        assert (ROOT / "content" / name).read_bytes() == previous("content/" + name)
+        assert handoff_data("content/" + name) == previous("content/" + name)
     prior = json.loads((ROOT / "content/staging/n2-motion-prior-links-review.json").read_text())
     assert ledger["oldSourceInputSHA256"] == prior["oldSourceSHA256"]
     keys = ["items", "sentences", "exercises", "lessons", "readings", "introModules", "learningRules"]
@@ -254,7 +274,8 @@ def check_prior_changes(current=None):
     assert ledger["reviewedOldSentenceIDs"] == list(dict.fromkeys(r["sentenceID"] for r in prior["changes"]))
     return dict(baselineCommit=BASELINE, oldSourcesChecked=101, changedAssociations=27,
                 changedSentences=26, explicitBindings=3, newRoots=129, n2Roots=114,
-                oldCollectionsPreservedExceptReviewedLinks=True)
+                oldCollectionsPreservedExceptReviewedLinks=True,
+                subsequentPossibilityVerified=later is not None)
 
 
 if __name__ == "__main__":
