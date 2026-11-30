@@ -1,0 +1,435 @@
+{
+  "items": [
+    {
+      "id": "vn5u001",
+      "kind": "word",
+      "level": "N5",
+      "text": "巻く",
+      "reading": "まく",
+      "romaji": "maku",
+      "meaning": "卷起、缠绕；使物体沿某处绕成层或圈",
+      "explanation": "本单元义项：卷起、缠绕；使物体沿某处绕成层或圈。通过两个不同语境辨认；其他义项须结合上下文。\n卷纸与绕上身体的布料沿用卷绕核心；不练时间安排提前等其他用法。",
+      "sourceIDs": [
+        "projectopen",
+        "jmdict"
+      ],
+      "status": "trial",
+      "partOfSpeech": "五段他动词",
+      "sense": "卷起、缠绕；使物体沿某处绕成层或圈",
+      "register": "一般",
+      "tags": [
+        "reading-foundation"
+      ],
+      "prerequisiteIDs": [],
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创词义整理与语境 vn5u001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "jmdict",
+          "locator": "JMdict entry 1211200；2026-11-16固定分发版；第1义；核对字形、读音、词性与所选含义，语境和中文原创。",
+          "status": "sourceChecked"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "svn5u001a",
+        "svn5u001b"
+      ],
+      "order": 2000,
+      "jmdictEntryID": 1211200
+    },
+    {
+      "id": "vn5u002",
+      "kind": "word",
+      "level": "N5",
+      "text": "マフラー",
+      "reading": "まふらー",
+      "romaji": "mafuraa",
+      "meaning": "围巾；围在颈部保暖的衣物",
+      "explanation": "本单元义项：围巾；围在颈部保暖的衣物。通过两个不同语境辨认；其他义项须结合上下文。\n本组是衣物；同形的车辆消音装置不是此处所教词义，配合首に巻く理解。",
+      "sourceIDs": [
+        "projectopen",
+        "jmdict"
+      ],
+      "status": "trial",
+      "partOfSpeech": "名词",
+      "sense": "围巾；围在颈部保暖的衣物",
+      "register": "一般",
+      "tags": [
+        "reading-foundation"
+      ],
+      "prerequisiteIDs": [],
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创词义整理与语境 vn5u002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "jmdict",
+          "locator": "JMdict entry 1129210；2026-11-16固定分发版；第1义；核对字形、读音、词性与所选含义，语境和中文原创。",
+          "status": "sourceChecked"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "svn5u002a",
+        "svn5u002b"
+      ],
+      "order": 2001,
+      "jmdictEntryID": 1129210
+    }
+  ],
+  "sentences": [
+    {
+      "id": "svn5u001a",
+      "segments": [
+        {
+          "text": "紙",
+          "reading": "かみ",
+          "itemID": "v0213"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "巻",
+          "reading": "ま",
+          "itemID": "vn5u001"
+        },
+        {
+          "text": "いて、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "箱",
+          "reading": "はこ",
+          "itemID": "vn5131"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "入",
+          "reading": "い",
+          "itemID": "vn5022"
+        },
+        {
+          "text": "れた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "我把纸卷好，放进了箱子。",
+      "explanation": "注意本词在这个具体场景中的意思及搭配。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创词义整理与语境 vn5u001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "svn5u001b",
+      "segments": [
+        {
+          "text": "長",
+          "reading": "なが",
+          "itemID": "v0043"
+        },
+        {
+          "text": "い",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "マフラー",
+          "reading": "まふらー",
+          "itemID": "vn5u002"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "首",
+          "reading": "くび",
+          "itemID": "vn5965"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "巻",
+          "reading": "ま",
+          "itemID": "vn5u001"
+        },
+        {
+          "text": "いて、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "学校",
+          "reading": "がっこう",
+          "itemID": "v0009"
+        },
+        {
+          "text": "へ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "行",
+          "reading": "い",
+          "itemID": "v0030"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "把长围巾围在脖子上后，我去了学校。",
+      "explanation": "注意本词在这个具体场景中的意思及搭配。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创词义整理与语境 vn5u001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "svn5u002a",
+      "segments": [
+        {
+          "text": "寒",
+          "reading": "さむ",
+          "itemID": "v0242"
+        },
+        {
+          "text": "い",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日",
+          "reading": "ひ",
+          "itemID": "vn5037"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "マフラー",
+          "reading": "まふらー",
+          "itemID": "vn5u002"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "首",
+          "reading": "くび",
+          "itemID": "vn5965"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "巻",
+          "reading": "ま",
+          "itemID": "vn5u001"
+        },
+        {
+          "text": "く。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "天气冷时，我把围巾围在脖子上。",
+      "explanation": "注意本词在这个具体场景中的意思及搭配。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创词义整理与语境 vn5u002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "svn5u002b",
+      "segments": [
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "赤",
+          "reading": "あか",
+          "itemID": "v0247"
+        },
+        {
+          "text": "い",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "マフラー",
+          "reading": "まふらー",
+          "itemID": "vn5u002"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "買",
+          "reading": "か",
+          "itemID": "v0061"
+        },
+        {
+          "text": "って、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "母",
+          "reading": "はは",
+          "itemID": "v0195"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "渡",
+          "reading": "わた",
+          "itemID": "vn5044"
+        },
+        {
+          "text": "した。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "我在店里买了条红围巾，送给了母亲。",
+      "explanation": "注意本词在这个具体场景中的意思及搭配。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创词义整理与语境 vn5u002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "evn5u001a",
+      "targetID": "vn5u001",
+      "sentenceID": "svn5u001b",
+      "skill": "meaning",
+      "prompt": "句中「巻く」表示什么？",
+      "choices": [
+        "沿直线把物体向远处推出",
+        "卷起、缠绕；使物体沿某处绕成层或圈",
+        "让缠绕的物品完全松开"
+      ],
+      "answerIndex": 1,
+      "explanation": "本句中对应的义项是「卷起、缠绕；使物体沿某处绕成层或圈」；结合句子所描述的人物、对象或动作理解。",
+      "hint": "まく",
+      "transfer": true,
+      "ability": "contextMeaning",
+      "evidence": "巻く",
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创词义整理与语境 vn5u001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "evn5u002a",
+      "targetID": "vn5u002",
+      "sentenceID": "svn5u002b",
+      "skill": "meaning",
+      "prompt": "句中「マフラー」表示什么？",
+      "choices": [
+        "汽车用来减弱排气声的装置",
+        "写字时拿在手中的钢笔",
+        "围巾；围在颈部保暖的衣物"
+      ],
+      "answerIndex": 2,
+      "explanation": "本句中对应的义项是「围巾；围在颈部保暖的衣物」；结合句子所描述的人物、对象或动作理解。",
+      "hint": "まふらー",
+      "transfer": true,
+      "ability": "contextMeaning",
+      "evidence": "マフラー",
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创词义整理与语境 vn5u002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lvn5u01",
+      "title": "卷绕与围巾",
+      "subtitle": "读音、词义和两个实际语境",
+      "level": "N5",
+      "itemIDs": [
+        "vn5u001",
+        "vn5u002"
+      ],
+      "sentenceIDs": [
+        "svn5u001a",
+        "svn5u001b",
+        "svn5u002a",
+        "svn5u002b"
+      ],
+      "exerciseIDs": [
+        "evn5u001a",
+        "evn5u002a"
+      ],
+      "readingID": null,
+      "prerequisiteIDs": [],
+      "objectives": [
+        "辨认本组词在句段中的读音与具体含义。"
+      ]
+    }
+  ]
+}
