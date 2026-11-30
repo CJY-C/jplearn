@@ -346,6 +346,8 @@ def check_prior_changes(current=None):
         assert json.loads((ROOT / 'content/batches' / record['batch']).read_text()) == batch
     review = json.loads((STAGING / REVIEW_FILES[0]).read_text())
     assert ledger['oldSourceInputSHA256'] == review['oldSourceSHA256']
+    words_review = json.loads((STAGING / REVIEW_FILES[1]).read_text())
+    assert ledger['reviewedOldSentenceIDs'] == [c['sentenceID'] for c in words_review['reviewedOldAssociations']]
     keys = ['items', 'sentences', 'exercises', 'lessons', 'readings', 'introModules', 'learningRules']
     assert ledger['newIDs'] == {key: [v['id'] for b in batches for v in b.get(key, [])] for key in keys}
     return dict(baselineCommit=BASELINE, oldSourcesChecked=105, changedAssociations=2,

@@ -1,7 +1,7 @@
 {
-  "status": "Unregistered source-checked original word trial; independent Japanese review0",
+  "status": "Registered source-checked original trial; independent Japanese review0",
   "checkedDate": "2026-12-01",
-  "registered": false,
+  "registered": true,
   "baselineCommit": "3afbf361de500095ca528ff9055a8ad057220525",
   "baselineResourceSHA256": "9371721cb7234c84deb0085b36c326b8fe9555adcab1da56af7592ba41a794c6",
   "dictionaryDate": "2026-11-16",
@@ -667,7 +667,7 @@
     "弱音よわね rejects the distinctじゃくおん entry;寸法 is physical dimensions,見込む is expectation.",
     "固執 acceptsこしゅう;観客 accepts its explicitly rare dictionary alternativeかんかく, without claiming equal frequency.",
     "馴染む groups becoming familiar/adapted with fitting comfortably; two original contexts cover the shared core.",
-    "Old associations remain prospective until registration; bodies,readings,translations,answers and history identifiers must remain unchanged."
+    "The two reviewed old associations are applied; bodies, readings, translations, answers and history identifiers remain unchanged. Seeing those examples does not establish mastery of the newly linked roots."
   ],
   "independentLanguageReviews": 0,
   "nativeIOSCompiled": false,
@@ -709,7 +709,7 @@
       "decision": "Same concrete contextual meaning; add an association only, never mastery"
     }
   ],
-  "runtimeAssociationsApplied": false,
+  "runtimeAssociationsApplied": true,
   "communitySnapshotVerification": {
     "commit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
     "files": {

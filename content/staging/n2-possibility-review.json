@@ -1,17 +1,17 @@
 {
-  "status": "Unregistered source-checked chapter trial; words,grammar and readings authored; independent Japanese review0",
+  "status": "Registered source-checked original chapter; independent Japanese review0",
   "checkedDate": "2026-12-01",
-  "registered": false,
+  "registered": true,
   "baselineCommit": "3afbf361de500095ca528ff9055a8ad057220525",
   "baselineResourceSHA256": "9371721cb7234c84deb0085b36c326b8fe9555adcab1da56af7592ba41a794c6",
   "sourceSHA256": {
     "n3-possibility-foundation-words.tsv": "1be3b3670f9369b77f8b4522af9d4ef5918b70d7d4cb5150cf0309f72d26529a",
     "n2-possibility-reading-words.tsv": "3e016e27ed33d81cd61db5ff05862737d94996a82eb304afad2c66f5a5242857",
-    "n2-possibility-and-constraints.tsv": "794e9e825239b39e2fc9a336d6c076a5b368659bfb01532e55982bbd87d946bd",
-    "n2-possibility-readings.tsv": "d640988bf7572f03e3e92189e21d7ce27476bf400162e937d8a4a338e1ae4ee4",
+    "n2-possibility-and-constraints.tsv": "0d391339c42ff71804fa17fa39466ad2a92b51bf3e3974ab114b85f5371d3806",
+    "n2-possibility-readings.tsv": "ac8cc9c575fd517e8c06038ec7aed8b495bd4778db7ee0fbba77d0219fd0b740",
     "n2-possibility-references.json": "9eec7bfa568aa54a5bef504bbe81d01ed2a7f58670b45e64d5180ad3bf20b7b1",
-    "n2-possibility-word-review.json": "6b849423114fb18a316a7648bbff9befcaa5557d7302673229bc8e931ee17213",
-    "n2-possibility-reading-review.json": "cb2c622e6dfe7bbbca68e90dca91c074a3295e0a317a7ff82e22c330c750ffea"
+    "n2-possibility-word-review.json": "f38caf2f0d716605e5014beca9689dba00f93b6f09ed76b2d3e0ed541536ca0b",
+    "n2-possibility-reading-review.json": "f485ff49a66692deedd25096cbd82233e0ee8408327807dbcf3ff33b21173d92"
   },
   "oldSourceSHA256": {
     "n5-structures.tsv": "0a5377b79d637d06f373d525227bbc0d1816a6cb70c478d48b8d750f299de3d3",
@@ -207,20 +207,6 @@
       "bunprozunisumu"
     ]
   },
-  "plannedPracticeReadings": 8,
-  "plannedAssessments": 2,
-  "plannedReadingIDs": [
-    "rn2401",
-    "rn2402",
-    "rn2403",
-    "rn2404",
-    "rn2405",
-    "rn2406",
-    "rn2407",
-    "rn2408",
-    "rn2409",
-    "rn2410"
-  ],
   "criticalContextChecks": [
     {
       "targetID": "gn2e001",
@@ -524,14 +510,13 @@
   "scopeNotes": [
     "这里只验证显式标注、接续与来源一致性，不声称已自动切分全文或学生已经认识全部词。",
     "まい的两个功能分练；する等同功能接续变体不额外造功能或词根。",
-    "五项阅读衔接与完整N2配额仍待完成，本草稿不计入运行包。",
+    "五项阅读衔接与完整N2配额仍待完成；本章已登记，前级补缺不抵扣N2词额。",
     "2016年研究与2020年Web前言用于书面语语法核对，不称作最新学习效果论文。",
     "がたい、ずにはいられない在Bunpro标N3、固定OpenJLPT参考标N2；本项目沿已定阅读次序，不宣称官方分级。"
   ],
   "independentLanguageReviews": 0,
   "nativeIOSCompiled": false,
   "pending": [
-    "Registration, exact old-course reconstruction and local content/core validation",
     "Independent Japanese review",
     "Native iOS and physical device acceptance on explicit build request",
     "Remaining full N2 quotas and five other reading bridges"
@@ -633,5 +618,17 @@
       ],
       "note": "本章按实际功能归组；区别免做某事、单纯未做与假设性的遗憾。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
     }
-  }
+  },
+  "readingIDs": [
+    "rn2401",
+    "rn2402",
+    "rn2403",
+    "rn2404",
+    "rn2405",
+    "rn2406",
+    "rn2407",
+    "rn2408",
+    "rn2409",
+    "rn2410"
+  ]
 }
