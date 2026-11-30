@@ -1,12 +1,17 @@
 {
-  "status": "Unregistered original grammar trial; selected source facts and authored question audit; independent Japanese review0",
-  "checkedDate": "2026-11-30",
+  "status": "Unregistered source-checked chapter trial; words,grammar and readings authored; independent Japanese review0",
+  "checkedDate": "2026-12-01",
   "registered": false,
   "baselineCommit": "3afbf361de500095ca528ff9055a8ad057220525",
   "baselineResourceSHA256": "9371721cb7234c84deb0085b36c326b8fe9555adcab1da56af7592ba41a794c6",
   "sourceSHA256": {
+    "n3-possibility-foundation-words.tsv": "1be3b3670f9369b77f8b4522af9d4ef5918b70d7d4cb5150cf0309f72d26529a",
+    "n2-possibility-reading-words.tsv": "3e016e27ed33d81cd61db5ff05862737d94996a82eb304afad2c66f5a5242857",
     "n2-possibility-and-constraints.tsv": "794e9e825239b39e2fc9a336d6c076a5b368659bfb01532e55982bbd87d946bd",
-    "n2-possibility-references.json": "9eec7bfa568aa54a5bef504bbe81d01ed2a7f58670b45e64d5180ad3bf20b7b1"
+    "n2-possibility-readings.tsv": "d640988bf7572f03e3e92189e21d7ce27476bf400162e937d8a4a338e1ae4ee4",
+    "n2-possibility-references.json": "9eec7bfa568aa54a5bef504bbe81d01ed2a7f58670b45e64d5180ad3bf20b7b1",
+    "n2-possibility-word-review.json": "6b849423114fb18a316a7648bbff9befcaa5557d7302673229bc8e931ee17213",
+    "n2-possibility-reading-review.json": "cb2c622e6dfe7bbbca68e90dca91c074a3295e0a317a7ff82e22c330c750ffea"
   },
   "oldSourceSHA256": {
     "n5-structures.tsv": "0a5377b79d637d06f373d525227bbc0d1816a6cb70c478d48b8d750f299de3d3",
@@ -117,7 +122,6 @@
   },
   "functions": 12,
   "contexts": 72,
-  "meaningRootsAdded": 0,
   "referencePatterns": {
     "kaneru": [
       "gn2e001"
@@ -527,10 +531,10 @@
   "independentLanguageReviews": 0,
   "nativeIOSCompiled": false,
   "pending": [
-    "Eight original practice readings and two isolated assessments, actual function witnesses and evidence questions",
-    "Registration, full history reconstruction and curriculum audit",
+    "Registration, exact old-course reconstruction and local content/core validation",
     "Independent Japanese review",
-    "Native iOS and physical device acceptance on explicit build request"
+    "Native iOS and physical device acceptance on explicit build request",
+    "Remaining full N2 quotas and five other reading bridges"
   ],
   "referenceLevelDifferences": {
     "gatai": {
@@ -540,6 +544,94 @@
     "zu-ni-wa-irarenai": {
       "Bunpro": "N3",
       "OpenJLPT": "N2"
+    }
+  },
+  "wordRoots": 15,
+  "n3FoundationRoots": 2,
+  "n2Roots": 13,
+  "wordContexts": 30,
+  "practiceReadings": 8,
+  "assessments": 2,
+  "readingQuestions": 20,
+  "newGrammarCoverage": {
+    "N2:kaneru": {
+      "itemIDs": [
+        "gn2e001"
+      ],
+      "note": "本章按实际功能归组；从立场与具体条件理解委婉拒绝或难以作出的判断。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:gatai": {
+      "itemIDs": [
+        "gn2e002"
+      ],
+      "note": "本章按实际功能归组；结合对象理解强烈困难及其主观评价。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:uru-enai": {
+      "itemIDs": [
+        "gn2e003"
+      ],
+      "note": "本章按实际功能归组；区分发生可能性、已然结果与得到某物。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:you-ga-nai": {
+      "itemIDs": [
+        "gn2e004"
+      ],
+      "note": "本章按实际功能归组；找出缺少的手段或信息，不误读成行动意向。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:kko-nai": {
+      "itemIDs": [
+        "gn2e005"
+      ],
+      "note": "本章按实际功能归组；保留说话人的强烈判断，不误当客观测量或禁止。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:kanenai": {
+      "itemIDs": [
+        "gn2e006"
+      ],
+      "note": "本章按实际功能归组；识别风险所指的结果及尚未发生的状态。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:osore-ga-aru": {
+      "itemIDs": [
+        "gn2e006"
+      ],
+      "note": "本章按实际功能归组；识别风险所指的结果及尚未发生的状态。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:zaru-o-enai": {
+      "itemIDs": [
+        "gn2e007"
+      ],
+      "note": "本章按实际功能归组；分清受条件限制的选择、愿望与已经完成的行动。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:hoka-nai": {
+      "itemIDs": [
+        "gn2e007"
+      ],
+      "note": "本章按实际功能归组；分清受条件限制的选择、愿望与已经完成的行动。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:zu-ni-wa-irarenai": {
+      "itemIDs": [
+        "gn2e008"
+      ],
+      "note": "本章按实际功能归组；辨认被情绪推动的动作，区别外部义务。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:te-wa-irarenai": {
+      "itemIDs": [
+        "gn2e009"
+      ],
+      "note": "本章按实际功能归组；找出催促行动的处境，区别持续状态与禁止。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:mai": {
+      "itemIDs": [
+        "gn2e010",
+        "gn2e011"
+      ],
+      "note": "本章按实际功能归组；用主语视角与引用线索识别否定决意、区别说话者的推测、人物决意与已核实事实。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
+    },
+    "N2:zu-ni-sumu-naide-sumu": {
+      "itemIDs": [
+        "gn2e012"
+      ],
+      "note": "本章按实际功能归组；区别免做某事、单纯未做与假设性的遗憾。六个独立语境及普通阅读用例核对；接续变体不另造词根。"
     }
   }
 }
