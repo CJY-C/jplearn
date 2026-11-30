@@ -87,7 +87,9 @@ def base_pack():
                          if name.startswith("n2-"))
     replacements = {ROOT / "content/batches" / r["batch"]: {}
                     for r in manifest["entries"] if r["source"] in names}
-    return make_pack(overrides=replacements)
+    from historical_batches import overrides_before
+    frozen = overrides_before("n2-motion-chapter.json", manifest)
+    return make_pack(overrides={**frozen, **replacements})
 
 
 def review():

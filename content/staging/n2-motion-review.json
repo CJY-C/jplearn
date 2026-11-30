@@ -1,6 +1,6 @@
 {
-  "status": "Unregistered original trial; selected source facts checked, independent Japanese review pending",
-  "registered": false,
+  "status": "Registered original trial; pinned dictionary and context source checks; independent Japanese review0",
+  "registered": true,
   "baselineCommit": "3db1dba63cb2f0d3b5fa5eb11c9b4ec318b9a702",
   "baselineResourceSHA256": "d19e1c7025a6d9bd5384b1220369e6c419b64261dcd4d00ca014c0087ce3f6f5",
   "dictionaryDate": "2026-11-16",
@@ -6687,10 +6687,8 @@
     "衣物マフラー, 球ボール, 额头額 and 容器器 have selected meanings; homographs are not treated as the same word."
   ],
   "pending": [
-    "Prior-association review and exact registered resource reconstruction",
-    "Full content/core validation after registration",
     "Independent Japanese review",
     "Native iOS and physical device acceptance",
-    "Original N2 quotas and five other reading bridges"
+    "Original full N2 quotas and five other reading bridges"
   ]
 }

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Reconstruct unregistered motion/sensation vocabulary without changing quotas.
+"""Reconstruct registered motion/sensation vocabulary and exact old associations.
 
 Checks source facts, word-sense links, stage prerequisites and heldout isolation.
 Does not certify independent Japanese review or a released native iOS build.
 """
 from collections import Counter
+from functools import lru_cache
 import copy
 import hashlib
 import json
@@ -13,7 +14,7 @@ import re
 import subprocess
 import sys
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "content/staging")]
 from build_content import validate
 from check_n3_similarity import word_index
@@ -32,6 +33,7 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+@lru_cache(maxsize=None)
 def previous(path):
     return subprocess.check_output(["git", "show", BASELINE + ":" + path], cwd=ROOT)
 
@@ -44,24 +46,28 @@ def fragments(value):
     return {value[i:i + 20] for i in range(len(value) - 19)}
 
 
-def check():
+@lru_cache(maxsize=1)
+def source_batches():
     review = json.loads((ROOT / "content/staging/n2-motion-review.json").read_text())
-    assert review["registered"] is False
+    assert review["registered"] is True
     assert review["independentLanguageReviews"] == 0 and review["nativeIOSCompiled"] is False
     assert review["baselineCommit"] == BASELINE and review["baselineResourceSHA256"] == BASELINE_SHA256
     assert review["dictionarySHA256"] == "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36"
     before = previous(RESOURCE)
     assert sha(before) == BASELINE_SHA256
-    assert (ROOT / RESOURCE).read_bytes() == before, "Unregistered draft must not change runtime course"
     base = json.loads(before)
     manifest = json.loads(previous("content/manuscripts.json"))
     assert not set(FILES) & {r["source"] for r in manifest["entries"]}
-    for name in ["catalog.json", "syllabus.json", "manuscripts.json"]:
+    for name in ["catalog.json", "syllabus.json"]:
         assert (ROOT / "content" / name).read_bytes() == previous("content/" + name)
+    current_manifest = json.loads((ROOT / "content/manuscripts.json").read_text())
+    assert set(FILES) <= {r["source"] for r in current_manifest["entries"]}
+    prior = json.loads((ROOT / "content/staging/n2-motion-prior-links-review.json").read_text())
     for entry in manifest["entries"]:
         path = "content/authoring/" + entry["source"]
-        assert (ROOT / path).read_bytes() == previous(path), (path, "prior source changed")
-    paths = [ROOT / "content/staging" / name for name in FILES]
+        expected = expected_old_source(entry["source"], previous(path), prior)
+        assert (ROOT / path).read_bytes() == expected, (path, "unreviewed prior source change")
+    paths = [ROOT / "content/authoring" / name for name in FILES]
     assert review["manuscripts"] == FILES
     for path in paths:
         assert sha(path.read_bytes()) == review["sourceSHA256"][path.name], (path.name, "stale review")
@@ -138,7 +144,7 @@ def check():
     composed["lessons"].sort(key=lambda r: levels[r["level"]])
     validate(composed)
     prior = json.loads((ROOT / "content/staging/n2-motion-prior-links-review.json").read_text())
-    assert prior["baselineCommit"] == BASELINE and prior["runtimeAssociationsApplied"] is False
+    assert prior["baselineCommit"] == BASELINE and prior["runtimeAssociationsApplied"] is True
     assert prior["independentLanguageReviews"] == 0
     assert prior["changesReviewed"] == len(prior["changes"]) == 27
     assert prior["sentencesReviewed"] == len({r["sentenceID"] for r in prior["changes"]}) == 26
@@ -175,6 +181,7 @@ def check():
                 use["reading"], use["lemma"] or None, use["old"], wid))
     assert Counter(selected_uses) == Counter(identity(r) for r in prior["changes"])
     old_sentences = {s["id"]: s for s in base["sentences"]}
+    composed_sentences = {s["id"]: s for s in composed["sentences"]}
     for change in prior["changes"]:
         assert change["tag"] in {"C", "E"} and change["old"] is None
         segment = old_sentences[change["sentenceID"]]["segments"][change["segmentIndex"]]
@@ -183,15 +190,72 @@ def check():
         assert (after is None) == change["requiresExplicitSourceBinding"]
         if after:
             assert after["id"] == change["new"]
-    return dict(registered=False, runtimeChanged=False, plannedRoots=129, plannedN2Roots=114,
+        slot = composed_sentences[change["sentenceID"]]["segments"][change["segmentIndex"]]
+        assert slot["itemID"] is None
+        slot["itemID"] = change["new"]
+    validate(composed)
+    result = dict(registered=True, runtimeChanged=True, newRoots=129, newN2Roots=114,
                 earlierBackfills={"N5": 2, "N4": 5, "N3": 8}, originalContexts=258,
                 meaningQuestions=129, lessons=sum(len(b["lessons"]) for b in batches),
                 allMarkedWordsLearnable=True, laterStageContextWords=0, oldHeldoutLeaks=0,
-                prospectiveOldAssociations=27, explicitBindingsRequired=3,
-                oldRegisteredSourcesPreserved=len(manifest["entries"]),
-                actualN2Roots=sum(w["level"] == "N2" for w in old_roots),
+                reviewedOldAssociations=27, explicitBindingsRequired=3,
+                oldRegisteredSourcesAudited=len(manifest["entries"]),
+                baselineN2Roots=sum(w["level"] == "N2" for w in old_roots),
                 independentLanguageReviews=0, nativeIOSCompiled=False)
 
 
+    return composed, batches, result
+
+
+def expected_old_source(name, data, prior):
+    lines = data.decode().splitlines(keepends=True)
+    for change in prior["changes"]:
+        if change["source"] != name or not change["requiresExplicitSourceBinding"]:
+            continue
+        prefix = "\t".join([change["tag"]] + change["key"]) + "\t"
+        matches = [i for i, line in enumerate(lines) if line.startswith(prefix)]
+        assert len(matches) == 1
+        token = "[" + change["surface"] + "|" + change["reading"] + ("|" + change["lemma"] if change["lemma"] else "") + "]"
+        i = matches[0]
+        assert lines[i].count(token) == 1
+        lines[i] = lines[i].replace(token, "[" + change["surface"] + "|" + change["reading"] + "|@" + change["new"] + "]")
+    return "".join(lines).encode()
+
+
+def check_sources():
+    return source_batches()[2]
+
+
+def check_prior_changes(current=None):
+    ledger = json.loads((ROOT / "content/source-checks/n2-motion-chapter.json").read_text())
+    assert (ledger["baselineCommit"], ledger["baselineRuntimeSHA256"]) == (BASELINE, BASELINE_SHA256)
+    expected, batches, _ = source_batches()
+    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    assert actual == expected, "Motion vocabulary or historical course differs from source reconstruction"
+    assert sha((ROOT / RESOURCE).read_bytes()) == ledger["runtimeSHA256"]
+    assert ledger["manuscripts"] == FILES
+    for name in FILES:
+        assert sha((ROOT / "content/authoring" / name).read_bytes()) == ledger["newSourceSHA256"][name]
+    assert set(ledger["reviewSHA256"]) == {"content/staging/n2-motion-review.json", "content/staging/n2-motion-prior-links-review.json"}
+    for path, digest in ledger["reviewSHA256"].items():
+        assert sha((ROOT / path).read_bytes()) == digest
+    before = json.loads(previous("content/manuscripts.json"))
+    additions = [dict(kind="word", source=n, batch=f"{103+i:03}-" + n.removesuffix(".tsv") + ".json") for i,n in enumerate(FILES)]
+    assert ledger["manifestAdditions"] == additions
+    assert json.loads((ROOT / "content/manuscripts.json").read_text()) == dict(before, entries=before["entries"] + additions)
+    for record, batch in zip(additions, batches):
+        assert json.loads((ROOT / "content/batches" / record["batch"]).read_text()) == batch
+    for name in ["catalog.json", "syllabus.json"]:
+        assert (ROOT / "content" / name).read_bytes() == previous("content/" + name)
+    prior = json.loads((ROOT / "content/staging/n2-motion-prior-links-review.json").read_text())
+    assert ledger["oldSourceInputSHA256"] == prior["oldSourceSHA256"]
+    keys = ["items", "sentences", "exercises", "lessons", "readings", "introModules", "learningRules"]
+    assert ledger["newIDs"] == {k:[r["id"] for b in batches for r in b.get(k, [])] for k in keys}
+    assert ledger["reviewedOldSentenceIDs"] == list(dict.fromkeys(r["sentenceID"] for r in prior["changes"]))
+    return dict(baselineCommit=BASELINE, oldSourcesChecked=101, changedAssociations=27,
+                changedSentences=26, explicitBindings=3, newRoots=129, n2Roots=114,
+                oldCollectionsPreservedExceptReviewedLinks=True)
+
+
 if __name__ == "__main__":
-    print(json.dumps(check(), ensure_ascii=False))
+    print(json.dumps(dict(source=check_sources(), compatibility=check_prior_changes()), ensure_ascii=False))

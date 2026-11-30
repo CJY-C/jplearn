@@ -134,29 +134,42 @@ def check_prior_changes(current=None):
     assert (ledger["baselineCommit"], ledger["baselineRuntimeSHA256"]) == (BASELINE, BASELINE_SHA256)
     expected, batch, _ = source_review()
     actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    later = None
+    if (ROOT / "content/source-checks/n2-motion-chapter.json").exists():
+        from check_n2_motion import check_prior_changes as check_motion
+        later = check_motion(actual)
+        checkpoint = later["baselineCommit"]
+        actual = json.loads(subprocess.check_output(["git", "show", checkpoint + ":" + RESOURCE], cwd=ROOT))
+
+    def current_data(path):
+        if later is not None:
+            return subprocess.check_output(["git", "show", checkpoint + ":" + path], cwd=ROOT)
+        return (ROOT / path).read_bytes()
+
     assert actual == expected, "Dialogue bridge or historical course differs from reconstruction"
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger["runtimeSHA256"]
+    assert sha(current_data(RESOURCE)) == ledger["runtimeSHA256"]
     assert ledger["manuscripts"] == [MANUSCRIPT] and ledger["manifestAdditions"] == [ENTRY]
     assert sha((ROOT / "content/authoring" / MANUSCRIPT).read_bytes()) == ledger["manuscriptSHA256"]
     assert ledger["reviewSHA256"] == {REVIEW: sha((ROOT / REVIEW).read_bytes())}
     manifest = json.loads(previous("content/manuscripts.json"))
-    assert json.loads((ROOT / "content/manuscripts.json").read_text()) == dict(manifest, entries=manifest["entries"] + [ENTRY])
+    assert json.loads(current_data("content/manuscripts.json")) == dict(manifest, entries=manifest["entries"] + [ENTRY])
     old_sources = {r["source"] for r in manifest["entries"]}
     assert old_sources == ledger["oldSourceInputSHA256"].keys()
     for source in old_sources:
         old = previous("content/authoring/" + source)
         assert sha(old) == ledger["oldSourceInputSHA256"][source]
-        assert (ROOT / "content/authoring" / source).read_bytes() == old, (source, "old source changed")
+        assert current_data("content/authoring/" + source) == old, (source, "old source changed")
     assert json.loads((ROOT / "content/batches" / ENTRY["batch"]).read_text()) == batch
-    assert (ROOT / "content/catalog.json").read_bytes() == previous("content/catalog.json")
+    assert current_data("content/catalog.json") == previous("content/catalog.json")
     syllabus = json.loads(previous("content/syllabus.json"))
     bridge = next(b for b in syllabus["readingBridges"] if b["id"] == "dialogue")
     assert bridge["minimumReadings"] == 3 and bridge["readingIDs"] == []
     bridge["readingIDs"] = IDS
-    assert json.loads((ROOT / "content/syllabus.json").read_text()) == syllabus
+    assert json.loads(current_data("content/syllabus.json")) == syllabus
     assert ledger["newIDs"] == {key: [r["id"] for r in values] for key, values in batch.items()}
     return dict(baselineCommit=BASELINE, oldSourcesChecked=len(old_sources), newReadings=3,
-                allOldCollectionsPreserved=True, changedPriorAssociations=0)
+                allOldCollectionsPreserved=True, changedPriorAssociations=0,
+                subsequentMotionVerified=later is not None)
 
 
 if __name__ == "__main__":
