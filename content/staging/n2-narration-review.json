@@ -1,6 +1,6 @@
 {
-  "status": "Original project trial; draft self-review of question evidence and grammar use; registration, full history and heldout checks pending",
-  "registered": false,
+  "status": "Registered original narrative transfer trial; explicit evidence and source facts self-reviewed, independent Japanese review0",
+  "registered": true,
   "baselineCommit": "ac04ebfda000183559a653c3d5a0f9910b65d88b",
   "baselineResourceSHA256": "b82fe46234358e527a84257a2a2dda7a255c271b7114a0ec23210eee341d0f93",
   "manuscriptSHA256": "5b41770d1ff5598e970aeeb00e6d63800714a294e25c0e7f0e30a364439478c8",
@@ -582,11 +582,10 @@
       "methodScope": "39 advanced university learners across three first-language groups; findings cannot certify this app or a JLPT level"
     }
   ],
-  "assessmentPolicy": "草稿预检中，rnbn003与全旧包及新练习保持连续20字文本隔离，无单元链接；登记后的历史及元数据门槛尚待接入。该文本隔离不代表心理测量等值。",
+  "assessmentPolicy": "rnbn003不作为词卡例句、单元链接或普通阅读推荐；与全部旧包及本批练习逐块保持连续20字文本隔离。文本隔离不代表心理测量等值认证。",
   "pending": [
-    "full historical reconstruction and metadata checker",
     "independent Japanese review",
-    "native checks for these unpublished readings"
+    "native 0.22.0 checks and actual-device acceptance"
   ],
   "narrativeFrameChecks": [
     {
@@ -654,5 +653,11 @@
     "previewReadings": 359,
     "previewAssessments": 75,
     "registeredReadings": 356
+  },
+  "versionChange": {
+    "old": "0.21.0",
+    "new": "0.22.0",
+    "oldBuild": 32,
+    "newBuild": 33
   }
 }

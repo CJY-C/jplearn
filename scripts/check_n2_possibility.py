@@ -45,6 +45,28 @@ def previous(path):
     return subprocess.check_output(['git', 'show', BASELINE + ':' + path], cwd=ROOT)
 
 
+@lru_cache(maxsize=1)
+def handoff_checkpoint():
+    path = ROOT / 'content/source-checks/n2-narration-bridge.json'
+    if not path.exists():
+        return None
+    from check_narration_bridge import check_prior_changes as check_narration
+    ledger = json.loads(path.read_text())
+    assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (
+        'ac04ebfda000183559a653c3d5a0f9910b65d88b',
+        'b82fe46234358e527a84257a2a2dda7a255c271b7114a0ec23210eee341d0f93')
+    # Verify the live successor before reading any frozen historical input.
+    check_narration()
+    return ledger['baselineCommit']
+
+
+def handoff_data(path):
+    checkpoint = handoff_checkpoint()
+    if checkpoint is None:
+        return (ROOT / path).read_bytes()
+    return subprocess.check_output(['git', 'show', checkpoint + ':' + path], cwd=ROOT)
+
+
 def source_path(name):
     authored = ROOT / 'content/authoring' / name
     return authored if authored.exists() else STAGING / name
@@ -304,12 +326,12 @@ def source_batches():
     expected_syllabus['grammarCoverage'].update(review['newGrammarCoverage'])
     expected_manifest = dict(before_manifest, entries=before_manifest['entries'] + manifest_additions())
     for name, expected_meta in [('catalog.json', expected_catalog), ('syllabus.json', expected_syllabus), ('manuscripts.json', expected_manifest)]:
-        actual = (ROOT / 'content' / name).read_bytes()
+        actual = handoff_data('content/' + name)
         if registered:
             assert json.loads(actual) == expected_meta, name
         else:
             assert actual == previous('content/' + name), (name, 'draft must not change registered metadata')
-    actual_bytes = (ROOT / RESOURCE).read_bytes()
+    actual_bytes = handoff_data(RESOURCE)
     if registered:
         assert json.loads(actual_bytes) == composed, 'Registered course differs from exact source reconstruction'
     else:
@@ -329,13 +351,18 @@ def check_sources():
 
 
 def check_prior_changes(current=None):
+    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    later = None
+    if (ROOT / 'content/source-checks/n2-narration-bridge.json').exists():
+        from check_narration_bridge import check_prior_changes as check_narration
+        later = check_narration(actual)
+        actual = json.loads(handoff_data(RESOURCE))
     ledger = json.loads((ROOT / 'content/source-checks/n2-possibility-chapter.json').read_text())
     expected, batches, summary = source_batches()
     assert summary['registered'] is True
     assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (BASELINE, BASELINE_SHA256)
-    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     assert actual == expected, 'Possibility chapter or historical content differs from reconstruction'
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger['runtimeSHA256']
+    assert sha(handoff_data(RESOURCE)) == ledger['runtimeSHA256']
     assert ledger['manuscripts'] == FILES and ledger['manifestAdditions'] == manifest_additions()
     for name in FILES:
         assert sha(source_path(name).read_bytes()) == ledger['newSourceSHA256'][name]
@@ -352,7 +379,8 @@ def check_prior_changes(current=None):
     assert ledger['newIDs'] == {key: [v['id'] for b in batches for v in b.get(key, [])] for key in keys}
     return dict(baselineCommit=BASELINE, oldSourcesChecked=105, changedAssociations=2,
                 newRoots=15, n2Roots=13, newGrammar=12, newReadings=10,
-                oldCollectionsPreservedExceptReviewedLinks=True)
+                oldCollectionsPreservedExceptReviewedLinks=True,
+                subsequentNarrationVerified=later is not None)
 
 
 if __name__ == '__main__':

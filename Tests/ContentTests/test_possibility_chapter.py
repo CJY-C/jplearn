@@ -63,6 +63,6 @@ class PossibilityChapterTests(unittest.TestCase):
         n2 = actual["stages"][-1]
         self.assertEqual(n2["required"], dict(words=2500, knowledgePoints=140, readings=140, lessons=100, assessments=28))
         self.assertEqual(n2["grammarPatterns"]["required"], 123)
-        self.assertEqual([(b["actual"], b["required"]) for b in actual["readingBridges"]], [(3, 3)] + [(0, 3)] * 5)
+        self.assertEqual([(b["actual"], b["required"]) for b in actual["readingBridges"]], [(3, 3)] * 2 + [(0, 3)] * 4)
         self.assertFalse(actual["complete"])
         self.assertFalse(actual["errors"])

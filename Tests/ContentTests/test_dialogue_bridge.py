@@ -17,7 +17,7 @@ class DialogueBridgeTests(unittest.TestCase):
         cls.pack = make_pack()
         cls.readings = {r["id"]: r for r in cls.pack["readings"]}
 
-    def test_three_distinct_dialogues_complete_only_the_first_bridge(self):
+    def test_three_distinct_dialogues_preserve_their_bridge_and_course_targets(self):
         result = check_sources()
         self.assertEqual((result["readings"], result["practiceReadings"], result["assessments"], result["questions"]), (3, 2, 1, 9))
         self.assertEqual((result["newRoots"], result["newGrammarCards"]), (0, 0))
@@ -27,7 +27,7 @@ class DialogueBridgeTests(unittest.TestCase):
         actual = audit(self.pack, syllabus, reference)
         self.assertFalse(actual["complete"])
         self.assertFalse(actual["errors"])
-        self.assertEqual([(b["actual"], b["required"]) for b in actual["readingBridges"]], [(3, 3)] + [(0, 3)] * 5)
+        self.assertEqual([(b["actual"], b["required"]) for b in actual["readingBridges"]], [(3, 3)] * 2 + [(0, 3)] * 4)
         self.assertEqual(actual["stages"][-1]["required"]["words"], 2500)
         self.assertEqual(result["independentLanguageReviews"], 0)
 
