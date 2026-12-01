@@ -1,0 +1,663 @@
+{
+  "status": "Registered original narrative transfer trial; explicit evidence and source facts self-reviewed, independent Japanese review0",
+  "registered": true,
+  "baselineCommit": "ac04ebfda000183559a653c3d5a0f9910b65d88b",
+  "baselineResourceSHA256": "b82fe46234358e527a84257a2a2dda7a255c271b7114a0ec23210eee341d0f93",
+  "manuscriptSHA256": "5b41770d1ff5598e970aeeb00e6d63800714a294e25c0e7f0e30a364439478c8",
+  "referencesSHA256": "9a6bb2e6b18348b569e86dc75677c0d53479f58a35e0411ce41b118809b2a4d2",
+  "previousAuthoringSHA256": {
+    "n5-structures.tsv": "0a5377b79d637d06f373d525227bbc0d1816a6cb70c478d48b8d750f299de3d3",
+    "n5-readings.tsv": "33a272193001e03c07c7e19c9ecc37b138e3aceafd5daf0df373b581f0fea237",
+    "n5-reading-words.tsv": "6996798a7fac8a9e6381f940c6a229868ce5000a30b2c5fe5ebeeed361e7a511",
+    "n5-core-words.tsv": "b44e9b378f20bfaac7ee8d78908158b3f9342b1b36f8639972b9e4c74fffeb54",
+    "n5-everyday-words.tsv": "bbfe7818e40ba829f750dffd3fb5e17826bd3d62916769438fa6f5e07ea5b747",
+    "n5-numbers-and-reading-words.tsv": "c35735fb31a391548189e8eb2177d75851aeb505bb586efedf4ce3e367893941",
+    "n5-expanded-context-words.tsv": "bd8a8477592926c34af17094d67e0682ca088a9fabf89cfd8a97571904763049",
+    "n5-scene-words.tsv": "8a69eed89f6703acbfa80c22ed43bed9df24c8ab3af63dc6ca684e0a2e448dc5",
+    "n5-foundation-actions.tsv": "0c18263d867ce6130834dc5c00bad7ec4e21706f908934b88b5fdae1baed4410",
+    "n4-structures.tsv": "41c65d45e01a23227718376c8de114d40c78664390a6bfd4ecff973a59f4ebf6",
+    "n4-reading-words.tsv": "d1d95238ded2a49f2ac518925b2e8fe601e2c287b4337c363413a8a646d1152f",
+    "n4-readings.tsv": "7cd0cde4b11c5dd3340c00258294a0c36553bc0e158eda715970144deaa3c5d4",
+    "n4-core-actions.tsv": "e79d9933c823febb24b317889c55ac70191e79bb086324a695b33c106725bc93",
+    "n4-states-and-cues.tsv": "0fda565282a5cf110600df4495698423f65f481240e4d0076c86d6417d1c525a",
+    "n4-activities-and-notices.tsv": "23f31f773844a7a570c21f1f5a3b3911c023128759cc2ffda3ce8d053f366d5f",
+    "n4-completion-structures.tsv": "233baab736abcedca0b43ffd7d19a7a9d7d4bd861c5856a27404c09d5c921b86",
+    "n4-completion-readings.tsv": "aca9607b78bcc0a923d716980b01cc60170fa9d7e765125f7019f9c1afd7b83f",
+    "n4-completion-words.tsv": "c3b7ecae6852eb30744ea0ef47b77407398ae5f4ca721cde0e8a65252112567d",
+    "n4-notices-and-scene-words.tsv": "ec9e32a358e0eb196a553f9363be4fec1197242c9772bf0499cb7d45d9a25c4e",
+    "n4-public-and-scene-readings.tsv": "2a08669e9efd92e319ad13094272c586ffd1cdb9095e3d482feaece3c4cc4586",
+    "n4-public-reading-words.tsv": "f2e5f120eb4caf2715bac3b2cd6a5c39f9e7e4e70b7718f4e3a600f706d3bfb5",
+    "n4-actions-and-states.tsv": "2e26b9b9f57bfc2a9e1e73b8bfb01262d6c5a020c07c87096cfc804e6e683b6e",
+    "n4-actions-and-states-readings.tsv": "fffc1ddb2767ed872fc8179ef7e0f5915d6f8534fe9fdae1c43a99fe3d802138",
+    "n4-society-and-daily-life.tsv": "12276d074e7365ba81200d2181f2ef0daa112cbc90dae82a2ffe6cf1d99df1ee",
+    "n4-society-and-daily-life-readings.tsv": "72f90a9d21b883cc45f37de4be25cc819426cc7d457a039c8ca34acd330cb53b",
+    "n5-everyday-senses.tsv": "a17c7907dbaf6a67aead4941c23b31a95b94838d5ab0297c7b53b6be5fb2e0d8",
+    "n4-reactions-and-decisions.tsv": "b10250d020d0fc0fad5c868dc2513e4ce36c58db28fee145aa53897749dcf833",
+    "n3-observation-and-explanation.tsv": "fc87c48a1ec6a63c4d9c441fa40665eb93529f9790940cdeb513df4b0d01590a",
+    "n3-source-role-and-viewpoint.tsv": "37da29b7b1d7686c19b02090ea576ec994ec0ddddd0e9a0f0d122d6b49508d3b",
+    "n3-source-role-and-viewpoint-readings.tsv": "8f8a96504091b34eeb1b10f7f08c39f2824ba0d80929028d28f6f182368226ea",
+    "n3-judgment-and-belief.tsv": "8a9caa53088e54fcaf62a01502a5b76ebe2671a07e038c489f19c4d0642d3296",
+    "n3-reading-and-event-words.tsv": "01c9d46d5f960099213f88a45e3d3cec07c5c634faae727ee7a6461efa9bc5c9",
+    "n3-inference-and-negation.tsv": "c276fb92e611a646681e935b9ee5172cacc888ca801812c900d9452a12a73ac1",
+    "n3-inference-and-negation-readings.tsv": "d3a285ce3eb567db31d50f0911ec09ebed7a3ec1c64ee2a1154a6978e3fab304",
+    "n3-relationships-and-expression.tsv": "21f7cc895a5c3afdaa57234a4c6afbdacda2ddb7f668d0a838e7fcbfa9e7f595",
+    "n3-reading-and-correspondence-words.tsv": "7590612f149286d1813856ee6b9ac4e1ba30a3bc89b355f9074e24a879dfd192",
+    "n3-norms-memory-and-reasons.tsv": "15106345874859924c9286206f6863cbb423ed389e70d1a8ee32dee388f7d430",
+    "n3-norms-memory-and-reasons-readings.tsv": "e1587079c0cb13859a28f27c0207835708b0b6db583374bd66cd2d502b7b23bc",
+    "n4-reading-and-sense-boundaries.tsv": "d54b60bc5c906cdd1888ccf76689f5e4b49752097df41f7dff5d8c2c39007ceb",
+    "n3-temporal-and-change-words.tsv": "4d0a9155b67e21a5a4426dfa4982b3a4e6ea8628e402b3d0f32e972aa10bbc74",
+    "n3-time-reading-prerequisites.tsv": "e1a721cce93f5caec5c0b100800788ba540faf87aa4f0acb171b8bd34643dc53",
+    "n3-time-intention-and-degree.tsv": "91673198c134b47b46259475e5bff7140fc8fb59b75facb60e950fcdd5520765",
+    "n3-time-intention-and-degree-readings.tsv": "2568d5fb3a8f3e2ea53e9c1bc6e7f4fced0e6a4fa6c3c38aa62252304b0d70a9",
+    "n3-relations-and-causes-words.tsv": "91067215fb6d42d7bbd87c7e4e8270d85f067fe64e3f64b40b53e0bb79f592f3",
+    "n3-relations-reading-prerequisites.tsv": "891c50649fe4f9b342be0a42313432eefa289f0e8ed3e7da9b1332541f69aaae",
+    "n3-relations-and-causes.tsv": "ca7af2fa1015e3ee3fd09b3450b4882ab7b279cfcd2bee5e171849f6fd9beb30",
+    "n3-relations-and-causes-readings.tsv": "3e345a31213d5f642384a9841ea00b59c2b58715a462248ef62fc7abad1076cb",
+    "n3-condition-and-perspective-words.tsv": "4bb3c7f9127c79cc8562e605b989e0f70f85423f75d318b12b8259265bd353ae",
+    "n4-condition-prerequisites.tsv": "8f11d5db753fca241485fd9fd51fdcae8f717d94e98322092bcc182018be7c0c",
+    "n3-condition-prerequisites.tsv": "f8282df3bc6472a3de38a9968e6be8c328de27bf3f4e52b1ecd5b0600fa189e6",
+    "n3-condition-and-perspective.tsv": "20683109660637b58a125fb2199d02e1506617954164b14cbf697d41b4d3d918",
+    "n3-condition-readings.tsv": "f953faca4d20522e98541e809d3325a99206d31db812dc236dab466bc858f617",
+    "n4-similarity-reading-senses.tsv": "01f78e8120dbdcbdce7e8d2bc5bc5c3a5ae33fb3d282b6f9f464c48530664708",
+    "n4-similarity-sense-prerequisites.tsv": "371333e35715c41707caa7a17d0b038491f17424c230273c1c40ba47f4e34df6",
+    "n3-similarity-theme-words.tsv": "d6b2eb34225175acb8c59641f39d4bec2e6211d4940f2e7a308031e452d4a2d4",
+    "n3-similarity-prerequisite-words.tsv": "17d6dfb55daafdd2d8fc5da1bfa10c462af0b08a108347247894f271e48ad04d",
+    "n3-similarity-reading-prerequisite-words.tsv": "be5811e04c272acb3cc6400308843c44baef81de0d355d87240ee2906555f0d3",
+    "n3-similarity-and-tendencies.tsv": "98868dcb16d2496077392e003e00096490a7f0642281a4382b36bf5338e910b7",
+    "n3-similarity-extensions.tsv": "788abc0f55fb0076d312b9677f892d5218d939915ae13eaec737067fb9433aff",
+    "n3-tendency-and-coverage.tsv": "3d7c365ba05cbb59735365b21818c08517727950cdf2e4b70950f69f77e6bbda",
+    "n3-state-and-surface.tsv": "4cbc8d9ed05ef715e56690565371966cf016adb4a6fc380deae72ec809921e62",
+    "n3-completion-and-inception.tsv": "47d4fb0f97784ada4136932595902e8acccb25761be8e9cc84dd5efde97a8dfc",
+    "n3-retrial-and-difficulty.tsv": "605f35ac8eb25c7757efad34f6a5761ce40fc70eee32b47239b9884c04229701",
+    "n3-boundaries-and-near-misses.tsv": "a3294e391bd79f76df33ef1262e26d649ef16e6062f18f521c411e9a1c3f8059",
+    "n3-models-and-correspondence.tsv": "1b323f260d6455fd6bdac0585911184352c2724c02d83b213c2e99b4b3b3d434",
+    "n3-similarity-assessment-readings.tsv": "efac9ef367894b72bc782f6ad5c9ca7f6ce180cfe39421bc518513cb7e67f40f",
+    "n3-similarity-choice-readings.tsv": "657d662860e365dedba38e22544809f5eb0fec875e778b200b1912d45acec175",
+    "n3-similarity-evidence-readings.tsv": "48bba1138e3f48df8908588c01f23f2cd119b7d70cac1a4ac969f4a749860899",
+    "n3-similarity-market-readings.tsv": "09fa3e82e30b440a2be8a88aa08942dd06135d852827eeabfdf992ea8e26f2ea",
+    "n3-similarity-readings.tsv": "fc604cb9ca04ac5b490dc093b084bbb019f8daba065e4b47a26590a7e9e2efbb",
+    "n3-similarity-revision-readings.tsv": "4d30d3e9b256387325fd7606b38beda084bd43ccb2c25243735c35cc14be1b62",
+    "n3-similarity-social-readings.tsv": "2eae813ccf08d741eb88cef33a336a6ec04ef52b65976b1808f171d183d03495",
+    "n3-similarity-story-readings.tsv": "7cf014115be255d780e81625d005bf68f40047057c64e8f4d379465010ca8e7c",
+    "n3-similarity-work-readings.tsv": "4316be41b079abbe65afd3cf9a836fcce3e4666cc787ae6f9fcef4e45bdef846",
+    "n4-context-foundation-words.tsv": "61828dafd01d3e1ce0bdc0bc0c6d39f7ac0de22ddc854c9549f1a7dd52197ff1",
+    "n3-context-foundation-words.tsv": "d9666a96cc18987e4f2c0585729c9ee0b8122bf829b154426d2f9868fec7f182",
+    "n2-information-and-documents.tsv": "df49fd80cb634391cee794ae50e66a22e4f15ab12213900e84822b207398cd38",
+    "n2-context-prerequisite-words.tsv": "3017e1487ba0a98df407b01b6fe83a99fa9912358a5f7535d208bf9d536d37e2",
+    "n2-context-reading-words.tsv": "7eb7f4d8d3722d49f5966ea4411bde3ce3a4edb80847902befb6308cc20088d0",
+    "n2-context-and-mediation.tsv": "9d60191ae11bf9a55daca27a52357f848e8fab974328c4dbb1e10cd382e40026",
+    "n2-context-readings.tsv": "f1e685c2af9927c7977d7786fe33b7150ff15f610569d8e589c064d7682f4ea6",
+    "n3-evidence-foundation-words.tsv": "10e62ec9ed805deddd81bb52aef1b7ccd0ffa3212d2a4ebb25dbbd22d30d41e0",
+    "n2-evidence-and-interpretation-words.tsv": "a17d7753c8c47666ba60a29c179d527450c227b5131633c259718b9dc3b55eb0",
+    "n5-boarding-place-word.tsv": "def285779a4c78614844252bf457e14287779a8fab5832b599876e235bf668a9",
+    "n2-basis-and-viewpoint.tsv": "42168a018a3721c95e41c2b89bee95c1a8524ca0950de7c73232f153ff9effb4",
+    "n2-basis-readings.tsv": "3ba2fbfeea1b1e8b7d40d5ebfcecb450ddaa255c81e743a2d88b8fa0b5b06b96",
+    "n4-job-offer-foundation-word.tsv": "080c006014f3addd3ade753e4c801d3b0ce78f09fb8a327c5f1c2af4ff219f17",
+    "n3-social-foundation-words.tsv": "c81d6866dc8675a83d4a17f91a7795cb375905c863fbab3ba5dfbe88ec4e582f",
+    "n2-social-and-work-words.tsv": "b2070807dd74831e358f8ce04facd592f0b4fed9636094597367fcfb1219eda1",
+    "n3-conditions-foundation-words.tsv": "95e49ff003583b8d24c1199bc88095dec803d491ab692abbbf19f273ed590d6f",
+    "n2-condition-reading-words.tsv": "f25b4eb48a8edfeabdecaf0d91f92a4cb1930441e96d7898358ed68b2408ed8e",
+    "n2-conditions-and-concessions.tsv": "69c405cef9186dcd685196c787e790807ad350ef75142a3371ffe0162ba5dbfa",
+    "n2-conditions-readings.tsv": "62758f00606615574604d08901577575d0047226692d11c8e83476db80ee5bf7",
+    "n3-emotion-foundation-words.tsv": "bf5e6fe0b8f11d1073c7b7cb8733a14978dcd3d79daab7eeafd434a3d30baf94",
+    "n2-emotions-and-relationships.tsv": "3be5178e4597c2f1ec58c14b8082ba305552b9b529575c4055e306185eb1bd04",
+    "n4-change-foundation-word.tsv": "fc15464133dcef3bbd9a0c920d4cb2c0e91a949f16bc711e616d8675db870439",
+    "n3-change-foundation-words.tsv": "dc033481dbd1105770303791305edde39afaeaa71eff3dfc85e08410d5e6dc0c",
+    "n2-change-prerequisite-words.tsv": "4cc6c0621feb758f3c5612109fdac6f58959a671442a211375e7e6c7effb2e1a",
+    "n2-change-and-scope.tsv": "1e046fcfe22b00ba15f310489566f521ce391786083e9e368cf6ba7c9c17deb4",
+    "n2-change-readings.tsv": "4b4c5fc3510769fee08114e42cfc018acba12d19ccee8090ea42c18e37fbf250",
+    "n2-dialogue-bridge-readings.tsv": "c923f64111aad006ab46aa4b172225d9d9fc7a210c35a59156ef13a4c7dcc6ee",
+    "n5-winding-foundation-word.tsv": "ab991fa746b936f46678d6903e0c5e215930f00f52b2d54848a619fc924c3230",
+    "n4-motion-foundation-words.tsv": "2cc7deab11110214cbea14240d4df07a504e04dafc2924730610cf7f4875bfc5",
+    "n3-motion-foundation-words.tsv": "b691d4c2b5087245893aaf4cb76a2d922933f76b76bbaff515d74f5c6c750515",
+    "n2-motion-and-sensation.tsv": "6e0e931f751190e81abf1acfe518b7fc499aa50f53ab58ec140292b02155590f",
+    "n3-possibility-foundation-words.tsv": "1be3b3670f9369b77f8b4522af9d4ef5918b70d7d4cb5150cf0309f72d26529a",
+    "n2-possibility-reading-words.tsv": "3e016e27ed33d81cd61db5ff05862737d94996a82eb304afad2c66f5a5242857",
+    "n2-possibility-and-constraints.tsv": "0d391339c42ff71804fa17fa39466ad2a92b51bf3e3974ab114b85f5371d3806",
+    "n2-possibility-readings.tsv": "ac8cc9c575fd517e8c06038ec7aed8b495bd4778db7ee0fbba77d0219fd0b740"
+  },
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "teachingGoal": "在回忆、第三人称观察与嵌入日记中区分叙述者、发话者、人物推测、时间基点及尚未确认的信息；复用已学词句，不另造词卡。",
+  "annotationScope": "所有显式标注实词逐次计入分母；这是人工标注的覆盖，不是自动分词的完整覆盖。专名保持未知，是否已会由独立词义回忆决定。",
+  "boundGrammarAnnotations": [],
+  "grammarWitnesses": {
+    "rnbn001": {
+      "g019": {
+        "sentenceID": "rnbn001sa",
+        "text": "あのころ私はまだ子供だった"
+      },
+      "gn430": {
+        "sentenceID": "rnbn001sd",
+        "text": "待っていたのよ」と言った"
+      },
+      "gn431": {
+        "sentenceID": "rnbn001sb",
+        "text": "すぐ出発するはずだと思っていた"
+      },
+      "gn457": {
+        "sentenceID": "rnbn001sb",
+        "text": "すぐ出発するはず"
+      },
+      "gn3a011": {
+        "sentenceID": "rnbn001sc",
+        "text": "戻ったら、姉の姿も荷物もなくなっていた"
+      },
+      "gn310": {
+        "sentenceID": "rnbn001se",
+        "text": "話してくれたわけではない"
+      }
+    },
+    "rnbn002": {
+      "g019": {
+        "sentenceID": "rnbn002sd",
+        "text": "自分の椅子へ戻った"
+      },
+      "gn430": {
+        "sentenceID": "rnbn002sd",
+        "text": "と弟は答えた"
+      },
+      "gn431": {
+        "sentenceID": "rnbn002sb",
+        "text": "と兄は思っていた"
+      },
+      "gn413": {
+        "sentenceID": "rnbn002sc",
+        "text": "楽しそうにも見えた"
+      },
+      "gn402": {
+        "sentenceID": "rnbn002sb",
+        "text": "見せてくれる弟"
+      },
+      "gn403": {
+        "sentenceID": "rnbn002sd",
+        "text": "見てもらいたい"
+      },
+      "gn2b003": {
+        "sentenceID": "rnbn002sb",
+        "text": "弟のことだから"
+      }
+    },
+    "rnbn003": {
+      "g019": {
+        "sentenceID": "rnbn003sb",
+        "text": "彼の店へ行こうと思う"
+      },
+      "gn430": {
+        "sentenceID": "rnbn003sb",
+        "text": "と書かれていた"
+      },
+      "gn431": {
+        "sentenceID": "rnbn003sa",
+        "text": "知りたいと思っていた"
+      },
+      "gn435": {
+        "sentenceID": "rnbn003sb",
+        "text": "行こうと思う"
+      },
+      "gn415": {
+        "sentenceID": "rnbn003sb",
+        "text": "古い道具を直しているらしい"
+      },
+      "gn474": {
+        "sentenceID": "rnbn003sd",
+        "text": "予定を変えることがよくあった"
+      },
+      "gn525": {
+        "sentenceID": "rnbn003sf",
+        "text": "見たことはなかった"
+      }
+    }
+  },
+  "questionEvidence": {
+    "rnbn001q1": {
+      "answer": "开头指回忆往事的叙述者；引语中指正在解释的姐姐",
+      "ability": "voiceReference",
+      "evidenceSentenceIDs": [
+        "rnbn001sa",
+        "rnbn001sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn001sa",
+          "text": "あのころ私はまだ子供だった"
+        },
+        {
+          "sentenceID": "rnbn001sd",
+          "text": "私は先に祖母の家へ寄る予定だったの"
+        }
+      ],
+      "reasoning": "叙述者在开头用私回忆童年；电话中的姉は…と言った界定了直接引语，里面的私以说话的姐姐为中心，不能沿用外层叙述者。",
+      "rejectedInferences": [
+        "外层叙述者不能自动占据姐姐直接引语中的私",
+        "母亲没有成为电话引语的说话人"
+      ]
+    },
+    "rnbn001q2": {
+      "answer": "知道姐姐已不在屋里，却未亲见出发，也不知道顺道探访祖母的安排",
+      "ability": "temporalKnowledge",
+      "evidenceSentenceIDs": [
+        "rnbn001sb",
+        "rnbn001sc",
+        "rnbn001sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn001sc",
+          "text": "出発したところを見ていなかった私"
+        },
+        {
+          "sentenceID": "rnbn001sd",
+          "text": "あの朝の私は、その予定を知らず"
+        }
+      ],
+      "reasoning": "叙述者明确说没有看到姐姐出发，母亲催促是可能性判断；多年后的电话才补出姐姐的计划。当时的观察、当时的推测与后来听来的信息不能并成同一时点的知识。",
+      "rejectedInferences": [
+        "多年后获知的安排不能倒填为童年当时已知",
+        "かもしれない和没有目击出发不支持母亲催促为事实"
+      ]
+    },
+    "rnbn001q3": {
+      "answer": "等待还有问路这一缘由，但不能据此确定姐姐当时的全部心情",
+      "ability": "knowledgeBoundary",
+      "evidenceSentenceIDs": [
+        "rnbn001sd",
+        "rnbn001se",
+        "rnbn001sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn001sd",
+          "text": "母に道を聞きたかったから待っていたのよ"
+        },
+        {
+          "sentenceID": "rnbn001se",
+          "text": "話してくれたわけではない"
+        },
+        {
+          "sentenceID": "rnbn001sf",
+          "text": "私の想像だったのだ"
+        }
+      ],
+      "reasoning": "解释提供了等待的另一缘由；后文明确限制了这段说明，不能把它扩大成完整内心报告。挂断电话后的反思也将母亲催促归为叙述者的想象，而非已观察的事实。",
+      "rejectedInferences": [
+        "解释问路缘由不排除姐姐当时所有寂寞情绪",
+        "关于母亲催促的想象没有得到姐姐证实"
+      ]
+    },
+    "rnbn002q1": {
+      "answer": "哥哥根据弟弟没有招呼自己的表现作出的推测",
+      "ability": "focalization",
+      "evidenceSentenceIDs": [
+        "rnbn002sa",
+        "rnbn002sb",
+        "rnbn002sc"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn002sa",
+          "text": "兄の席からは、絵の色も形もよく見えなかった"
+        },
+        {
+          "sentenceID": "rnbn002sb",
+          "text": "と兄は思っていた"
+        },
+        {
+          "sentenceID": "rnbn002sb",
+          "text": "嫌なのかもしれないと考えた"
+        }
+      ],
+      "reasoning": "兄は…と思っていた／考えた界定了判断者；开头又限定哥哥看不清画。第三人称叙述可以转述人物的想法，但此处并未把该想法改为已证实的作画结果。",
+      "rejectedInferences": [
+        "没有弟弟报告失败或不满意的直接话语",
+        "第三人称转述哥哥的猜测不等于全知叙述者确认猜测"
+      ]
+    },
+    "rnbn002q2": {
+      "answer": "画属于正在说话的弟弟；椅子属于回到座位的哥哥",
+      "ability": "reflexiveReference",
+      "evidenceSentenceIDs": [
+        "rnbn002sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn002sd",
+          "text": "お父さんには、自分の絵を一番先に見てもらいたいんだ"
+        },
+        {
+          "sentenceID": "rnbn002sd",
+          "text": "兄は"
+        },
+        {
+          "sentenceID": "rnbn002sd",
+          "text": "自分の椅子へ戻った"
+        }
+      ],
+      "reasoning": "前者在弟弟的直接引语内，お父さんには是希望接受展示的人；后者回到以兄为动作主的叙述。需结合引语边界、动作主与物品关系，不按最近出现的名词机械判断。",
+      "rejectedInferences": [
+        "お父さんには表示预期展示对象，不是自分的机械最近先行词",
+        "直接引语结束后由兄执行返回动作，椅子的所属要回到该句人物关系"
+      ]
+    },
+    "rnbn002q3": {
+      "answer": "想先把画给父亲看已有明确答复；画是否完成、是否满意仍未明确",
+      "ability": "knowledgeBoundary",
+      "evidenceSentenceIDs": [
+        "rnbn002sc",
+        "rnbn002sd",
+        "rnbn002se",
+        "rnbn002sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn002sd",
+          "text": "見てもらいたいんだ"
+        },
+        {
+          "sentenceID": "rnbn002sf",
+          "text": "失敗したとも、もう完成したとも言わなかった"
+        }
+      ],
+      "reasoning": "弟弟明确说的是展示对象及先后愿望。楽しそう是哥哥的外观判断，后续だろう仍是推测；结尾也未给出完成或满意与否的直接报告。",
+      "rejectedInferences": [
+        "展示愿望不证明作品已经完成或失败",
+        "哥哥对外观与站起动作的解释不构成弟弟的内心报告"
+      ]
+    },
+    "rnbn003q1": {
+      "answer": "私是写日记的葵；这里是当年的旅店；明天以写日记那天为基准",
+      "ability": "deicticFrame",
+      "evidenceSentenceIDs": [
+        "rnbn003sa",
+        "rnbn003sb",
+        "rnbn003sc"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn003sa",
+          "text": "葵が学生のころに書いた旅の日記"
+        },
+        {
+          "sentenceID": "rnbn003sb",
+          "text": "明日の朝、私はここを出て"
+        }
+      ],
+      "reasoning": "关系从句葵が…書いた先确定日记作者；引语里的私、ここ、明日沿用当年的书写场景。外层人物的沉浸感与实际出发安排不改变这层指称关系。",
+      "rejectedInferences": [
+        "阅读者沉浸于日记不改变作者的私及当年明日的基点",
+        "修工具的男子不是这段日记中的第一人称作者"
+      ]
+    },
+    "rnbn003q2": {
+      "answer": "开头的彼是借日记的直树；引语中的彼是在旅店交谈的男子",
+      "ability": "voiceReference",
+      "evidenceSentenceIDs": [
+        "rnbn003sa",
+        "rnbn003sb"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn003sa",
+          "text": "直樹は"
+        },
+        {
+          "sentenceID": "rnbn003sa",
+          "text": "彼はその旅行には加わっていなかった"
+        },
+        {
+          "sentenceID": "rnbn003sb",
+          "text": "宿で話した男の人"
+        },
+        {
+          "sentenceID": "rnbn003sb",
+          "text": "彼の店へ"
+        }
+      ],
+      "reasoning": "前者承接借阅者，后者转入朋友过去写下的文字，其中彼承接同一引语内先提到的男子。人称词要在各自话语范围内找依据，不能将外层主角一路带入所有引语。",
+      "rejectedInferences": [
+        "外层主角不会自动成为嵌套引语内所有彼的指称对象",
+        "葵是借出日记的朋友，不能用名字或离代词的字距替代句子角色"
+      ]
+    },
+    "rnbn003q3": {
+      "answer": "能确认葵曾写下拜访计划；尚不能确认当时是否按计划成行，也不能把旧店信息当作现状",
+      "ability": "planAndEvidence",
+      "evidenceSentenceIDs": [
+        "rnbn003sb",
+        "rnbn003sd",
+        "rnbn003se",
+        "rnbn003sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbn003sb",
+          "text": "行こうと思う"
+        },
+        {
+          "sentenceID": "rnbn003sd",
+          "text": "予定を変えることがよくあった"
+        },
+        {
+          "sentenceID": "rnbn003se",
+          "text": "あの朝に店を訪ねたとは答えなかった"
+        },
+        {
+          "sentenceID": "rnbn003sf",
+          "text": "今の町の案内を確かめておきたかった"
+        }
+      ],
+      "reasoning": "行こうと思う报告写下的打算；常改计划与缺失后页不等于某次必然取消，更不证明照计划成行。当前营业或地点情况也要另查，不能由旧日记直接保证。",
+      "rejectedInferences": [
+        "过去常改计划不证明这一次必然取消，也不证明曾成行",
+        "旧日记的店铺地点和经营信息不能保证当前状态"
+      ]
+    }
+  },
+  "passageChecks": [
+    {
+      "id": "rnbn001",
+      "purpose": "practice",
+      "japaneseCharacters": 539,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 148,
+      "unknownOccurrences": 0,
+      "properNames": []
+    },
+    {
+      "id": "rnbn002",
+      "purpose": "practice",
+      "japaneseCharacters": 507,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 138,
+      "unknownOccurrences": 0,
+      "properNames": []
+    },
+    {
+      "id": "rnbn003",
+      "purpose": "assessment",
+      "japaneseCharacters": 509,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 154,
+      "unknownOccurrences": 4,
+      "properNames": [
+        "直樹",
+        "葵"
+      ]
+    }
+  ],
+  "properNamePolicy": "rnbn003中的直樹、葵各出现两次；保留四次未知词出现与两个不同未知专名，不新增词卡、不授予掌握。",
+  "semanticBindings": [
+    {
+      "itemID": "vn5035",
+      "meaning": "实际用笔画图",
+      "notItemIDs": [
+        "vn3p002",
+        "vn3p005"
+      ],
+      "reason": "文字描写及运动轨迹是其他义项"
+    },
+    {
+      "itemID": "vn4j015",
+      "meaning": "对自己的画满意或喜欢",
+      "notItemIDs": [
+        "vn4214"
+      ],
+      "reason": "既有うまい词项只教味觉，不借其记录表示画得好"
+    },
+    {
+      "itemID": "v0106",
+      "meaning": "门自行打开",
+      "notItemIDs": [
+        "vn4o001"
+      ],
+      "reason": "门在此自行打开读あく，不能借书本展开的ひらく读音"
+    },
+    {
+      "itemID": "vn4o001",
+      "meaning": "把日记书页展开",
+      "notItemIDs": [
+        "v0106"
+      ],
+      "reason": "物体展开读ひらく，不用门自行打开的あく"
+    },
+    {
+      "itemID": "vn4i101",
+      "meaning": "询问店铺现在是否还能拜访",
+      "notItemIDs": [
+        "vn6173"
+      ],
+      "reason": "尋ねる是询问；訪ねる是到访，不因同音たずねる而混用"
+    },
+    {
+      "itemID": "vn3m067",
+      "meaning": "在当年的那个实际地点",
+      "notItemIDs": [
+        "vn3m017"
+      ],
+      "reason": "此处是空间场所，不是某种场合或机会"
+    },
+    {
+      "itemID": "vn4i105",
+      "meaning": "途中顺道去祖母家或店铺",
+      "notItemIDs": [],
+      "reason": "实体移动或靠近，不把引语中的计划当作已完成访问"
+    },
+    {
+      "itemID": "vn3l028",
+      "meaning": "参加当年的旅行",
+      "notItemIDs": [],
+      "reason": "参与活动义，否定未参与不等同于参加后未看见某店"
+    }
+  ],
+  "grammarReviewDecisions": [
+    "gn402的实际证据在rnbn002sb的見せてくれる，不是てもらう。",
+    "rnbn002sd的見てもらいたい另关联gn403，不能用同属授受结构为由省略该功能准备。",
+    "g019的指代要结合话语范围、动作主体和语境，不按最近名词或名字猜性别。",
+    "らしい在旧日记引语内是间接判断，不能变成当前已确认店铺经营事实。"
+  ],
+  "primarySourceScope": [
+    {
+      "id": "noda2025comprehension",
+      "publicationDate": "2025-03-31",
+      "webPublicationDate": "2025-04-09",
+      "doi": "10.60414/pragmatics.26.0_1",
+      "read": "HTML abstract and metadata only",
+      "notRead": "19-page full paper",
+      "methodScope": "Learners explained comprehension in their first language; observational analysis, not an app intervention trial"
+    },
+    {
+      "id": "fujiwara2019reference",
+      "publicationDate": "2019-12-31",
+      "webPublicationDate": "2022-01-01",
+      "doi": "10.11448/jtje.21.21",
+      "pdfURL": "https://www.jstage.jst.go.jp/article/jtje/21/0/21_21/_pdf",
+      "read": "HTML abstract, metadata and PDF pages1–2 (printed21–22)",
+      "notRead": "PDF pages3–8",
+      "methodScope": "39 advanced university learners across three first-language groups; findings cannot certify this app or a JLPT level"
+    }
+  ],
+  "assessmentPolicy": "rnbn003不作为词卡例句、单元链接或普通阅读推荐；与全部旧包及本批练习逐块保持连续20字文本隔离。文本隔离不代表心理测量等值认证。",
+  "pending": [
+    "independent Japanese review",
+    "native 0.22.0 checks and actual-device acceptance"
+  ],
+  "narrativeFrameChecks": [
+    {
+      "readingID": "rnbn001",
+      "decision": "外层私は回忆者，电话直接引语中的私は姐姐；各自按发话范围解释。",
+      "questionID": "rnbn001q1"
+    },
+    {
+      "readingID": "rnbn001",
+      "decision": "童年只见姐姐坐着及后来人和行李消失；当时未目击出发，也未知探访祖母的计划。",
+      "questionID": "rnbn001q2"
+    },
+    {
+      "readingID": "rnbn001",
+      "decision": "问路说明可修正等待缘由，但不排除姐姐所有情绪，也未证实母亲催促。",
+      "questionID": "rnbn001q3"
+    },
+    {
+      "readingID": "rnbn002",
+      "decision": "本段不满意的猜测属于哥哥；第三人称转述不自动使之成为已知事实。",
+      "questionID": "rnbn002q1"
+    },
+    {
+      "readingID": "rnbn002",
+      "decision": "自分の絵在弟弟引语内，自分の椅子在哥哥返回动作内；不可按最近名词机械确定。",
+      "questionID": "rnbn002q2"
+    },
+    {
+      "readingID": "rnbn002",
+      "decision": "明说想让父亲先看；覆盖画、望窗与站起均不足以确认完成或内心满意。",
+      "questionID": "rnbn002q3"
+    },
+    {
+      "readingID": "rnbn003",
+      "decision": "日记的私属于葵，明日按当年写作日，ここ按引语所在旅店场景；阅读者沉浸不改变基点。",
+      "questionID": "rnbn003q1"
+    },
+    {
+      "readingID": "rnbn003",
+      "decision": "外层主题彼承接借阅者直樹；引语内彼承接旅店交谈的男子，不凭葵的名字推断性别。",
+      "questionID": "rnbn003q2"
+    },
+    {
+      "readingID": "rnbn003",
+      "decision": "曾写下访问意图，不保证成行或取消；缺失后页及未找到照片不作相反事实证据，现状要另查。",
+      "questionID": "rnbn003q3"
+    }
+  ],
+  "previewVerification": {
+    "status": "preview only; not registered",
+    "baselineCommit": "ac04ebfda000183559a653c3d5a0f9910b65d88b",
+    "oldHeldoutReadings": 74,
+    "newBlocksChecked": 18,
+    "newQuestions": 9,
+    "grammarWitnesses": 20,
+    "heldoutIsolationCharacters": 20,
+    "checks": [
+      "all new blocks vs old heldout blocks",
+      "new heldout vs all old blocks plus new training blocks",
+      "no exact repeated block text",
+      "composed preview validates",
+      "no heldout lesson links",
+      "runtime bytes unchanged"
+    ],
+    "previewReadings": 359,
+    "previewAssessments": 75,
+    "registeredReadings": 356
+  },
+  "versionChange": {
+    "old": "0.21.0",
+    "new": "0.22.0",
+    "oldBuild": 32,
+    "newBuild": 33
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "id": "foundation",
-  "version": "0.21.0",
+  "version": "0.22.0",
   "title": "日语阅读基础篇",
   "notice": "N5–N2 完整课程分批补充。已上线内容以实际单元为准，分级为非官方学习范围；中文整理与原创练习尚未独立日语审校。",
   "references": [
@@ -543,6 +543,20 @@
       "title": "高梨信乃「まい」：モダリティのコーパス調査報告（2016年、2020年Web公開）",
       "url": "https://www.human.kobegakuin.ac.jp/~noda/pdf/corpus.pdf",
       "checkedScope": "PDF35–36页（印刷31–32页）：接续概述、否定意志与推量，以及BCCWJ书面语调查。仅核对这些页，未读该节后续分析；不称为最新学习效果研究"
+    },
+    {
+      "id": "noda2025comprehension",
+      "title": "野田尚史（2025）：日本語学習者による日本語の理解過程――理解困難点と推測技術――",
+      "url": "https://www.jstage.jst.go.jp/article/pragmatics/26/0/26_1/_article/-char/ja/",
+      "checkedScope": "仅核对HTML摘要和出版信息。背景知识可能导致误读，前后语法与语境也可支持推断；不作为本应用学习效果的因果证明。",
+      "attribution": "仅核对HTML摘要和出版信息。背景知识可能导致误读，前后语法与语境也可支持推断；不作为本应用学习效果的因果证明。"
+    },
+    {
+      "id": "fujiwara2019reference",
+      "title": "藤原未雪（2019）：小説の文章理解における登場人物を指示する要素の読み誤り",
+      "url": "https://www.jstage.jst.go.jp/article/jtje/21/0/21_21/_article/-char/ja/",
+      "checkedScope": "核对摘要、出版信息及PDF第1–2页，未声称通读8页。人物指示要素须连同周围句子理解；不复制所引小说、研究材料或例句。",
+      "attribution": "核对摘要、出版信息及PDF第1–2页，未声称通读8页。人物指示要素须连同周围句子理解；不复制所引小说、研究材料或例句。"
     }
   ],
   "stages": [
@@ -1107225,6 +1107239,4531 @@
           "status": "original"
         }
       ]
+    },
+    {
+      "id": "rnbn001sa",
+      "segments": [
+        {
+          "text": "今",
+          "reading": "いま",
+          "itemID": "v0004"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "離",
+          "reading": "はな",
+          "itemID": "vn6207"
+        },
+        {
+          "text": "れて",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "暮",
+          "reading": "く",
+          "itemID": "vn6212"
+        },
+        {
+          "text": "らしている",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "電話",
+          "reading": "でんわ",
+          "itemID": "v0155"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "話",
+          "reading": "はな",
+          "itemID": "v0028"
+        },
+        {
+          "text": "すと、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "家",
+          "reading": "いえ",
+          "itemID": "v0010"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "出",
+          "reading": "で",
+          "itemID": "v0303"
+        },
+        {
+          "text": "た",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "朝",
+          "reading": "あさ",
+          "itemID": "v0005"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思い出",
+          "reading": "おもいだ",
+          "itemID": "vn4110"
+        },
+        {
+          "text": "す。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "あの",
+          "reading": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "ころ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "まだ",
+          "reading": "まだ",
+          "itemID": "v0144"
+        },
+        {
+          "text": "子供",
+          "reading": "こども",
+          "itemID": "v0021"
+        },
+        {
+          "text": "だった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "窓",
+          "reading": "まど",
+          "itemID": "v0293"
+        },
+        {
+          "text": "のそばで",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "時計",
+          "reading": "とけい",
+          "itemID": "v0205"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0029"
+        },
+        {
+          "text": "ていた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "が、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "ずっと",
+          "reading": "ずっと",
+          "itemID": "v0146"
+        },
+        {
+          "text": "椅子",
+          "reading": "いす",
+          "itemID": "v0053"
+        },
+        {
+          "text": "から",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "立",
+          "reading": "た",
+          "itemID": "v0300"
+        },
+        {
+          "text": "たなかった",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "場面",
+          "reading": "ばめん",
+          "itemID": "vn4i169"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "よく",
+          "reading": "よく",
+          "itemID": "v0182"
+        },
+        {
+          "text": "覚",
+          "reading": "おぼ",
+          "itemID": "v0102"
+        },
+        {
+          "text": "えている。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "如今与分居两地的姐姐通电话时，我会想起她离家的那个早晨。当时我还是个孩子。我很清楚地记得，她坐在窗边看钟表，迟迟没有起身。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn001sb",
+      "segments": [
+        {
+          "text": "荷物",
+          "reading": "にもつ",
+          "itemID": "vn5372"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "玄関",
+          "reading": "げんかん",
+          "itemID": "vn5136"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "用意",
+          "reading": "ようい",
+          "itemID": "vn4016"
+        },
+        {
+          "text": "されていたから、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "すぐ",
+          "reading": "すぐ",
+          "itemID": "v0176"
+        },
+        {
+          "text": "出発",
+          "reading": "しゅっぱつ",
+          "itemID": "vn6105"
+        },
+        {
+          "text": "するはずだと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "っていた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "けれども",
+          "reading": "けれども",
+          "itemID": "vn3n002"
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "は「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "母",
+          "reading": "はは",
+          "itemID": "v0195"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "戻",
+          "reading": "もど",
+          "itemID": "vn5767"
+        },
+        {
+          "text": "るまで",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "待",
+          "reading": "ま",
+          "itemID": "v0065"
+        },
+        {
+          "text": "つよ」とだけ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "には",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "理由",
+          "reading": "りゆう",
+          "itemID": "v0126"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "分",
+          "reading": "わ",
+          "itemID": "v0101"
+        },
+        {
+          "text": "からず、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "遠",
+          "reading": "とお",
+          "itemID": "v0152"
+        },
+        {
+          "text": "い",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "町",
+          "reading": "まち",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "へ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "行",
+          "reading": "い",
+          "itemID": "v0030"
+        },
+        {
+          "text": "きたくないのだと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "考",
+          "reading": "かんが",
+          "itemID": "v0165"
+        },
+        {
+          "text": "えた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "行李已经备在玄关，我便认为姐姐应该马上出发。然而她只说：“等妈妈回来。”我不知道原因，以为她不愿前往远方的城镇。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn001sc",
+      "segments": [
+        {
+          "text": "母",
+          "reading": "はは",
+          "itemID": "v0195"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "買い物",
+          "reading": "かいもの",
+          "itemID": "vn5059"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "出",
+          "reading": "で",
+          "itemID": "v0303"
+        },
+        {
+          "text": "ていて、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "庭",
+          "reading": "にわ",
+          "itemID": "v0292"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "遊",
+          "reading": "あそ",
+          "itemID": "v0313"
+        },
+        {
+          "text": "び",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "始",
+          "reading": "はじ",
+          "itemID": "v0169"
+        },
+        {
+          "text": "めた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "しばらく",
+          "reading": "しばらく",
+          "itemID": "vn4245"
+        },
+        {
+          "text": "して",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "家",
+          "reading": "いえ",
+          "itemID": "v0010"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "中",
+          "reading": "なか",
+          "itemID": "v0059"
+        },
+        {
+          "text": "へ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "戻",
+          "reading": "もど",
+          "itemID": "vn5767"
+        },
+        {
+          "text": "ったら、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姿",
+          "reading": "すがた",
+          "itemID": "vn4593"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "荷物",
+          "reading": "にもつ",
+          "itemID": "vn5372"
+        },
+        {
+          "text": "もなくなっていた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "出発",
+          "reading": "しゅっぱつ",
+          "itemID": "vn6105"
+        },
+        {
+          "text": "したところを",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0029"
+        },
+        {
+          "text": "ていなかった",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "母",
+          "reading": "はは",
+          "itemID": "v0195"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "急",
+          "reading": "いそ",
+          "itemID": "vn5751"
+        },
+        {
+          "text": "ぐように",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "われたのかもしれないと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "い、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "考え",
+          "reading": "かんがえ",
+          "itemID": "v0180"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "長",
+          "reading": "なが",
+          "itemID": "v0043"
+        },
+        {
+          "text": "く",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "信",
+          "reading": "しん",
+          "itemID": "vn4887"
+        },
+        {
+          "text": "じていた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "母亲出门买东西了，我到院子里玩。过了一会儿回屋，发现姐姐和行李都不见了。我没有看见她出发，便猜也许是母亲催她走，一直记着这个想法。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn001sd",
+      "segments": [
+        {
+          "text": "電話",
+          "reading": "でんわ",
+          "itemID": "v0155"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "話",
+          "reading": "はなし",
+          "itemID": "v0071"
+        },
+        {
+          "text": "をすると、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "少",
+          "reading": "すこ",
+          "itemID": "vn5032"
+        },
+        {
+          "text": "し",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "驚",
+          "reading": "おどろ",
+          "itemID": "vn4109"
+        },
+        {
+          "text": "いた。「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "itemID": "vn5021"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "祖母",
+          "reading": "そぼ",
+          "itemID": "v0201"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "家",
+          "reading": "いえ",
+          "itemID": "v0010"
+        },
+        {
+          "text": "へ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "寄",
+          "reading": "よ",
+          "itemID": "vn4i105"
+        },
+        {
+          "text": "る",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "予定",
+          "reading": "よてい",
+          "itemID": "v0111"
+        },
+        {
+          "text": "だったの。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "母",
+          "reading": "はは",
+          "itemID": "v0195"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "道",
+          "reading": "みち",
+          "itemID": "v0082"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "itemID": "v0027"
+        },
+        {
+          "text": "きたかったから",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "待",
+          "reading": "ま",
+          "itemID": "v0065"
+        },
+        {
+          "text": "っていたのよ」と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "あの",
+          "reading": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "朝",
+          "reading": "あさ",
+          "itemID": "v0005"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "予定",
+          "reading": "よてい",
+          "itemID": "v0111"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "知",
+          "reading": "し",
+          "itemID": "v0069"
+        },
+        {
+          "text": "らず、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "椅子",
+          "reading": "いす",
+          "itemID": "v0053"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "座",
+          "reading": "すわ",
+          "itemID": "v0301"
+        },
+        {
+          "text": "った",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "様子",
+          "reading": "ようす",
+          "itemID": "vn4i164"
+        },
+        {
+          "text": "だけを",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0029"
+        },
+        {
+          "text": "ていたのだった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "在电话里谈起这件事，姐姐有些吃惊。她说：“我当时打算先顺道去祖母家，是想向妈妈问路才等着的。”那个早晨的我并不知道这个安排，只看到了坐在椅子上的姐姐。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn001se",
+      "segments": [
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言葉",
+          "reading": "ことば",
+          "itemID": "v0072"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "itemID": "v0027"
+        },
+        {
+          "text": "いて、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "出発",
+          "reading": "しゅっぱつ",
+          "itemID": "vn6105"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "待",
+          "reading": "ま",
+          "itemID": "v0065"
+        },
+        {
+          "text": "っていた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "理由",
+          "reading": "りゆう",
+          "itemID": "v0126"
+        },
+        {
+          "text": "には、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "当時",
+          "reading": "とうじ",
+          "itemID": "vn3d121"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "知",
+          "reading": "し",
+          "itemID": "v0069"
+        },
+        {
+          "text": "らなかった",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "事情",
+          "reading": "じじょう",
+          "itemID": "vn4i167"
+        },
+        {
+          "text": "もあったのだと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "分",
+          "reading": "わ",
+          "itemID": "v0101"
+        },
+        {
+          "text": "かった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "あの",
+          "reading": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "朝",
+          "reading": "あさ",
+          "itemID": "v0005"
+        },
+        {
+          "text": "全",
+          "reading": "まった",
+          "itemID": "vn3j028"
+        },
+        {
+          "text": "く",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "寂",
+          "reading": "さび",
+          "itemID": "vn5779"
+        },
+        {
+          "text": "しくなかった、とまで",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "話",
+          "reading": "はな",
+          "itemID": "v0028"
+        },
+        {
+          "text": "してくれたわけではない。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "黙",
+          "reading": "だま",
+          "itemID": "vn3c005"
+        },
+        {
+          "text": "っていた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "時間",
+          "reading": "じかん",
+          "itemID": "v0079"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "気持ち",
+          "reading": "きもち",
+          "itemID": "v0141"
+        },
+        {
+          "text": "全部",
+          "reading": "ぜんぶ",
+          "itemID": "vn5024"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "返事",
+          "reading": "へんじ",
+          "itemID": "vn4018"
+        },
+        {
+          "text": "からは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "分",
+          "reading": "わ",
+          "itemID": "v0101"
+        },
+        {
+          "text": "からない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "听了姐姐的话，我才明白，等待出发还有当时的我不知道的缘由。她并没有说那天早晨丝毫不寂寞。仅凭这句回答，还不知道她沉默时的全部心情。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn001sf",
+      "segments": [
+        {
+          "text": "電話",
+          "reading": "でんわ",
+          "itemID": "v0155"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "切",
+          "reading": "き",
+          "itemID": "vn5028"
+        },
+        {
+          "text": "った",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "後",
+          "reading": "あと",
+          "itemID": "v0181"
+        },
+        {
+          "text": "、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "母",
+          "reading": "はは",
+          "itemID": "v0195"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "急",
+          "reading": "いそ",
+          "itemID": "vn5751"
+        },
+        {
+          "text": "がせたという",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "考え",
+          "reading": "かんがえ",
+          "itemID": "v0180"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "想像",
+          "reading": "そうぞう",
+          "itemID": "vn4j146"
+        },
+        {
+          "text": "だったのだと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "気づ",
+          "reading": "きづ",
+          "itemID": "vn2b012"
+        },
+        {
+          "text": "いた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "次",
+          "reading": "つぎ",
+          "itemID": "vn5039"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "会",
+          "reading": "あ",
+          "itemID": "v0064"
+        },
+        {
+          "text": "うときは、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "母",
+          "reading": "はは",
+          "itemID": "v0195"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "帰",
+          "reading": "かえ",
+          "itemID": "v0032"
+        },
+        {
+          "text": "った",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "後",
+          "reading": "あと",
+          "itemID": "v0181"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "話",
+          "reading": "はなし",
+          "itemID": "v0071"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "itemID": "v0027"
+        },
+        {
+          "text": "いてみたい。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0029"
+        },
+        {
+          "text": "たことと、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "後",
+          "reading": "あと",
+          "itemID": "v0181"
+        },
+        {
+          "text": "から",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "教",
+          "reading": "おし",
+          "itemID": "v0087"
+        },
+        {
+          "text": "えられたことを、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "分",
+          "reading": "わ",
+          "itemID": "vn4i161"
+        },
+        {
+          "text": "けて",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "考",
+          "reading": "かんが",
+          "itemID": "v0165"
+        },
+        {
+          "text": "えたいと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "挂断电话后，我意识到“母亲催姐姐出发”原来是自己的想象。下次见面时，我还想问问母亲回家之后的情况。我希望区分自己看到的事与后来被告知的事。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn002sa",
+      "segments": [
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "地域",
+          "reading": "ちいき",
+          "itemID": "vn4570"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "教室",
+          "reading": "きょうしつ",
+          "itemID": "v0189"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "い",
+          "reading": "い",
+          "itemID": "v0050"
+        },
+        {
+          "text": "た。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "朝",
+          "reading": "あさ",
+          "itemID": "v0005"
+        },
+        {
+          "text": "から",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "熱心",
+          "reading": "ねっしん",
+          "itemID": "vn4208"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "筆",
+          "reading": "ふで",
+          "itemID": "vn5564"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "動",
+          "reading": "うご",
+          "itemID": "vn5764"
+        },
+        {
+          "text": "かしていたが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "昼",
+          "reading": "ひる",
+          "itemID": "v0006"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "な",
+          "reading": "な",
+          "itemID": "vn5339"
+        },
+        {
+          "text": "ると",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "上",
+          "reading": "うえ",
+          "itemID": "v0054"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "白",
+          "reading": "しろ",
+          "itemID": "v0245"
+        },
+        {
+          "text": "い",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "紙",
+          "reading": "かみ",
+          "itemID": "v0213"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "置",
+          "reading": "お",
+          "itemID": "vn5053"
+        },
+        {
+          "text": "き、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "窓",
+          "reading": "まど",
+          "itemID": "v0293"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "外",
+          "reading": "そと",
+          "itemID": "v0060"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0029"
+        },
+        {
+          "text": "ていた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "席",
+          "reading": "せき",
+          "itemID": "vn5995"
+        },
+        {
+          "text": "からは、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "色",
+          "reading": "いろ",
+          "itemID": "vn5382"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "形",
+          "reading": "かたち",
+          "itemID": "vn4706"
+        },
+        {
+          "text": "もよく",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "えなかった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "哥哥和弟弟在地区的绘画教室里。弟弟从早晨起就认真动笔，到了中午，却把白纸放到自己的画上，望着窗外。从哥哥的座位，难以看清画的颜色和形状。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn002sb",
+      "segments": [
+        {
+          "text": "いつも",
+          "reading": "いつも",
+          "itemID": "vn5326"
+        },
+        {
+          "text": "描",
+          "reading": "か",
+          "itemID": "vn5035"
+        },
+        {
+          "text": "いた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "最初",
+          "reading": "さいしょ",
+          "itemID": "vn5988"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0091"
+        },
+        {
+          "text": "せてくれる",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "のことだから、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "今度",
+          "reading": "こんど",
+          "itemID": "vn5989"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "ができたら",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "すぐ",
+          "reading": "すぐ",
+          "itemID": "v0176"
+        },
+        {
+          "text": "声",
+          "reading": "こえ",
+          "itemID": "v0142"
+        },
+        {
+          "text": "をかけるだろう、と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "っていた。ところが",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "何",
+          "reading": "なに",
+          "itemID": "v0024"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "わなかった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "気に入",
+          "reading": "きにい",
+          "itemID": "vn4j015"
+        },
+        {
+          "text": "らず、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0091"
+        },
+        {
+          "text": "せるのが",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "嫌",
+          "reading": "いや",
+          "itemID": "vn5348"
+        },
+        {
+          "text": "なのかもしれないと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "考",
+          "reading": "かんが",
+          "itemID": "v0165"
+        },
+        {
+          "text": "えた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "弟弟平常总会先把画给哥哥看，因此哥哥想，这次画好也会马上招呼自己。然而弟弟什么都没说。哥哥便猜，或许弟弟不喜欢自己的画，不愿给人看。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn002sc",
+      "segments": [
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "窓",
+          "reading": "まど",
+          "itemID": "v0293"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "近",
+          "reading": "ちか",
+          "itemID": "v0151"
+        },
+        {
+          "text": "くへ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "行",
+          "reading": "い",
+          "itemID": "v0030"
+        },
+        {
+          "text": "き、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "誰",
+          "reading": "だれ",
+          "itemID": "v0023"
+        },
+        {
+          "text": "かを",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "待",
+          "reading": "ま",
+          "itemID": "v0065"
+        },
+        {
+          "text": "っているようだった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "には",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "少",
+          "reading": "すこ",
+          "itemID": "vn5032"
+        },
+        {
+          "text": "し",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "楽",
+          "reading": "たの",
+          "itemID": "v0286"
+        },
+        {
+          "text": "しそうにも",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "えたが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "何",
+          "reading": "なに",
+          "itemID": "v0024"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "考",
+          "reading": "かんが",
+          "itemID": "v0165"
+        },
+        {
+          "text": "えているのかは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "分",
+          "reading": "わ",
+          "itemID": "v0101"
+        },
+        {
+          "text": "からなかった。「どうしたんだ」と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "itemID": "v0027"
+        },
+        {
+          "text": "くと、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "前",
+          "reading": "まえ",
+          "itemID": "v0056"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "置",
+          "reading": "お",
+          "itemID": "vn5053"
+        },
+        {
+          "text": "いた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "弟弟走到窗边，似乎在等什么人。在哥哥看来，他又像是有些高兴，但究竟在想什么还不清楚。哥哥问“怎么了”，弟弟把画移到自己面前。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn002sd",
+      "segments": [
+        {
+          "text": "「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "お父さん",
+          "reading": "おとうさん",
+          "itemID": "vn5587"
+        },
+        {
+          "text": "には、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "一番",
+          "reading": "いちばん",
+          "itemID": "vn5009"
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "itemID": "vn5021"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0029"
+        },
+        {
+          "text": "てもらいたいんだ」と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "答",
+          "reading": "こた",
+          "itemID": "vn5051"
+        },
+        {
+          "text": "えた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "父",
+          "reading": "ちち",
+          "itemID": "v0194"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "午後",
+          "reading": "ごご",
+          "itemID": "v0157"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "迎",
+          "reading": "むか",
+          "itemID": "vn6112"
+        },
+        {
+          "text": "えに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "来",
+          "reading": "く",
+          "itemID": "v0031"
+        },
+        {
+          "text": "る",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "予定",
+          "reading": "よてい",
+          "itemID": "v0111"
+        },
+        {
+          "text": "だった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "は「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "お父さん",
+          "reading": "おとうさん",
+          "itemID": "vn5587"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "来",
+          "reading": "く",
+          "itemID": "v0031"
+        },
+        {
+          "text": "るまで",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "待",
+          "reading": "ま",
+          "itemID": "v0065"
+        },
+        {
+          "text": "っていればいいんだね」と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "って、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "椅子",
+          "reading": "いす",
+          "itemID": "v0053"
+        },
+        {
+          "text": "へ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "戻",
+          "reading": "もど",
+          "itemID": "vn5767"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "弟弟答道：“我想最先把自己的画给爸爸看。”父亲预计下午来接他们。哥哥说“那等爸爸来了就好”，然后回到自己的椅子旁。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn002se",
+      "segments": [
+        {
+          "text": "しばらく",
+          "reading": "しばらく",
+          "itemID": "vn4245"
+        },
+        {
+          "text": "して",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "教室",
+          "reading": "きょうしつ",
+          "itemID": "v0189"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "戸",
+          "reading": "と",
+          "itemID": "vn5133"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "開",
+          "reading": "あ",
+          "itemID": "v0106"
+        },
+        {
+          "text": "き、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "笑",
+          "reading": "わら",
+          "itemID": "vn5746"
+        },
+        {
+          "text": "って",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "椅子",
+          "reading": "いす",
+          "itemID": "v0053"
+        },
+        {
+          "text": "から",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "立",
+          "reading": "た",
+          "itemID": "v0300"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "けれども",
+          "reading": "けれども",
+          "itemID": "vn3n002"
+        },
+        {
+          "text": "入",
+          "reading": "はい",
+          "itemID": "v0302"
+        },
+        {
+          "text": "ってきたのは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "先生",
+          "reading": "せんせい",
+          "itemID": "v0018"
+        },
+        {
+          "text": "で、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "また",
+          "reading": "また",
+          "itemID": "vn5334"
+        },
+        {
+          "text": "座",
+          "reading": "すわ",
+          "itemID": "v0301"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "動き",
+          "reading": "うごき",
+          "itemID": "vn3c043"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0029"
+        },
+        {
+          "text": "ながら、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "さっき",
+          "reading": "さっき",
+          "itemID": "vn4244"
+        },
+        {
+          "text": "楽",
+          "reading": "たの",
+          "itemID": "v0286"
+        },
+        {
+          "text": "しそうに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "えた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "顔",
+          "reading": "かお",
+          "itemID": "vn5061"
+        },
+        {
+          "text": "も、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "父",
+          "reading": "ちち",
+          "itemID": "v0194"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "待",
+          "reading": "ま",
+          "itemID": "v0065"
+        },
+        {
+          "text": "つ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "気持ち",
+          "reading": "きもち",
+          "itemID": "v0141"
+        },
+        {
+          "text": "と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "関係",
+          "reading": "かんけい",
+          "itemID": "v0164"
+        },
+        {
+          "text": "していたのだろうと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "过了一会儿，教室的门开了，弟弟笑着从椅子上站起。不过进来的是老师，弟弟又坐了下来。哥哥看着他的动作，猜刚才看似高兴的表情，也许与等父亲的心情有关。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn002sf",
+      "segments": [
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "に、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "父",
+          "reading": "ちち",
+          "itemID": "v0194"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "来",
+          "reading": "き",
+          "itemID": "v0031"
+        },
+        {
+          "text": "たら",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "教",
+          "reading": "おし",
+          "itemID": "v0087"
+        },
+        {
+          "text": "えてほしいと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "頼",
+          "reading": "たの",
+          "itemID": "vn5060"
+        },
+        {
+          "text": "んだ。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "うなず",
+          "reading": "うなず",
+          "itemID": "vn4427"
+        },
+        {
+          "text": "いただけで、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "失敗",
+          "reading": "しっぱい",
+          "itemID": "vn6176"
+        },
+        {
+          "text": "したとも、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "もう",
+          "reading": "もう",
+          "itemID": "v0145"
+        },
+        {
+          "text": "完成",
+          "reading": "かんせい",
+          "itemID": "vn3g012"
+        },
+        {
+          "text": "したとも",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "わなかった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "兄",
+          "reading": "あに",
+          "itemID": "v0196"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "確",
+          "reading": "たし",
+          "itemID": "vn4206"
+        },
+        {
+          "text": "かに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "知",
+          "reading": "し",
+          "itemID": "v0069"
+        },
+        {
+          "text": "っていたのは、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "誰",
+          "reading": "だれ",
+          "itemID": "v0023"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "itemID": "vn5021"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0091"
+        },
+        {
+          "text": "せたかったかということまでだった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "哥哥请弟弟在父亲来了时告诉自己。弟弟只点点头，没说画失败了，也没说已经完成。哥哥能够确知的，只到弟弟想先给谁看为止。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn003sa",
+      "segments": [
+        {
+          "text": "直樹",
+          "reading": "なおき",
+          "itemID": null
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "友人",
+          "reading": "ゆうじん",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "葵",
+          "reading": "あおい",
+          "itemID": null
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "学生",
+          "reading": "がくせい",
+          "itemID": "v0019"
+        },
+        {
+          "text": "のころに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "いた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "旅",
+          "reading": "たび",
+          "itemID": "vn3l081"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日記",
+          "reading": "にっき",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "借",
+          "reading": "か",
+          "itemID": "v0062"
+        },
+        {
+          "text": "りた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "彼",
+          "reading": "かれ",
+          "itemID": "v0015"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "旅行",
+          "reading": "りょこう",
+          "itemID": "v0110"
+        },
+        {
+          "text": "には",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "加",
+          "reading": "くわ",
+          "itemID": "vn3l028"
+        },
+        {
+          "text": "わっていなかったが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "来月",
+          "reading": "らいげつ",
+          "itemID": "vn5038"
+        },
+        {
+          "text": "同",
+          "reading": "おな",
+          "itemID": "v0131"
+        },
+        {
+          "text": "じ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "町",
+          "reading": "まち",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "へ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "行",
+          "reading": "い",
+          "itemID": "v0030"
+        },
+        {
+          "text": "く",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "予定",
+          "reading": "よてい",
+          "itemID": "v0111"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "あ",
+          "reading": "あ",
+          "itemID": "v0049"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "昔",
+          "reading": "むかし",
+          "itemID": "vn5986"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "町",
+          "reading": "まち",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "様子",
+          "reading": "ようす",
+          "itemID": "vn4i164"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "知",
+          "reading": "し",
+          "itemID": "v0069"
+        },
+        {
+          "text": "りたいと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "っていた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "直树借来了朋友葵在学生时代写的旅行日记。他没有参加当年的旅行，不过计划下个月去同一座城镇，也想了解那座城过去的样子。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn003；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn003sb",
+      "segments": [
+        {
+          "text": "最初",
+          "reading": "さいしょ",
+          "itemID": "vn5988"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "読",
+          "reading": "よ",
+          "itemID": "v0025"
+        },
+        {
+          "text": "んだ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "ページ",
+          "reading": "ぺーじ",
+          "itemID": "vn5004"
+        },
+        {
+          "text": "には、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "宿",
+          "reading": "やど",
+          "itemID": "vn3a017"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "窓",
+          "reading": "まど",
+          "itemID": "v0293"
+        },
+        {
+          "text": "から",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "庭",
+          "reading": "にわ",
+          "itemID": "v0292"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "えるとあった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "続",
+          "reading": "つづ",
+          "itemID": "vn5773"
+        },
+        {
+          "text": "いて、「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "宿",
+          "reading": "やど",
+          "itemID": "vn3a017"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "話",
+          "reading": "はな",
+          "itemID": "v0028"
+        },
+        {
+          "text": "した",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "男",
+          "reading": "おとこ",
+          "itemID": "vn5115"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "人",
+          "reading": "ひと",
+          "itemID": "v0020"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "古",
+          "reading": "ふる",
+          "itemID": "v0038"
+        },
+        {
+          "text": "い",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "道具",
+          "reading": "どうぐ",
+          "itemID": "vn4622"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "直",
+          "reading": "なお",
+          "itemID": "vn5754"
+        },
+        {
+          "text": "しているらしい。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "明日",
+          "reading": "あした",
+          "itemID": "v0003"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "朝",
+          "reading": "あさ",
+          "itemID": "v0005"
+        },
+        {
+          "text": "、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "ここ",
+          "reading": "ここ",
+          "itemID": "vn5307"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "出",
+          "reading": "で",
+          "itemID": "v0303"
+        },
+        {
+          "text": "て、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "彼",
+          "reading": "かれ",
+          "itemID": "v0015"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "へ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "行",
+          "reading": "い",
+          "itemID": "v0030"
+        },
+        {
+          "text": "こうと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "う」と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "かれていた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "最先读的那页写着，从旅店窗户能看见庭院。后面又写：“在旅店交谈的那位男子，似乎在店里修旧工具。明天早晨，我想从这里出发，去他的店。”",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn003；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn003sc",
+      "segments": [
+        {
+          "text": "静",
+          "reading": "しず",
+          "itemID": "v0047"
+        },
+        {
+          "text": "かな",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "宿",
+          "reading": "やど",
+          "itemID": "vn3a017"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "想像",
+          "reading": "そうぞう",
+          "itemID": "vn4j146"
+        },
+        {
+          "text": "しながら、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "彼",
+          "reading": "かれ",
+          "itemID": "v0015"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日記",
+          "reading": "にっき",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "の「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "明日",
+          "reading": "あした",
+          "itemID": "v0003"
+        },
+        {
+          "text": "」を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "予定",
+          "reading": "よてい",
+          "itemID": "v0111"
+        },
+        {
+          "text": "のように",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "感",
+          "reading": "かん",
+          "itemID": "vn3a125"
+        },
+        {
+          "text": "じた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "玄関",
+          "reading": "げんかん",
+          "itemID": "vn5136"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "時計",
+          "reading": "とけい",
+          "itemID": "v0205"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "鳴",
+          "reading": "な",
+          "itemID": "vn4956"
+        },
+        {
+          "text": "って",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "顔",
+          "reading": "かお",
+          "itemID": "vn5061"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "上",
+          "reading": "あ",
+          "itemID": "vn6102"
+        },
+        {
+          "text": "げると、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "目",
+          "reading": "め",
+          "itemID": "vn5103"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "前",
+          "reading": "まえ",
+          "itemID": "v0056"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "あ",
+          "reading": "あ",
+          "itemID": "v0049"
+        },
+        {
+          "text": "ったのは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "部屋",
+          "reading": "へや",
+          "itemID": "v0051"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "机",
+          "reading": "つくえ",
+          "itemID": "v0052"
+        },
+        {
+          "text": "だった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "開",
+          "reading": "ひら",
+          "itemID": "vn4o001"
+        },
+        {
+          "text": "いた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日記",
+          "reading": "にっき",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "紙",
+          "reading": "かみ",
+          "itemID": "v0213"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "端",
+          "reading": "はし",
+          "itemID": "vn6199"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "色",
+          "reading": "いろ",
+          "itemID": "vn5382"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "少",
+          "reading": "すこ",
+          "itemID": "vn5032"
+        },
+        {
+          "text": "し",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "変",
+          "reading": "か",
+          "itemID": "vn6191"
+        },
+        {
+          "text": "わっていた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "想象着安静的旅店，他仿佛把日记里的“明天”当成了自己的安排。听见玄关的钟响，抬头看时，面前仍是自己房间里的书桌。摊开的日记纸张边缘，颜色已有些变化。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn003；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn003sd",
+      "segments": [
+        {
+          "text": "翌日",
+          "reading": "よくじつ",
+          "itemID": "vn3f131"
+        },
+        {
+          "text": "、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "葵",
+          "reading": "あおい",
+          "itemID": null
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日記",
+          "reading": "にっき",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "返",
+          "reading": "かえ",
+          "itemID": "v0063"
+        },
+        {
+          "text": "すと、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "彼",
+          "reading": "かれ",
+          "itemID": "v0015"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "今",
+          "reading": "いま",
+          "itemID": "v0004"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "寄",
+          "reading": "よ",
+          "itemID": "vn4i105"
+        },
+        {
+          "text": "れるかと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "尋",
+          "reading": "たず",
+          "itemID": "vn4i101"
+        },
+        {
+          "text": "ねた。「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日記",
+          "reading": "にっき",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "いたころは、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "すぐ",
+          "reading": "すぐ",
+          "itemID": "v0176"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "予定",
+          "reading": "よてい",
+          "itemID": "v0111"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "変",
+          "reading": "か",
+          "itemID": "vn6192"
+        },
+        {
+          "text": "えることが",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "よく",
+          "reading": "よく",
+          "itemID": "v0182"
+        },
+        {
+          "text": "あったの」と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "友人",
+          "reading": "ゆうじん",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "笑",
+          "reading": "わら",
+          "itemID": "vn5746"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "訪",
+          "reading": "たず",
+          "itemID": "vn6173"
+        },
+        {
+          "text": "ねた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日",
+          "reading": "ひ",
+          "itemID": "vn5037"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "確",
+          "reading": "たし",
+          "itemID": "vn6162"
+        },
+        {
+          "text": "かめられる",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "続き",
+          "reading": "つづき",
+          "itemID": "vn3c057"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "ページ",
+          "reading": "ぺーじ",
+          "itemID": "vn5004"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "借",
+          "reading": "か",
+          "itemID": "v0062"
+        },
+        {
+          "text": "りた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "ノート",
+          "reading": "のーと",
+          "itemID": "v0217"
+        },
+        {
+          "text": "には",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "残",
+          "reading": "のこ",
+          "itemID": "vn4127"
+        },
+        {
+          "text": "っていなかった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "次日归还日记时，他向葵问那家店现在是否还能顺道去。朋友笑着说：“写日记那时候，我经常很快又改了安排。”借来的笔记里没有留下后续页面，无法由它核对拜访店铺的日期。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn003；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn003se",
+      "segments": [
+        {
+          "text": "友人",
+          "reading": "ゆうじん",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "旅行",
+          "reading": "りょこう",
+          "itemID": "v0110"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "後",
+          "reading": "あと",
+          "itemID": "v0181"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "写真",
+          "reading": "しゃしん",
+          "itemID": "v0097"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "探",
+          "reading": "さが",
+          "itemID": "v0318"
+        },
+        {
+          "text": "そうとしたが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "日",
+          "reading": "ひ",
+          "itemID": "vn5037"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "vn6165"
+        },
+        {
+          "text": "つからなかった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "彼",
+          "reading": "かれ",
+          "itemID": "v0015"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "友人",
+          "reading": "ゆうじん",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "から",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "あ",
+          "reading": "あ",
+          "itemID": "v0049"
+        },
+        {
+          "text": "ったという",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "場所",
+          "reading": "ばしょ",
+          "itemID": "vn5946"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "itemID": "v0027"
+        },
+        {
+          "text": "いて",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "メモ",
+          "reading": "めも",
+          "itemID": "vn3a121"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "き、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "今",
+          "reading": "いま",
+          "itemID": "v0004"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "様子",
+          "reading": "ようす",
+          "itemID": "vn4i164"
+        },
+        {
+          "text": "については、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "別",
+          "reading": "べつ",
+          "itemID": "vn4249"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "調",
+          "reading": "しら",
+          "itemID": "vn5753"
+        },
+        {
+          "text": "べることにした。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "友人",
+          "reading": "ゆうじん",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "も、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "あの",
+          "reading": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "朝",
+          "reading": "あさ",
+          "itemID": "v0005"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "訪",
+          "reading": "たず",
+          "itemID": "vn6173"
+        },
+        {
+          "text": "ねたとは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "答",
+          "reading": "こた",
+          "itemID": "vn5051"
+        },
+        {
+          "text": "えなかった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "朋友还试着找旅行之后的照片，但当天没找到。他向朋友问了据说曾是店铺所在地的地方，记在便条上，决定另行调查现状。朋友也没有回答说，当年那个早晨确实拜访过店铺。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn003；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn003sf",
+      "segments": [
+        {
+          "text": "帰",
+          "reading": "かえ",
+          "itemID": "v0032"
+        },
+        {
+          "text": "ってから、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "直樹",
+          "reading": "なおき",
+          "itemID": null
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "場所",
+          "reading": "ばしょ",
+          "itemID": "vn5946"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "いた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "メモ",
+          "reading": "めも",
+          "itemID": "vn3a121"
+        },
+        {
+          "text": "に、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日記",
+          "reading": "にっき",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "かれた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "時期",
+          "reading": "じき",
+          "itemID": "vn3g059"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "添",
+          "reading": "そ",
+          "itemID": "vn3g041"
+        },
+        {
+          "text": "えた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "来月",
+          "reading": "らいげつ",
+          "itemID": "vn5038"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "旅",
+          "reading": "たび",
+          "itemID": "vn3l081"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "前",
+          "reading": "まえ",
+          "itemID": "v0056"
+        },
+        {
+          "text": "に、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "今",
+          "reading": "いま",
+          "itemID": "v0004"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "町",
+          "reading": "まち",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "案内",
+          "reading": "あんない",
+          "itemID": "vn5999"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "確",
+          "reading": "たし",
+          "itemID": "vn6162"
+        },
+        {
+          "text": "かめておきたかった。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "古",
+          "reading": "ふる",
+          "itemID": "v0038"
+        },
+        {
+          "text": "い",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "ページ",
+          "reading": "ぺーじ",
+          "itemID": "vn5004"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "かれた",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "景色",
+          "reading": "けしき",
+          "itemID": "vn5944"
+        },
+        {
+          "text": "を、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "彼",
+          "reading": "かれ",
+          "itemID": "v0015"
+        },
+        {
+          "text": "自身",
+          "reading": "じしん",
+          "itemID": "vn3p001"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "その",
+          "reading": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "場",
+          "reading": "ば",
+          "itemID": "vn3m067"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0029"
+        },
+        {
+          "text": "たことはなかった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "回家后，直树在记着地点的便条上，也附上了日记写成的时期。他想在下个月旅行前，先确认城镇现在的指引。旧日记里的景色，并不是他本人曾在现场见过的。",
+      "explanation": "结合篇章中的人物、时间、地点与前后关系理解。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn003；未独立语言审校",
+          "status": "original"
+        }
+      ]
     }
   ],
   "exercises": [
@@ -1545819,6 +1550358,3877 @@
         {
           "sourceID": "projectopen",
           "locator": "原创分级短文与题目 rn2410；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn001",
+      "title": "多年后听到的出发理由",
+      "genre": "第一人称回忆与后来得知的事",
+      "level": "N2",
+      "purpose": "practice",
+      "grammarIDs": [
+        "g019",
+        "gn430",
+        "gn431",
+        "gn457",
+        "gn3a011",
+        "gn310"
+      ],
+      "sentenceIDs": [
+        "rnbn001sa",
+        "rnbn001sb",
+        "rnbn001sc",
+        "rnbn001sd",
+        "rnbn001se",
+        "rnbn001sf"
+      ],
+      "question": "开头与电话引语中两处“私”，各指谁？",
+      "choices": [
+        "开头指回忆往事的叙述者；引语中指正在解释的姐姐",
+        "两处都指叙述者，姐姐只是在重复对方的话",
+        "开头指姐姐；引语中改为后来回家的母亲"
+      ],
+      "answerIndex": 0,
+      "explanation": "叙述者在开头用私回忆童年；电话中的姉は…と言った界定了直接引语，里面的私以说话的姐姐为中心，不能沿用外层叙述者。",
+      "vocabulary": [
+        {
+          "text": "今",
+          "itemID": "v0004"
+        },
+        {
+          "text": "離れる",
+          "itemID": "vn6207"
+        },
+        {
+          "text": "暮らす",
+          "itemID": "vn6212"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "電話",
+          "itemID": "v0155"
+        },
+        {
+          "text": "話す",
+          "itemID": "v0028"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "家",
+          "itemID": "v0010"
+        },
+        {
+          "text": "出る",
+          "itemID": "v0303"
+        },
+        {
+          "text": "朝",
+          "itemID": "v0005"
+        },
+        {
+          "text": "思い出す",
+          "itemID": "vn4110"
+        },
+        {
+          "text": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "まだ",
+          "itemID": "v0144"
+        },
+        {
+          "text": "子供",
+          "itemID": "v0021"
+        },
+        {
+          "text": "窓",
+          "itemID": "v0293"
+        },
+        {
+          "text": "時計",
+          "itemID": "v0205"
+        },
+        {
+          "text": "見る",
+          "itemID": "v0029"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "ずっと",
+          "itemID": "v0146"
+        },
+        {
+          "text": "椅子",
+          "itemID": "v0053"
+        },
+        {
+          "text": "立つ",
+          "itemID": "v0300"
+        },
+        {
+          "text": "場面",
+          "itemID": "vn4i169"
+        },
+        {
+          "text": "よく",
+          "itemID": "v0182"
+        },
+        {
+          "text": "覚える",
+          "itemID": "v0102"
+        },
+        {
+          "text": "荷物",
+          "itemID": "vn5372"
+        },
+        {
+          "text": "玄関",
+          "itemID": "vn5136"
+        },
+        {
+          "text": "用意",
+          "itemID": "vn4016"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "すぐ",
+          "itemID": "v0176"
+        },
+        {
+          "text": "出発",
+          "itemID": "vn6105"
+        },
+        {
+          "text": "思う",
+          "itemID": "v0070"
+        },
+        {
+          "text": "けれども",
+          "itemID": "vn3n002"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "母",
+          "itemID": "v0195"
+        },
+        {
+          "text": "戻る",
+          "itemID": "vn5767"
+        },
+        {
+          "text": "待つ",
+          "itemID": "v0065"
+        },
+        {
+          "text": "言う",
+          "itemID": "v0168"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "理由",
+          "itemID": "v0126"
+        },
+        {
+          "text": "分かる",
+          "itemID": "v0101"
+        },
+        {
+          "text": "遠い",
+          "itemID": "v0152"
+        },
+        {
+          "text": "町",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "行く",
+          "itemID": "v0030"
+        },
+        {
+          "text": "考える",
+          "itemID": "v0165"
+        },
+        {
+          "text": "母",
+          "itemID": "v0195"
+        },
+        {
+          "text": "買い物",
+          "itemID": "vn5059"
+        },
+        {
+          "text": "出る",
+          "itemID": "v0303"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "庭",
+          "itemID": "v0292"
+        },
+        {
+          "text": "遊ぶ",
+          "itemID": "v0313"
+        },
+        {
+          "text": "始める",
+          "itemID": "v0169"
+        },
+        {
+          "text": "しばらく",
+          "itemID": "vn4245"
+        },
+        {
+          "text": "家",
+          "itemID": "v0010"
+        },
+        {
+          "text": "中",
+          "itemID": "v0059"
+        },
+        {
+          "text": "戻る",
+          "itemID": "vn5767"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "姿",
+          "itemID": "vn4593"
+        },
+        {
+          "text": "荷物",
+          "itemID": "vn5372"
+        },
+        {
+          "text": "出発",
+          "itemID": "vn6105"
+        },
+        {
+          "text": "見る",
+          "itemID": "v0029"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "母",
+          "itemID": "v0195"
+        },
+        {
+          "text": "急ぐ",
+          "itemID": "vn5751"
+        },
+        {
+          "text": "言う",
+          "itemID": "v0168"
+        },
+        {
+          "text": "思う",
+          "itemID": "v0070"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "考え",
+          "itemID": "v0180"
+        },
+        {
+          "text": "長い",
+          "itemID": "v0043"
+        },
+        {
+          "text": "信じる",
+          "itemID": "vn4887"
+        },
+        {
+          "text": "電話",
+          "itemID": "v0155"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "話",
+          "itemID": "v0071"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "少し",
+          "itemID": "vn5032"
+        },
+        {
+          "text": "驚く",
+          "itemID": "vn4109"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "先",
+          "itemID": "vn5021"
+        },
+        {
+          "text": "祖母",
+          "itemID": "v0201"
+        },
+        {
+          "text": "家",
+          "itemID": "v0010"
+        },
+        {
+          "text": "寄る",
+          "itemID": "vn4i105"
+        },
+        {
+          "text": "予定",
+          "itemID": "v0111"
+        },
+        {
+          "text": "母",
+          "itemID": "v0195"
+        },
+        {
+          "text": "道",
+          "itemID": "v0082"
+        },
+        {
+          "text": "聞く",
+          "itemID": "v0027"
+        },
+        {
+          "text": "待つ",
+          "itemID": "v0065"
+        },
+        {
+          "text": "言う",
+          "itemID": "v0168"
+        },
+        {
+          "text": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "朝",
+          "itemID": "v0005"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "予定",
+          "itemID": "v0111"
+        },
+        {
+          "text": "知る",
+          "itemID": "v0069"
+        },
+        {
+          "text": "椅子",
+          "itemID": "v0053"
+        },
+        {
+          "text": "座る",
+          "itemID": "v0301"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "様子",
+          "itemID": "vn4i164"
+        },
+        {
+          "text": "見る",
+          "itemID": "v0029"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "言葉",
+          "itemID": "v0072"
+        },
+        {
+          "text": "聞く",
+          "itemID": "v0027"
+        },
+        {
+          "text": "出発",
+          "itemID": "vn6105"
+        },
+        {
+          "text": "待つ",
+          "itemID": "v0065"
+        },
+        {
+          "text": "理由",
+          "itemID": "v0126"
+        },
+        {
+          "text": "当時",
+          "itemID": "vn3d121"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "知る",
+          "itemID": "v0069"
+        },
+        {
+          "text": "事情",
+          "itemID": "vn4i167"
+        },
+        {
+          "text": "分かる",
+          "itemID": "v0101"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "朝",
+          "itemID": "v0005"
+        },
+        {
+          "text": "全く",
+          "itemID": "vn3j028"
+        },
+        {
+          "text": "寂しい",
+          "itemID": "vn5779"
+        },
+        {
+          "text": "話す",
+          "itemID": "v0028"
+        },
+        {
+          "text": "黙る",
+          "itemID": "vn3c005"
+        },
+        {
+          "text": "時間",
+          "itemID": "v0079"
+        },
+        {
+          "text": "気持ち",
+          "itemID": "v0141"
+        },
+        {
+          "text": "全部",
+          "itemID": "vn5024"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "返事",
+          "itemID": "vn4018"
+        },
+        {
+          "text": "分かる",
+          "itemID": "v0101"
+        },
+        {
+          "text": "電話",
+          "itemID": "v0155"
+        },
+        {
+          "text": "切る",
+          "itemID": "vn5028"
+        },
+        {
+          "text": "後",
+          "itemID": "v0181"
+        },
+        {
+          "text": "母",
+          "itemID": "v0195"
+        },
+        {
+          "text": "姉",
+          "itemID": "v0197"
+        },
+        {
+          "text": "急ぐ",
+          "itemID": "vn5751"
+        },
+        {
+          "text": "考え",
+          "itemID": "v0180"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "想像",
+          "itemID": "vn4j146"
+        },
+        {
+          "text": "気づく",
+          "itemID": "vn2b012"
+        },
+        {
+          "text": "次",
+          "itemID": "vn5039"
+        },
+        {
+          "text": "会う",
+          "itemID": "v0064"
+        },
+        {
+          "text": "母",
+          "itemID": "v0195"
+        },
+        {
+          "text": "帰る",
+          "itemID": "v0032"
+        },
+        {
+          "text": "後",
+          "itemID": "v0181"
+        },
+        {
+          "text": "話",
+          "itemID": "v0071"
+        },
+        {
+          "text": "聞く",
+          "itemID": "v0027"
+        },
+        {
+          "text": "自分",
+          "itemID": "v0179"
+        },
+        {
+          "text": "見る",
+          "itemID": "v0029"
+        },
+        {
+          "text": "後",
+          "itemID": "v0181"
+        },
+        {
+          "text": "教える",
+          "itemID": "v0087"
+        },
+        {
+          "text": "分ける",
+          "itemID": "vn4i161"
+        },
+        {
+          "text": "考える",
+          "itemID": "v0165"
+        },
+        {
+          "text": "思う",
+          "itemID": "v0070"
+        }
+      ],
+      "paragraphs": [
+        {
+          "sentenceIDs": [
+            "rnbn001sa",
+            "rnbn001sb",
+            "rnbn001sc"
+          ],
+          "vocabulary": [
+            {
+              "text": "今",
+              "itemID": "v0004"
+            },
+            {
+              "text": "離れる",
+              "itemID": "vn6207"
+            },
+            {
+              "text": "暮らす",
+              "itemID": "vn6212"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "電話",
+              "itemID": "v0155"
+            },
+            {
+              "text": "話す",
+              "itemID": "v0028"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "家",
+              "itemID": "v0010"
+            },
+            {
+              "text": "出る",
+              "itemID": "v0303"
+            },
+            {
+              "text": "朝",
+              "itemID": "v0005"
+            },
+            {
+              "text": "思い出す",
+              "itemID": "vn4110"
+            },
+            {
+              "text": "あの",
+              "itemID": "vn5306"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "まだ",
+              "itemID": "v0144"
+            },
+            {
+              "text": "子供",
+              "itemID": "v0021"
+            },
+            {
+              "text": "窓",
+              "itemID": "v0293"
+            },
+            {
+              "text": "時計",
+              "itemID": "v0205"
+            },
+            {
+              "text": "見る",
+              "itemID": "v0029"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "ずっと",
+              "itemID": "v0146"
+            },
+            {
+              "text": "椅子",
+              "itemID": "v0053"
+            },
+            {
+              "text": "立つ",
+              "itemID": "v0300"
+            },
+            {
+              "text": "場面",
+              "itemID": "vn4i169"
+            },
+            {
+              "text": "よく",
+              "itemID": "v0182"
+            },
+            {
+              "text": "覚える",
+              "itemID": "v0102"
+            },
+            {
+              "text": "荷物",
+              "itemID": "vn5372"
+            },
+            {
+              "text": "玄関",
+              "itemID": "vn5136"
+            },
+            {
+              "text": "用意",
+              "itemID": "vn4016"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "すぐ",
+              "itemID": "v0176"
+            },
+            {
+              "text": "出発",
+              "itemID": "vn6105"
+            },
+            {
+              "text": "思う",
+              "itemID": "v0070"
+            },
+            {
+              "text": "けれども",
+              "itemID": "vn3n002"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "母",
+              "itemID": "v0195"
+            },
+            {
+              "text": "戻る",
+              "itemID": "vn5767"
+            },
+            {
+              "text": "待つ",
+              "itemID": "v0065"
+            },
+            {
+              "text": "言う",
+              "itemID": "v0168"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "理由",
+              "itemID": "v0126"
+            },
+            {
+              "text": "分かる",
+              "itemID": "v0101"
+            },
+            {
+              "text": "遠い",
+              "itemID": "v0152"
+            },
+            {
+              "text": "町",
+              "itemID": "vn5047"
+            },
+            {
+              "text": "行く",
+              "itemID": "v0030"
+            },
+            {
+              "text": "考える",
+              "itemID": "v0165"
+            },
+            {
+              "text": "母",
+              "itemID": "v0195"
+            },
+            {
+              "text": "買い物",
+              "itemID": "vn5059"
+            },
+            {
+              "text": "出る",
+              "itemID": "v0303"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "庭",
+              "itemID": "v0292"
+            },
+            {
+              "text": "遊ぶ",
+              "itemID": "v0313"
+            },
+            {
+              "text": "始める",
+              "itemID": "v0169"
+            },
+            {
+              "text": "しばらく",
+              "itemID": "vn4245"
+            },
+            {
+              "text": "家",
+              "itemID": "v0010"
+            },
+            {
+              "text": "中",
+              "itemID": "v0059"
+            },
+            {
+              "text": "戻る",
+              "itemID": "vn5767"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "姿",
+              "itemID": "vn4593"
+            },
+            {
+              "text": "荷物",
+              "itemID": "vn5372"
+            },
+            {
+              "text": "出発",
+              "itemID": "vn6105"
+            },
+            {
+              "text": "見る",
+              "itemID": "v0029"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "母",
+              "itemID": "v0195"
+            },
+            {
+              "text": "急ぐ",
+              "itemID": "vn5751"
+            },
+            {
+              "text": "言う",
+              "itemID": "v0168"
+            },
+            {
+              "text": "思う",
+              "itemID": "v0070"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "考え",
+              "itemID": "v0180"
+            },
+            {
+              "text": "長い",
+              "itemID": "v0043"
+            },
+            {
+              "text": "信じる",
+              "itemID": "vn4887"
+            }
+          ]
+        },
+        {
+          "sentenceIDs": [
+            "rnbn001sd",
+            "rnbn001se",
+            "rnbn001sf"
+          ],
+          "vocabulary": [
+            {
+              "text": "電話",
+              "itemID": "v0155"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "話",
+              "itemID": "v0071"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "少し",
+              "itemID": "vn5032"
+            },
+            {
+              "text": "驚く",
+              "itemID": "vn4109"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "先",
+              "itemID": "vn5021"
+            },
+            {
+              "text": "祖母",
+              "itemID": "v0201"
+            },
+            {
+              "text": "家",
+              "itemID": "v0010"
+            },
+            {
+              "text": "寄る",
+              "itemID": "vn4i105"
+            },
+            {
+              "text": "予定",
+              "itemID": "v0111"
+            },
+            {
+              "text": "母",
+              "itemID": "v0195"
+            },
+            {
+              "text": "道",
+              "itemID": "v0082"
+            },
+            {
+              "text": "聞く",
+              "itemID": "v0027"
+            },
+            {
+              "text": "待つ",
+              "itemID": "v0065"
+            },
+            {
+              "text": "言う",
+              "itemID": "v0168"
+            },
+            {
+              "text": "あの",
+              "itemID": "vn5306"
+            },
+            {
+              "text": "朝",
+              "itemID": "v0005"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "予定",
+              "itemID": "v0111"
+            },
+            {
+              "text": "知る",
+              "itemID": "v0069"
+            },
+            {
+              "text": "椅子",
+              "itemID": "v0053"
+            },
+            {
+              "text": "座る",
+              "itemID": "v0301"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "様子",
+              "itemID": "vn4i164"
+            },
+            {
+              "text": "見る",
+              "itemID": "v0029"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "言葉",
+              "itemID": "v0072"
+            },
+            {
+              "text": "聞く",
+              "itemID": "v0027"
+            },
+            {
+              "text": "出発",
+              "itemID": "vn6105"
+            },
+            {
+              "text": "待つ",
+              "itemID": "v0065"
+            },
+            {
+              "text": "理由",
+              "itemID": "v0126"
+            },
+            {
+              "text": "当時",
+              "itemID": "vn3d121"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "知る",
+              "itemID": "v0069"
+            },
+            {
+              "text": "事情",
+              "itemID": "vn4i167"
+            },
+            {
+              "text": "分かる",
+              "itemID": "v0101"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "あの",
+              "itemID": "vn5306"
+            },
+            {
+              "text": "朝",
+              "itemID": "v0005"
+            },
+            {
+              "text": "全く",
+              "itemID": "vn3j028"
+            },
+            {
+              "text": "寂しい",
+              "itemID": "vn5779"
+            },
+            {
+              "text": "話す",
+              "itemID": "v0028"
+            },
+            {
+              "text": "黙る",
+              "itemID": "vn3c005"
+            },
+            {
+              "text": "時間",
+              "itemID": "v0079"
+            },
+            {
+              "text": "気持ち",
+              "itemID": "v0141"
+            },
+            {
+              "text": "全部",
+              "itemID": "vn5024"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "返事",
+              "itemID": "vn4018"
+            },
+            {
+              "text": "分かる",
+              "itemID": "v0101"
+            },
+            {
+              "text": "電話",
+              "itemID": "v0155"
+            },
+            {
+              "text": "切る",
+              "itemID": "vn5028"
+            },
+            {
+              "text": "後",
+              "itemID": "v0181"
+            },
+            {
+              "text": "母",
+              "itemID": "v0195"
+            },
+            {
+              "text": "姉",
+              "itemID": "v0197"
+            },
+            {
+              "text": "急ぐ",
+              "itemID": "vn5751"
+            },
+            {
+              "text": "考え",
+              "itemID": "v0180"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "想像",
+              "itemID": "vn4j146"
+            },
+            {
+              "text": "気づく",
+              "itemID": "vn2b012"
+            },
+            {
+              "text": "次",
+              "itemID": "vn5039"
+            },
+            {
+              "text": "会う",
+              "itemID": "v0064"
+            },
+            {
+              "text": "母",
+              "itemID": "v0195"
+            },
+            {
+              "text": "帰る",
+              "itemID": "v0032"
+            },
+            {
+              "text": "後",
+              "itemID": "v0181"
+            },
+            {
+              "text": "話",
+              "itemID": "v0071"
+            },
+            {
+              "text": "聞く",
+              "itemID": "v0027"
+            },
+            {
+              "text": "自分",
+              "itemID": "v0179"
+            },
+            {
+              "text": "見る",
+              "itemID": "v0029"
+            },
+            {
+              "text": "後",
+              "itemID": "v0181"
+            },
+            {
+              "text": "教える",
+              "itemID": "v0087"
+            },
+            {
+              "text": "分ける",
+              "itemID": "vn4i161"
+            },
+            {
+              "text": "考える",
+              "itemID": "v0165"
+            },
+            {
+              "text": "思う",
+              "itemID": "v0070"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "rnbn001q1",
+          "prompt": "开头与电话引语中两处“私”，各指谁？",
+          "choices": [
+            "开头指回忆往事的叙述者；引语中指正在解释的姐姐",
+            "两处都指叙述者，姐姐只是在重复对方的话",
+            "开头指姐姐；引语中改为后来回家的母亲"
+          ],
+          "answerIndex": 0,
+          "explanation": "叙述者在开头用私回忆童年；电话中的姉は…と言った界定了直接引语，里面的私以说话的姐姐为中心，不能沿用外层叙述者。",
+          "evidenceSentenceIDs": [
+            "rnbn001sa",
+            "rnbn001sd"
+          ],
+          "ability": "voiceReference"
+        },
+        {
+          "id": "rnbn001q2",
+          "prompt": "回屋看不到姐姐和行李时，当时的私知道什么？",
+          "choices": [
+            "知道姐姐已不在屋里，却未亲见出发，也不知道顺道探访祖母的安排",
+            "已听姐姐解释过探访祖母的安排，只是在等母亲证实路线",
+            "亲眼看见母亲催姐姐出发，所以后来无需再核对这个记忆"
+          ],
+          "answerIndex": 0,
+          "explanation": "叙述者明确说没有看到姐姐出发，母亲催促是可能性判断；多年后的电话才补出姐姐的计划。当时的观察、当时的推测与后来听来的信息不能并成同一时点的知识。",
+          "evidenceSentenceIDs": [
+            "rnbn001sb",
+            "rnbn001sc",
+            "rnbn001sd"
+          ],
+          "ability": "temporalKnowledge"
+        },
+        {
+          "id": "rnbn001q3",
+          "prompt": "多年后的解释能支持哪种修正？",
+          "choices": [
+            "姐姐证实母亲曾催促她离开，问路只是出发后才发生的事",
+            "等待还有问路这一缘由，但不能据此确定姐姐当时的全部心情",
+            "姐姐证实自己当时完全不寂寞，先前的任何情绪判断都已被排除"
+          ],
+          "answerIndex": 1,
+          "explanation": "解释提供了等待的另一缘由；后文明确限制了这段说明，不能把它扩大成完整内心报告。挂断电话后的反思也将母亲催促归为叙述者的想象，而非已观察的事实。",
+          "evidenceSentenceIDs": [
+            "rnbn001sd",
+            "rnbn001se",
+            "rnbn001sf"
+          ],
+          "ability": "knowledgeBoundary"
+        }
+      ],
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn001；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn002",
+      "title": "从哥哥的座位望去",
+      "genre": "第三人称叙述中的观察与引语",
+      "level": "N2",
+      "purpose": "practice",
+      "grammarIDs": [
+        "g019",
+        "gn430",
+        "gn431",
+        "gn413",
+        "gn402",
+        "gn403",
+        "gn2b003"
+      ],
+      "sentenceIDs": [
+        "rnbn002sa",
+        "rnbn002sb",
+        "rnbn002sc",
+        "rnbn002sd",
+        "rnbn002se",
+        "rnbn002sf"
+      ],
+      "question": "“弟弟不喜欢自己的画，所以不愿给人看”在文中是什么？",
+      "choices": [
+        "哥哥根据弟弟没有招呼自己的表现作出的推测",
+        "弟弟已经直接向哥哥说明的作画结果",
+        "第三人称叙述者独立确认后告诉读者的事实"
+      ],
+      "answerIndex": 0,
+      "explanation": "兄は…と思っていた／考えた界定了判断者；开头又限定哥哥看不清画。第三人称叙述可以转述人物的想法，但此处并未把该想法改为已证实的作画结果。",
+      "vocabulary": [
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "地域",
+          "itemID": "vn4570"
+        },
+        {
+          "text": "絵",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "教室",
+          "itemID": "v0189"
+        },
+        {
+          "text": "いる",
+          "itemID": "v0050"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "朝",
+          "itemID": "v0005"
+        },
+        {
+          "text": "熱心",
+          "itemID": "vn4208"
+        },
+        {
+          "text": "筆",
+          "itemID": "vn5564"
+        },
+        {
+          "text": "動かす",
+          "itemID": "vn5764"
+        },
+        {
+          "text": "昼",
+          "itemID": "v0006"
+        },
+        {
+          "text": "なる",
+          "itemID": "vn5339"
+        },
+        {
+          "text": "自分",
+          "itemID": "v0179"
+        },
+        {
+          "text": "絵",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "上",
+          "itemID": "v0054"
+        },
+        {
+          "text": "白い",
+          "itemID": "v0245"
+        },
+        {
+          "text": "紙",
+          "itemID": "v0213"
+        },
+        {
+          "text": "置く",
+          "itemID": "vn5053"
+        },
+        {
+          "text": "窓",
+          "itemID": "v0293"
+        },
+        {
+          "text": "外",
+          "itemID": "v0060"
+        },
+        {
+          "text": "見る",
+          "itemID": "v0029"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "席",
+          "itemID": "vn5995"
+        },
+        {
+          "text": "絵",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "色",
+          "itemID": "vn5382"
+        },
+        {
+          "text": "形",
+          "itemID": "vn4706"
+        },
+        {
+          "text": "見える",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "いつも",
+          "itemID": "vn5326"
+        },
+        {
+          "text": "描く",
+          "itemID": "vn5035"
+        },
+        {
+          "text": "絵",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "最初",
+          "itemID": "vn5988"
+        },
+        {
+          "text": "見せる",
+          "itemID": "v0091"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "今度",
+          "itemID": "vn5989"
+        },
+        {
+          "text": "絵",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "すぐ",
+          "itemID": "v0176"
+        },
+        {
+          "text": "声",
+          "itemID": "v0142"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "思う",
+          "itemID": "v0070"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "何",
+          "itemID": "v0024"
+        },
+        {
+          "text": "言う",
+          "itemID": "v0168"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "絵",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "気に入る",
+          "itemID": "vn4j015"
+        },
+        {
+          "text": "見せる",
+          "itemID": "v0091"
+        },
+        {
+          "text": "嫌",
+          "itemID": "vn5348"
+        },
+        {
+          "text": "考える",
+          "itemID": "v0165"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "窓",
+          "itemID": "v0293"
+        },
+        {
+          "text": "近い",
+          "itemID": "v0151"
+        },
+        {
+          "text": "行く",
+          "itemID": "v0030"
+        },
+        {
+          "text": "誰",
+          "itemID": "v0023"
+        },
+        {
+          "text": "待つ",
+          "itemID": "v0065"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "少し",
+          "itemID": "vn5032"
+        },
+        {
+          "text": "楽しい",
+          "itemID": "v0286"
+        },
+        {
+          "text": "見える",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "何",
+          "itemID": "v0024"
+        },
+        {
+          "text": "考える",
+          "itemID": "v0165"
+        },
+        {
+          "text": "分かる",
+          "itemID": "v0101"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "聞く",
+          "itemID": "v0027"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "絵",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "自分",
+          "itemID": "v0179"
+        },
+        {
+          "text": "前",
+          "itemID": "v0056"
+        },
+        {
+          "text": "置く",
+          "itemID": "vn5053"
+        },
+        {
+          "text": "お父さん",
+          "itemID": "vn5587"
+        },
+        {
+          "text": "自分",
+          "itemID": "v0179"
+        },
+        {
+          "text": "絵",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "一番",
+          "itemID": "vn5009"
+        },
+        {
+          "text": "先",
+          "itemID": "vn5021"
+        },
+        {
+          "text": "見る",
+          "itemID": "v0029"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "答える",
+          "itemID": "vn5051"
+        },
+        {
+          "text": "父",
+          "itemID": "v0194"
+        },
+        {
+          "text": "午後",
+          "itemID": "v0157"
+        },
+        {
+          "text": "迎える",
+          "itemID": "vn6112"
+        },
+        {
+          "text": "来る",
+          "itemID": "v0031"
+        },
+        {
+          "text": "予定",
+          "itemID": "v0111"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "お父さん",
+          "itemID": "vn5587"
+        },
+        {
+          "text": "来る",
+          "itemID": "v0031"
+        },
+        {
+          "text": "待つ",
+          "itemID": "v0065"
+        },
+        {
+          "text": "言う",
+          "itemID": "v0168"
+        },
+        {
+          "text": "自分",
+          "itemID": "v0179"
+        },
+        {
+          "text": "椅子",
+          "itemID": "v0053"
+        },
+        {
+          "text": "戻る",
+          "itemID": "vn5767"
+        },
+        {
+          "text": "しばらく",
+          "itemID": "vn4245"
+        },
+        {
+          "text": "教室",
+          "itemID": "v0189"
+        },
+        {
+          "text": "戸",
+          "itemID": "vn5133"
+        },
+        {
+          "text": "開く",
+          "itemID": "v0106"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "笑う",
+          "itemID": "vn5746"
+        },
+        {
+          "text": "椅子",
+          "itemID": "v0053"
+        },
+        {
+          "text": "立つ",
+          "itemID": "v0300"
+        },
+        {
+          "text": "けれども",
+          "itemID": "vn3n002"
+        },
+        {
+          "text": "入る",
+          "itemID": "v0302"
+        },
+        {
+          "text": "先生",
+          "itemID": "v0018"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "また",
+          "itemID": "vn5334"
+        },
+        {
+          "text": "座る",
+          "itemID": "v0301"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "動き",
+          "itemID": "vn3c043"
+        },
+        {
+          "text": "見る",
+          "itemID": "v0029"
+        },
+        {
+          "text": "さっき",
+          "itemID": "vn4244"
+        },
+        {
+          "text": "楽しい",
+          "itemID": "v0286"
+        },
+        {
+          "text": "見える",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "顔",
+          "itemID": "vn5061"
+        },
+        {
+          "text": "父",
+          "itemID": "v0194"
+        },
+        {
+          "text": "待つ",
+          "itemID": "v0065"
+        },
+        {
+          "text": "気持ち",
+          "itemID": "v0141"
+        },
+        {
+          "text": "関係",
+          "itemID": "v0164"
+        },
+        {
+          "text": "思う",
+          "itemID": "v0070"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "父",
+          "itemID": "v0194"
+        },
+        {
+          "text": "来る",
+          "itemID": "v0031"
+        },
+        {
+          "text": "教える",
+          "itemID": "v0087"
+        },
+        {
+          "text": "頼む",
+          "itemID": "vn5060"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "うなずく",
+          "itemID": "vn4427"
+        },
+        {
+          "text": "失敗",
+          "itemID": "vn6176"
+        },
+        {
+          "text": "もう",
+          "itemID": "v0145"
+        },
+        {
+          "text": "完成",
+          "itemID": "vn3g012"
+        },
+        {
+          "text": "言う",
+          "itemID": "v0168"
+        },
+        {
+          "text": "兄",
+          "itemID": "v0196"
+        },
+        {
+          "text": "確か",
+          "itemID": "vn4206"
+        },
+        {
+          "text": "知る",
+          "itemID": "v0069"
+        },
+        {
+          "text": "弟",
+          "itemID": "v0198"
+        },
+        {
+          "text": "誰",
+          "itemID": "v0023"
+        },
+        {
+          "text": "先",
+          "itemID": "vn5021"
+        },
+        {
+          "text": "見せる",
+          "itemID": "v0091"
+        }
+      ],
+      "paragraphs": [
+        {
+          "sentenceIDs": [
+            "rnbn002sa",
+            "rnbn002sb",
+            "rnbn002sc"
+          ],
+          "vocabulary": [
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "地域",
+              "itemID": "vn4570"
+            },
+            {
+              "text": "絵",
+              "itemID": "vn5052"
+            },
+            {
+              "text": "教室",
+              "itemID": "v0189"
+            },
+            {
+              "text": "いる",
+              "itemID": "v0050"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "朝",
+              "itemID": "v0005"
+            },
+            {
+              "text": "熱心",
+              "itemID": "vn4208"
+            },
+            {
+              "text": "筆",
+              "itemID": "vn5564"
+            },
+            {
+              "text": "動かす",
+              "itemID": "vn5764"
+            },
+            {
+              "text": "昼",
+              "itemID": "v0006"
+            },
+            {
+              "text": "なる",
+              "itemID": "vn5339"
+            },
+            {
+              "text": "自分",
+              "itemID": "v0179"
+            },
+            {
+              "text": "絵",
+              "itemID": "vn5052"
+            },
+            {
+              "text": "上",
+              "itemID": "v0054"
+            },
+            {
+              "text": "白い",
+              "itemID": "v0245"
+            },
+            {
+              "text": "紙",
+              "itemID": "v0213"
+            },
+            {
+              "text": "置く",
+              "itemID": "vn5053"
+            },
+            {
+              "text": "窓",
+              "itemID": "v0293"
+            },
+            {
+              "text": "外",
+              "itemID": "v0060"
+            },
+            {
+              "text": "見る",
+              "itemID": "v0029"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "席",
+              "itemID": "vn5995"
+            },
+            {
+              "text": "絵",
+              "itemID": "vn5052"
+            },
+            {
+              "text": "色",
+              "itemID": "vn5382"
+            },
+            {
+              "text": "形",
+              "itemID": "vn4706"
+            },
+            {
+              "text": "見える",
+              "itemID": "vn6164"
+            },
+            {
+              "text": "いつも",
+              "itemID": "vn5326"
+            },
+            {
+              "text": "描く",
+              "itemID": "vn5035"
+            },
+            {
+              "text": "絵",
+              "itemID": "vn5052"
+            },
+            {
+              "text": "最初",
+              "itemID": "vn5988"
+            },
+            {
+              "text": "見せる",
+              "itemID": "v0091"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "今度",
+              "itemID": "vn5989"
+            },
+            {
+              "text": "絵",
+              "itemID": "vn5052"
+            },
+            {
+              "text": "すぐ",
+              "itemID": "v0176"
+            },
+            {
+              "text": "声",
+              "itemID": "v0142"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "思う",
+              "itemID": "v0070"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "何",
+              "itemID": "v0024"
+            },
+            {
+              "text": "言う",
+              "itemID": "v0168"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "絵",
+              "itemID": "vn5052"
+            },
+            {
+              "text": "気に入る",
+              "itemID": "vn4j015"
+            },
+            {
+              "text": "見せる",
+              "itemID": "v0091"
+            },
+            {
+              "text": "嫌",
+              "itemID": "vn5348"
+            },
+            {
+              "text": "考える",
+              "itemID": "v0165"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "窓",
+              "itemID": "v0293"
+            },
+            {
+              "text": "近い",
+              "itemID": "v0151"
+            },
+            {
+              "text": "行く",
+              "itemID": "v0030"
+            },
+            {
+              "text": "誰",
+              "itemID": "v0023"
+            },
+            {
+              "text": "待つ",
+              "itemID": "v0065"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "少し",
+              "itemID": "vn5032"
+            },
+            {
+              "text": "楽しい",
+              "itemID": "v0286"
+            },
+            {
+              "text": "見える",
+              "itemID": "vn6164"
+            },
+            {
+              "text": "何",
+              "itemID": "v0024"
+            },
+            {
+              "text": "考える",
+              "itemID": "v0165"
+            },
+            {
+              "text": "分かる",
+              "itemID": "v0101"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "聞く",
+              "itemID": "v0027"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "絵",
+              "itemID": "vn5052"
+            },
+            {
+              "text": "自分",
+              "itemID": "v0179"
+            },
+            {
+              "text": "前",
+              "itemID": "v0056"
+            },
+            {
+              "text": "置く",
+              "itemID": "vn5053"
+            }
+          ]
+        },
+        {
+          "sentenceIDs": [
+            "rnbn002sd",
+            "rnbn002se",
+            "rnbn002sf"
+          ],
+          "vocabulary": [
+            {
+              "text": "お父さん",
+              "itemID": "vn5587"
+            },
+            {
+              "text": "自分",
+              "itemID": "v0179"
+            },
+            {
+              "text": "絵",
+              "itemID": "vn5052"
+            },
+            {
+              "text": "一番",
+              "itemID": "vn5009"
+            },
+            {
+              "text": "先",
+              "itemID": "vn5021"
+            },
+            {
+              "text": "見る",
+              "itemID": "v0029"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "答える",
+              "itemID": "vn5051"
+            },
+            {
+              "text": "父",
+              "itemID": "v0194"
+            },
+            {
+              "text": "午後",
+              "itemID": "v0157"
+            },
+            {
+              "text": "迎える",
+              "itemID": "vn6112"
+            },
+            {
+              "text": "来る",
+              "itemID": "v0031"
+            },
+            {
+              "text": "予定",
+              "itemID": "v0111"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "お父さん",
+              "itemID": "vn5587"
+            },
+            {
+              "text": "来る",
+              "itemID": "v0031"
+            },
+            {
+              "text": "待つ",
+              "itemID": "v0065"
+            },
+            {
+              "text": "言う",
+              "itemID": "v0168"
+            },
+            {
+              "text": "自分",
+              "itemID": "v0179"
+            },
+            {
+              "text": "椅子",
+              "itemID": "v0053"
+            },
+            {
+              "text": "戻る",
+              "itemID": "vn5767"
+            },
+            {
+              "text": "しばらく",
+              "itemID": "vn4245"
+            },
+            {
+              "text": "教室",
+              "itemID": "v0189"
+            },
+            {
+              "text": "戸",
+              "itemID": "vn5133"
+            },
+            {
+              "text": "開く",
+              "itemID": "v0106"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "笑う",
+              "itemID": "vn5746"
+            },
+            {
+              "text": "椅子",
+              "itemID": "v0053"
+            },
+            {
+              "text": "立つ",
+              "itemID": "v0300"
+            },
+            {
+              "text": "けれども",
+              "itemID": "vn3n002"
+            },
+            {
+              "text": "入る",
+              "itemID": "v0302"
+            },
+            {
+              "text": "先生",
+              "itemID": "v0018"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "また",
+              "itemID": "vn5334"
+            },
+            {
+              "text": "座る",
+              "itemID": "v0301"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "動き",
+              "itemID": "vn3c043"
+            },
+            {
+              "text": "見る",
+              "itemID": "v0029"
+            },
+            {
+              "text": "さっき",
+              "itemID": "vn4244"
+            },
+            {
+              "text": "楽しい",
+              "itemID": "v0286"
+            },
+            {
+              "text": "見える",
+              "itemID": "vn6164"
+            },
+            {
+              "text": "顔",
+              "itemID": "vn5061"
+            },
+            {
+              "text": "父",
+              "itemID": "v0194"
+            },
+            {
+              "text": "待つ",
+              "itemID": "v0065"
+            },
+            {
+              "text": "気持ち",
+              "itemID": "v0141"
+            },
+            {
+              "text": "関係",
+              "itemID": "v0164"
+            },
+            {
+              "text": "思う",
+              "itemID": "v0070"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "父",
+              "itemID": "v0194"
+            },
+            {
+              "text": "来る",
+              "itemID": "v0031"
+            },
+            {
+              "text": "教える",
+              "itemID": "v0087"
+            },
+            {
+              "text": "頼む",
+              "itemID": "vn5060"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "うなずく",
+              "itemID": "vn4427"
+            },
+            {
+              "text": "失敗",
+              "itemID": "vn6176"
+            },
+            {
+              "text": "もう",
+              "itemID": "v0145"
+            },
+            {
+              "text": "完成",
+              "itemID": "vn3g012"
+            },
+            {
+              "text": "言う",
+              "itemID": "v0168"
+            },
+            {
+              "text": "兄",
+              "itemID": "v0196"
+            },
+            {
+              "text": "確か",
+              "itemID": "vn4206"
+            },
+            {
+              "text": "知る",
+              "itemID": "v0069"
+            },
+            {
+              "text": "弟",
+              "itemID": "v0198"
+            },
+            {
+              "text": "誰",
+              "itemID": "v0023"
+            },
+            {
+              "text": "先",
+              "itemID": "vn5021"
+            },
+            {
+              "text": "見せる",
+              "itemID": "v0091"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "rnbn002q1",
+          "prompt": "“弟弟不喜欢自己的画，所以不愿给人看”在文中是什么？",
+          "choices": [
+            "哥哥根据弟弟没有招呼自己的表现作出的推测",
+            "弟弟已经直接向哥哥说明的作画结果",
+            "第三人称叙述者独立确认后告诉读者的事实"
+          ],
+          "answerIndex": 0,
+          "explanation": "兄は…と思っていた／考えた界定了判断者；开头又限定哥哥看不清画。第三人称叙述可以转述人物的想法，但此处并未把该想法改为已证实的作画结果。",
+          "evidenceSentenceIDs": [
+            "rnbn002sa",
+            "rnbn002sb",
+            "rnbn002sc"
+          ],
+          "ability": "focalization"
+        },
+        {
+          "id": "rnbn002q2",
+          "prompt": "弟弟说的“自分の絵”与随后出现的“自分の椅子”，分别属于谁？",
+          "choices": [
+            "画属于正在说话的弟弟；椅子属于回到座位的哥哥",
+            "画属于离自分最近的父亲；椅子属于随后进来的老师",
+            "画和椅子都属于弟弟，直接引语结束不会改变指称中心"
+          ],
+          "answerIndex": 0,
+          "explanation": "前者在弟弟的直接引语内，お父さんには是希望接受展示的人；后者回到以兄为动作主的叙述。需结合引语边界、动作主与物品关系，不按最近出现的名词机械判断。",
+          "evidenceSentenceIDs": [
+            "rnbn002sd"
+          ],
+          "ability": "reflexiveReference"
+        },
+        {
+          "id": "rnbn002q3",
+          "prompt": "结尾对弟弟的哪些事情已有依据，哪些仍未明确？",
+          "choices": [
+            "画已经失败且弟弟很不满意已有明确答复；先给谁看仍没有线索",
+            "想先把画给父亲看已有明确答复；画是否完成、是否满意仍未明确",
+            "他想等老师先评价已有明确答复；父亲是否来接才是唯一疑问"
+          ],
+          "answerIndex": 1,
+          "explanation": "弟弟明确说的是展示对象及先后愿望。楽しそう是哥哥的外观判断，后续だろう仍是推测；结尾也未给出完成或满意与否的直接报告。",
+          "evidenceSentenceIDs": [
+            "rnbn002sc",
+            "rnbn002sd",
+            "rnbn002se",
+            "rnbn002sf"
+          ],
+          "ability": "knowledgeBoundary"
+        }
+      ],
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn002；未独立语言审校",
+          "status": "original"
+        }
+      ]
+    },
+    {
+      "id": "rnbn003",
+      "title": "旧日记里的明天",
+      "genre": "第三人称叙述与嵌入的日记",
+      "level": "N2",
+      "purpose": "assessment",
+      "grammarIDs": [
+        "g019",
+        "gn430",
+        "gn431",
+        "gn435",
+        "gn415",
+        "gn474",
+        "gn525"
+      ],
+      "properNames": [
+        "直樹",
+        "葵"
+      ],
+      "sentenceIDs": [
+        "rnbn003sa",
+        "rnbn003sb",
+        "rnbn003sc",
+        "rnbn003sd",
+        "rnbn003se",
+        "rnbn003sf"
+      ],
+      "question": "日记引语中的“私”“ここ”“明日”，应怎样确定？",
+      "choices": [
+        "私是修工具的男子；这里是男子的店；明天是直树下个月旅行的首日",
+        "私是写日记的葵；这里是当年的旅店；明天以写日记那天为基准",
+        "私是正在读日记的直树；这里是他现在的房间；明天是他读日记的次日"
+      ],
+      "answerIndex": 1,
+      "explanation": "关系从句葵が…書いた先确定日记作者；引语里的私、ここ、明日沿用当年的书写场景。外层人物的沉浸感与实际出发安排不改变这层指称关系。",
+      "vocabulary": [
+        {
+          "text": "直樹",
+          "itemID": null,
+          "properName": true
+        },
+        {
+          "text": "友人",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "葵",
+          "itemID": null,
+          "properName": true
+        },
+        {
+          "text": "学生",
+          "itemID": "v0019"
+        },
+        {
+          "text": "書く",
+          "itemID": "v0026"
+        },
+        {
+          "text": "旅",
+          "itemID": "vn3l081"
+        },
+        {
+          "text": "日記",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "借りる",
+          "itemID": "v0062"
+        },
+        {
+          "text": "彼",
+          "itemID": "v0015"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "旅行",
+          "itemID": "v0110"
+        },
+        {
+          "text": "加わる",
+          "itemID": "vn3l028"
+        },
+        {
+          "text": "来月",
+          "itemID": "vn5038"
+        },
+        {
+          "text": "同じ",
+          "itemID": "v0131"
+        },
+        {
+          "text": "町",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "行く",
+          "itemID": "v0030"
+        },
+        {
+          "text": "予定",
+          "itemID": "v0111"
+        },
+        {
+          "text": "ある",
+          "itemID": "v0049"
+        },
+        {
+          "text": "昔",
+          "itemID": "vn5986"
+        },
+        {
+          "text": "町",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "様子",
+          "itemID": "vn4i164"
+        },
+        {
+          "text": "知る",
+          "itemID": "v0069"
+        },
+        {
+          "text": "思う",
+          "itemID": "v0070"
+        },
+        {
+          "text": "最初",
+          "itemID": "vn5988"
+        },
+        {
+          "text": "読む",
+          "itemID": "v0025"
+        },
+        {
+          "text": "ページ",
+          "itemID": "vn5004"
+        },
+        {
+          "text": "宿",
+          "itemID": "vn3a017"
+        },
+        {
+          "text": "窓",
+          "itemID": "v0293"
+        },
+        {
+          "text": "庭",
+          "itemID": "v0292"
+        },
+        {
+          "text": "見える",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "続く",
+          "itemID": "vn5773"
+        },
+        {
+          "text": "宿",
+          "itemID": "vn3a017"
+        },
+        {
+          "text": "話す",
+          "itemID": "v0028"
+        },
+        {
+          "text": "男",
+          "itemID": "vn5115"
+        },
+        {
+          "text": "人",
+          "itemID": "v0020"
+        },
+        {
+          "text": "店",
+          "itemID": "v0081"
+        },
+        {
+          "text": "古い",
+          "itemID": "v0038"
+        },
+        {
+          "text": "道具",
+          "itemID": "vn4622"
+        },
+        {
+          "text": "直す",
+          "itemID": "vn5754"
+        },
+        {
+          "text": "明日",
+          "itemID": "v0003"
+        },
+        {
+          "text": "朝",
+          "itemID": "v0005"
+        },
+        {
+          "text": "私",
+          "itemID": "v0013"
+        },
+        {
+          "text": "ここ",
+          "itemID": "vn5307"
+        },
+        {
+          "text": "出る",
+          "itemID": "v0303"
+        },
+        {
+          "text": "彼",
+          "itemID": "v0015"
+        },
+        {
+          "text": "店",
+          "itemID": "v0081"
+        },
+        {
+          "text": "行く",
+          "itemID": "v0030"
+        },
+        {
+          "text": "思う",
+          "itemID": "v0070"
+        },
+        {
+          "text": "書く",
+          "itemID": "v0026"
+        },
+        {
+          "text": "静か",
+          "itemID": "v0047"
+        },
+        {
+          "text": "宿",
+          "itemID": "vn3a017"
+        },
+        {
+          "text": "想像",
+          "itemID": "vn4j146"
+        },
+        {
+          "text": "彼",
+          "itemID": "v0015"
+        },
+        {
+          "text": "日記",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "明日",
+          "itemID": "v0003"
+        },
+        {
+          "text": "自分",
+          "itemID": "v0179"
+        },
+        {
+          "text": "予定",
+          "itemID": "v0111"
+        },
+        {
+          "text": "感じる",
+          "itemID": "vn3a125"
+        },
+        {
+          "text": "玄関",
+          "itemID": "vn5136"
+        },
+        {
+          "text": "時計",
+          "itemID": "v0205"
+        },
+        {
+          "text": "鳴る",
+          "itemID": "vn4956"
+        },
+        {
+          "text": "顔",
+          "itemID": "vn5061"
+        },
+        {
+          "text": "上げる",
+          "itemID": "vn6102"
+        },
+        {
+          "text": "目",
+          "itemID": "vn5103"
+        },
+        {
+          "text": "前",
+          "itemID": "v0056"
+        },
+        {
+          "text": "ある",
+          "itemID": "v0049"
+        },
+        {
+          "text": "自分",
+          "itemID": "v0179"
+        },
+        {
+          "text": "部屋",
+          "itemID": "v0051"
+        },
+        {
+          "text": "机",
+          "itemID": "v0052"
+        },
+        {
+          "text": "開く",
+          "itemID": "vn4o001"
+        },
+        {
+          "text": "日記",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "紙",
+          "itemID": "v0213"
+        },
+        {
+          "text": "端",
+          "itemID": "vn6199"
+        },
+        {
+          "text": "色",
+          "itemID": "vn5382"
+        },
+        {
+          "text": "少し",
+          "itemID": "vn5032"
+        },
+        {
+          "text": "変わる",
+          "itemID": "vn6191"
+        },
+        {
+          "text": "翌日",
+          "itemID": "vn3f131"
+        },
+        {
+          "text": "葵",
+          "itemID": null,
+          "properName": true
+        },
+        {
+          "text": "日記",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "返す",
+          "itemID": "v0063"
+        },
+        {
+          "text": "彼",
+          "itemID": "v0015"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "店",
+          "itemID": "v0081"
+        },
+        {
+          "text": "今",
+          "itemID": "v0004"
+        },
+        {
+          "text": "寄る",
+          "itemID": "vn4i105"
+        },
+        {
+          "text": "尋ねる",
+          "itemID": "vn4i101"
+        },
+        {
+          "text": "日記",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "書く",
+          "itemID": "v0026"
+        },
+        {
+          "text": "すぐ",
+          "itemID": "v0176"
+        },
+        {
+          "text": "予定",
+          "itemID": "v0111"
+        },
+        {
+          "text": "変える",
+          "itemID": "vn6192"
+        },
+        {
+          "text": "よく",
+          "itemID": "v0182"
+        },
+        {
+          "text": "友人",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "笑う",
+          "itemID": "vn5746"
+        },
+        {
+          "text": "店",
+          "itemID": "v0081"
+        },
+        {
+          "text": "訪ねる",
+          "itemID": "vn6173"
+        },
+        {
+          "text": "日",
+          "itemID": "vn5037"
+        },
+        {
+          "text": "確かめる",
+          "itemID": "vn6162"
+        },
+        {
+          "text": "続き",
+          "itemID": "vn3c057"
+        },
+        {
+          "text": "ページ",
+          "itemID": "vn5004"
+        },
+        {
+          "text": "借りる",
+          "itemID": "v0062"
+        },
+        {
+          "text": "ノート",
+          "itemID": "v0217"
+        },
+        {
+          "text": "残る",
+          "itemID": "vn4127"
+        },
+        {
+          "text": "友人",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "旅行",
+          "itemID": "v0110"
+        },
+        {
+          "text": "後",
+          "itemID": "v0181"
+        },
+        {
+          "text": "写真",
+          "itemID": "v0097"
+        },
+        {
+          "text": "探す",
+          "itemID": "v0318"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "日",
+          "itemID": "vn5037"
+        },
+        {
+          "text": "見つかる",
+          "itemID": "vn6165"
+        },
+        {
+          "text": "彼",
+          "itemID": "v0015"
+        },
+        {
+          "text": "友人",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "店",
+          "itemID": "v0081"
+        },
+        {
+          "text": "ある",
+          "itemID": "v0049"
+        },
+        {
+          "text": "場所",
+          "itemID": "vn5946"
+        },
+        {
+          "text": "聞く",
+          "itemID": "v0027"
+        },
+        {
+          "text": "メモ",
+          "itemID": "vn3a121"
+        },
+        {
+          "text": "書く",
+          "itemID": "v0026"
+        },
+        {
+          "text": "今",
+          "itemID": "v0004"
+        },
+        {
+          "text": "様子",
+          "itemID": "vn4i164"
+        },
+        {
+          "text": "別",
+          "itemID": "vn4249"
+        },
+        {
+          "text": "調べる",
+          "itemID": "vn5753"
+        },
+        {
+          "text": "友人",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "朝",
+          "itemID": "v0005"
+        },
+        {
+          "text": "店",
+          "itemID": "v0081"
+        },
+        {
+          "text": "訪ねる",
+          "itemID": "vn6173"
+        },
+        {
+          "text": "答える",
+          "itemID": "vn5051"
+        },
+        {
+          "text": "帰る",
+          "itemID": "v0032"
+        },
+        {
+          "text": "直樹",
+          "itemID": null,
+          "properName": true
+        },
+        {
+          "text": "場所",
+          "itemID": "vn5946"
+        },
+        {
+          "text": "書く",
+          "itemID": "v0026"
+        },
+        {
+          "text": "メモ",
+          "itemID": "vn3a121"
+        },
+        {
+          "text": "日記",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "書く",
+          "itemID": "v0026"
+        },
+        {
+          "text": "時期",
+          "itemID": "vn3g059"
+        },
+        {
+          "text": "添える",
+          "itemID": "vn3g041"
+        },
+        {
+          "text": "来月",
+          "itemID": "vn5038"
+        },
+        {
+          "text": "旅",
+          "itemID": "vn3l081"
+        },
+        {
+          "text": "前",
+          "itemID": "v0056"
+        },
+        {
+          "text": "今",
+          "itemID": "v0004"
+        },
+        {
+          "text": "町",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "案内",
+          "itemID": "vn5999"
+        },
+        {
+          "text": "確かめる",
+          "itemID": "vn6162"
+        },
+        {
+          "text": "古い",
+          "itemID": "v0038"
+        },
+        {
+          "text": "ページ",
+          "itemID": "vn5004"
+        },
+        {
+          "text": "書く",
+          "itemID": "v0026"
+        },
+        {
+          "text": "景色",
+          "itemID": "vn5944"
+        },
+        {
+          "text": "彼",
+          "itemID": "v0015"
+        },
+        {
+          "text": "自身",
+          "itemID": "vn3p001"
+        },
+        {
+          "text": "その",
+          "itemID": "vn5305"
+        },
+        {
+          "text": "場",
+          "itemID": "vn3m067"
+        },
+        {
+          "text": "見る",
+          "itemID": "v0029"
+        }
+      ],
+      "paragraphs": [
+        {
+          "sentenceIDs": [
+            "rnbn003sa",
+            "rnbn003sb",
+            "rnbn003sc"
+          ],
+          "vocabulary": [
+            {
+              "text": "直樹",
+              "itemID": null,
+              "properName": true
+            },
+            {
+              "text": "友人",
+              "itemID": "vn3g005"
+            },
+            {
+              "text": "葵",
+              "itemID": null,
+              "properName": true
+            },
+            {
+              "text": "学生",
+              "itemID": "v0019"
+            },
+            {
+              "text": "書く",
+              "itemID": "v0026"
+            },
+            {
+              "text": "旅",
+              "itemID": "vn3l081"
+            },
+            {
+              "text": "日記",
+              "itemID": "vn6174"
+            },
+            {
+              "text": "借りる",
+              "itemID": "v0062"
+            },
+            {
+              "text": "彼",
+              "itemID": "v0015"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "旅行",
+              "itemID": "v0110"
+            },
+            {
+              "text": "加わる",
+              "itemID": "vn3l028"
+            },
+            {
+              "text": "来月",
+              "itemID": "vn5038"
+            },
+            {
+              "text": "同じ",
+              "itemID": "v0131"
+            },
+            {
+              "text": "町",
+              "itemID": "vn5047"
+            },
+            {
+              "text": "行く",
+              "itemID": "v0030"
+            },
+            {
+              "text": "予定",
+              "itemID": "v0111"
+            },
+            {
+              "text": "ある",
+              "itemID": "v0049"
+            },
+            {
+              "text": "昔",
+              "itemID": "vn5986"
+            },
+            {
+              "text": "町",
+              "itemID": "vn5047"
+            },
+            {
+              "text": "様子",
+              "itemID": "vn4i164"
+            },
+            {
+              "text": "知る",
+              "itemID": "v0069"
+            },
+            {
+              "text": "思う",
+              "itemID": "v0070"
+            },
+            {
+              "text": "最初",
+              "itemID": "vn5988"
+            },
+            {
+              "text": "読む",
+              "itemID": "v0025"
+            },
+            {
+              "text": "ページ",
+              "itemID": "vn5004"
+            },
+            {
+              "text": "宿",
+              "itemID": "vn3a017"
+            },
+            {
+              "text": "窓",
+              "itemID": "v0293"
+            },
+            {
+              "text": "庭",
+              "itemID": "v0292"
+            },
+            {
+              "text": "見える",
+              "itemID": "vn6164"
+            },
+            {
+              "text": "続く",
+              "itemID": "vn5773"
+            },
+            {
+              "text": "宿",
+              "itemID": "vn3a017"
+            },
+            {
+              "text": "話す",
+              "itemID": "v0028"
+            },
+            {
+              "text": "男",
+              "itemID": "vn5115"
+            },
+            {
+              "text": "人",
+              "itemID": "v0020"
+            },
+            {
+              "text": "店",
+              "itemID": "v0081"
+            },
+            {
+              "text": "古い",
+              "itemID": "v0038"
+            },
+            {
+              "text": "道具",
+              "itemID": "vn4622"
+            },
+            {
+              "text": "直す",
+              "itemID": "vn5754"
+            },
+            {
+              "text": "明日",
+              "itemID": "v0003"
+            },
+            {
+              "text": "朝",
+              "itemID": "v0005"
+            },
+            {
+              "text": "私",
+              "itemID": "v0013"
+            },
+            {
+              "text": "ここ",
+              "itemID": "vn5307"
+            },
+            {
+              "text": "出る",
+              "itemID": "v0303"
+            },
+            {
+              "text": "彼",
+              "itemID": "v0015"
+            },
+            {
+              "text": "店",
+              "itemID": "v0081"
+            },
+            {
+              "text": "行く",
+              "itemID": "v0030"
+            },
+            {
+              "text": "思う",
+              "itemID": "v0070"
+            },
+            {
+              "text": "書く",
+              "itemID": "v0026"
+            },
+            {
+              "text": "静か",
+              "itemID": "v0047"
+            },
+            {
+              "text": "宿",
+              "itemID": "vn3a017"
+            },
+            {
+              "text": "想像",
+              "itemID": "vn4j146"
+            },
+            {
+              "text": "彼",
+              "itemID": "v0015"
+            },
+            {
+              "text": "日記",
+              "itemID": "vn6174"
+            },
+            {
+              "text": "明日",
+              "itemID": "v0003"
+            },
+            {
+              "text": "自分",
+              "itemID": "v0179"
+            },
+            {
+              "text": "予定",
+              "itemID": "v0111"
+            },
+            {
+              "text": "感じる",
+              "itemID": "vn3a125"
+            },
+            {
+              "text": "玄関",
+              "itemID": "vn5136"
+            },
+            {
+              "text": "時計",
+              "itemID": "v0205"
+            },
+            {
+              "text": "鳴る",
+              "itemID": "vn4956"
+            },
+            {
+              "text": "顔",
+              "itemID": "vn5061"
+            },
+            {
+              "text": "上げる",
+              "itemID": "vn6102"
+            },
+            {
+              "text": "目",
+              "itemID": "vn5103"
+            },
+            {
+              "text": "前",
+              "itemID": "v0056"
+            },
+            {
+              "text": "ある",
+              "itemID": "v0049"
+            },
+            {
+              "text": "自分",
+              "itemID": "v0179"
+            },
+            {
+              "text": "部屋",
+              "itemID": "v0051"
+            },
+            {
+              "text": "机",
+              "itemID": "v0052"
+            },
+            {
+              "text": "開く",
+              "itemID": "vn4o001"
+            },
+            {
+              "text": "日記",
+              "itemID": "vn6174"
+            },
+            {
+              "text": "紙",
+              "itemID": "v0213"
+            },
+            {
+              "text": "端",
+              "itemID": "vn6199"
+            },
+            {
+              "text": "色",
+              "itemID": "vn5382"
+            },
+            {
+              "text": "少し",
+              "itemID": "vn5032"
+            },
+            {
+              "text": "変わる",
+              "itemID": "vn6191"
+            }
+          ]
+        },
+        {
+          "sentenceIDs": [
+            "rnbn003sd",
+            "rnbn003se",
+            "rnbn003sf"
+          ],
+          "vocabulary": [
+            {
+              "text": "翌日",
+              "itemID": "vn3f131"
+            },
+            {
+              "text": "葵",
+              "itemID": null,
+              "properName": true
+            },
+            {
+              "text": "日記",
+              "itemID": "vn6174"
+            },
+            {
+              "text": "返す",
+              "itemID": "v0063"
+            },
+            {
+              "text": "彼",
+              "itemID": "v0015"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "店",
+              "itemID": "v0081"
+            },
+            {
+              "text": "今",
+              "itemID": "v0004"
+            },
+            {
+              "text": "寄る",
+              "itemID": "vn4i105"
+            },
+            {
+              "text": "尋ねる",
+              "itemID": "vn4i101"
+            },
+            {
+              "text": "日記",
+              "itemID": "vn6174"
+            },
+            {
+              "text": "書く",
+              "itemID": "v0026"
+            },
+            {
+              "text": "すぐ",
+              "itemID": "v0176"
+            },
+            {
+              "text": "予定",
+              "itemID": "v0111"
+            },
+            {
+              "text": "変える",
+              "itemID": "vn6192"
+            },
+            {
+              "text": "よく",
+              "itemID": "v0182"
+            },
+            {
+              "text": "友人",
+              "itemID": "vn3g005"
+            },
+            {
+              "text": "笑う",
+              "itemID": "vn5746"
+            },
+            {
+              "text": "店",
+              "itemID": "v0081"
+            },
+            {
+              "text": "訪ねる",
+              "itemID": "vn6173"
+            },
+            {
+              "text": "日",
+              "itemID": "vn5037"
+            },
+            {
+              "text": "確かめる",
+              "itemID": "vn6162"
+            },
+            {
+              "text": "続き",
+              "itemID": "vn3c057"
+            },
+            {
+              "text": "ページ",
+              "itemID": "vn5004"
+            },
+            {
+              "text": "借りる",
+              "itemID": "v0062"
+            },
+            {
+              "text": "ノート",
+              "itemID": "v0217"
+            },
+            {
+              "text": "残る",
+              "itemID": "vn4127"
+            },
+            {
+              "text": "友人",
+              "itemID": "vn3g005"
+            },
+            {
+              "text": "旅行",
+              "itemID": "v0110"
+            },
+            {
+              "text": "後",
+              "itemID": "v0181"
+            },
+            {
+              "text": "写真",
+              "itemID": "v0097"
+            },
+            {
+              "text": "探す",
+              "itemID": "v0318"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "日",
+              "itemID": "vn5037"
+            },
+            {
+              "text": "見つかる",
+              "itemID": "vn6165"
+            },
+            {
+              "text": "彼",
+              "itemID": "v0015"
+            },
+            {
+              "text": "友人",
+              "itemID": "vn3g005"
+            },
+            {
+              "text": "店",
+              "itemID": "v0081"
+            },
+            {
+              "text": "ある",
+              "itemID": "v0049"
+            },
+            {
+              "text": "場所",
+              "itemID": "vn5946"
+            },
+            {
+              "text": "聞く",
+              "itemID": "v0027"
+            },
+            {
+              "text": "メモ",
+              "itemID": "vn3a121"
+            },
+            {
+              "text": "書く",
+              "itemID": "v0026"
+            },
+            {
+              "text": "今",
+              "itemID": "v0004"
+            },
+            {
+              "text": "様子",
+              "itemID": "vn4i164"
+            },
+            {
+              "text": "別",
+              "itemID": "vn4249"
+            },
+            {
+              "text": "調べる",
+              "itemID": "vn5753"
+            },
+            {
+              "text": "友人",
+              "itemID": "vn3g005"
+            },
+            {
+              "text": "あの",
+              "itemID": "vn5306"
+            },
+            {
+              "text": "朝",
+              "itemID": "v0005"
+            },
+            {
+              "text": "店",
+              "itemID": "v0081"
+            },
+            {
+              "text": "訪ねる",
+              "itemID": "vn6173"
+            },
+            {
+              "text": "答える",
+              "itemID": "vn5051"
+            },
+            {
+              "text": "帰る",
+              "itemID": "v0032"
+            },
+            {
+              "text": "直樹",
+              "itemID": null,
+              "properName": true
+            },
+            {
+              "text": "場所",
+              "itemID": "vn5946"
+            },
+            {
+              "text": "書く",
+              "itemID": "v0026"
+            },
+            {
+              "text": "メモ",
+              "itemID": "vn3a121"
+            },
+            {
+              "text": "日記",
+              "itemID": "vn6174"
+            },
+            {
+              "text": "書く",
+              "itemID": "v0026"
+            },
+            {
+              "text": "時期",
+              "itemID": "vn3g059"
+            },
+            {
+              "text": "添える",
+              "itemID": "vn3g041"
+            },
+            {
+              "text": "来月",
+              "itemID": "vn5038"
+            },
+            {
+              "text": "旅",
+              "itemID": "vn3l081"
+            },
+            {
+              "text": "前",
+              "itemID": "v0056"
+            },
+            {
+              "text": "今",
+              "itemID": "v0004"
+            },
+            {
+              "text": "町",
+              "itemID": "vn5047"
+            },
+            {
+              "text": "案内",
+              "itemID": "vn5999"
+            },
+            {
+              "text": "確かめる",
+              "itemID": "vn6162"
+            },
+            {
+              "text": "古い",
+              "itemID": "v0038"
+            },
+            {
+              "text": "ページ",
+              "itemID": "vn5004"
+            },
+            {
+              "text": "書く",
+              "itemID": "v0026"
+            },
+            {
+              "text": "景色",
+              "itemID": "vn5944"
+            },
+            {
+              "text": "彼",
+              "itemID": "v0015"
+            },
+            {
+              "text": "自身",
+              "itemID": "vn3p001"
+            },
+            {
+              "text": "その",
+              "itemID": "vn5305"
+            },
+            {
+              "text": "場",
+              "itemID": "vn3m067"
+            },
+            {
+              "text": "見る",
+              "itemID": "v0029"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "rnbn003q1",
+          "prompt": "日记引语中的“私”“ここ”“明日”，应怎样确定？",
+          "choices": [
+            "私是修工具的男子；这里是男子的店；明天是直树下个月旅行的首日",
+            "私是写日记的葵；这里是当年的旅店；明天以写日记那天为基准",
+            "私是正在读日记的直树；这里是他现在的房间；明天是他读日记的次日"
+          ],
+          "answerIndex": 1,
+          "explanation": "关系从句葵が…書いた先确定日记作者；引语里的私、ここ、明日沿用当年的书写场景。外层人物的沉浸感与实际出发安排不改变这层指称关系。",
+          "evidenceSentenceIDs": [
+            "rnbn003sa",
+            "rnbn003sb",
+            "rnbn003sc"
+          ],
+          "ability": "deicticFrame"
+        },
+        {
+          "id": "rnbn003q2",
+          "prompt": "开头“彼はその旅行には…”的彼，与日记引语“彼の店”的彼，各指谁？",
+          "choices": [
+            "开头的彼是借日记的直树；引语中的彼是在旅店交谈的男子",
+            "两处都指直树，因为最初出现的男性一旦确定就不会改变",
+            "前者指修工具的男子；后者指借出日记的葵"
+          ],
+          "answerIndex": 0,
+          "explanation": "前者承接借阅者，后者转入朋友过去写下的文字，其中彼承接同一引语内先提到的男子。人称词要在各自话语范围内找依据，不能将外层主角一路带入所有引语。",
+          "evidenceSentenceIDs": [
+            "rnbn003sa",
+            "rnbn003sb"
+          ],
+          "ability": "voiceReference"
+        },
+        {
+          "id": "rnbn003q3",
+          "prompt": "借来的这一页和后来交谈，能确认哪些事情？",
+          "choices": [
+            "能确认葵当时按计划去了店里，只是直树还没看过她的照片",
+            "能确认葵后来取消了拜访，所以现在那家店也已不在原址",
+            "能确认葵曾写下拜访计划；尚不能确认当时是否按计划成行，也不能把旧店信息当作现状"
+          ],
+          "answerIndex": 2,
+          "explanation": "行こうと思う报告写下的打算；常改计划与缺失后页不等于某次必然取消，更不证明照计划成行。当前营业或地点情况也要另查，不能由旧日记直接保证。",
+          "evidenceSentenceIDs": [
+            "rnbn003sb",
+            "rnbn003sd",
+            "rnbn003se",
+            "rnbn003sf"
+          ],
+          "ability": "planAndEvidence"
+        }
+      ],
+      "citations": [
+        {
+          "sourceID": "projectopen",
+          "locator": "原创分级短文与题目 rnbn003；未独立语言审校",
           "status": "original"
         }
       ]
