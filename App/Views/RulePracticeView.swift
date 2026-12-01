@@ -34,7 +34,7 @@ struct RuleDetailView: View {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("自动安排前需完成基础；已有相关知识可直接验证。")
                         if !rule.prerequisiteIDs.isEmpty {
-                            Text("基础词的读音与含义：" + rule.prerequisiteIDs.compactMap { model.pack.item($0)?.text }.joined(separator: "、"))
+                            Text("基础词：" + rule.prerequisiteIDs.compactMap { model.pack.item($0)?.text }.joined(separator: "、"))
                         }
                         if !rule.prerequisiteRuleIDs.isEmpty {
                             Text((rule.prerequisiteIDs.isEmpty ? "先完成：" : "或先完成：") + rule.prerequisiteRuleIDs.compactMap { id in

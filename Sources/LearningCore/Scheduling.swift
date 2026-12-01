@@ -143,8 +143,11 @@ public enum SessionPlanner {
             tasks.append(.rule(state.nextSetID))
         }
         if due.count < capacity / 2 {
+            func hasWordReview(_ item: KnowledgeItem) -> Bool {
+                item.historicalSkills.contains { cards[ReviewKey(itemID: item.id, skill: $0)] != nil }
+            }
             let unfinishedWords = pack.items.filter { item in
-                item.kind == "word" && item.skills.contains { cards[ReviewKey(itemID: item.id, skill: $0)] != nil }
+                item.kind == "word" && hasWordReview(item)
                 && item.skills.contains { cards[ReviewKey(itemID: item.id, skill: $0)] == nil &&
                     !rules.consolidatedKeys.contains(ReviewKey(itemID: item.id, skill: $0)) }
             }
@@ -161,7 +164,7 @@ public enum SessionPlanner {
                 }
             }
             let newWords = pack.items.filter { item in
-                item.kind == "word" && item.skills.allSatisfy { cards[ReviewKey(itemID: item.id, skill: $0)] == nil }
+                item.kind == "word" && !hasWordReview(item)
                 && item.skills.contains { !rules.consolidatedKeys.contains(ReviewKey(itemID: item.id, skill: $0)) }
                 && ready(item)
             }.sorted(by: comesFirst).prefix(wordSlots)
@@ -280,11 +283,24 @@ public struct SessionCheckpoint: Codable {
     public mutating func recover(recordedIDs: Set<UUID>) {
         while let entry = current, recordedIDs.contains(entry.id) { index += 1 }
     }
+    /// Remove obsolete pending work without rating it, replacing its UUID or
+    /// touching the completed prefix and the learning journal.
+    public mutating func removeUnavailableRecalls(pack: ContentPack) {
+        retainPendingEntries { entry in
+            switch entry.task {
+            case .recall(let key): return pack.item(key.itemID)?.skills.contains(key.skill) == true
+            case .exercise(let id):
+                guard let exercise = pack.exercise(id) else { return false }
+                return pack.item(exercise.targetID)?.skills.contains(exercise.skill ?? .grammar) == true
+            case .reading, .rule: return true
+            }
+        }
+    }
     public mutating func removeUnavailableReadings(pack: ContentPack, events: [LearningEvent], now: Date = Date()) {
         var seenReadings = Set(entries.prefix(index).compactMap { entry -> String? in
             if case .reading(let id) = entry.task { return id }; return nil
         })
-        entries = Array(entries.prefix(index)) + entries.dropFirst(index).filter { entry in
+        retainPendingEntries { entry in
             guard case .reading(let id) = entry.task else { return true }
             guard seenReadings.insert(id).inserted else { return false }
             guard let reading = pack.readings.first(where: { $0.id == id }) else { return false }
@@ -293,6 +309,11 @@ public struct SessionCheckpoint: Codable {
             }
             return SessionPlanner.readingAvailable(reading, pack: pack, events: events, now: now, includeAssessments: true)
         }
+    }
+    private mutating func retainPendingEntries(_ keep: (SessionEntry) -> Bool) {
+        let previous = current?.id
+        entries = Array(entries.prefix(index)) + entries.dropFirst(index).filter(keep)
+        if previous != current?.id { questionIndex = nil }
         assistedEntryIDs.formIntersection(Set(entries.map(\.id)))
         let retainedIDs = Set(entries.map { $0.id.uuidString })
         ruleStudyModes = ruleStudyModes?.filter { retainedIDs.contains($0.key) }

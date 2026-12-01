@@ -40,24 +40,30 @@ public struct LearningStatistics {
     public let totalSeconds: TimeInterval
     public let activeDays: Int
     public let reviewCount: Int
+    /// Reviews that can provide recall evidence; retired copying still counts as activity.
+    public let recallAttemptCount: Int
     public let independentRecallCount: Int
     public let dueCount: Int
     public let days: [DailyStudy]
     public let levels: [LevelProgress]
     public let forecasts: [RetentionForecast]
     public var recallRate: Double? {
-        reviewCount == 0 ? nil : Double(independentRecallCount) / Double(reviewCount)
+        recallAttemptCount == 0 ? nil : Double(independentRecallCount) / Double(recallAttemptCount)
     }
 
     public static func make(pack: ContentPack, events: [LearningEvent], now: Date = Date(),
                             calendar: Calendar = .current) throws -> Self {
         let history = try EventMerge.merge([], events).filter { $0.timestamp <= now }
         let available = Set(pack.items.flatMap { item in item.skills.map { ReviewKey(itemID: item.id, skill: $0) } })
+        let historical = Set(pack.items.flatMap { item in item.historicalSkills.map { ReviewKey(itemID: item.id, skill: $0) } })
         let reviews = history.filter { event in
             guard event.kind == .review, let skill = event.skill else { return false }
-            return available.contains(ReviewKey(itemID: event.targetID, skill: skill))
+            return historical.contains(ReviewKey(itemID: event.targetID, skill: skill))
         }
-        let latest = reviews.reduce(into: [ReviewKey: LearningEvent]()) { result, event in
+        let recallAttempts = reviews.filter { event in
+            event.skill.map { available.contains(ReviewKey(itemID: event.targetID, skill: $0)) } == true
+        }
+        let latest = recallAttempts.reduce(into: [ReviewKey: LearningEvent]()) { result, event in
             if let skill = event.skill { result[ReviewKey(itemID: event.targetID, skill: skill)] = event }
         }
         func remembered(_ key: ReviewKey) -> Bool {
@@ -82,7 +88,7 @@ public struct LearningStatistics {
                     practiced: passages.filter { lastAttempts[$0.id] != nil }.count,
                     remembered: passages.filter { lastAttempts[$0.id]?.value == "correct" && lastAttempts[$0.id]?.assisted == false }.count),
                 linkedWords: items.filter { item in
-                    item.kind == "word" && remembered(ReviewKey(itemID: item.id, skill: .meaning)) &&
+                    item.requiresReadingRecall && remembered(ReviewKey(itemID: item.id, skill: .meaning)) &&
                         remembered(ReviewKey(itemID: item.readingOwnerID ?? item.id, skill: .reading))
                 }.count)
         }
@@ -105,7 +111,7 @@ public struct LearningStatistics {
                               reviews: (reviews + questions).filter { calendar.isDate($0.timestamp, inSameDayAs: day) }.count)
         }
         let scheduler = ReviewScheduler()
-        let cards = try scheduler.replay(reviews)
+        let cards = try scheduler.replay(recallAttempts)
         let consolidated = RuleKnowledge(pack: pack, events: history, now: now).consolidatedKeys
         let forecasts = Skill.allCases.map { skill -> RetentionForecast in
             let selected = cards.keys.filter { $0.skill == skill && !consolidated.contains($0) }.sorted { $0.id < $1.id }
@@ -121,7 +127,8 @@ public struct LearningStatistics {
         }
         return Self(totalSeconds: StudyTime.seconds(events: times), activeDays: active.count,
                     reviewCount: reviews.count,
-                    independentRecallCount: reviews.filter { !$0.assisted && ($0.rating ?? 0) >= 2 }.count,
+                    recallAttemptCount: recallAttempts.count,
+                    independentRecallCount: recallAttempts.filter { !$0.assisted && ($0.rating ?? 0) >= 2 }.count,
                     dueCount: scheduler.due(cards: cards, pack: pack, now: now, consolidated: consolidated).count,
                     days: days, levels: levels, forecasts: forecasts)
     }

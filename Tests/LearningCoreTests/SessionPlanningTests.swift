@@ -118,7 +118,10 @@ final class SessionPlanningTests: XCTestCase {
         let tasks = try SessionPlanner.make(pack: pack, events: [], minutes: 20, now: now, newWordLimit: 5)
         let words = tasks.compactMap { task -> ReviewKey? in if case .recall(let key) = task { return key }; return nil }
         XCTAssertEqual(Set(words.map(\.itemID)).count, 5)
-        XCTAssertEqual(words.count, 10)
+        for id in Set(words.map(\.itemID)) {
+            let item = try XCTUnwrap(pack.item(id))
+            XCTAssertEqual(Set(words.filter { $0.itemID == id }.map(\.skill)), Set(item.skills))
+        }
         for pair in zip(words, words.dropFirst()) { XCTAssertNotEqual(pair.0.itemID, pair.1.itemID) }
     }
 

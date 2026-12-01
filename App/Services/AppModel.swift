@@ -70,10 +70,14 @@ import LearningCore
         var checkpointIssue: String?
         if FileManager.default.fileExists(atPath: sessionURL.path) {
             do {
-                var restored = try ExchangeCoding.decoder().decode(SessionCheckpoint.self, from: Data(contentsOf: sessionURL))
+                let stored = try Data(contentsOf: sessionURL)
+                var restored = try ExchangeCoding.decoder().decode(SessionCheckpoint.self, from: stored)
                 try restored.validate()
                 restored.recover(recordedIDs: Set(loadedEvents.map(\.id)))
+                restored.removeUnavailableRecalls(pack: pack)
                 restored.removeUnavailableReadings(pack: pack, events: loadedEvents)
+                let updated = try ExchangeCoding.encoder().encode(restored)
+                if updated != stored { try updated.write(to: sessionURL, options: .atomic) }
                 checkpoint = restored
             } catch {
                 checkpointIssue = "上次学习安排无法恢复。已完成的学习记录仍保留，可以重新开始。"
@@ -166,6 +170,7 @@ import LearningCore
     func resumeSession() throws {
         guard var current = checkpoint else { return }
         current.recover(recordedIDs: Set(events.map(\.id)))
+        current.removeUnavailableRecalls(pack: pack)
         if let entry = current.current, case .reading(let id) = entry.task,
            let reading = pack.readings.first(where: { $0.id == id }) {
             let answered = Set(events.filter { $0.kind == .questionAttempt && $0.contextID == entry.id.uuidString }.map(\.targetID))
@@ -257,6 +262,7 @@ import LearningCore
         guard var next = checkpoint else { return }
         next.index += 1
         next.questionIndex = nil
+        next.removeUnavailableRecalls(pack: pack)
         next.removeUnavailableReadings(pack: pack, events: events)
         try saveCheckpoint(next)
         if next.current == nil { try studyClock.setVisible(false) }
@@ -287,6 +293,7 @@ import LearningCore
         } else {
             try completeReading(entry: entry, reading: reading)
             current.index += 1; current.questionIndex = nil
+            current.removeUnavailableRecalls(pack: pack)
             current.removeUnavailableReadings(pack: pack, events: events)
         }
         try saveCheckpoint(current)
@@ -348,6 +355,7 @@ import LearningCore
         else {
             try completeRule(entry: entry, set: set)
             current.index += 1; current.questionIndex = nil
+            current.removeUnavailableRecalls(pack: pack)
             current.removeUnavailableReadings(pack: pack, events: events)
         }
         try saveCheckpoint(current)

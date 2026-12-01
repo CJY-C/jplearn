@@ -4,6 +4,9 @@ import LearningCore
 
 @MainActor final class SpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
     private let synthesizer = AVSpeechSynthesizer()
+    @Published private(set) var isSpeaking = false
+    private(set) var currentSourceID: String?
+    private var currentUtteranceID: ObjectIdentifier?
     override init() {
         super.init()
         synthesizer.delegate = self
@@ -24,7 +27,7 @@ import LearningCore
         else { quality = .standard }
         return SpeechVoiceOption(id: voice.identifier, name: voice.name, language: voice.language, quality: quality)
     }
-    func speak(_ text: String, slow: Bool = false, voiceID: String = "") throws {
+    func speak(_ text: String, slow: Bool = false, voiceID: String = "", sourceID: String? = nil) throws {
         guard !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
         let voices = japaneseVoices
         let choice = SpeechVoiceSelection.preferred(voices.map { option(for: $0) }, selectedID: voiceID)
@@ -37,20 +40,36 @@ import LearningCore
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = voice
         utterance.rate = AVSpeechUtteranceDefaultSpeechRate * (slow ? 0.72 : 0.95)
+        currentUtteranceID = ObjectIdentifier(utterance)
+        currentSourceID = sourceID
+        isSpeaking = true
         synthesizer.speak(utterance)
     }
     func stop() {
+        currentUtteranceID = nil
+        currentSourceID = nil
+        isSpeaking = false
         synthesizer.stopSpeaking(at: .immediate)
         releaseAudioSessionIfIdle()
     }
     private func releaseAudioSessionIfIdle() {
-        guard !synthesizer.isSpeaking else { return }
+        guard currentUtteranceID == nil, !synthesizer.isSpeaking else { return }
         try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
     }
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
-        Task { @MainActor [weak self] in self?.releaseAudioSessionIfIdle() }
+        let id = ObjectIdentifier(utterance)
+        Task { @MainActor [weak self] in self?.finished(id) }
     }
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
-        Task { @MainActor [weak self] in self?.releaseAudioSessionIfIdle() }
+        let id = ObjectIdentifier(utterance)
+        Task { @MainActor [weak self] in self?.finished(id) }
+    }
+    private func finished(_ id: ObjectIdentifier) {
+        if currentUtteranceID == id {
+            currentUtteranceID = nil
+            currentSourceID = nil
+            isSpeaking = false
+        }
+        releaseAudioSessionIfIdle()
     }
 }

@@ -145,10 +145,20 @@ public struct RuleKnowledge {
     public let consolidatedKeys: Set<ReviewKey>
     public let progress: [String: RuleProgress]
     private let directKnowledge: ReadingKnowledge
+    private let prerequisiteKeys: [String: [ReviewKey]]
 
     public init(pack: ContentPack, events: [LearningEvent], now: Date = Date()) {
         let evidence = RuleEvidence(events: events, now: now)
         directKnowledge = evidence.directKnowledge
+        let ids = Set((pack.learningRules ?? []).flatMap(\.prerequisiteIDs))
+        prerequisiteKeys = Dictionary(uniqueKeysWithValues: ids.compactMap { id in
+            guard let item = pack.item(id), item.kind == "word" else { return nil }
+            var keys = [ReviewKey(itemID: id, skill: .meaning)]
+            if item.requiresReadingRecall {
+                keys.append(ReviewKey(itemID: item.readingOwnerID ?? id, skill: .reading))
+            }
+            return (id, keys)
+        })
         progress = Dictionary(uniqueKeysWithValues: (pack.learningRules ?? []).map {
             ($0.id, RuleProgress.make($0, pack: pack, evidence: evidence))
         })
@@ -158,7 +168,8 @@ public struct RuleKnowledge {
     public func ready(_ rule: LearningRule) -> Bool {
         if rule.prerequisiteIDs.isEmpty && rule.prerequisiteRuleIDs.isEmpty { return true }
         let wordsReady = !rule.prerequisiteIDs.isEmpty && rule.prerequisiteIDs.allSatisfy {
-            directKnowledge.recalled($0, .reading) && directKnowledge.recalled($0, .meaning)
+            guard let keys = prerequisiteKeys[$0] else { return false }
+            return keys.allSatisfy { directKnowledge.recalled($0.itemID, $0.skill) }
         }
         let rulesReady = !rule.prerequisiteRuleIDs.isEmpty && rule.prerequisiteRuleIDs.allSatisfy {
             progress[$0]?.hasLearnedFoundation ?? false

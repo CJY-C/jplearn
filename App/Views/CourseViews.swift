@@ -223,6 +223,7 @@ struct LessonDetailView: View {
             }
         }
         .navigationTitle(lesson.title).navigationBarTitleDisplayMode(.inline)
+        .onDisappear { model.speech.stop() }
         .fullScreenCover(isPresented: $session) { NavigationView { SessionView() }.navigationViewStyle(.stack) }
     }
 }
@@ -230,16 +231,27 @@ struct LessonDetailView: View {
 struct SentenceView: View {
     @EnvironmentObject private var model: AppModel
     let sentence: AnnotatedSentence
+    var katakanaReading: Binding<Bool>? = nil
+    var readingVisibility: Binding<Bool>? = nil
+    var showsKatakanaControl = true
+    var speechTitle = "朗读例句"
     @AppStorage("showFurigana") private var showFurigana = true
-    @AppStorage("voiceID") private var voiceID = ""
+    @State private var showKatakanaReading = false
     @State private var selected: KnowledgeItem?
+    private var katakana: Binding<Bool> { katakanaReading ?? $showKatakanaReading }
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            RubyText(segments: sentence.segments, showReading: showFurigana) { id in selected = model.pack.item(id) }
-            HStack {
-                Button { model.perform { try model.speech.speak(sentence.speechText ?? sentence.text, voiceID: voiceID) } } label: {
-                    Label("朗读", systemImage: "speaker.wave.2")
+            if showsKatakanaControl && ReadingAnnotations.hasKatakana(in: sentence.segments) {
+                HStack {
+                    Spacer()
+                    KatakanaReadingControl(isOn: katakana, identifier: "sentence.\(sentence.id).katakanaFurigana")
                 }
+            }
+            RubyText(segments: sentence.segments, showReading: readingVisibility?.wrappedValue ?? showFurigana,
+                showKatakanaReading: katakana.wrappedValue) { id in selected = model.pack.item(id) }
+            HStack {
+                SpeechControls(speech: model.speech, title: speechTitle, sourceID: "sentence:" + sentence.id,
+                    identifier: "sentence.\(sentence.id).audio", compact: true) { SpeechText.sentence(sentence) }
                 Spacer()
                 Menu("本句词语") {
                     ForEach(Array(Set(sentence.segments.compactMap(\.itemID))).sorted(), id: \.self) { id in
@@ -261,6 +273,8 @@ struct SentenceView: View {
 struct PassagePreview: View {
     @EnvironmentObject private var model: AppModel
     let reading: ReadingPassage
+    @State private var showReading = false
+    @State private var showKatakanaReading = false
     var body: some View {
         List {
             Section {
@@ -288,7 +302,23 @@ struct PassagePreview: View {
                 }
             }
             Section {
-                ForEach(reading.sentenceIDs.compactMap { model.pack.sentence($0) }) { SentenceView(sentence: $0) }
+                HStack {
+                    Toggle("假名注音", isOn: $showReading).font(.caption).tint(.accentColor)
+                        .accessibilityIdentifier("reading.previewFurigana")
+                    if reading.sentenceIDs.compactMap({ model.pack.sentence($0) }).contains(where: {
+                        ReadingAnnotations.hasKatakana(in: $0.segments)
+                    }) {
+                        KatakanaReadingControl(isOn: $showKatakanaReading, identifier: "reading.previewKatakanaFurigana")
+                    }
+                }
+                SpeechControls(speech: model.speech, title: "朗读全文", sourceID: "reading:" + reading.id,
+                    identifier: "reading.previewAudio") { try SpeechText.reading(reading, pack: model.pack) }
+            }
+            Section {
+                ForEach(reading.sentenceIDs.compactMap { model.pack.sentence($0) }) {
+                    SentenceView(sentence: $0, katakanaReading: $showKatakanaReading, readingVisibility: $showReading,
+                        showsKatakanaControl: false, speechTitle: "朗读本段")
+                }
             }
             Section(header: Text("想一想")) {
                 ForEach(reading.allQuestions) { question in
@@ -305,5 +335,6 @@ struct PassagePreview: View {
                 }
             }
         }.navigationTitle(reading.title).navigationBarTitleDisplayMode(.inline)
+            .onDisappear { model.speech.stop() }
     }
 }

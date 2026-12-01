@@ -52,7 +52,23 @@ public struct KnowledgeItem: Codable, Identifiable {
     public var order: Int?
     public var referenceExcerpt: String?
     public var isLexeme: Bool { kind == "word" && lexemeID == nil }
-    public var skills: [Skill] { kind == "word" ? (readingOwnerID == nil ? [.reading, .meaning] : [.meaning]) : [.grammar] }
+    /// Literal hiragana already displays the reading answer. Katakana decoding,
+    /// kanji readings and shared readings still need their own recall evidence.
+    public var requiresReadingRecall: Bool {
+        guard kind == "word" else { return false }
+        guard text == reading else { return true }
+        let head = text.precomposedStringWithCanonicalMapping
+        return !head.unicodeScalars.contains { (0x3041...0x3096).contains($0.value) } || !head.unicodeScalars.allSatisfy {
+            (0x3041...0x3096).contains($0.value) || [0x309D, 0x309E, 0x30FC].contains($0.value)
+        }
+    }
+    /// Historical effort remains valid even when a copying task is retired.
+    public var historicalSkills: [Skill] {
+        kind == "word" ? (readingOwnerID == nil ? [.reading, .meaning] : [.meaning]) : [.grammar]
+    }
+    public var skills: [Skill] {
+        historicalSkills.filter { $0 != .reading || requiresReadingRecall }
+    }
 }
 
 public struct RubySegment: Codable, Hashable {
