@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 from audit_curriculum import audit
 from build_content import make_pack
-from check_dialogue_bridge import check_sources, check_prior_changes, IDS
+from check_dialogue_bridge import check_sources, check_prior_changes, source_review, previous, IDS
 
 
 class DialogueBridgeTests(unittest.TestCase):
@@ -22,12 +22,14 @@ class DialogueBridgeTests(unittest.TestCase):
         self.assertEqual((result["readings"], result["practiceReadings"], result["assessments"], result["questions"]), (3, 2, 1, 9))
         self.assertEqual((result["newRoots"], result["newGrammarCards"]), (0, 0))
         self.assertTrue(all(p["japaneseCharacters"] >= 350 and p["unlinkedOccurrences"] == 0 for p in result["passageChecks"]))
-        syllabus = json.loads((ROOT / "content/syllabus.json").read_text())
+        # Keep the exact historical bridge contract as later chapters are added.
+        syllabus = json.loads(previous("content/syllabus.json"))
+        next(b for b in syllabus["readingBridges"] if b["id"] == "dialogue")["readingIDs"] = IDS
         reference = json.loads((ROOT / "content/reference/openjlpt-grammar.json").read_text())
-        actual = audit(self.pack, syllabus, reference)
+        actual = audit(source_review()[0], syllabus, reference)
         self.assertFalse(actual["complete"])
         self.assertFalse(actual["errors"])
-        self.assertEqual([(b["actual"], b["required"]) for b in actual["readingBridges"]], [(3, 3)] * 2 + [(0, 3)] * 4)
+        self.assertEqual([(b["actual"], b["required"]) for b in actual["readingBridges"]], [(3, 3)] + [(0, 3)] * 5)
         self.assertEqual(actual["stages"][-1]["required"]["words"], 2500)
         self.assertEqual(result["independentLanguageReviews"], 0)
 

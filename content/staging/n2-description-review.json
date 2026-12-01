@@ -1,0 +1,566 @@
+{
+  "status": "Registered original description transfer trial; independent language review0",
+  "registered": true,
+  "baselineCommit": "c13a420041259ccc29821a4f7befe9522fa4f3cb",
+  "baselineResourceSHA256": "e86785c8e9f64cd74b755cb3222f3d1b4e999fcb4c51f9a628748c6faddf331d",
+  "manuscriptSHA256": "c3e350cdaa129c8576fed0946032b1083fcb5de0c8ecbfc0cae38115ad3ed472",
+  "referencesSHA256": "e529ea9f3d0883c249292717db73581b7d18f5325ba7d11b641674535a362f7a",
+  "previousAuthoringFilesChecked": 115,
+  "previousAuthoringIndexSHA256": "77560367726c65e8da2e5ecee4e38cfb5e0b21196ab1e1f3a87f032262de68ec",
+  "primarySourceScope": [
+    {
+      "id": "ipal1990adnominal",
+      "publicationDate": "1990-07",
+      "publisher": "情報処理振興事業協会 技術センター",
+      "host": "NINJAL",
+      "read": "Title page, preface and contents; PDF page95 (index94), printed page90, notes1–5; partial surrounding text only",
+      "notRead": "Remaining pages and complete surrounding chapters of the164-page manual",
+      "facts": [
+        "Whole clauses can modify nouns; the head is not always the subject of the modifier predicate.",
+        "Internal/external and restrictive/nonrestrictive distinctions are not a universal one-step learner shortcut.",
+        "The manual does not describe all conditions of Ga/No alternation."
+      ]
+    },
+    {
+      "id": "ninjal2017nounmod",
+      "eventDate": "2017-12-23",
+      "read": "Public program and Horie/Muraki abstracts only",
+      "notRead": "Full talks and cited papers",
+      "facts": [
+        "Content-completion relations and nominalization need different interpretations.",
+        "A grammar classification does not constitute experimental evidence of learning efficacy."
+      ]
+    }
+  ],
+  "questionEvidence": {
+    "rnbx001q1": {
+      "answer": "落下的是叶子，用脚按叶子的是鸟",
+      "ability": "modifierRoles",
+      "evidenceSentenceIDs": [
+        "rnbx001sa",
+        "rnbx001sd",
+        "rnbx001sf"
+      ],
+      "reasoning": "枝から落ちた修饰葉，葉を足で押さえている修饰鳥；外层の私は…鳥を見つけた则说明发现者与发现对象。后文鸟飞上树枝也再次区分了这些动作。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx001sa",
+          "text": "枝から落ちた葉を足で押さえている小さな鳥"
+        },
+        {
+          "sentenceID": "rnbx001sf",
+          "text": "飛んだのは鳥で、落ちたのは葉だった"
+        }
+      ],
+      "rejectedInferences": [
+        "落下的是树，用脚按树枝的是鸟",
+        "落下的是鸟，用脚按鸟的是叙述者"
+      ]
+    },
+    "rnbx001q2": {
+      "answer": "折断是叙述者当时的判断，观察中树枝没有折断",
+      "ability": "embeddedJudgment",
+      "evidenceSentenceIDs": [
+        "rnbx001sd",
+        "rnbx001sf"
+      ],
+      "reasoning": "私が…と思った把判断者放在修饰句内；折れそう不是已折断的报告，后文又明确说没有折断。不能把判断转给鸟或改成已完成的事实。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx001sd",
+          "text": "私が折れそうだと思った細い枝"
+        },
+        {
+          "sentenceID": "rnbx001sd",
+          "text": "鳥が止まっても折れなかった"
+        }
+      ],
+      "rejectedInferences": [
+        "树枝已在鸟飞来之前折断，所以鸟不能停留",
+        "鸟认为叙述者会折断树枝，并因此叫出了声"
+      ]
+    },
+    "rnbx001q3": {
+      "answer": "前者描述树的叶子大小；后者使鸟名不能只凭颜色确定",
+      "ability": "attributeScope",
+      "evidenceSentenceIDs": [
+        "rnbx001sc",
+        "rnbx001se"
+      ],
+      "reasoning": "葉が明确给出大小这一性质的主体，被修饰的木则是带有这类叶子的树；不能直接把小さい改成树矮。看板另提供辨认鸟的语境，并未仅凭颜色得出确定名称。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx001sc",
+          "text": "葉が小さい木もあれば、葉が大きい木もあった"
+        },
+        {
+          "sentenceID": "rnbx001se",
+          "text": "色だけでは選べなかった"
+        }
+      ],
+      "rejectedInferences": [
+        "前者说鸟的大小；后者表示叙述者已经选定鸟名",
+        "前者说树本身矮小或高大；后者证明林中只生活着一种鸟"
+      ]
+    },
+    "rnbx002q1": {
+      "answer": "父亲过去使用椅子，工匠替他保管，我去探访工房",
+      "ability": "modifierRoles",
+      "evidenceSentenceIDs": [
+        "rnbx002sa",
+        "rnbx002sc",
+        "rnbx002sd"
+      ],
+      "reasoning": "父が昔使っていた修饰椅子，椅子を預かっている修饰職人，外层以工房を…訪ねた说明我的行动。不能把嵌入修饰句的父当成外层探访者。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx002sa",
+          "text": "父が昔使っていた木の椅子を預かっている職人の工房"
+        },
+        {
+          "sentenceID": "rnbx002sa",
+          "text": "私は初めて訪ねた"
+        }
+      ],
+      "rejectedInferences": [
+        "我使用工匠的椅子，父亲在工房保管工具",
+        "工匠过去使用椅子，父亲替他保管，我只去拍照"
+      ]
+    },
+    "rnbx002q2": {
+      "answer": "木板裂开的是儿子检查的另一把椅子；照片中的孩子是过去的父亲",
+      "ability": "attributeAndReference",
+      "evidenceSentenceIDs": [
+        "rnbx002sb",
+        "rnbx002sc"
+      ],
+      "reasoning": "別の椅子与后续父亲的椅子木板未裂开形成明确区分；子供のころの父给出照片中人物的时期与身份，不因附近出现息子就改指儿子。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx002sb",
+          "text": "座るところの板が割れた別の椅子"
+        },
+        {
+          "sentenceID": "rnbx002sb",
+          "text": "板は割れていなかった"
+        },
+        {
+          "sentenceID": "rnbx002sc",
+          "text": "子供のころの父"
+        }
+      ],
+      "rejectedInferences": [
+        "木板裂开的是父亲寄存的椅子；照片中的孩子是正在工作的儿子",
+        "裂开的是放木板的架子；照片中的孩子是叙述者"
+      ]
+    },
+    "rnbx002q3": {
+      "answer": "前者标明谁听到了这份说明，后者给出说明的内容；两者都不是当天完工的保证",
+      "ability": "clauseContent",
+      "evidenceSentenceIDs": [
+        "rnbx002sd",
+        "rnbx002se"
+      ],
+      "reasoning": "私が聞いたのは定位听说明的人与所听对象，時間がかかるという説明补出说明内容，不能把説明机械当作耗时修理的对象。父亲的保留形状愿望及未承诺当天完工也限制了推断范围。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx002sd",
+          "text": "昔の形を残したい"
+        },
+        {
+          "sentenceID": "rnbx002se",
+          "text": "私が聞いたのは、修理には時間がかかるという説明だった"
+        },
+        {
+          "sentenceID": "rnbx002se",
+          "text": "その日に作業が終わるとは言わなかった"
+        }
+      ],
+      "rejectedInferences": [
+        "两者都表示父亲已订购新椅子，旧椅子当天一定修完",
+        "前者说我负责修理，后者说说明纸本身破损，需要先修好纸"
+      ]
+    },
+    "rnbx003q1": {
+      "answer": "白布盖在椅子上，黑色描述椅旁原先放着的包",
+      "ability": "nestedModifierScope",
+      "evidenceSentenceIDs": [
+        "rnbx003sa",
+        "rnbx003sb",
+        "rnbx003sf"
+      ],
+      "reasoning": "白い布に覆われた修饰椅子，再以椅子の横に置かれた修饰かばん；黑色直接修饰かばん。后文椅子を覆う布与椅子的描写也支持这个范围。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx003sa",
+          "text": "白い布に覆われた椅子の横に置かれた黒いかばん"
+        },
+        {
+          "sentenceID": "rnbx003sb",
+          "text": "椅子を覆う布"
+        }
+      ],
+      "rejectedInferences": [
+        "白布盖在包上，黑色描述观众席里的椅子",
+        "白布是包上的系绳，黑色描述女性的上衣"
+      ]
+    },
+    "rnbx003q2": {
+      "answer": "女性穿蓝色上衣并叫工作人员，工作人员向舞台另一侧走去",
+      "ability": "voiceAndModifierRoles",
+      "evidenceSentenceIDs": [
+        "rnbx003sc",
+        "rnbx003sd"
+      ],
+      "reasoning": "青い上着を着た修饰女性，女性に呼ばれた修饰係員，係員が才是外层歩いていった的主语。后面出现的別の係員也不能混成同一人。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx003sc",
+          "text": "青い上着を着た女性に呼ばれた係員が"
+        },
+        {
+          "sentenceID": "rnbx003sc",
+          "text": "舞台の向こうへ歩いていった"
+        },
+        {
+          "sentenceID": "rnbx003sd",
+          "text": "別の係員が私を呼んだ"
+        }
+      ],
+      "rejectedInferences": [
+        "工作人员穿蓝色上衣并叫女性，女性向舞台另一侧走去",
+        "叙述者穿蓝色上衣并叫工作人员，两名女性一起离开"
+      ]
+    },
+    "rnbx003q3": {
+      "answer": "凭自己绑的蓝绳认出包；谁把包移到入口、女性是否知情仍未说明",
+      "ability": "observationAndInference",
+      "evidenceSentenceIDs": [
+        "rnbx003sc",
+        "rnbx003sd",
+        "rnbx003se"
+      ],
+      "reasoning": "女性知情最初只是叙述者的猜想；另一名工作人员提供位置，并没有说明移动者。蓝绳的修饰句明确它由叙述者出门前系上，为辨认提供了比颜色更具体的依据。",
+      "anchors": [
+        {
+          "sentenceID": "rnbx003sc",
+          "text": "その女性ならかばんのことを知っているのではないかと思い"
+        },
+        {
+          "sentenceID": "rnbx003sd",
+          "text": "かばんは入口の机の下です"
+        },
+        {
+          "sentenceID": "rnbx003se",
+          "text": "私が家を出る前に結んだ青いひも"
+        }
+      ],
+      "rejectedInferences": [
+        "仅凭黑色已认出包，并确认是蓝衣女性亲手移走",
+        "两名工作人员已共同承认移动包，蓝绳是他们临时系上的"
+      ]
+    }
+  },
+  "grammarWitnesses": {
+    "rnbx001": {
+      "g002": {
+        "sentenceID": "rnbx001sa",
+        "text": "林の中の道"
+      },
+      "g005": {
+        "sentenceID": "rnbx001sa",
+        "text": "小さな鳥"
+      },
+      "g008": {
+        "sentenceID": "rnbx001sa",
+        "text": "枝から落ちた葉"
+      },
+      "g019": {
+        "sentenceID": "rnbx001sc",
+        "text": "その大きさと数"
+      },
+      "g024": {
+        "sentenceID": "rnbx001sa",
+        "text": "歩いていた私"
+      },
+      "gn413": {
+        "sentenceID": "rnbx001sd",
+        "text": "折れそうだ"
+      },
+      "gn431": {
+        "sentenceID": "rnbx001sd",
+        "text": "私が折れそうだと思った"
+      },
+      "gn426": {
+        "sentenceID": "rnbx001se",
+        "text": "入口に置かれた看板"
+      },
+      "gn433": {
+        "sentenceID": "rnbx001se",
+        "text": "色だけでは選べなかった"
+      },
+      "gn310": {
+        "sentenceID": "rnbx001sc",
+        "text": "林全体を調べたわけではなかった"
+      }
+    },
+    "rnbx002": {
+      "g002": {
+        "sentenceID": "rnbx002sa",
+        "text": "職人の工房"
+      },
+      "g005": {
+        "sentenceID": "rnbx002sb",
+        "text": "小さな傷"
+      },
+      "g008": {
+        "sentenceID": "rnbx002sa",
+        "text": "父が昔使っていた木の椅子"
+      },
+      "g019": {
+        "sentenceID": "rnbx002sf",
+        "text": "その仕事"
+      },
+      "g024": {
+        "sentenceID": "rnbx002sb",
+        "text": "調べていた"
+      },
+      "gn410": {
+        "sentenceID": "rnbx002sb",
+        "text": "新しい板が並べてある棚"
+      },
+      "gn426": {
+        "sentenceID": "rnbx002sa",
+        "text": "並べられた道具"
+      },
+      "gn429": {
+        "sentenceID": "rnbx002sc",
+        "text": "私に見せたのは"
+      },
+      "gn430": {
+        "sentenceID": "rnbx002se",
+        "text": "時間がかかるという説明"
+      },
+      "gn431": {
+        "sentenceID": "rnbx002sb",
+        "text": "同じ状態だと思わない"
+      },
+      "gn435": {
+        "sentenceID": "rnbx002sf",
+        "text": "来ようと思った"
+      }
+    },
+    "rnbx003": {
+      "g002": {
+        "sentenceID": "rnbx003sa",
+        "text": "椅子の横"
+      },
+      "g005": {
+        "sentenceID": "rnbx003sa",
+        "text": "黒いかばん"
+      },
+      "g008": {
+        "sentenceID": "rnbx003sc",
+        "text": "青い上着を着た女性"
+      },
+      "g019": {
+        "sentenceID": "rnbx003sc",
+        "text": "その女性"
+      },
+      "g024": {
+        "sentenceID": "rnbx003sa",
+        "text": "かばんを探していた"
+      },
+      "gn410": {
+        "sentenceID": "rnbx003se",
+        "text": "置いてあった黒いかばん"
+      },
+      "gn426": {
+        "sentenceID": "rnbx003sc",
+        "text": "女性に呼ばれた係員"
+      },
+      "gn430": {
+        "sentenceID": "rnbx003sd",
+        "text": "です」と言った"
+      },
+      "gn431": {
+        "sentenceID": "rnbx003sc",
+        "text": "知っているのではないかと思い"
+      },
+      "gn411": {
+        "sentenceID": "rnbx003sa",
+        "text": "持ち物を預けた時には"
+      },
+      "gn336": {
+        "sentenceID": "rnbx003sd",
+        "text": "話しかけようとした時"
+      }
+    }
+  },
+  "boundGrammarAnnotations": [
+    [
+      "rnbx003",
+      "a",
+      "時",
+      "とき"
+    ],
+    [
+      "rnbx003",
+      "d",
+      "時",
+      "とき"
+    ]
+  ],
+  "unknownAnnotations": [],
+  "semanticBindings": [
+    {
+      "itemID": "vn4839",
+      "notItemIDs": [
+        "vn3c046"
+      ],
+      "reason": "足で葉を押さえる is physical restraint; no emotional suppression meaning is assigned."
+    },
+    {
+      "itemID": "vn4i151",
+      "notItemIDs": [
+        "vn4i152"
+      ],
+      "reason": "The pond image is a reflection, not a photograph."
+    },
+    {
+      "itemID": "vn4i152",
+      "notItemIDs": [
+        "vn4i151"
+      ],
+      "reason": "The childhood photograph depicts the father; it is not a water reflection."
+    },
+    {
+      "itemID": "vn4q002",
+      "notItemIDs": [
+        "vn5422"
+      ],
+      "reason": "A bag hangs from the shoulder; the telephone meaning of かける is excluded."
+    },
+    {
+      "itemID": "vn5421",
+      "notItemIDs": [
+        "vn5422"
+      ],
+      "reason": "The repair takes time; it does not mean making a phone call."
+    },
+    {
+      "itemID": "vn3x003",
+      "notItemIDs": [
+        "vn5710"
+      ],
+      "reason": "方 is the spatial direction ほう, not polite person かた."
+    },
+    {
+      "itemID": "vn6202",
+      "notItemIDs": [
+        "vn3x005"
+      ],
+      "reason": "間 is the interval あいだ, not a pause ま."
+    },
+    {
+      "itemID": "vn4881",
+      "notItemIDs": [
+        "vn5422",
+        "vn4q002"
+      ],
+      "reason": "Approaching speech is 話しかける; it is not assigned to a phone or hanging sense."
+    },
+    {
+      "itemID": "vn4878",
+      "notItemIDs": [],
+      "reason": "読み返す is a previously taught whole verb, not an invented grammar-only 返 suffix."
+    }
+  ],
+  "passageChecks": [
+    {
+      "id": "rnbx001",
+      "purpose": "practice",
+      "japaneseCharacters": 491,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 155,
+      "unknownOccurrences": 0
+    },
+    {
+      "id": "rnbx002",
+      "purpose": "practice",
+      "japaneseCharacters": 490,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 148,
+      "unknownOccurrences": 0
+    },
+    {
+      "id": "rnbx003",
+      "purpose": "assessment",
+      "japaneseCharacters": 458,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 142,
+      "unknownOccurrences": 0
+    }
+  ],
+  "scopeDecisions": [
+    {
+      "questionID": "rnbx001q1",
+      "decision": "The leaf falls, the bird presses it and the narrator finds the bird. Each predicate retains its own actor."
+    },
+    {
+      "questionID": "rnbx001q2",
+      "decision": "The narrator judges that the branch may break; the observed branch does not break."
+    },
+    {
+      "questionID": "rnbx001q3",
+      "decision": "葉が makes leaf size explicit; the head 木 is not mechanically inserted as the subject of 小さい. Sign colours do not settle species identity."
+    },
+    {
+      "questionID": "rnbx002q1",
+      "decision": "The father uses the chair, the artisan holds it and the narrator visits the workshop. 職人の工房 gives affiliation without proving exclusive legal ownership."
+    },
+    {
+      "questionID": "rnbx002q2",
+      "decision": "The broken part belongs to another chair, and the child in the photograph is the father. No forced theoretical internal/external label is required."
+    },
+    {
+      "questionID": "rnbx002q3",
+      "decision": "聞いたのは identifies the heard object; という説明 specifies its content. 説明 is not the thing being repaired."
+    },
+    {
+      "questionID": "rnbx003q1",
+      "decision": "Cloth covers the chair, and black describes the bag next to the chair. Nested modifiers keep distinct heads."
+    },
+    {
+      "questionID": "rnbx003q2",
+      "decision": "The woman wears blue and calls an attendant; the passive attendant is the outer walking subject, distinct from the later attendant."
+    },
+    {
+      "questionID": "rnbx003q3",
+      "decision": "The narrator tied the cord and identifies the bag. The woman knowing the location is only a guess, and no mover is named."
+    }
+  ],
+  "rejectedOrthographicVariant": {
+    "spelling": "脚",
+    "reading": "あし",
+    "notAutomaticallyKnownFrom": "vn5101",
+    "dictionaryEntryID": 1404630,
+    "spellings": [
+      "足",
+      "脚",
+      "肢"
+    ],
+    "decision": "Dictionary identity does not prove knowledge of an untrained spelling. This draft uses already-taught 板 and 割れる to describe the damaged chair part, and a board below the theatre chair; no 脚 occurrences, extra word targets or fictional mastery are added."
+  },
+  "segmentationScope": "Every explicit lexical annotation and its binding was checked. Bound time grammar is enumerated separately; this is not a claim of complete automatic NLP segmentation.",
+  "newWordRoots": 0,
+  "newGrammarCards": 0,
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false
+}

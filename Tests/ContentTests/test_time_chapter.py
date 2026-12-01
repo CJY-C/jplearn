@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from audit_curriculum import audit
 from build_content import make_pack
-from check_n2_time import IDS, READING_IDS, SNAPSHOT, check_sources, check_prior_changes
+from check_n2_time import IDS, READING_IDS, SNAPSHOT, check_sources, check_prior_changes, source_review, handoff_data
 from check_narration_bridge import check_prior_changes as check_narration_history
 from compile_course import vocabulary_snapshots
 from word_links import resolve_word, word_lookup
@@ -108,7 +108,7 @@ class TimeChapterTests(unittest.TestCase):
                             not heldout.intersection(l['sentenceIDs']) for l in self.pack['lessons']))
         self.assertTrue(all(readings[l['readingID']]['purpose'] == 'practice'
                             for l in self.pack['lessons'] if set(l['itemIDs']) & set(IDS)))
-        result = audit(self.pack, json.loads((ROOT / 'content/syllabus.json').read_text()),
+        result = audit(source_review()[0], json.loads(handoff_data('content/syllabus.json')),
                        json.loads((ROOT / 'content/reference/openjlpt-grammar.json').read_text()))
         n2 = result['stages'][-1]
         self.assertEqual(n2['required'], dict(words=2500, knowledgePoints=140, readings=140, lessons=100, assessments=28))

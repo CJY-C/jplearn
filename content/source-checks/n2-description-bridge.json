@@ -1,0 +1,57 @@
+{
+  "status": "Registered original description transfer trial; independent language review0",
+  "baselineCommit": "c13a420041259ccc29821a4f7befe9522fa4f3cb",
+  "baselineRuntimeSHA256": "e86785c8e9f64cd74b755cb3222f3d1b4e999fcb4c51f9a628748c6faddf331d",
+  "runtimeSHA256": "c8ab91c9e61f3babd54a7a12a7cb0dd186de4166590438bfe707be723347a19f",
+  "manuscripts": [
+    "n2-description-scope-readings.tsv"
+  ],
+  "manifestAdditions": [
+    {
+      "kind": "reading",
+      "source": "n2-description-scope-readings.tsv",
+      "batch": "117-n2-description-scope-readings.json"
+    }
+  ],
+  "newSourceSHA256": {
+    "n2-description-scope-readings.tsv": "c3e350cdaa129c8576fed0946032b1083fcb5de0c8ecbfc0cae38115ad3ed472"
+  },
+  "reviewSHA256": {
+    "content/staging/n2-description-review.json": "7325b1ca688098aa9d09273a3b8077dc50c88ab22f7117f64ff71c47635fdd94",
+    "content/staging/n2-description-references.json": "e529ea9f3d0883c249292717db73581b7d18f5325ba7d11b641674535a362f7a"
+  },
+  "previousAuthoringIndexSHA256": "77560367726c65e8da2e5ecee4e38cfb5e0b21196ab1e1f3a87f032262de68ec",
+  "newIDs": {
+    "items": [],
+    "sentences": [
+      "rnbx001sa",
+      "rnbx001sb",
+      "rnbx001sc",
+      "rnbx001sd",
+      "rnbx001se",
+      "rnbx001sf",
+      "rnbx002sa",
+      "rnbx002sb",
+      "rnbx002sc",
+      "rnbx002sd",
+      "rnbx002se",
+      "rnbx002sf",
+      "rnbx003sa",
+      "rnbx003sb",
+      "rnbx003sc",
+      "rnbx003sd",
+      "rnbx003se",
+      "rnbx003sf"
+    ],
+    "exercises": [],
+    "lessons": [],
+    "readings": [
+      "rnbx001",
+      "rnbx002",
+      "rnbx003"
+    ],
+    "introModules": [],
+    "learningRules": []
+  },
+  "versionUnchanged": true
+}
