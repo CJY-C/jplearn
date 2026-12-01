@@ -1,0 +1,54 @@
+{
+  "status": "Draft selected facts; no registration or source example copying",
+  "checkedDate": "2026-12-01",
+  "references": [
+    {
+      "id": "ninjaloccasion2001",
+      "title": "国立国語研究所（2001）現代語複合辞用例集：A37・A47・A48",
+      "url": "https://repository.ninjal.ac.jp/record/2322/files/gdghgz_200103.pdf",
+      "attribution": "仅核对PDF97、99、112–115页（印刷93、95、108–111页）的所选内容；A37注2与A48接续及用例并不一致，不能据前者教授动词接续绝对禁令。不复制原文语料。"
+    },
+    {
+      "id": "bunprosaini",
+      "title": "Bunpro：際に",
+      "url": "https://bunpro.jp/ja/grammar_points/572",
+      "attribution": "只参考接续及具体场合意义；不复制例句，不将正式程度或常见倾向当作应用学习效果证据。"
+    },
+    {
+      "id": "bunprosaishite",
+      "title": "Bunpro：に際して",
+      "url": "https://bunpro.jp/ja/grammar_points/に際して",
+      "attribution": "核对名词／动词辞书形接续与に際しての；动词不能直接用た形不等于主句不能叙述过去，不复制例句。"
+    }
+  ],
+  "localPrimaryPDF": {
+    "url": "https://repository.ninjal.ac.jp/record/2322/files/gdghgz_200103.pdf",
+    "publicationDate": "2001-03-31",
+    "repositoryPublicationDate": "2019-11-21",
+    "doi": "10.15084/00002306",
+    "sha256": "eb02c6f07ffbaf09903c7c189557768f481de0cedfdcc75d21963df18f601bfa",
+    "readPDFPages": [
+      97,
+      99,
+      112,
+      113,
+      114,
+      115
+    ],
+    "notRead": "Other pages; extracting the whole PDF text was not reading the whole book",
+    "bundled": false
+  },
+  "sourceConflictDecision": "A37 note2 conflicts with A48 own connection description and attested examples; modern NTA2022 title and Bunpro also use Vる+に際して. Do not teach an absolute V ban or use this contested distinction as a unique-answer blank.",
+  "usageCrossCheck": {
+    "url": "https://www.nta.go.jp/about/organization/tokyo/bunshokaito/hojin/220310/index.htm",
+    "checkedScope": "Page title only, Vる+に際して is attested; no legal or tax teaching, no contents copied"
+  },
+  "pendingRecentRecognitionSource": {
+    "title": "NHK2026 定着に向かう～ぶりの新用法",
+    "url": "https://www.jstage.jst.go.jp/article/bunken/76/3/76_38/_article/-char/ja",
+    "checkedScope": "Search-provided abstract and metadata only; full HTML/PDF repeatedly returned500; not incorporated into teaching yet",
+    "publicationDate": "2026-03-01",
+    "webPublicationDate": "2026-03-20"
+  },
+  "independentLanguageReviews": 0
+}

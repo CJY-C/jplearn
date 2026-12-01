@@ -1,0 +1,141 @@
+{
+  "status": "Draft only; first6 original contexts, other functions and reading texts pending source review",
+  "registered": false,
+  "baselineCommit": "6ff383954f72d4af84aba0a47aa5bea0784a1182",
+  "baselineResourceSHA256": "e71c808cf22c9c187711c54fead24a9204954f093404052ca2fe348ebc64353b",
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "plannedFunctions": [
+    {
+      "id": "gn2f001",
+      "focus": "具体场合",
+      "patterns": [
+        "sai-ni",
+        "ni-saishite"
+      ],
+      "authoredContexts": 6
+    },
+    {
+      "id": "gn2f002",
+      "focus": "にあたって：面临某场合与主体参与",
+      "patterns": [
+        "ni-atatte"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f003",
+      "focus": "に先立って：明确在前",
+      "patterns": [
+        "ni-sakidatte"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f004",
+      "focus": "Vます词干次第：条件一满足就采取行动",
+      "patterns": [
+        "shidai"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f005",
+      "focus": "次第だ：事情来由与收束说明",
+      "patterns": [
+        "shidai-da-shidai-de"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f006",
+      "focus": "N次第で・次第だ：取决于条件",
+      "patterns": [
+        "shidai-da-shidai-de"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f007",
+      "focus": "末に：经过过程后到达结果",
+      "patterns": [
+        "sue-ni"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f008",
+      "focus": "あげく：过程与带评价的结局",
+      "patterns": [
+        "ageku"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f009",
+      "focus": "をきっかけに：开始或变化的触发契机",
+      "patterns": [
+        "o-kikkake-ni"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f010",
+      "focus": "て以来：从事件延续至所谈基点",
+      "patterns": [
+        "te-irai"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f011",
+      "focus": "かと思ったら・かと思うと：紧接变化",
+      "patterns": [
+        "ka-to-omottara-ka-to-omou-to"
+      ],
+      "authoredContexts": 0
+    },
+    {
+      "id": "gn2f012",
+      "focus": "かないかのうちに：几乎相接的时间关系",
+      "patterns": [
+        "ka-nai-ka-no-uchi-ni"
+      ],
+      "authoredContexts": 0
+    }
+  ],
+  "plannedReadings": 10,
+  "plannedPracticeReadings": 8,
+  "plannedAssessments": 2,
+  "reuseExisting": {
+    "vn2d046": "きっかけ noun",
+    "vn3f016": "以来 starting point",
+    "vn3d122": "次第に gradual change; not the other次第 constructions",
+    "gn3b014": "time+ぶり basic repeat-after-interval; richer attested uses need scope review"
+  },
+  "newRootCredit": 0,
+  "priorSnapshotUnchanged": true,
+  "sourceConflictDecision": "Do not use an unqualified V+に際して ban; require local interpretation questions instead of forcing near-synonyms into exclusive blanks.",
+  "pending": [
+    "verify remaining11 functions against scoped sources",
+    "author all72 contexts and controlled10 readings",
+    "select genuinely needed prerequisite word roots after context authoring",
+    "word/sense, evidence and heldout reviews",
+    "registered/live historical verifier and tests"
+  ],
+  "firstUnitVerification": {
+    "grammarFunctions": 1,
+    "contexts": 6,
+    "referencePatterns": 2,
+    "knownWordLinksResolved": true,
+    "newVocabularyRoots": 0,
+    "oldHeldoutReadingsChecked": 75,
+    "oldHeldoutFragmentsShared": 0,
+    "fragmentCharacters": 20,
+    "registeredRuntimeUnchanged": true
+  },
+  "sourceSHA256": {
+    "n2-time-and-results.tsv": "2742ef0bc030eca532406dd50da73a54d9dff4550e8408f88ea55123326ce961",
+    "n2-time-and-results-references.json": "a8026c9abfd4b20840e17d4640ce94ff399615949a6198834719fdd5599a472d"
+  }
+}
