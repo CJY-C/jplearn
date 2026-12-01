@@ -1,5 +1,5 @@
 {
-  "status": "Draft only; first6 original contexts, other functions and reading texts pending source review",
+  "status": "Unregistered original draft:12 functions/72 contexts,21 word targets/42 contexts,10 readings/22 questions; independent Japanese review pending",
   "registered": false,
   "baselineCommit": "6ff383954f72d4af84aba0a47aa5bea0784a1182",
   "baselineResourceSHA256": "e71c808cf22c9c187711c54fead24a9204954f093404052ca2fe348ebc64353b",
@@ -21,7 +21,7 @@
       "patterns": [
         "ni-atatte"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f003",
@@ -29,7 +29,7 @@
       "patterns": [
         "ni-sakidatte"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f004",
@@ -37,15 +37,15 @@
       "patterns": [
         "shidai"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f005",
-      "focus": "次第だ：事情来由与收束说明",
+      "focus": "たきり：前项后状态延续或后续未发生",
       "patterns": [
-        "shidai-da-shidai-de"
+        "kiri"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f006",
@@ -53,7 +53,7 @@
       "patterns": [
         "shidai-da-shidai-de"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f007",
@@ -61,7 +61,7 @@
       "patterns": [
         "sue-ni"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f008",
@@ -69,7 +69,7 @@
       "patterns": [
         "ageku"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f009",
@@ -77,7 +77,7 @@
       "patterns": [
         "o-kikkake-ni"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f010",
@@ -85,15 +85,15 @@
       "patterns": [
         "te-irai"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f011",
-      "focus": "かと思ったら・かと思うと：紧接变化",
+      "focus": "かと思うと等：结合语境区分紧接、对比与预想反转",
       "patterns": [
         "ka-to-omottara-ka-to-omou-to"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     },
     {
       "id": "gn2f012",
@@ -101,7 +101,7 @@
       "patterns": [
         "ka-nai-ka-no-uchi-ni"
       ],
-      "authoredContexts": 0
+      "authoredContexts": 6
     }
   ],
   "plannedReadings": 10,
@@ -117,25 +117,1343 @@
   "priorSnapshotUnchanged": true,
   "sourceConflictDecision": "Do not use an unqualified V+に際して ban; require local interpretation questions instead of forcing near-synonyms into exclusive blanks.",
   "pending": [
-    "verify remaining11 functions against scoped sources",
-    "author all72 contexts and controlled10 readings",
-    "select genuinely needed prerequisite word roots after context authoring",
-    "word/sense, evidence and heldout reviews",
-    "registered/live historical verifier and tests"
+    "independent Japanese language review (currently0)",
+    "register batches with live historical handoff only after complete content verification",
+    "curriculum manifest/syllabus/runtime integration and required regression checks",
+    "native0.22/device checks; no build requested for these drafts"
   ],
-  "firstUnitVerification": {
-    "grammarFunctions": 1,
-    "contexts": 6,
-    "referencePatterns": 2,
-    "knownWordLinksResolved": true,
-    "newVocabularyRoots": 0,
-    "oldHeldoutReadingsChecked": 75,
-    "oldHeldoutFragmentsShared": 0,
-    "fragmentCharacters": 20,
-    "registeredRuntimeUnchanged": true
-  },
   "sourceSHA256": {
-    "n2-time-and-results.tsv": "2742ef0bc030eca532406dd50da73a54d9dff4550e8408f88ea55123326ce961",
-    "n2-time-and-results-references.json": "a8026c9abfd4b20840e17d4640ce94ff399615949a6198834719fdd5599a472d"
+    "n4-time-foundation-words.tsv": "d45b60e28bd86558393e5e7f765c74e5827ff9e8fb4b68743d96164eae191b26",
+    "n3-time-foundation-words.tsv": "ab24a93d7ea73ed68bd579ce1294668f5df5008506f87eda9784ff3fd62fb7bd",
+    "n2-time-reading-words.tsv": "6644dc1e430407812faf378bea9868957602c6f235a265681b148c126ae30242",
+    "n2-time-and-results.tsv": "0685bf0596a70a4bbe81d8d0dcb0637976e88f426a4ebb7fdccc0d63a1c6c4c0",
+    "n2-time-and-results-readings.tsv": "04a6c10213482c8797da9c79023addbef03c5e2903b311bd7e2e7462c1e2edec",
+    "n2-time-and-results-references.json": "da01846b7c1b863a882654ff7cc16066c2594061c6bc8a6992338fe65a42d10d",
+    "n2-time-word-review.json": "8198e9afca038eb23445250bad57069b2a2cf7c6fe14659f1d26000eb023c683"
+  },
+  "contrastOnlyNotPatternCredit": {
+    "form": "事情来由の次第です",
+    "reason": "Reference shidai-da-shidai-de means dependency; do not count the supplementary explanatory use as that function."
+  },
+  "previousAuthoringIndexSHA256": "5a30d322070a129e096258ed08adef22bb54a9b99fe0386b5d6ea989fed54f58",
+  "wordDraftCounts": {
+    "targets": 21,
+    "newRoots": 20,
+    "n2Roots": 14,
+    "n3Roots": 5,
+    "n4Roots": 1,
+    "additionalSenses": 1,
+    "originalContexts": 42,
+    "registeredCredit": 0
+  },
+  "grammarVerification": {
+    "functions": 12,
+    "contexts": 72,
+    "referenceCoverage": {
+      "sai-ni": [
+        "gn2f001"
+      ],
+      "ni-saishite": [
+        "gn2f001"
+      ],
+      "ni-atatte": [
+        "gn2f002"
+      ],
+      "ni-sakidatte": [
+        "gn2f003"
+      ],
+      "shidai": [
+        "gn2f004"
+      ],
+      "kiri": [
+        "gn2f005"
+      ],
+      "shidai-da-shidai-de": [
+        "gn2f006"
+      ],
+      "sue-ni": [
+        "gn2f007"
+      ],
+      "ageku": [
+        "gn2f008"
+      ],
+      "o-kikkake-ni": [
+        "gn2f009"
+      ],
+      "te-irai": [
+        "gn2f010"
+      ],
+      "ka-to-omottara-ka-to-omou-to": [
+        "gn2f011"
+      ],
+      "ka-nai-ka-no-uchi-ni": [
+        "gn2f012"
+      ]
+    },
+    "registeredCredit": 0
+  },
+  "readingVerification": {
+    "readings": 10,
+    "practice": 8,
+    "assessments": 2,
+    "blocks": 60,
+    "questions": 22,
+    "passageChecks": [
+      {
+        "id": "rn2501",
+        "purpose": "practice",
+        "japaneseCharacters": 424,
+        "vocabularyOccurrences": 122,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 1,
+        "newMeaningsByParagraph": [
+          1,
+          0
+        ],
+        "questions": 2
+      },
+      {
+        "id": "rn2502",
+        "purpose": "practice",
+        "japaneseCharacters": 440,
+        "vocabularyOccurrences": 118,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 1,
+        "newMeaningsByParagraph": [
+          1,
+          0
+        ],
+        "questions": 2
+      },
+      {
+        "id": "rn2503",
+        "purpose": "practice",
+        "japaneseCharacters": 434,
+        "vocabularyOccurrences": 121,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 2,
+        "newMeaningsByParagraph": [
+          2,
+          0
+        ],
+        "questions": 2
+      },
+      {
+        "id": "rn2504",
+        "purpose": "practice",
+        "japaneseCharacters": 450,
+        "vocabularyOccurrences": 123,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 3,
+        "newMeaningsByParagraph": [
+          2,
+          1
+        ],
+        "questions": 2
+      },
+      {
+        "id": "rn2505",
+        "purpose": "practice",
+        "japaneseCharacters": 447,
+        "vocabularyOccurrences": 122,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 2,
+        "newMeaningsByParagraph": [
+          1,
+          1
+        ],
+        "questions": 2
+      },
+      {
+        "id": "rn2506",
+        "purpose": "practice",
+        "japaneseCharacters": 469,
+        "vocabularyOccurrences": 127,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 8,
+        "newMeaningsByParagraph": [
+          5,
+          3
+        ],
+        "questions": 2
+      },
+      {
+        "id": "rn2507",
+        "purpose": "practice",
+        "japaneseCharacters": 451,
+        "vocabularyOccurrences": 126,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 0,
+        "newMeaningsByParagraph": [
+          0,
+          0
+        ],
+        "questions": 2
+      },
+      {
+        "id": "rn2508",
+        "purpose": "practice",
+        "japaneseCharacters": 439,
+        "vocabularyOccurrences": 124,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 2,
+        "newMeaningsByParagraph": [
+          2,
+          0
+        ],
+        "questions": 2
+      },
+      {
+        "id": "rn2509",
+        "purpose": "assessment",
+        "japaneseCharacters": 447,
+        "vocabularyOccurrences": 124,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 1,
+        "newMeaningsByParagraph": [
+          0,
+          1
+        ],
+        "questions": 3
+      },
+      {
+        "id": "rn2510",
+        "purpose": "assessment",
+        "japaneseCharacters": 467,
+        "vocabularyOccurrences": 127,
+        "unlinkedOccurrences": 0,
+        "newMeaningOccurrences": 6,
+        "newMeaningsByParagraph": [
+          4,
+          2
+        ],
+        "questions": 3
+      }
+    ],
+    "coverageScope": "All explicit content occurrences linked, not a claim that the learner has mastered them; new meanings still need their own successful recall",
+    "registeredCredit": 0
+  },
+  "ordinaryNewFunctionWitnesses": {
+    "gn2f001": [
+      {
+        "sentenceID": "rn2501sc",
+        "text": "帰宅した際に"
+      },
+      {
+        "sentenceID": "rn2501se",
+        "text": "展示の開始に際しての"
+      }
+    ],
+    "gn2f002": [
+      {
+        "sentenceID": "rn2501sb",
+        "text": "展示を作るにあたって"
+      },
+      {
+        "sentenceID": "rn2506sc",
+        "text": "学校を選ぶにあたって"
+      }
+    ],
+    "gn2f003": [
+      {
+        "sentenceID": "rn2501sd",
+        "text": "展示の公開に先立って"
+      },
+      {
+        "sentenceID": "rn2507sb",
+        "text": "開催に先立ち"
+      }
+    ],
+    "gn2f004": [
+      {
+        "sentenceID": "rn2502sc",
+        "text": "そろい次第作業を始める"
+      },
+      {
+        "sentenceID": "rn2507sc",
+        "text": "本を受け取り次第"
+      }
+    ],
+    "gn2f005": [
+      {
+        "sentenceID": "rn2503sb",
+        "text": "最初の返事が届いたきり"
+      },
+      {
+        "sentenceID": "rn2508sc",
+        "text": "卒業の写真を撮ったきり"
+      }
+    ],
+    "gn2f006": [
+      {
+        "sentenceID": "rn2502sb",
+        "text": "手に入るかどうか次第"
+      },
+      {
+        "sentenceID": "rn2506sd",
+        "text": "奨学金の結果次第では"
+      }
+    ],
+    "gn2f007": [
+      {
+        "sentenceID": "rn2504sd",
+        "text": "検討した末"
+      },
+      {
+        "sentenceID": "rn2507sc",
+        "text": "話し合った末"
+      }
+    ],
+    "gn2f008": [
+      {
+        "sentenceID": "rn2504sb",
+        "text": "押し付けたあげく"
+      },
+      {
+        "sentenceID": "rn2508sc",
+        "text": "迷ったあげく"
+      }
+    ],
+    "gn2f009": [
+      {
+        "sentenceID": "rn2502sd",
+        "text": "発見をきっかけに"
+      },
+      {
+        "sentenceID": "rn2504sc",
+        "text": "その活動をきっかけに"
+      },
+      {
+        "sentenceID": "rn2506sa",
+        "text": "入院をきっかけに"
+      }
+    ],
+    "gn2f010": [
+      {
+        "sentenceID": "rn2503sa",
+        "text": "働き始めて以来"
+      },
+      {
+        "sentenceID": "rn2503se",
+        "text": "帰省して以来"
+      },
+      {
+        "sentenceID": "rn2506sb",
+        "text": "参加して以来"
+      }
+    ],
+    "gn2f011": [
+      {
+        "sentenceID": "rn2505sc",
+        "text": "問題かと思ったら"
+      },
+      {
+        "sentenceID": "rn2505sd",
+        "text": "人がいるかと思えば"
+      },
+      {
+        "sentenceID": "rn2505se",
+        "text": "終わったかと思うと"
+      },
+      {
+        "sentenceID": "rn2508sb",
+        "text": "叔父かと思ったら"
+      },
+      {
+        "sentenceID": "rn2508se",
+        "text": "弱くなったかと思うと"
+      }
+    ],
+    "gn2f012": [
+      {
+        "sentenceID": "rn2505sb",
+        "text": "入るか入らないかのうちに"
+      }
+    ]
+  },
+  "questionEvidence": {
+    "rn2501q1": {
+      "answer": "家属在正式开放前核对，普通观众次日才入场",
+      "ability": "temporalOrder",
+      "evidenceSentenceIDs": [
+        "rn2501sc",
+        "rn2501sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2501sd",
+          "text": "一般の客が入るのは次の日だった"
+        }
+      ],
+      "reasoning": "公开に先立って给出预先邀请的时间；次の日明确普通观众稍后入场，不能按文字出现顺序误判核对在开放之后。",
+      "rejectedInferences": [
+        "普通观众入场后，家属才第一次看到说明",
+        "开馆致辞后，祖父才想起自己从未借出照片"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2501q2": {
+      "answer": "这次已经开放；下次只是希望参考其他照片，尚未定日程",
+      "ability": "completion",
+      "evidenceSentenceIDs": [
+        "rn2501sd",
+        "rn2501se",
+        "rn2501sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2501se",
+          "text": "展示の開始に際しての"
+        },
+        {
+          "sentenceID": "rn2501sf",
+          "text": "日程は決めなかった"
+        }
+      ],
+      "reasoning": "入场与开馆致辞显示本次展示已开放；结尾的したい与日程未定只支持未来意向。",
+      "rejectedInferences": [
+        "这次仍未开放；下次已明确预定在次日举办",
+        "两次都已举办完，负责人只是在回忆过去"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2502q1": {
+      "answer": "说明开工条件；后来零件到货，但完工仍需另等通知",
+      "ability": "conditionAndTrigger",
+      "evidenceSentenceIDs": [
+        "rn2502sb",
+        "rn2502sc",
+        "rn2502se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2502sc",
+          "text": "到着の日が未定"
+        },
+        {
+          "sentenceID": "rn2502se",
+          "text": "終わったらもう一度電話"
+        }
+      ],
+      "reasoning": "部品がそろい次第是开工触发点；未定的到货时间与另行通知完工，不能被计划的次第替换为已完成结果。",
+      "rejectedInferences": [
+        "说明只要订了零件，无论到没到都会在周末前修完",
+        "说明第一次联系时就已修完，可以立即领取"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2502q2": {
+      "answer": "父亲与远住的哥哥更常联络，回忆旧节目",
+      "ability": "triggerAndChange",
+      "evidenceSentenceIDs": [
+        "rn2502sd",
+        "rn2502sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2502sd",
+          "text": "連絡を取り合うようになった"
+        },
+        {
+          "sentenceID": "rn2502sf",
+          "text": "話す時間は以前より増えていた"
+        }
+      ],
+      "reasoning": "发见是促成联络的契机；结尾明确聊天时间增加，也保留维修未明与记忆不同。",
+      "rejectedInferences": [
+        "收音机已恢复声音，两人正在一同收听",
+        "父亲与哥哥从此对所有回忆完全一致"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2503q1": {
+      "answer": "那之后的书面回复；并未否定哥哥曾收到并阅读母亲的信",
+      "ability": "scope",
+      "evidenceSentenceIDs": [
+        "rn2503sb",
+        "rn2503sc",
+        "rn2503sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2503sb",
+          "text": "手紙の返事は来なくなった"
+        },
+        {
+          "sentenceID": "rn2503sd",
+          "text": "読んでいないことと同じにしていた"
+        }
+      ],
+      "reasoning": "たきり保留最初的一封并说明之后无书面回复；保存与重读的后文排除了从未收到或未读的扩大解释。",
+      "rejectedInferences": [
+        "从未收到母亲任何一封信，封筒也一直是空的",
+        "哥哥从未和家人说过话，包括这次探亲"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2503q2": {
+      "answer": "探亲期间每晚聊天已发生，今后回信仍未确定",
+      "ability": "temporalScope",
+      "evidenceSentenceIDs": [
+        "rn2503sd",
+        "rn2503se",
+        "rn2503sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2503se",
+          "text": "毎晩母と話している"
+        },
+        {
+          "sentenceID": "rn2503sf",
+          "text": "まだ分からない"
+        }
+      ],
+      "reasoning": "帰省して以来与毎晩指探亲开始后的重复行为；伝えたい是愿望，末段明确将将来寄信保留为未知。",
+      "rejectedInferences": [
+        "每晚聊天只是愿望，今后回信已由收到的信证实",
+        "保存旧信只是叙述者猜测，花的照片从未拍过"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2504q1": {
+      "answer": "最初因推诿而停滞；后来经过讨论缩小范围，咖啡馆实际开业",
+      "ability": "processAndOutcome",
+      "evidenceSentenceIDs": [
+        "rn2504sb",
+        "rn2504sd",
+        "rn2504se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2504sb",
+          "text": "話は進まなくなった"
+        },
+        {
+          "sentenceID": "rn2504sd",
+          "text": "喫茶店にすることが決まった"
+        },
+        {
+          "sentenceID": "rn2504se",
+          "text": "開店した朝"
+        }
+      ],
+      "reasoning": "あげく在前段引出停滞，末在后段引出新的决定；开店场景证明后来方案已部分实施，不能把两个过程合并成同一失败。",
+      "rejectedInferences": [
+        "最初大会场已开业；后来只是在设想关掉咖啡馆",
+        "两次方案都因讨论过久而取消，教室始终无人使用"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2504q2": {
+      "answer": "促成了持续维护的伙伴关系，但尚未解决整栋楼所有问题",
+      "ability": "triggerAndLimits",
+      "evidenceSentenceIDs": [
+        "rn2504sc",
+        "rn2504sd",
+        "rn2504sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2504sc",
+          "text": "仲間が集まった"
+        },
+        {
+          "sentenceID": "rn2504sf",
+          "text": "屋根の修理は今後の課題"
+        }
+      ],
+      "reasoning": "契机引出伙伴与持续行动；结尾保留屋顶等未完成事项，不把起点事件当成包办所有结果的原因。",
+      "rejectedInferences": [
+        "只证明所有人已经一致同意最初大会场方案",
+        "使屋顶立即修好，因此整栋建筑从此都可使用"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2505q1": {
+      "answer": "作品纸纠正原先判断；校园两类人形成对比；两首曲子紧接",
+      "ability": "relationDisambiguation",
+      "evidenceSentenceIDs": [
+        "rn2505sc",
+        "rn2505sd",
+        "rn2505se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2505sc",
+          "text": "問題かと思ったら"
+        },
+        {
+          "sentenceID": "rn2505sd",
+          "text": "練習する人もいた"
+        },
+        {
+          "sentenceID": "rn2505se",
+          "text": "すぐ次の曲が始まった"
+        }
+      ],
+      "reasoning": "本篇将预想反转、并存对比、时间紧接置于不同上下文；形式相似不能替代对实际关系的判断。",
+      "rejectedInferences": [
+        "三处都表示同一个人先做第一件事，再立刻做第二件事",
+        "三处都是向别人提问，且都没有给出答案"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2505q2": {
+      "answer": "几乎在进门同时便被叫到，尚未等候很久",
+      "ability": "temporalBoundary",
+      "evidenceSentenceIDs": [
+        "rn2505sb"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2505sb",
+          "text": "入るか入らないかのうちに"
+        }
+      ],
+      "reasoning": "入るか入らないかのうちに把呼唤放在进门的临界时刻，不必断定完全进入后才开始，也不能拉长为久候。",
+      "rejectedInferences": [
+        "坐定后已经等了一整天，朋友才出现",
+        "还没离开家，校园里的朋友就已当面叫到"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2506q1": {
+      "answer": "根据结果再考虑办法，未直接要求妹妹放弃升学",
+      "ability": "conditionalScope",
+      "evidenceSentenceIDs": [
+        "rn2506sc",
+        "rn2506sd",
+        "rn2506se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2506sd",
+          "text": "別の方法も探そうという意味"
+        }
+      ],
+      "reasoning": "次第では保留条件性，父亲后续解释为寻找其他方法；不能只凭妹妹起初感受替代父亲明确的说明。",
+      "rejectedInferences": [
+        "奖学金已经获批，因此已保证全部费用无需考虑",
+        "不论任何结果都不准升学，后面的解释也是相同意思"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2506q2": {
+      "answer": "妹妹开始了解护理、反复读资料并主动询问，学校选择仍未定",
+      "ability": "triggerAndProgress",
+      "evidenceSentenceIDs": [
+        "rn2506sa",
+        "rn2506sb",
+        "rn2506se",
+        "rn2506sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2506sb",
+          "text": "何度も読んでいる"
+        },
+        {
+          "sentenceID": "rn2506sf",
+          "text": "決まっていない"
+        }
+      ],
+      "reasoning": "契机引出连续的探索行动，て以来连接说明会后的反复阅读；这些进展并不自动等于已录取或已作最终选择。",
+      "rejectedInferences": [
+        "妹妹已通过全部考试并成为正式护士",
+        "妹妹只是一时起意，没有读资料或向人询问"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2507q1": {
+      "answer": "先做分类牌；收到书后先检查状态，再放到相应桌面区域",
+      "ability": "procedureOrder",
+      "evidenceSentenceIDs": [
+        "rn2507sb",
+        "rn2507sc",
+        "rn2507sd",
+        "rn2507se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2507sc",
+          "text": "本を受け取り次第"
+        },
+        {
+          "sentenceID": "rn2507sd",
+          "text": "見てから並べる順番"
+        }
+      ],
+      "reasoning": "末引出最终方案，次第表示收到便开始处理；后文明确处理还包含检查，不能把及时处理省略成直接上桌。",
+      "rejectedInferences": [
+        "等全部书名抄完，再允许工作人员收到第一本书",
+        "参加者先自行上桌，结束后才补做分类与检查"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2507q2": {
+      "answer": "试读者误以为收下就直接摆出，需要补清中间步骤",
+      "ability": "purpose",
+      "evidenceSentenceIDs": [
+        "rn2507sd",
+        "rn2507se",
+        "rn2507sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2507se",
+          "text": "すぐ机へ出すのだと思った人がいた"
+        },
+        {
+          "sentenceID": "rn2507se",
+          "text": "図を大きくした"
+        }
+      ],
+      "reasoning": "试读暴露遗漏中间步骤的理解，放大图是为了保留流程的准确性，而不是取消检查或宣称活动已完成。",
+      "rejectedInferences": [
+        "工作人员已经取消检查，图应删去所有检查内容",
+        "所有参加者已经读过并准确执行，因此无需修改"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2508q1": {
+      "answer": "前者是先前判断被纠正；后者是天气变化紧接着发生",
+      "ability": "relationDisambiguation",
+      "evidenceSentenceIDs": [
+        "rn2508sb",
+        "rn2508se"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2508sb",
+          "text": "中学校の時の先生だった"
+        },
+        {
+          "sentenceID": "rn2508se",
+          "text": "また急に強く降り出した"
+        }
+      ],
+      "reasoning": "同形かと思ったら／かと思うと需看上下文；一处揭示认错人，一处由また急に承接时间上的变化。",
+      "rejectedInferences": [
+        "前者证实叔叔就是老师；后者表示雨势一直不变",
+        "前者是叔叔离开后老师立刻接替；后者是两地天气的同时对比"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2508q2": {
+      "answer": "毕业照之后长期未见，如今能并坐交谈，但谁改变了尚无定论",
+      "ability": "continuityAndViewpoint",
+      "evidenceSentenceIDs": [
+        "rn2508sc",
+        "rn2508sd",
+        "rn2508sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2508sc",
+          "text": "会っていなかった"
+        },
+        {
+          "sentenceID": "rn2508sf",
+          "text": "すぐには答えを出せなかった"
+        }
+      ],
+      "reasoning": "たきり限定之前未见的期间，本次相遇结束了该状态；结尾保留对改变来源的思考，没有把表情的猜测当成训斥事实。",
+      "rejectedInferences": [
+        "毕业后天天见面，如今因老师训斥而完全停止交谈",
+        "过去就常常并坐聊工作，现在确认只有老师改变"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2509q1": {
+      "answer": "练习按组轮流、收拾完便叫下一组；正式顺序还取决于参加组数",
+      "ability": "triggerVersusDependency",
+      "evidenceSentenceIDs": [
+        "rn2509sc",
+        "rn2509sd",
+        "rn2509sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2509sd",
+          "text": "組の数次第"
+        },
+        {
+          "sentenceID": "rn2509sf",
+          "text": "連絡を待つことも書いておいた"
+        }
+      ],
+      "reasoning": "片付け終わり次第是练习的叫人时点，数次第是正式顺序的决定条件；结尾明确仍待通知，不能把两个次第混读成一个既定安排。",
+      "rejectedInferences": [
+        "练习和正式演出都已无条件固定成今天的顺序",
+        "正式顺序已确定，只有今天是否已练习尚不清楚"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2509q2": {
+      "answer": "几乎在将回答或刚回答的瞬间响起，未必等回答完整结束",
+      "ability": "temporalBoundary",
+      "evidenceSentenceIDs": [
+        "rn2509sb"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2509sb",
+          "text": "答えるか答えないかのうちに"
+        }
+      ],
+      "reasoning": "答えるか答えないかのうちに突出极短间隔，不精确保证完整答复已结束，也不把搬道具解读为对问题的答复。",
+      "rejectedInferences": [
+        "等回答结束很久后才响起，期间已经完成全部排练",
+        "发生在来访者尚未出门的前一天"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2509q3": {
+      "answer": "先用分时练习避免声音干扰，实际试讲后又发现开头语速需调整",
+      "ability": "processAndRevision",
+      "evidenceSentenceIDs": [
+        "rn2509sb",
+        "rn2509sc",
+        "rn2509se",
+        "rn2509sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2509sc",
+          "text": "時間を分けることになった"
+        },
+        {
+          "sentenceID": "rn2509se",
+          "text": "速すぎる"
+        },
+        {
+          "sentenceID": "rn2509sf",
+          "text": "短い間を取ろう"
+        }
+      ],
+      "reasoning": "末引出分时这一解决办法；后段的实际练习又带来语速调整，过程结果与仍可改进的部分同时成立。",
+      "rejectedInferences": [
+        "只是在讨论，尚未实际走上舞台试讲",
+        "已保证正式演出绝无问题，因此不必继续练习"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2510q1": {
+      "answer": "聚会在典礼前，参观教室在典礼后",
+      "ability": "temporalOrder",
+      "evidenceSentenceIDs": [
+        "rn2510sb",
+        "rn2510sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2510sb",
+          "text": "式に先立って開かれた集まり"
+        },
+        {
+          "sentenceID": "rn2510sd",
+          "text": "式の後で教室を見た際"
+        }
+      ],
+      "reasoning": "に先立って明确聚会在先，式の後で明确参观在后；際给参观所处场合，不改变已有先后关系。",
+      "rejectedInferences": [
+        "典礼后先参观，最后才举行文中聚会",
+        "三件事一定在同一瞬间完成"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2510q2": {
+      "answer": "店铺大小是预想被纠正；不同教室是同时存在的对比",
+      "ability": "relationDisambiguation",
+      "evidenceSentenceIDs": [
+        "rn2510sc",
+        "rn2510sd"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2510sc",
+          "text": "前より狭くなった"
+        },
+        {
+          "sentenceID": "rn2510sd",
+          "text": "部屋もあった"
+        }
+      ],
+      "reasoning": "狭くなった纠正“大了”的设想；ある…もあった列举不同房间，并不叙述瞬间改造。",
+      "rejectedInferences": [
+        "朋友先把店变大又马上缩小；同一间教室瞬间换了设备",
+        "两处都证明凡有变化就一定比以前更大"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    },
+    "rn2510q3": {
+      "answer": "店实际上缩小，校内也有不同变化，原句无法准确表达见闻",
+      "ability": "processAndEvaluation",
+      "evidenceSentenceIDs": [
+        "rn2510sc",
+        "rn2510sd",
+        "rn2510se",
+        "rn2510sf"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rn2510se",
+          "text": "実際に見たり聞いたりしたことと違う"
+        },
+        {
+          "sentenceID": "rn2510sf",
+          "text": "別々に書いた"
+        }
+      ],
+      "reasoning": "朋友经过犹豫选择较小店面是明确结果，不可用あげく的常见评价推翻。作者改写是为了让文章符合具体见闻，而非用“大”概括所有变化。",
+      "rejectedInferences": [
+        "因为朋友否认自己搬过店，学校也从未有新校舍",
+        "因为あげく必定失败，任何选择都不能算结果"
+      ],
+      "reviewScope": "Original answer and evidential limits self-reviewed; not independent language review"
+    }
+  },
+  "boundConstructionAnnotations": [
+    {
+      "manuscript": "n2-time-reading-words.tsv",
+      "targetID": "vn2k005",
+      "key": "b",
+      "surface": "方",
+      "reading": "かた"
+    },
+    {
+      "manuscript": "n2-time-reading-words.tsv",
+      "targetID": "vn2k012",
+      "key": "a",
+      "surface": "方",
+      "reading": "かた"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f001",
+      "key": "a",
+      "surface": "際",
+      "reading": "さい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f001",
+      "key": "b",
+      "surface": "際",
+      "reading": "さい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f001",
+      "key": "c",
+      "surface": "際",
+      "reading": "さい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f001",
+      "key": "d",
+      "surface": "際",
+      "reading": "さい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f001",
+      "key": "e",
+      "surface": "際",
+      "reading": "さい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f001",
+      "key": "f",
+      "surface": "際",
+      "reading": "さい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f003",
+      "key": "a",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f003",
+      "key": "b",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f003",
+      "key": "c",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f003",
+      "key": "d",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f003",
+      "key": "e",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f003",
+      "key": "f",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f004",
+      "key": "a",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f004",
+      "key": "b",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f004",
+      "key": "c",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f004",
+      "key": "d",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f004",
+      "key": "e",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f004",
+      "key": "f",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f005",
+      "key": "b",
+      "surface": "時",
+      "reading": "とき"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f006",
+      "key": "a",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f006",
+      "key": "b",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f006",
+      "key": "c",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f006",
+      "key": "d",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f006",
+      "key": "e",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f006",
+      "key": "f",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f007",
+      "key": "a",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f007",
+      "key": "b",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f007",
+      "key": "c",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f007",
+      "key": "d",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f007",
+      "key": "e",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f007",
+      "key": "f",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results.tsv",
+      "targetID": "gn2f009",
+      "key": "f",
+      "surface": "合",
+      "reading": "あ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2501",
+      "key": "c",
+      "surface": "際",
+      "reading": "さい"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2501",
+      "key": "d",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2501",
+      "key": "e",
+      "surface": "際",
+      "reading": "さい"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2502",
+      "key": "b",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2502",
+      "key": "c",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2502",
+      "key": "d",
+      "surface": "合",
+      "reading": "あ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2503",
+      "key": "f",
+      "surface": "時",
+      "reading": "とき"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2503",
+      "key": "f",
+      "surface": "時",
+      "reading": "とき"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2504",
+      "key": "b",
+      "surface": "まま",
+      "reading": "まま"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2504",
+      "key": "c",
+      "surface": "ある",
+      "reading": "ある"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2504",
+      "key": "d",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2505",
+      "key": "a",
+      "surface": "時",
+      "reading": "とき"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2506",
+      "key": "d",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2506",
+      "key": "d",
+      "surface": "方",
+      "reading": "かた"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2507",
+      "key": "b",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2507",
+      "key": "c",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2507",
+      "key": "c",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2508",
+      "key": "b",
+      "surface": "時",
+      "reading": "とき"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2508",
+      "key": "e",
+      "surface": "出",
+      "reading": "だ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2508",
+      "key": "e",
+      "surface": "直",
+      "reading": "なお"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2509",
+      "key": "c",
+      "surface": "末",
+      "reading": "すえ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2509",
+      "key": "c",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2509",
+      "key": "d",
+      "surface": "次第",
+      "reading": "しだい"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2509",
+      "key": "e",
+      "surface": "直",
+      "reading": "なお"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2509",
+      "key": "f",
+      "surface": "方",
+      "reading": "かた"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2510",
+      "key": "b",
+      "surface": "先立",
+      "reading": "さきだ"
+    },
+    {
+      "manuscript": "n2-time-and-results-readings.tsv",
+      "targetID": "rn2510",
+      "key": "d",
+      "surface": "際",
+      "reading": "さい"
+    }
+  ],
+  "boundConstructionScope": {
+    "方": "gn419 action-method suffix",
+    "際": "gn2f001",
+    "先立": "gn2f003",
+    "次第": "gn2f004 immediate action or gn2f006 dependency as locally specified",
+    "時": "gn411 time construction",
+    "末": "gn2f007 process/result",
+    "まま": "gn339 retained state",
+    "ある": "prenomial indefiniteある+日, not the existential lexical meaning",
+    "出": "gn468 sudden beginning suffix",
+    "直": "gn3b027 redo suffix",
+    "合": "gn306 reciprocal-action suffix; not the independent dictionary senses of取り合う"
   }
 }

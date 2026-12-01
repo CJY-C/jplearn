@@ -1,0 +1,892 @@
+{
+  "status": "Unregistered original word and sense draft; selected primary facts checked, independent Japanese review0",
+  "registered": false,
+  "checkedDate": "2026-12-01",
+  "baselineCommit": "6ff383954f72d4af84aba0a47aa5bea0784a1182",
+  "baselineResourceSHA256": "e71c808cf22c9c187711c54fead24a9204954f093404052ca2fe348ebc64353b",
+  "dictionary": {
+    "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+    "distributionDate": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36",
+    "license": "CC BY-SA4.0",
+    "scope": "Selected spelling, pronunciation, part of speech and sense restrictions. Original Chinese and contexts, no copied upstream examples or full definitions."
+  },
+  "communityReferenceCommit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+  "sourceSHA256": {
+    "n4-time-foundation-words.tsv": "d45b60e28bd86558393e5e7f765c74e5827ff9e8fb4b68743d96164eae191b26",
+    "n3-time-foundation-words.tsv": "ab24a93d7ea73ed68bd579ce1294668f5df5008506f87eda9784ff3fd62fb7bd",
+    "n2-time-reading-words.tsv": "6644dc1e430407812faf378bea9868957602c6f235a265681b148c126ae30242"
+  },
+  "wordTargets": 21,
+  "newWordRoots": 20,
+  "n4FoundationRoots": 1,
+  "n3FoundationRoots": 5,
+  "n2Roots": 14,
+  "additionalWordSenses": 1,
+  "originalContexts": 42,
+  "wordEntries": [
+    {
+      "itemID": "vn4v001",
+      "text": "代わり",
+      "primaryReading": "かわり",
+      "acceptedReadings": [],
+      "level": "N4",
+      "authoredMeaning": "替代物、替换；代替原有的人或事物的东西或安排",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1590770,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "代わり",
+        "替わり",
+        "代り",
+        "替り"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かわり",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N4"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn3x001",
+      "text": "記念",
+      "primaryReading": "きねん",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "纪念；为记住某人或某事而作的活动或表示",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1223340,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "記念",
+        "紀念"
+      ],
+      "readingFacts": [
+        {
+          "reading": "きねん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N3"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn3x002",
+      "text": "式",
+      "primaryReading": "しき",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "仪式、典礼；为某事依一定程序举行的正式活动",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1319060,
+      "senseOrdinals": [
+        2
+      ],
+      "spellings": [
+        "式"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N3"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn3x003",
+      "text": "方",
+      "primaryReading": "ほう",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "方向、一带；某物所朝或所在的一边",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1516930,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "方"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ほう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N3"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn3x004",
+      "text": "進学",
+      "primaryReading": "しんがく",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "升学；结束一个学习阶段后进入更高阶段的学校学习",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1366010,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "進学"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しんがく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N3"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn3x005",
+      "text": "間",
+      "primaryReading": "ま",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "间隙、停顿；动作或话语之间留出的短暂时间",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1215240,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "間"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ま",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N3"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k001",
+      "text": "そろう",
+      "primaryReading": "そろう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "齐备、到齐；所需物品或人员全部具备",
+      "authoredPartOfSpeech": "五段自动词",
+      "entryID": 1406110,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "揃う"
+      ],
+      "readingFacts": [
+        {
+          "reading": "そろう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'u' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "existingRootIDs": [
+        "vn3k065"
+      ],
+      "newRootCredit": false
+    },
+    {
+      "itemID": "vn2k002",
+      "text": "押し付ける",
+      "primaryReading": "おしつける",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "强加、推给；不顾对方意愿把任务、责任或想法塞给对方",
+      "authoredPartOfSpeech": "一段他动词",
+      "entryID": 1180360,
+      "senseOrdinals": [
+        2
+      ],
+      "spellings": [
+        "押し付ける",
+        "押しつける",
+        "押付ける"
+      ],
+      "readingFacts": [
+        {
+          "reading": "おしつける",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "Ichidan verb",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k003",
+      "text": "看護",
+      "primaryReading": "かんご",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "护理、照护；照料病人或需要医护帮助的人",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1213810,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "看護"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かんご",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N1"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k004",
+      "text": "母校",
+      "primaryReading": "ぼこう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "母校；自己曾就读并毕业的学校",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1515040,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "母校"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぼこう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N1"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k005",
+      "text": "打ち合わせ",
+      "primaryReading": "うちあわせ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "碰头商议、事前协调；为工作或活动预先确认安排",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1588140,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "打ち合わせ",
+        "打合せ",
+        "打ち合せ",
+        "打合わせ",
+        "打ちあわせ",
+        "うち合わせ"
+      ],
+      "readingFacts": [
+        {
+          "reading": "うちあわせ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k006",
+      "text": "まとまる",
+      "primaryReading": "まとまる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "理清、成形；思路或内容得到整理，成为有条理的整体",
+      "authoredPartOfSpeech": "五段自动词",
+      "entryID": 1611640,
+      "senseOrdinals": [
+        3
+      ],
+      "spellings": [
+        "纏まる"
+      ],
+      "readingFacts": [
+        {
+          "reading": "まとまる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 3,
+          "pos": [
+            "Godan verb with 'ru' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k007",
+      "text": "折り目",
+      "primaryReading": "おりめ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "折痕、褶线；纸或布等折叠后形成的线痕",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1589490,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "折り目",
+        "折目"
+      ],
+      "readingFacts": [
+        {
+          "reading": "おりめ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k008",
+      "text": "使い道",
+      "primaryReading": "つかいみち",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "用途；钱、物品或资源可以用来做什么",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1305900,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "使い道",
+        "使い途",
+        "使いみち"
+      ],
+      "readingFacts": [
+        {
+          "reading": "つかいみち",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N1"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k009",
+      "text": "拍子",
+      "primaryReading": "ひょうし",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "节拍、拍子；音乐或有规律动作的节奏单位",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1583030,
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "spellings": [
+        "拍子"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ひょうし",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k010",
+      "text": "書き出す",
+      "primaryReading": "かきだす",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "逐项写出、写到纸面上；把想法、内容等列出来",
+      "authoredPartOfSpeech": "五段他动词",
+      "entryID": 1343800,
+      "senseOrdinals": [
+        2
+      ],
+      "spellings": [
+        "書き出す",
+        "書出す",
+        "書きだす"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かきだす",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "Godan verb with 'su' ending",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k011",
+      "text": "担任",
+      "primaryReading": "たんにん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "班主任；负责某个班级的教师",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1418200,
+      "senseOrdinals": [
+        2
+      ],
+      "spellings": [
+        "担任"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たんにん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k012",
+      "text": "実習",
+      "primaryReading": "じっしゅう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "实习、实作训练；通过实际操作学习知识或技能",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1321200,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "実習"
+      ],
+      "readingFacts": [
+        {
+          "reading": "じっしゅう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k013",
+      "text": "願書",
+      "primaryReading": "がんしょ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "申请书；为入学等事项提出的书面申请",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1218050,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "願書"
+      ],
+      "readingFacts": [
+        {
+          "reading": "がんしょ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N1"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k014",
+      "text": "文房具",
+      "primaryReading": "ぶんぼうぐ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "文具；书写、学习或办公时使用的笔、纸等用品",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1505620,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "文房具"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぶんぼうぐ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    },
+    {
+      "itemID": "vn2k015",
+      "text": "校舎",
+      "primaryReading": "こうしゃ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "校舍；学校中用于教学等活动的建筑",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1279540,
+      "senseOrdinals": [
+        1
+      ],
+      "spellings": [
+        "校舎",
+        "校しゃ"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こうしゃ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": []
+        }
+      ],
+      "communityLevels": [
+        "N2"
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true
+    }
+  ],
+  "levelPolicy": "Project reading order, not an official JLPT word-list claim. Community N1 and unlisted facts are retained. The N4 root, five N3 roots and the additionalそろうsense do not offset the N2 word-root quota.",
+  "decisions": [
+    "そろう complete/all present is a new meaning of existing vn3k065, not a new root. Same spelling and reading share reading review.",
+    "方ほう direction has a distinct checked entry and pronunciation from polite-person方かた; no automatic mastery transfer.",
+    "取り合う in連絡を取り合う uses taught reciprocal grammar gn306, not dictionary senses of fighting or ignoring.",
+    "記念日／記念 and看護師／看護 share components, but related spelling alone never proves independent contextual recall.",
+    "No retrospective word associations, target histories or registered resources altered."
+  ],
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false
+}
