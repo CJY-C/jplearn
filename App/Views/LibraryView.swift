@@ -49,6 +49,8 @@ struct ItemDetailView: View {
     @EnvironmentObject private var model: AppModel
     @Environment(\.dismiss) private var dismiss
     let item: KnowledgeItem
+    @State private var showKatakanaReading = false
+    private var isKatakana: Bool { ReadingAnnotations.isKatakana(item.text) }
     @AppStorage("showRomaji") private var showRomaji = false
     @AppStorage("voiceID") private var voiceID = ""
     @State private var note = ""
@@ -57,10 +59,15 @@ struct ItemDetailView: View {
         List {
             Section {
                 Text(item.text).font(.largeTitle)
-                if !item.reading.isEmpty { Text(item.reading).font(.title3).foregroundColor(.secondary) }
-                if showRomaji && !item.romaji.isEmpty { Text(item.romaji).foregroundColor(.secondary) }
-                if let alternatives = item.acceptedReadings, !alternatives.isEmpty {
-                    Text("也读作：" + alternatives.joined(separator: "、")).font(.callout).foregroundColor(.secondary)
+                if isKatakana {
+                    KatakanaReadingControl(isOn: $showKatakanaReading, identifier: "library.katakanaFurigana")
+                }
+                if !isKatakana || showKatakanaReading {
+                    if !item.reading.isEmpty { Text(item.reading).font(.title3).foregroundColor(.secondary) }
+                    if showRomaji && !item.romaji.isEmpty { Text(item.romaji).foregroundColor(.secondary) }
+                    if let alternatives = item.acceptedReadings, !alternatives.isEmpty {
+                        Text("也读作：" + alternatives.joined(separator: "、")).font(.callout).foregroundColor(.secondary)
+                    }
                 }
                 Text(item.meaning).font(.headline)
                 if let accents = item.pitchAccents, !accents.isEmpty {
@@ -104,7 +111,12 @@ struct ItemDetailView: View {
             let examples = item.exampleSentenceIDs?.compactMap { model.pack.sentence($0) } ??
                 model.pack.sentences.filter { $0.segments.contains { $0.itemID == item.id } }
             if !examples.isEmpty {
-                Section(header: Text("例句")) { ForEach(Array(examples.prefix(3))) { SentenceView(sentence: $0) } }
+                Section(header: Text("例句")) {
+                    ForEach(Array(examples.prefix(3))) {
+                        SentenceView(sentence: $0, katakanaReading: isKatakana ? $showKatakanaReading : nil,
+                            showsKatakanaControl: !isKatakana)
+                    }
+                }
             }
             Section(header: Text("参考资料")) {
                 if let excerpt = item.referenceExcerpt {
@@ -128,6 +140,7 @@ struct ItemDetailView: View {
             }
             .onAppear { note = model.snapshot.note(item.id) }
             .onChange(of: note) { _ in saved = false }
+            .onDisappear { model.speech.stop() }
             .alert("操作未完成", isPresented: Binding(get: { model.errorMessage != nil }, set: { if !$0 { model.errorMessage = nil } })) {
                 Button("好", role: .cancel) { model.errorMessage = nil }
             } message: { Text(model.errorMessage ?? "") }
@@ -135,7 +148,7 @@ struct ItemDetailView: View {
     private func speak(slow: Bool) {
         let sample = model.pack.exercises.first { $0.targetID == item.id }
             .flatMap { model.pack.sentence($0.sentenceID) }
-        let text = item.kind == "word" ? item.reading : (sample?.speechText ?? sample?.text ?? "")
+        let text = item.kind == "word" ? item.reading : (sample.map { SpeechText.sentence($0) } ?? "")
         guard !text.isEmpty else { return }
         model.perform { try model.speech.speak(text, slow: slow, voiceID: voiceID) }
     }

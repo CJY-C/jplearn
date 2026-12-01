@@ -94,6 +94,43 @@ final class SmallScreenTests: XCTestCase {
         screenshot("SE3-Recall")
     }
 
+    @MainActor func testKatakanaWordAnnotationStartsOffAndTurningItOffKeepsAssistance() {
+        launch(wordID: "vn5001")
+        app.buttons["today.start"].tap()
+        let toggle = app.switches["study.katakanaFurigana"]
+        visible(toggle)
+        XCTAssertEqual(toggle.value as? String, "0")
+        XCTAssertFalse(app.staticTexts["study.wordReadingGuide"].exists)
+        toggle.tap()
+        XCTAssertEqual(toggle.value as? String, "1")
+        XCTAssertTrue(app.staticTexts["study.wordReadingGuide"].waitForExistence(timeout: 5))
+        toggle.tap()
+        XCTAssertEqual(toggle.value as? String, "0")
+        app.buttons["study.reveal"].tap()
+        visible(app.buttons["study.continue"])
+        XCTAssertFalse(app.buttons["study.grade.3"].exists)
+        screenshot("SE3-Katakana-Annotation-Manual")
+    }
+
+    @MainActor func testReadingKatakanaToggleAndAudioKeepAnswerButtonsFixed() {
+        launch(readingID: "rn5001")
+        app.buttons["today.start"].tap()
+        let toggle = app.switches["study.katakanaFurigana"]
+        visible(toggle)
+        XCTAssertEqual(toggle.value as? String, "0")
+        visible(app.buttons["study.readingAudio.play"])
+        visible(app.buttons["study.readingAudio.slow"])
+        XCTAssertTrue(app.buttons["study.readingAudio.stop"].exists)
+        visibleChoices()
+        let fixed = app.buttons["study.choice.0"].frame
+        toggle.tap()
+        XCTAssertEqual(toggle.value as? String, "1")
+        XCTAssertEqual(fixed, app.buttons["study.choice.0"].frame)
+        toggle.tap()
+        visibleChoices()
+        screenshot("SE3-Reading-Katakana-And-Audio")
+    }
+
     @MainActor func testReadingFuriganaSwitchStartsOffAndDoesNotMoveAnswerButtons() {
         launch(readingID: "r025")
         app.buttons["today.start"].tap()

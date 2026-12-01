@@ -168,6 +168,7 @@ private struct RecallCard: View {
     @State private var revealed = false
     @State private var assisted = false
     @State private var typedCorrect: Bool?
+    @State private var showKatakanaReading = false
     @FocusState private var typing: Bool
     @ScaledMetric(relativeTo: .largeTitle) private var wordSize: CGFloat = 42
     private var needsAgain: Bool { assisted || previouslyAssisted || typedCorrect == false }
@@ -178,8 +179,15 @@ private struct RecallCard: View {
         return model.pack.sentence(id)
     }
     private var readingContext: AnnotatedSentence? {
-        guard skill == .reading, revealed, let id = item.exampleSentenceIDs?.first else { return nil }
+        guard revealed, senseContext == nil, let id = item.exampleSentenceIDs?.first else { return nil }
         return model.pack.sentence(id)
+    }
+    private var isKatakana: Bool { ReadingAnnotations.isKatakana(item.text) }
+    private var wordSegments: [RubySegment] {
+        ReadingAnnotations.wordSegments(item)
+    }
+    private var hasKatakana: Bool {
+        isKatakana || ReadingAnnotations.hasKatakana(in: (senseContext ?? readingContext)?.segments ?? [])
     }
 
     var body: some View {
@@ -187,11 +195,17 @@ private struct RecallCard: View {
             VStack(alignment: .leading, spacing: compact ? 10 : 16) {
                 HStack {
                     Text(skill.title).font(.caption.weight(.medium)).foregroundColor(.secondary)
+                    if assisted || previouslyAssisted { AssistanceLabel() }
                     Spacer()
+                    if hasKatakana && !typing {
+                        KatakanaReadingControl(isOn: $showKatakanaReading) {
+                            if !revealed { onAssistance(); assisted = true }
+                        }
+                    }
                     Text(item.level).font(.caption).foregroundColor(.secondary)
                 }
-                if skill == .meaning || revealed {
-                    RubyText(segments: WordReadingGuide.segments(text: item.text, reading: item.reading, itemID: item.id),
+                if skill == .meaning || revealed || showKatakanaReading {
+                    RubyText(segments: wordSegments, showKatakanaReading: showKatakanaReading,
                              pointSize: compact ? 34 : 42)
                         .accessibilityIdentifier("study.wordReadingGuide")
                 } else {
@@ -201,23 +215,30 @@ private struct RecallCard: View {
                 if skill == .reading && !revealed, let cue = item.readingCue {
                     Text(cue).font(.subheadline).foregroundColor(.secondary)
                 }
-                if skill == .meaning || revealed {
+                if (skill == .meaning || revealed) && (!isKatakana || showKatakanaReading || revealed) {
                     HStack(spacing: 8) {
                         VStack(alignment: .leading, spacing: 3) {
-                            Text(item.reading).font(.title3).foregroundColor(.secondary)
-                            if revealed, let alternatives = item.acceptedReadings, !alternatives.isEmpty {
-                                Text("也读作：" + alternatives.joined(separator: "、")).font(.caption).foregroundColor(.secondary)
+                            if !isKatakana || showKatakanaReading {
+                                Text(item.reading).font(.title3).foregroundColor(.secondary)
+                                if revealed, let alternatives = item.acceptedReadings, !alternatives.isEmpty {
+                                    Text("也读作：" + alternatives.joined(separator: "、")).font(.caption).foregroundColor(.secondary)
+                                }
+                                if revealed && showRomaji && !item.romaji.isEmpty { Text(item.romaji).font(.caption).foregroundColor(.secondary) }
                             }
-                            if revealed && showRomaji && !item.romaji.isEmpty { Text(item.romaji).font(.caption).foregroundColor(.secondary) }
                         }
                         Spacer()
                         if revealed { speechButton(slow: false); speechButton(slow: true) }
                     }
                 }
                 if let context = senseContext {
-                    RubyText(segments: context.segments)
+                    RubyText(segments: context.segments, showKatakanaReading: showKatakanaReading)
                         .accessibilityIdentifier("study.senseContext")
                         .accessibilityHint("根据例句回想这个用法的词义")
+                    SpeechControls(speech: model.speech, title: "朗读例句", sourceID: "sentence:" + context.id,
+                        identifier: "study.exampleAudio", onPlay: {
+                            if !revealed { onAssistance(); assisted = true }
+                        }) { SpeechText.sentence(context) }
+                    if revealed { Text(context.translation).font(.callout).foregroundColor(.secondary) }
                 }
                 if revealed {
                     Divider().padding(.vertical, 2)
@@ -229,9 +250,11 @@ private struct RecallCard: View {
                             .font(.caption).foregroundColor(.accentColor)
                     }
                     if let context = readingContext {
-                        Text("放回句子里认读").font(.caption.weight(.medium)).foregroundColor(.secondary)
-                        RubyText(segments: context.segments, emphasizedItemID: item.id)
+                        Text(skill == .reading ? "放回句子里认读" : "放回句子里理解").font(.caption.weight(.medium)).foregroundColor(.secondary)
+                        RubyText(segments: context.segments, showKatakanaReading: showKatakanaReading, emphasizedItemID: item.id)
                             .accessibilityIdentifier("study.readingContext")
+                        SpeechControls(speech: model.speech, title: "朗读例句", sourceID: "sentence:" + context.id,
+                            identifier: "study.exampleAudio") { SpeechText.sentence(context) }
                         Text(context.translation).font(.callout).foregroundColor(.secondary)
                     }
                 } else {
@@ -257,7 +280,8 @@ private struct RecallCard: View {
                     .buttonStyle(StudyPrimaryButtonStyle()).accessibilityIdentifier("study.reveal")
             } else if needsAgain {
                 VStack(spacing: 8) {
-                    Text("这项会安排再次练习").font(.caption).foregroundColor(.secondary)
+                    Text(assisted || previouslyAssisted ? "本轮用了辅助，之后再独立回想" : "这项会安排再次练习")
+                        .font(.caption).foregroundColor(.secondary)
                     Button("继续") { onAnswer(1, assisted || previouslyAssisted) }
                         .buttonStyle(StudyPrimaryButtonStyle()).accessibilityIdentifier("study.continue")
                 }
@@ -309,6 +333,7 @@ private struct StructureCard: View {
     @State private var showHint = false
     @State private var selected: KnowledgeItem?
     @State private var choice: Int?
+    @State private var showKatakanaReading = false
     private var usedHelp: Bool { assisted || previouslyAssisted }
 
     var body: some View {
@@ -316,12 +341,25 @@ private struct StructureCard: View {
         // Short examples fit without a gesture; only the upper area can scroll.
         StudyCardLayout(scrolling: true) { compact in
             VStack(alignment: .leading, spacing: compact ? 10 : 16) {
-                Text(exercise.transfer ? "换个句子试试" : "读懂句子").font(.caption.weight(.medium)).foregroundColor(.secondary)
-                RubyText(segments: sentence.segments) { lookup($0) }
+                HStack {
+                    Text(exercise.transfer ? "换个句子试试" : "读懂句子").font(.caption.weight(.medium)).foregroundColor(.secondary)
+                    if usedHelp { AssistanceLabel() }
+                    Spacer()
+                    if ReadingAnnotations.hasKatakana(in: sentence.segments) {
+                        KatakanaReadingControl(isOn: $showKatakanaReading) {
+                            if choice == nil { onAssistance(); assisted = true }
+                        }
+                    }
+                }
+                RubyText(segments: sentence.segments, showKatakanaReading: showKatakanaReading) { lookup($0) }
                 Text(exercise.prompt).font(.headline).fixedSize(horizontal: false, vertical: true)
                 HStack {
                     LookupMenu(sentenceIDs: [sentence.id]) { lookup($0) }
                     Spacer()
+                    SpeechControls(speech: model.speech, title: "朗读例句", sourceID: "sentence:" + sentence.id,
+                        identifier: "study.sentenceAudio", compact: true, onPlay: {
+                            if choice == nil { onAssistance(); assisted = true }
+                        }) { SpeechText.sentence(sentence) }
                     if choice == nil {
                         Button("提示") { onAssistance(); showHint = true; assisted = true }
                             .buttonStyle(StudyQuietButtonStyle())
@@ -366,9 +404,15 @@ private struct ReadingCard: View {
     let onAssistance: () -> Void
     @State private var assisted = false
     @State private var showReading = false
+    @State private var showKatakanaReading = false
     @State private var selected: KnowledgeItem?
     @State private var choice: Int?
-    private var usedHelp: Bool { assisted || previouslyAssisted || showReading }
+    private var usedHelp: Bool { assisted || previouslyAssisted || showReading || showKatakanaReading }
+    private var hasKatakana: Bool {
+        reading.sentenceIDs.compactMap { model.pack.sentence($0) }.contains {
+            ReadingAnnotations.hasKatakana(in: $0.segments)
+        }
+    }
     private var index: Int { model.checkpoint?.questionIndex ?? 0 }
     private var question: ReadingQuestion { reading.allQuestions[min(index, reading.allQuestions.count - 1)] }
 
@@ -380,8 +424,8 @@ private struct ReadingCard: View {
                 LookupMenu(sentenceIDs: reading.sentenceIDs) { lookup($0) }
             }.padding(.horizontal, 18).padding(.bottom, 8)
             HStack {
-                Text("假名注音").font(.subheadline).accessibilityHidden(true)
-                Spacer()
+                Text("假名注音").font(.caption).accessibilityHidden(true)
+                if !hasKatakana { Spacer() }
                 Toggle("假名注音", isOn: $showReading)
                     .labelsHidden().tint(.accentColor)
                     .fixedSize().frame(minHeight: 44)
@@ -389,6 +433,12 @@ private struct ReadingCard: View {
                     .onChange(of: showReading) { enabled in
                         if enabled { onAssistance(); assisted = true }
                     }
+                if hasKatakana {
+                    Spacer(minLength: 12)
+                    KatakanaReadingControl(isOn: $showKatakanaReading) {
+                        onAssistance(); assisted = true
+                    }
+                }
             }.frame(minHeight: 44).padding(.horizontal, 18).padding(.bottom, 4)
             let readiness = ReadingReadiness.assess(reading, pack: model.pack, knowledge: model.readingKnowledge)
             Text("实词覆盖 \(readiness.percentage)% · 待学 \(readiness.unfamiliarWords.count) 词")
@@ -403,6 +453,13 @@ private struct ReadingCard: View {
             ScrollViewReader { proxy in
                 ScrollView {
                     VStack(alignment: .leading, spacing: 12) {
+                        HStack {
+                            SpeechControls(speech: model.speech, title: "朗读全文", sourceID: "reading:" + reading.id,
+                                identifier: "study.readingAudio", onPlay: {
+                                    if choice == nil { onAssistance(); assisted = true }
+                                }) { try SpeechText.reading(reading, pack: model.pack) }
+                            if usedHelp { AssistanceLabel() }
+                        }
                         if !readiness.missingRuleIDs.isEmpty {
                             Text("需复测规则或特殊读法：" + readiness.missingRuleIDs.compactMap { id in
                                 model.pack.learningRules?.first { $0.id == id }?.title
@@ -410,7 +467,8 @@ private struct ReadingCard: View {
                                 .font(.caption).foregroundColor(.secondary)
                         }
                         ForEach(reading.sentenceIDs.compactMap { model.pack.sentence($0) }) { sentence in
-                            RubyText(segments: sentence.segments, showReading: showReading) { lookup($0) }
+                            RubyText(segments: sentence.segments, showReading: showReading,
+                                showKatakanaReading: showKatakanaReading) { lookup($0) }
                                 .background(choice != nil && reading.questions != nil && question.evidenceSentenceIDs.contains(sentence.id)
                                     ? Color.accentColor.opacity(0.08) : Color.clear)
                         }
@@ -458,6 +516,7 @@ private struct ReadingCard: View {
         }
         .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
         .onChange(of: index) { _ in choice = nil }
+        .onDisappear { model.speech.stop() }
     }
     private func lookup(_ id: String) {
         if choice == nil { onAssistance(); assisted = true }
