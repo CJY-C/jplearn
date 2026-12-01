@@ -1,0 +1,52 @@
+{
+  "status": "Reference facts only; no source examples or full text bundled",
+  "checkedDate": "2026-12-01",
+  "references": [
+    {
+      "id": "noda2025comprehension",
+      "title": "野田尚史（2025）：日本語学習者による日本語の理解過程――理解困難点と推測技術――",
+      "url": "https://www.jstage.jst.go.jp/article/pragmatics/26/0/26_1/_article/-char/ja/",
+      "checkedScope": "仅核对HTML摘要和出版信息。背景知识可能导致误读，前后语法与语境也可支持推断；不作为本应用学习效果的因果证明。",
+      "attribution": "仅核对HTML摘要和出版信息。背景知识可能导致误读，前后语法与语境也可支持推断；不作为本应用学习效果的因果证明。"
+    },
+    {
+      "id": "fujiwara2019reference",
+      "title": "藤原未雪（2019）：小説の文章理解における登場人物を指示する要素の読み誤り",
+      "url": "https://www.jstage.jst.go.jp/article/jtje/21/0/21_21/_article/-char/ja/",
+      "checkedScope": "核对摘要、出版信息及PDF第1–2页，未声称通读8页。人物指示要素须连同周围句子理解；不复制所引小说、研究材料或例句。",
+      "attribution": "核对摘要、出版信息及PDF第1–2页，未声称通读8页。人物指示要素须连同周围句子理解；不复制所引小说、研究材料或例句。"
+    }
+  ],
+  "sourceScope": [
+    {
+      "id": "noda2025comprehension",
+      "publicationDate": "2025-03-31",
+      "webPublicationDate": "2025-04-09",
+      "doi": "10.60414/pragmatics.26.0_1",
+      "read": "HTML abstract and metadata only",
+      "notRead": "19-page full paper",
+      "methodScope": "Learners explained comprehension in their first language; observational analysis, not an app intervention trial"
+    },
+    {
+      "id": "fujiwara2019reference",
+      "publicationDate": "2019-12-31",
+      "webPublicationDate": "2022-01-01",
+      "doi": "10.11448/jtje.21.21",
+      "pdfURL": "https://www.jstage.jst.go.jp/article/jtje/21/0/21_21/_pdf",
+      "read": "HTML abstract, metadata and PDF pages1–2 (printed21–22)",
+      "notRead": "PDF pages3–8",
+      "methodScope": "39 advanced university learners across three first-language groups; findings cannot certify this app or a JLPT level"
+    }
+  ],
+  "designDecisions": [
+    "Original recall, third-person scene and embedded-diary settings compare speaker, observer, time and evidence.",
+    "Questions require textual evidence; neither the nearest name nor familiarity with a story trope replaces the local context.",
+    "Explicit observation, a character's expectation and later testimony stay distinct; not every third-person narrator is limited to one character.",
+    "自分 is interpreted within these authored contexts; no universal nearest-subject or nearest-noun rule is taught.",
+    "The two invented personal names remain declared unknown occurrences and do not gain vocabulary mastery.",
+    "2019 is the publication year,2022 is web release; the2025 source is recent contextual research, not a proven speed-up intervention."
+  ],
+  "bundledFullTexts": false,
+  "copiedSourceExamples": false,
+  "independentLanguageReviews": 0
+}
