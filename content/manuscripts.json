@@ -555,6 +555,37 @@
       "kind": "reading",
       "source": "n2-narrative-perspective-readings.tsv",
       "batch": "111-n2-narrative-perspective-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n4-time-foundation-words.tsv",
+      "batch": "112-n4-time-foundation-words.json"
+    },
+    {
+      "kind": "word",
+      "source": "n3-time-foundation-words.tsv",
+      "batch": "113-n3-time-foundation-words.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-time-reading-words.tsv",
+      "batch": "114-n2-time-reading-words.json"
+    },
+    {
+      "kind": "grammar",
+      "source": "n2-time-and-results.tsv",
+      "batch": "115-n2-time-and-results.json"
+    },
+    {
+      "kind": "reading",
+      "source": "n2-time-and-results-readings.tsv",
+      "batch": "116-n2-time-and-results-readings.json"
+    }
+  ],
+  "vocabularySnapshots": [
+    {
+      "throughSource": "n2-narrative-perspective-readings.tsv",
+      "wordSourcesThrough": "n2-possibility-reading-words.tsv"
     }
   ]
 }
