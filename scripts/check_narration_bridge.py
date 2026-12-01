@@ -39,6 +39,28 @@ def previous(path):
     return subprocess.check_output(['git', 'show', BASELINE + ':' + path], cwd=ROOT)
 
 
+@lru_cache(maxsize=1)
+def handoff_checkpoint():
+    path = ROOT / 'content/source-checks/n2-time-chapter.json'
+    if not path.exists():
+        return None
+    from check_n2_time import check_prior_changes as check_time
+    ledger = json.loads(path.read_text())
+    assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (
+        '6ff383954f72d4af84aba0a47aa5bea0784a1182',
+        'e71c808cf22c9c187711c54fead24a9204954f093404052ca2fe348ebc64353b')
+    # A historical snapshot is valid only after the live successor has passed.
+    check_time()
+    return ledger['baselineCommit']
+
+
+def handoff_data(path):
+    checkpoint = handoff_checkpoint()
+    if checkpoint is None:
+        return (ROOT / path).read_bytes()
+    return subprocess.check_output(['git', 'show', checkpoint + ':' + path], cwd=ROOT)
+
+
 def source_path():
     authored = ROOT / 'content/authoring' / MANUSCRIPT
     staged = ROOT / 'content/staging' / MANUSCRIPT
@@ -203,7 +225,7 @@ def source_review():
     bridge['readingIDs'] = IDS
     expected_manifest = dict(manifest, entries=manifest['entries'] + [ENTRY])
     for name, meta in [('catalog.json', catalog), ('syllabus.json', syllabus), ('manuscripts.json', expected_manifest)]:
-        actual = (ROOT / 'content' / name).read_bytes()
+        actual = handoff_data('content/' + name)
         if registered:
             assert json.loads(actual) == meta, (name, 'unexpected registered metadata change')
         else:
@@ -212,8 +234,8 @@ def source_review():
     next_config = config.decode().replace('MARKETING_VERSION = 0.21.0', 'MARKETING_VERSION = 0.22.0').replace(
         'CURRENT_PROJECT_VERSION = 32', 'CURRENT_PROJECT_VERSION = 33').encode()
     assert next_config != config
-    assert (ROOT / 'Version.xcconfig').read_bytes() == (next_config if registered else config)
-    actual = (ROOT / RESOURCE).read_bytes()
+    assert handoff_data('Version.xcconfig') == (next_config if registered else config)
+    actual = handoff_data(RESOURCE)
     if registered:
         assert json.loads(actual) == expected, 'Narration or historical resource differs from reconstruction'
     else:
@@ -232,13 +254,18 @@ def check_sources():
 
 
 def check_prior_changes(current=None):
+    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    later = None
+    if (ROOT / 'content/source-checks/n2-time-chapter.json').exists():
+        from check_n2_time import check_prior_changes as check_time
+        later = check_time(actual)
+        actual = json.loads(handoff_data(RESOURCE))
     expected, batch, summary = source_review()
     assert summary['registered'] is True
     ledger = json.loads(LEDGER.read_text())
     assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (BASELINE, BASELINE_SHA256)
-    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     assert actual == expected, 'Narration bridge or historical course differs from reconstruction'
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger['runtimeSHA256']
+    assert sha(handoff_data(RESOURCE)) == ledger['runtimeSHA256']
     assert ledger['manuscripts'] == [MANUSCRIPT] and ledger['manifestAdditions'] == [ENTRY]
     assert ledger['versionChange'] == VERSION_CHANGE
     assert ledger['newSourceSHA256'] == {MANUSCRIPT: sha(source_path().read_bytes())}
@@ -249,6 +276,7 @@ def check_prior_changes(current=None):
     assert json.loads((ROOT / 'content/batches' / ENTRY['batch']).read_text()) == batch
     return dict(baselineCommit=BASELINE, oldSourcesChecked=109, newReadings=3,
                 changedOldAssociations=0, allOldCollectionsPreserved=True,
+                subsequentTimeChapterVerified=bool(later),
                 reviewedTopLevelChanges=['version'])
 
 

@@ -1,6 +1,6 @@
 {
-  "status": "Unregistered original draft:12 functions/72 contexts,21 word targets/42 contexts,10 readings/22 questions; independent Japanese review pending",
-  "registered": false,
+  "status": "Registered original time/results trial:12 functions,21 word targets,10 readings; independent Japanese review0",
+  "registered": true,
   "baselineCommit": "6ff383954f72d4af84aba0a47aa5bea0784a1182",
   "baselineResourceSHA256": "e71c808cf22c9c187711c54fead24a9204954f093404052ca2fe348ebc64353b",
   "independentLanguageReviews": 0,
@@ -113,39 +113,26 @@
     "vn3d122": "次第に gradual change; not the other次第 constructions",
     "gn3b014": "time+ぶり basic repeat-after-interval; richer attested uses need scope review"
   },
-  "newRootCredit": 0,
-  "priorSnapshotUnchanged": true,
+  "newRootCredit": 20,
   "sourceConflictDecision": "Do not use an unqualified V+に際して ban; require local interpretation questions instead of forcing near-synonyms into exclusive blanks.",
   "pending": [
     "independent Japanese language review (currently0)",
-    "register batches with live historical handoff only after complete content verification",
-    "curriculum manifest/syllabus/runtime integration and required regression checks",
-    "native0.22/device checks; no build requested for these drafts"
+    "native0.22/device checks; no build requested for this chapter"
   ],
   "sourceSHA256": {
-    "n4-time-foundation-words.tsv": "d45b60e28bd86558393e5e7f765c74e5827ff9e8fb4b68743d96164eae191b26",
-    "n3-time-foundation-words.tsv": "ab24a93d7ea73ed68bd579ce1294668f5df5008506f87eda9784ff3fd62fb7bd",
-    "n2-time-reading-words.tsv": "6644dc1e430407812faf378bea9868957602c6f235a265681b148c126ae30242",
-    "n2-time-and-results.tsv": "0685bf0596a70a4bbe81d8d0dcb0637976e88f426a4ebb7fdccc0d63a1c6c4c0",
-    "n2-time-and-results-readings.tsv": "04a6c10213482c8797da9c79023addbef03c5e2903b311bd7e2e7462c1e2edec",
-    "n2-time-and-results-references.json": "da01846b7c1b863a882654ff7cc16066c2594061c6bc8a6992338fe65a42d10d",
-    "n2-time-word-review.json": "8198e9afca038eb23445250bad57069b2a2cf7c6fe14659f1d26000eb023c683"
+    "n4-time-foundation-words.tsv": "84e313111c4519d1c65a18a005a79c328f10e2a33feee80868a9e2ceabfa4641",
+    "n3-time-foundation-words.tsv": "3bcbadc2dec06b9dd9745b6822ae3fca72e94c235eaec5998d3cf36c0f56e407",
+    "n2-time-reading-words.tsv": "3edda3cf9442be10ef7091bb1e813986e2613f12507bec25cb9c366ccfff6340",
+    "n2-time-and-results.tsv": "6b54c4d1ccaac009ca8b798f6b66c19d21dd0cad1538f0f3548866432460f3c2",
+    "n2-time-and-results-readings.tsv": "090dc3fdeb56c626984096b330c9608457109da91a74c057052217d3d26240f8",
+    "n2-time-and-results-references.json": "684e302671599d7bbf1bc141f708eff6c21e4de0bd5edc5dfa46c55047c0271d",
+    "n2-time-word-review.json": "dddaf0e7a956ba29aa31d0e5b6d7c11ce9eeaa6962ab9c9d22b622bd96525ac6"
   },
   "contrastOnlyNotPatternCredit": {
     "form": "事情来由の次第です",
     "reason": "Reference shidai-da-shidai-de means dependency; do not count the supplementary explanatory use as that function."
   },
   "previousAuthoringIndexSHA256": "5a30d322070a129e096258ed08adef22bb54a9b99fe0386b5d6ea989fed54f58",
-  "wordDraftCounts": {
-    "targets": 21,
-    "newRoots": 20,
-    "n2Roots": 14,
-    "n3Roots": 5,
-    "n4Roots": 1,
-    "additionalSenses": 1,
-    "originalContexts": 42,
-    "registeredCredit": 0
-  },
   "grammarVerification": {
     "functions": 12,
     "contexts": 72,
@@ -190,7 +177,7 @@
         "gn2f012"
       ]
     },
-    "registeredCredit": 0
+    "registeredCredit": 12
   },
   "readingVerification": {
     "readings": 10,
@@ -331,7 +318,7 @@
       }
     ],
     "coverageScope": "All explicit content occurrences linked, not a claim that the learner has mastered them; new meanings still need their own successful recall",
-    "registeredCredit": 0
+    "registeredCredit": 10
   },
   "ordinaryNewFunctionWitnesses": {
     "gn2f001": [
@@ -1455,5 +1442,115 @@
     "出": "gn468 sudden beginning suffix",
     "直": "gn3b027 redo suffix",
     "合": "gn306 reciprocal-action suffix; not the independent dictionary senses of取り合う"
+  },
+  "lessonReadingLinks": {
+    "gn2f001": "rn2501",
+    "gn2f002": "rn2501",
+    "gn2f003": "rn2501",
+    "gn2f004": "rn2502",
+    "gn2f005": "rn2503",
+    "gn2f006": "rn2502",
+    "gn2f007": "rn2507",
+    "gn2f008": "rn2504",
+    "gn2f009": "rn2504",
+    "gn2f010": "rn2503",
+    "gn2f011": "rn2508",
+    "gn2f012": "rn2505"
+  },
+  "newGrammarCoverage": {
+    "N2:sai-ni": {
+      "itemIDs": [
+        "gn2f001"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:ni-saishite": {
+      "itemIDs": [
+        "gn2f001"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:ni-atatte": {
+      "itemIDs": [
+        "gn2f002"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:ni-sakidatte": {
+      "itemIDs": [
+        "gn2f003"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:shidai": {
+      "itemIDs": [
+        "gn2f004"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:kiri": {
+      "itemIDs": [
+        "gn2f005"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:shidai-da-shidai-de": {
+      "itemIDs": [
+        "gn2f006"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:sue-ni": {
+      "itemIDs": [
+        "gn2f007"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:ageku": {
+      "itemIDs": [
+        "gn2f008"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:o-kikkake-ni": {
+      "itemIDs": [
+        "gn2f009"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:te-irai": {
+      "itemIDs": [
+        "gn2f010"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:ka-to-omottara-ka-to-omou-to": {
+      "itemIDs": [
+        "gn2f011"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    },
+    "N2:ka-nai-ka-no-uchi-ni": {
+      "itemIDs": [
+        "gn2f012"
+      ],
+      "note": "时间、场合、契机与结果按阅读功能编组；六个原创语境与普通阅读用例核对。区分计划、完成、持续和条件，不为表记及可迁移变形重复计词。"
+    }
+  },
+  "newN2RootCredit": 14,
+  "wordCounts": {
+    "targets": 21,
+    "newRoots": 20,
+    "n2Roots": 14,
+    "n3Roots": 5,
+    "n4Roots": 1,
+    "additionalSenses": 1,
+    "originalContexts": 42,
+    "registeredCredit": 20
+  },
+  "priorCollectionsUnchanged": true,
+  "vocabularySnapshot": {
+    "throughSource": "n2-narrative-perspective-readings.tsv",
+    "wordSourcesThrough": "n2-possibility-reading-words.tsv"
   }
 }

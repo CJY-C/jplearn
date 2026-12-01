@@ -24,12 +24,24 @@ class CurriculumDeliveryTests(unittest.TestCase):
         cls.pack = make_pack()
         cls.syllabus = json.loads((ROOT / "content/syllabus.json").read_text())
         cls.reference = json.loads((ROOT / "content/reference/openjlpt-grammar.json").read_text())
+        manifest = json.loads((ROOT / 'content/manuscripts.json').read_text())
+        declared = {r['source']: {line.split('\t')[1]
+            for line in (ROOT / 'content/authoring' / r['source']).read_text().splitlines()
+            if line.startswith('W\t')} for r in manifest['entries']}
+        static = {w['id'] for w in cls.pack['items'] if w['kind'] == 'word'} - set().union(*declared.values())
+        cls.vocabulary_contexts = compile_course.vocabulary_snapshots(manifest['entries'], manifest, static, declared)
+
+    def manuscript_pack(self, source):
+        allowed = self.vocabulary_contexts.get(source)
+        if allowed is None:
+            return self.pack
+        return dict(self.pack, items=[w for w in self.pack['items'] if w['kind'] != 'word' or w['id'] in allowed])
 
     def test_additional_senses_do_not_inflate_the_word_delivery_contract(self):
         targets = [w for w in self.pack["items"] if w["kind"] == "word"]
         senses = [w for w in targets if w.get("lexemeID")]
         self.assertEqual({w["id"] for w in senses}, {"vn4960", "vn4961", "vn4962", "vn4963", "vn5s001", "vn5s002", "vn3a133", "vn4o002", "vn4o003", "vn4o007", "vn3g010", "vn3g011", "vn3i084", "vn4q001", "vn4q002", "vn4q003", "vn3l121", "vn3l122", "vn3l123", "vn3l124", "vn3m066", "vn3m067", "vn3n007", "vn4r002",
-            "vn4s006", "vn4s007", "vn3p002", "vn3p003", "vn3p004", "vn3p005", "vn2b019", "vn2b020", "vn2b021", "vn2e112", "vn3s004", "vn2g077", "vn2g090", "vn3u015"})
+            "vn4s006", "vn4s007", "vn3p002", "vn3p003", "vn3p004", "vn3p005", "vn2b019", "vn2b020", "vn2b021", "vn2e112", "vn3s004", "vn2g077", "vn2g090", "vn3u015", "vn2k001"})
         expected = len({w.get("lexemeID") or w["id"] for w in targets})
         self.assertEqual(report(self.pack)["words"], expected)
         self.assertEqual(report(self.pack)["wordTargets"], expected + len(senses))
@@ -180,7 +192,7 @@ class CurriculumDeliveryTests(unittest.TestCase):
             (compile_words, "n5-expanded-context-words.tsv", "008-n5-expanded-context-vocabulary.json"),
             (compile_words, "n5-scene-words.tsv", "009-n5-scene-vocabulary.json"),
             (compile_words, "n5-foundation-actions.tsv", "010-n5-foundation-actions.json")]:
-            self.assertEqual(compiler(ROOT / "content/authoring" / source, self.pack),
+            self.assertEqual(compiler(ROOT / "content/authoring" / source, self.manuscript_pack(source)),
                 json.loads((ROOT / "content/batches" / batch).read_text()))
 
     def test_n5_reading_delivery_includes_real_heldout_questions(self):
@@ -229,12 +241,14 @@ class CurriculumDeliveryTests(unittest.TestCase):
         self.assertEqual([o["itemID"] for o in occurrences], [words["頬"]["id"], words["頬"]["id"], None])
 
     def test_new_words_cannot_claim_other_readings_of_the_same_spelling(self):
-        words = {w["text"]: w for w in self.pack["items"] if w["kind"] == "word"}
+        words = word_lookup(self.pack['items'])
         segments, occurrences = markup_sentence(
-            "[空|から]の[箱|はこ]。[一日|ついたち]。[方|ほう]。[年|ねん]。", words)
+            "[空|から]の[箱|はこ]。[一日|ついたち]。[方|ほう|@vn5710]。[年|ねん]。", words)
         self.assertEqual([o["itemID"] for o in occurrences],
             [None, words["箱"]["id"], None, None, None])
         self.assertIsNone(segments[0]["itemID"])
+        with self.assertRaisesRegex(ValueError, 'Ambiguous word reference'):
+            markup_sentence('[方|ほう]。', words)
         _, occurrences = markup_sentence("[実|じつ]は。[側|そば]に。[縁|えん]。", words)
         self.assertTrue(all(o["itemID"] is None for o in occurrences))
         _, occurrences = markup_sentence("[実|み]。[側|がわ]。[縁|ふち]。", words)
@@ -338,7 +352,8 @@ class CurriculumDeliveryTests(unittest.TestCase):
 
     def test_additional_grammar_references_propagate_and_reject_unknown_sources(self):
         path = ROOT / "content/authoring/n4-completion-structures.tsv"
-        batch, _ = compile_manuscript(path, self.pack)
+        context = self.manuscript_pack(path.name)
+        batch, _ = compile_manuscript(path, context)
         unit = next(i for i in batch["items"] if i["id"] == "gn439")
         self.assertIn("tufsgrammar", unit["sourceIDs"])
         related = [e for e in batch["exercises"] if e["targetID"] == unit["id"]]
@@ -353,7 +368,7 @@ class CurriculumDeliveryTests(unittest.TestCase):
                 ("B\tgn439\tmissing-source\tlocation\n", "Unknown grammar reference source"),
                 ("B\tmissing-unit\ttufsgrammar\tlocation\n", "orphan grammar reference")]:
                 bad.write_text(path.read_text() + suffix)
-                with self.assertRaisesRegex(AssertionError, error): compile_manuscript(bad, self.pack)
+                with self.assertRaisesRegex(AssertionError, error): compile_manuscript(bad, context)
 
     def test_controlled_n4_readings_are_teachable_and_link_each_new_structure(self):
         readings = {r["id"]: r for r in self.pack["readings"] if r["id"].startswith(("rn41", "rn42", "rn43", "rn44"))}
