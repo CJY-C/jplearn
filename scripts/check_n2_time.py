@@ -54,6 +54,28 @@ def baseline(path):
     return subprocess.check_output(['git', 'show', BASE + ':' + path], cwd=ROOT)
 
 
+@lru_cache(maxsize=1)
+def handoff_checkpoint():
+    path = ROOT / 'content/source-checks/n2-description-bridge.json'
+    if not path.exists():
+        return None
+    from check_description_bridge import check_prior_changes as check_description
+    ledger = json.loads(path.read_text())
+    assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (
+        'c13a420041259ccc29821a4f7befe9522fa4f3cb',
+        'e86785c8e9f64cd74b755cb3222f3d1b4e999fcb4c51f9a628748c6faddf331d')
+    # Verify the live successor before interpreting this chapter historically.
+    check_description()
+    return ledger['baselineCommit']
+
+
+def handoff_data(path):
+    checkpoint = handoff_checkpoint()
+    if checkpoint is None:
+        return (ROOT / path).read_bytes()
+    return subprocess.check_output(['git', 'show', checkpoint + ':' + path], cwd=ROOT)
+
+
 def text(sentence):
     return ''.join(s['text'] for s in sentence['segments'])
 
@@ -114,7 +136,7 @@ def source_review():
     resource = baseline(RESOURCE)
     assert sha(resource) == BASE_SHA256 == review['baselineResourceSHA256'] == word_review['baselineResourceSHA256']
     for path in ['content/manifest.json', 'Version.xcconfig']:
-        assert (ROOT / path).read_bytes() == baseline(path), path
+        assert handoff_data(path) == baseline(path), path
     archive = subprocess.check_output(['git', 'archive', BASE, 'content/authoring'], cwd=ROOT)
     old_authoring = {}
     with tarfile.open(fileobj=io.BytesIO(archive)) as stream:
@@ -305,7 +327,7 @@ def source_review():
     manifest['entries'] += manifest_additions()
     manifest['vocabularySnapshots'] = [SNAPSHOT]
     for name, metadata in [('catalog.json', catalog), ('syllabus.json', syllabus), ('manuscripts.json', manifest)]:
-        actual = (ROOT / 'content' / name).read_bytes()
+        actual = handoff_data('content/' + name)
         if registered:
             assert json.loads(actual) == metadata, (name, 'Unexpected registered metadata change')
         else:
@@ -314,8 +336,8 @@ def source_review():
     marker = b'          python3 scripts/check_narration_bridge.py\n'
     assert workflow.count(marker) == 1
     next_workflow = workflow.replace(marker, b'          python3 scripts/check_n2_time.py\n' + marker)
-    assert (ROOT / '.github/workflows/build.yml').read_bytes() == (next_workflow if registered else workflow)
-    actual = (ROOT / RESOURCE).read_bytes()
+    assert handoff_data('.github/workflows/build.yml') == (next_workflow if registered else workflow)
+    actual = handoff_data(RESOURCE)
     if registered:
         assert json.loads(actual) == expected, 'Time chapter or historical course differs from reconstruction'
     else:
@@ -335,13 +357,18 @@ def check_sources():
 
 
 def check_prior_changes(current=None):
+    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    later = None
+    if (ROOT / 'content/source-checks/n2-description-bridge.json').exists():
+        from check_description_bridge import check_prior_changes as check_description
+        later = check_description(actual)
+        actual = json.loads(handoff_data(RESOURCE))
     expected, batches, summary = source_review()
     assert summary['registered']
-    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     assert actual == expected, 'Time chapter or historical content differs from reconstruction'
     ledger = json.loads(LEDGER.read_text())
     assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (BASE, BASE_SHA256)
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger['runtimeSHA256']
+    assert sha(handoff_data(RESOURCE)) == ledger['runtimeSHA256']
     assert ledger['manuscripts'] == FILES and ledger['manifestAdditions'] == manifest_additions()
     assert ledger['vocabularySnapshot'] == SNAPSHOT
     assert ledger['newSourceSHA256'] == {name: sha(source_path(name).read_bytes()) for name in FILES}
@@ -352,7 +379,8 @@ def check_prior_changes(current=None):
     for record, batch in zip(manifest_additions(), batches):
         assert json.loads((ROOT / 'content/batches' / record['batch']).read_text()) == batch
     return dict(baselineCommit=BASE, oldSourcesChecked=110, changedOldAssociations=0,
-                allOldCollectionsPreserved=True, vocabularySnapshotVerified=True)
+                allOldCollectionsPreserved=True, vocabularySnapshotVerified=True,
+                subsequentDescriptionBridgeVerified=bool(later))
 
 
 def check(dictionary=None):

@@ -1,0 +1,48 @@
+{
+  "status": "Scoped primary grammar facts; no source examples or full texts bundled",
+  "checkedDate": "2026-12-02",
+  "references": [
+    {
+      "id": "ipal1990adnominal",
+      "title": "情報処理振興事業協会（1990）：計算機用日本語基本形容詞辞書IPAL（Basic Adjectives）―解説編―",
+      "url": "https://www2.ninjal.ac.jp/dictionaries/IPALBA/IPALBA_manual.pdf",
+      "checkedScope": "核对封面、目录及PDF第95页（印刷页90）注1–5和部分邻页。区分整句修饰、中心名词与修饰句的关系；不概括为中心名词总是主语，也不教授ガ／ノ任意互换。未通读全书，不复制来源例句。",
+      "attribution": "核对封面、目录及PDF第95页（印刷页90）注1–5和部分邻页。区分整句修饰、中心名词与修饰句的关系；不概括为中心名词总是主语，也不教授ガ／ノ任意互换。未通读全书，不复制来源例句。"
+    },
+    {
+      "id": "ninjal2017nounmod",
+      "title": "国立国語研究所（2017）：日本語の名詞周辺の文法現象―名詞修飾表現ととりたて表現―",
+      "url": "https://www2.ninjal.ac.jp/past-events/2009_2021/event/specialists/project-meeting/m-2017/20171223-sympo/",
+      "checkedScope": "只核对2017年12月23日公开日程及堀江薫、村木新次郎的摘要；以内容补充与名词化的区别约束讲解，未阅读完整报告。不是本应用学习效率的实验依据。",
+      "attribution": "只核对2017年12月23日公开日程及堀江薫、村木新次郎的摘要；以内容补充与名词化的区别约束讲解，未阅读完整报告。不是本应用学习效率的实验依据。"
+    }
+  ],
+  "sourceScope": [
+    {
+      "id": "ipal1990adnominal",
+      "publicationDate": "1990-07",
+      "publisher": "情報処理振興事業協会 技術センター",
+      "host": "NINJAL",
+      "read": "Title page, preface and contents; PDF page95 (index94), printed page90, notes1–5; partial surrounding text only",
+      "notRead": "Remaining pages and complete surrounding chapters of the164-page manual",
+      "facts": [
+        "Whole clauses can modify nouns; the head is not always the subject of the modifier predicate.",
+        "Internal/external and restrictive/nonrestrictive distinctions are not a universal one-step learner shortcut.",
+        "The manual does not describe all conditions of Ga/No alternation."
+      ]
+    },
+    {
+      "id": "ninjal2017nounmod",
+      "eventDate": "2017-12-23",
+      "read": "Public program and Horie/Muraki abstracts only",
+      "notRead": "Full talks and cited papers",
+      "facts": [
+        "Content-completion relations and nominalization need different interpretations.",
+        "A grammar classification does not constitute experimental evidence of learning efficacy."
+      ]
+    }
+  ],
+  "bundledFullTexts": false,
+  "copiedSourceExamples": false,
+  "independentLanguageReviews": 0
+}

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 from audit_curriculum import audit
 from build_content import make_pack
-from check_n2_possibility import check_sources, check_prior_changes, IDS, READING_IDS
+from check_n2_possibility import check_sources, check_prior_changes, source_batches, handoff_data, IDS, READING_IDS
 from check_n2_motion import check_prior_changes as check_motion_history
 
 
@@ -57,12 +57,13 @@ class PossibilityChapterTests(unittest.TestCase):
         self.assertTrue(all(not heldout.intersection(i.get("exampleSentenceIDs", [])) for i in self.pack["items"]))
         self.assertTrue(all(e["sentenceID"] not in heldout for e in self.pack["exercises"]))
         self.assertTrue(all(l.get("readingID") not in READING_IDS[-2:] and not heldout.intersection(l["sentenceIDs"]) for l in self.pack["lessons"]))
-        syllabus = json.loads((ROOT / "content/syllabus.json").read_text())
+        syllabus = json.loads(handoff_data("content/syllabus.json"))
         self.assertEqual(syllabus["grammarCoverage"]["N2:mai"]["itemIDs"], IDS[9:11])
-        actual = audit(self.pack, syllabus, json.loads((ROOT / "content/reference/openjlpt-grammar.json").read_text()))
+        actual = audit(source_batches()[0], syllabus, json.loads((ROOT / "content/reference/openjlpt-grammar.json").read_text()))
         n2 = actual["stages"][-1]
         self.assertEqual(n2["required"], dict(words=2500, knowledgePoints=140, readings=140, lessons=100, assessments=28))
         self.assertEqual(n2["grammarPatterns"]["required"], 123)
-        self.assertEqual([(b["actual"], b["required"]) for b in actual["readingBridges"]], [(3, 3)] * 2 + [(0, 3)] * 4)
+        self.assertEqual(n2["actual"], dict(words=547, knowledgePoints=60, readings=46, lessons=153, assessments=10))
+        self.assertEqual([(b["actual"], b["required"]) for b in actual["readingBridges"]], [(3, 3)] + [(0, 3)] * 5)
         self.assertFalse(actual["complete"])
         self.assertFalse(actual["errors"])
