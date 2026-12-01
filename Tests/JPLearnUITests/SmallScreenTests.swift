@@ -196,7 +196,9 @@ final class SmallScreenTests: XCTestCase {
         app.buttons["today.statistics"].tap()
         XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "statistics.overview").firstMatch.waitForExistence(timeout: 20))
         let chart = app.descendants(matching: .any).matching(identifier: "statistics.retentionChart").firstMatch
-        for _ in 0..<5 where !chart.isHittable { app.swipeUp() }
+        // A partially visible chart is already hittable. Scroll until its entire
+        // frame fits the list viewport before checking the SE3 screen bounds.
+        scrollListTo(chart)
         XCTAssertTrue(chart.waitForExistence(timeout: 5))
         visible(chart)
         XCTAssertTrue((chart.value as? String)?.contains("30 天") == true)
