@@ -1,0 +1,644 @@
+{
+  "status": "Original multi-genre integration readings; independent language review0",
+  "registered": true,
+  "baselineCommit": "526964b31118cc58e8961ab4aa82efa8f42b4a1b",
+  "baselineResourceSHA256": "24e8cb7b554674e1dc257234e20f229b0db4872418970e1c11a1995a3aaeb53e",
+  "manuscriptSHA256": "c87c1e4e3ca0ca6ceb83e735b3eddf51223897246a43a9780da3f5d836dc18b1",
+  "referencesSHA256": "0e4f646582e686fcd89955a4d4573b70f262bd02fdece0808b04b9eff0a5124e",
+  "previousAuthoringFilesChecked": 119,
+  "previousAuthoringIndexSHA256": "6a0d9060da0925dd4acc3985d3ffc517ea3ff5720c67461d4380941580fb0276",
+  "documents": {
+    "rnbi001": [
+      {
+        "id": "rnbi001doc1",
+        "title": "工場の案内",
+        "genre": "publicNotice",
+        "voice": "工場の担当",
+        "time": "前の案内",
+        "sentenceIDs": [
+          "rnbi001sa",
+          "rnbi001sb"
+        ],
+        "interpretation": "Conditions for the two activities and registration, with explicit future-revision provision."
+      },
+      {
+        "id": "rnbi001doc2",
+        "title": "担当からの連絡",
+        "genre": "revisionEmail",
+        "voice": "同じ活動の担当",
+        "time": "案内掲示後",
+        "sentenceIDs": [
+          "rnbi001sc",
+          "rnbi001sd"
+        ],
+        "interpretation": "Explicit same-event corrections: rainy-day activity scope, tour entrance and screen evidence; registration not expanded."
+      },
+      {
+        "id": "rnbi001doc3",
+        "title": "私のメモ",
+        "genre": "personalMemo",
+        "voice": "見学を申し込んだ私",
+        "time": "出発前",
+        "sentenceIDs": [
+          "rnbi001se",
+          "rnbi001sf"
+        ],
+        "interpretation": "Personal successful tour application, phone access, forecast and a friend registered for the other activity; no answer summary."
+      }
+    ],
+    "rnbi002": [
+      {
+        "id": "rnbi002doc1",
+        "title": "台本の会話",
+        "genre": "scriptDialogue",
+        "voice": "客と店主",
+        "time": "物語の同一場面",
+        "sentenceIDs": [
+          "rnbi002sa",
+          "rnbi002sb"
+        ],
+        "interpretation": "Both hear a running clock; shopkeeper denies own repair and has not asked daughter."
+      },
+      {
+        "id": "rnbi002doc2",
+        "title": "同じ場面の舞台の説明",
+        "genre": "stageDirections",
+        "voice": "台本の舞台説明",
+        "time": "客が入る前から同じ場面へ",
+        "sentenceIDs": [
+          "rnbi002sc",
+          "rnbi002sd"
+        ],
+        "interpretation": "Daughter inserts battery; clock begins moving; customers do not see the action, audience does. No complete mechanism repair established."
+      },
+      {
+        "id": "rnbi002doc3",
+        "title": "作者のメモ",
+        "genre": "authorMemo",
+        "voice": "作者",
+        "time": "台本制作時",
+        "sentenceIDs": [
+          "rnbi002se",
+          "rnbi002sf"
+        ],
+        "interpretation": "Audience knowledge differs from character knowledge. Intended effect and bounded conclusions, not proof of a real performance."
+      }
+    ],
+    "rnbi003": [
+      {
+        "id": "rnbi003doc1",
+        "title": "住民の意見",
+        "genre": "residentOpinion",
+        "voice": "住民",
+        "time": "改造前",
+        "sentenceIDs": [
+          "rnbi003sa",
+          "rnbi003sb"
+        ],
+        "interpretation": "More shaded resting space while preserving flowers; other families preferences are conjecture."
+      },
+      {
+        "id": "rnbi003doc2",
+        "title": "担当する人の記録",
+        "genre": "fieldRecord",
+        "voice": "庭の担当者",
+        "time": "改造前の観察",
+        "sentenceIDs": [
+          "rnbi003sc",
+          "rnbi003sd"
+        ],
+        "interpretation": "Actual branch obstruction near entrance; both safe passage and shaded rest matter, not removing all trees."
+      },
+      {
+        "id": "rnbi003doc3",
+        "title": "次の準備の案",
+        "genre": "preparationPlan",
+        "voice": "準備の担当",
+        "time": "実施前",
+        "sentenceIDs": [
+          "rnbi003se",
+          "rnbi003sf"
+        ],
+        "interpretation": "Joint walk and species choice are prospective; later evaluations separately inspect use, passage and scenery."
+      }
+    ]
+  },
+  "questionEvidence": {
+    "rnbi001q1": {
+      "answer": "旧通知两项都取消，后续邮件明确改为保留室内参观、取消室外体验",
+      "ability": "sameEventExplicitRevision",
+      "evidenceSentenceIDs": [
+        "rnbi001sb",
+        "rnbi001sc"
+      ],
+      "reasoning": "旧通知说雨天両方とも中止，负责人后续邮件则明确指出修改的是雨天安排，雨中仍举行室内参观。这是同一活动负责人作出的具体修订，不能推广为任何较新的文字都比旧文字可信。",
+      "rejectedInferences": [
+        "后续邮件只换了入口，两项活动仍都按旧通知取消",
+        "后续邮件取消全部报名，因此读过旧通知的人无需再报名"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi001sb",
+          "text": "雨の場合は両方とも中止"
+        },
+        {
+          "sentenceID": "rnbi001sc",
+          "text": "室内の見学は予定どおり行います"
+        },
+        {
+          "sentenceID": "rnbi001sc",
+          "text": "案内の中で、雨の日の予定について書いた部分を変更"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi001doc1",
+        "rnbi001doc2"
+      ]
+    },
+    "rnbi001q2": {
+      "answer": "可按参观报名准备，从后门进入，并在接待处出示邮件屏幕",
+      "ability": "readerGoalAndCurrentConditions",
+      "evidenceSentenceIDs": [
+        "rnbi001sd",
+        "rnbi001se"
+      ],
+      "reasoning": "我的备忘给出参观报名成功和可显示邮件的条件；负责人联络给出后门及屏幕出示的规则。需要合并两份资料，不能仅按旧的打印要求判断，也不把参观回复扩大为体验资格。",
+      "rejectedInferences": [
+        "因家里无法打印就一定不能参观，必须改去正门重新报名",
+        "只要有参观回复，就自动取得室外体验资格并保证朋友也可参加"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi001sd",
+          "text": "裏の入口へ来てください"
+        },
+        {
+          "sentenceID": "rnbi001sd",
+          "text": "画面を見せてもかまいません"
+        },
+        {
+          "sentenceID": "rnbi001se",
+          "text": "見学だけに申し込み"
+        },
+        {
+          "sentenceID": "rnbi001se",
+          "text": "参加できるという返事を受け取った"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi001doc2",
+        "rnbi001doc3"
+      ]
+    },
+    "rnbi001q3": {
+      "answer": "我的参观安排不能直接套给朋友：雨天体验取消，报名范围也未被邮件扩大",
+      "ability": "activityScopeAndRegistration",
+      "evidenceSentenceIDs": [
+        "rnbi001sb",
+        "rnbi001sc",
+        "rnbi001sd",
+        "rnbi001se"
+      ],
+      "reasoning": "最初两项分别报名；后续只保留雨中参观，并明说不改变报名内容。备忘中的两人报了不同项目，不能把相同入口或一封新邮件当作项目与资格全部相同的证据。",
+      "rejectedInferences": [
+        "只要入口改变，就表示活动种类、报名资格和雨天安排全部沿用旧通知",
+        "两人都收到某种报名回复，所以雨天可改到同一个室内活动且无需核对资格"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi001sb",
+          "text": "それぞれ申込が必要"
+        },
+        {
+          "sentenceID": "rnbi001sc",
+          "text": "体験だけを中止"
+        },
+        {
+          "sentenceID": "rnbi001sd",
+          "text": "申込の内容まで変えるわけではありません"
+        },
+        {
+          "sentenceID": "rnbi001se",
+          "text": "友人は体験に申し込んでいて"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi001doc1",
+        "rnbi001doc2",
+        "rnbi001doc3"
+      ]
+    },
+    "rnbi002q1": {
+      "answer": "店主否定自己维修；舞台说明写女儿放入电池后钟开始走动",
+      "ability": "actorAcrossDialogueAndDirections",
+      "evidenceSentenceIDs": [
+        "rnbi002sa",
+        "rnbi002sc"
+      ],
+      "reasoning": "店主否定的是自己做了修理，并没有否定钟在走动；舞台说明另写女儿放电池及钟开始走动。不能因人物尚不知情，就删去说明已交代的行动，也不由此证明女儿完成了全部维修。",
+      "rejectedInferences": [
+        "店主说自己没问女儿，就表示作者也没有交代钟怎样开始走动",
+        "店主否定钟能走动，所以舞台说明中放电池的是客人"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi002sa",
+          "text": "私が直したわけではありません"
+        },
+        {
+          "sentenceID": "rnbi002sc",
+          "text": "娘が時計に電池を入れる"
+        },
+        {
+          "sentenceID": "rnbi002sc",
+          "text": "時計が動き始める"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi002doc1",
+        "rnbi002doc2"
+      ]
+    },
+    "rnbi002q2": {
+      "answer": "台词中的两人没有看到，按舞台说明呈现给观众的动作也不自动成为人物所见",
+      "ability": "observerAndCharacterKnowledge",
+      "evidenceSentenceIDs": [
+        "rnbi002sb",
+        "rnbi002sd",
+        "rnbi002se"
+      ],
+      "reasoning": "对白把听到声音与看到操作者分开；舞台说明给出两人的位置和观众能见到的动作；作者备忘提醒不要把观众视角移给客人。这三份文字承担不同的信息功能。",
+      "rejectedInferences": [
+        "因为观众能看见，客人与店主就已经共同亲眼看过放电池全过程",
+        "因为店主听到了钟声，舞台说明就必须改成店主本人放入电池"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi002sb",
+          "text": "音を聞いたことと、誰が何をしたかを見たことは別"
+        },
+        {
+          "sentenceID": "rnbi002sd",
+          "text": "作業は二人に見せないが、観客には見せる"
+        },
+        {
+          "sentenceID": "rnbi002se",
+          "text": "観客が見たことを、客も見たことにしてしまうと"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi002doc1",
+        "rnbi002doc2",
+        "rnbi002doc3"
+      ]
+    },
+    "rnbi002q3": {
+      "answer": "故事交代了放电池后开始走动；这不保证永不故障，也不证明女儿精通整套结构",
+      "ability": "describedEventAndBoundedInference",
+      "evidenceSentenceIDs": [
+        "rnbi002sc",
+        "rnbi002sd",
+        "rnbi002sf"
+      ],
+      "reasoning": "舞台说明提供动作和紧接的变化，且没有细查或修零件的场面；作者备忘限制了可推出的结论。两者合看，支持的是此刻的叙述行动，不是长期可靠性或人物全部技术能力。",
+      "rejectedInferences": [
+        "作者希望观众多知情，便等于客人说出的任何推测都是作者保证的事实",
+        "说明只写了一次动作，就足以证明女儿掌握所有钟表的维修技术"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi002sc",
+          "text": "時計が動き始める"
+        },
+        {
+          "sentenceID": "rnbi002sd",
+          "text": "部品を直したりする場面は書かれていない"
+        },
+        {
+          "sentenceID": "rnbi002sf",
+          "text": "将来も故障しない"
+        },
+        {
+          "sentenceID": "rnbi002sf",
+          "text": "結論までは出さない"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi002doc2",
+        "rnbi002doc3"
+      ]
+    },
+    "rnbi003q1": {
+      "answer": "都重视可休息的背阴处；居民还想保留赏花，负责人特别指出通道安全问题",
+      "ability": "sharedGoalAndDifferentCriteria",
+      "evidenceSentenceIDs": [
+        "rnbi003sa",
+        "rnbi003sb",
+        "rnbi003sc",
+        "rnbi003sd"
+      ],
+      "reasoning": "居民要增加背阴休息处且保留花景；负责人也保留休息空间的需要，同时记录树枝伸进通道的具体问题。立场和侧重点不同，不代表事实互相全部否定，也不必把两份文字归成绝对对立。",
+      "rejectedInferences": [
+        "负责人写到通道问题，就证明居民没有去过庭院，其休息需要也不真实",
+        "居民要求全部改种高树，负责人要求砍掉全部树，双方不存在任何共同目标"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi003sa",
+          "text": "日陰が少なく、休める場所"
+        },
+        {
+          "sentenceID": "rnbi003sb",
+          "text": "咲いている花も楽しんでいる"
+        },
+        {
+          "sentenceID": "rnbi003sc",
+          "text": "枝が通路に広がっている"
+        },
+        {
+          "sentenceID": "rnbi003sd",
+          "text": "休むための場所を残すことの両方"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi003doc1",
+        "rnbi003doc2"
+      ]
+    },
+    "rnbi003q2": {
+      "answer": "回应负责人记录的入口枝条问题，同时为居民增加休息空间，仍需核对花景是否保留",
+      "ability": "proposalFitsMultipleDocuments",
+      "evidenceSentenceIDs": [
+        "rnbi003sb",
+        "rnbi003sc",
+        "rnbi003sd",
+        "rnbi003se"
+      ],
+      "reasoning": "记录把具体通行问题放在入口附近，居民提出的是增加休息处而非随处种高树。方案的查通道和另找位置可以回应两类要求，但树种与现场确认仍未完成，花景要求也须继续核对。",
+      "rejectedInferences": [
+        "因为居民反对任何树木，而负责人已经证明庭院所有地方都没有背阴处",
+        "因为方案已保证所有需求都满足，所以不必再让两方现场确认或讨论树种"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi003sb",
+          "text": "どこにでも植えたいわけではありません"
+        },
+        {
+          "sentenceID": "rnbi003sc",
+          "text": "入口に近い木"
+        },
+        {
+          "sentenceID": "rnbi003se",
+          "text": "通路の状態を確かめた上で"
+        },
+        {
+          "sentenceID": "rnbi003se",
+          "text": "入口から離れた所"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi003doc1",
+        "rnbi003doc2",
+        "rnbi003doc3"
+      ]
+    },
+    "rnbi003q3": {
+      "answer": "目前是实施前的安排；之后应分别检查居民重视的休息景观和记录指出的通行条件",
+      "ability": "planStatusAndEvaluationCriteria",
+      "evidenceSentenceIDs": [
+        "rnbi003sa",
+        "rnbi003sb",
+        "rnbi003sc",
+        "rnbi003se",
+        "rnbi003sf"
+      ],
+      "reasoning": "方案明确写于实施前，未来检查尚不能当作已获得的效果。把居民的休息赏花需要、现场记录的通行问题与计划中的分项检查合看，才得到有针对性的后续评价标准。",
+      "rejectedInferences": [
+        "方案已经完成双方共同走访，只需等待实施后的来访人数统计",
+        "树种虽未定，但方案只处理通道问题，休息和花景已不需要检查"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnbi003sa",
+          "text": "休めることが大切"
+        },
+        {
+          "sentenceID": "rnbi003sb",
+          "text": "花も楽しんでいる"
+        },
+        {
+          "sentenceID": "rnbi003sc",
+          "text": "二人が並んで歩けない"
+        },
+        {
+          "sentenceID": "rnbi003se",
+          "text": "実施する前"
+        },
+        {
+          "sentenceID": "rnbi003sf",
+          "text": "日陰の利用と通路の歩きやすさを別々に確かめ"
+        }
+      ],
+      "requiredDocumentIDs": [
+        "rnbi003doc1",
+        "rnbi003doc2",
+        "rnbi003doc3"
+      ]
+    }
+  },
+  "grammarWitnesses": {
+    "rnbi001": {
+      "g008": {
+        "sentenceID": "rnbi001sb",
+        "text": "申込の結果を知らせるメール"
+      },
+      "g019": {
+        "sentenceID": "rnbi001sd",
+        "text": "この連絡"
+      },
+      "gn430": {
+        "sentenceID": "rnbi001sf",
+        "text": "私と全部同じだ」と答える"
+      },
+      "gn310": {
+        "sentenceID": "rnbi001sd",
+        "text": "変えるわけではありません"
+      },
+      "gn2a011": {
+        "sentenceID": "rnbi001sf",
+        "text": "確かめた上で"
+      },
+      "gn2c012": {
+        "sentenceID": "rnbi001se",
+        "text": "見られるものの"
+      },
+      "gn411": {
+        "sentenceID": "rnbi001sb",
+        "text": "変更があるとき"
+      }
+    },
+    "rnbi002": {
+      "g008": {
+        "sentenceID": "rnbi002sc",
+        "text": "止まっていた時計"
+      },
+      "g019": {
+        "sentenceID": "rnbi002sa",
+        "text": "私が直した"
+      },
+      "g024": {
+        "sentenceID": "rnbi002sa",
+        "text": "今は動いています"
+      },
+      "gn430": {
+        "sentenceID": "rnbi002sf",
+        "text": "という説明から"
+      },
+      "gn310": {
+        "sentenceID": "rnbi002sa",
+        "text": "直したわけではありません"
+      },
+      "gn2a006": {
+        "sentenceID": "rnbi002se",
+        "text": "書くとは限らない"
+      }
+    },
+    "rnbi003": {
+      "g008": {
+        "sentenceID": "rnbi003sc",
+        "text": "荷物を持った人"
+      },
+      "g019": {
+        "sentenceID": "rnbi003sf",
+        "text": "この方法"
+      },
+      "gn310": {
+        "sentenceID": "rnbi003sb",
+        "text": "植えたいわけではありません"
+      },
+      "gn2a011": {
+        "sentenceID": "rnbi003se",
+        "text": "確かめた上で"
+      },
+      "gn2b005": {
+        "sentenceID": "rnbi003sa",
+        "text": "利用する人からすれば"
+      },
+      "gn2b008": {
+        "sentenceID": "rnbi003sd",
+        "text": "減らせばよいというものではない"
+      },
+      "gn2d012": {
+        "sentenceID": "rnbi003sc",
+        "text": "日陰を作る反面"
+      },
+      "gn411": {
+        "sentenceID": "rnbi003sf",
+        "text": "季節が変わったとき"
+      }
+    }
+  },
+  "boundGrammarAnnotations": [
+    {
+      "targetID": "rnbi001",
+      "key": "f",
+      "surface": "上",
+      "reading": "うえ",
+      "annotationIndex": 7,
+      "grammarID": "gn2a011"
+    },
+    {
+      "targetID": "rnbi002",
+      "key": "e",
+      "surface": "限",
+      "reading": "かぎ",
+      "annotationIndex": 19,
+      "grammarID": "gn2a006"
+    },
+    {
+      "targetID": "rnbi003",
+      "key": "c",
+      "surface": "反面",
+      "reading": "はんめん",
+      "annotationIndex": 8,
+      "grammarID": "gn2d012"
+    },
+    {
+      "targetID": "rnbi003",
+      "key": "e",
+      "surface": "上",
+      "reading": "うえ",
+      "annotationIndex": 6,
+      "grammarID": "gn2a011"
+    }
+  ],
+  "unknownAnnotations": [],
+  "passageChecks": [
+    {
+      "id": "rnbi001",
+      "purpose": "practice",
+      "japaneseCharacters": 586,
+      "blocks": 6,
+      "paragraphs": 3,
+      "documents": 3,
+      "questions": 3,
+      "occurrences": 159,
+      "unknownOccurrences": 0
+    },
+    {
+      "id": "rnbi002",
+      "purpose": "practice",
+      "japaneseCharacters": 569,
+      "blocks": 6,
+      "paragraphs": 3,
+      "documents": 3,
+      "questions": 3,
+      "occurrences": 159,
+      "unknownOccurrences": 0
+    },
+    {
+      "id": "rnbi003",
+      "purpose": "assessment",
+      "japaneseCharacters": 646,
+      "blocks": 6,
+      "paragraphs": 3,
+      "documents": 3,
+      "questions": 3,
+      "occurrences": 178,
+      "unknownOccurrences": 0
+    }
+  ],
+  "semanticBindings": [
+    {
+      "itemID": "vn5710",
+      "notItemIDs": [
+        "vn3x003"
+      ],
+      "reason": "Notice 方かた identifies participating people, not directionほう."
+    },
+    {
+      "itemID": "vn6157",
+      "notItemIDs": [],
+      "reason": "Receiving an application-confirmation reply, not interpreting the meaning of a statement."
+    },
+    {
+      "itemID": "v0041",
+      "notItemIDs": [
+        "vn4s006"
+      ],
+      "reason": "高い describes physical tree height, not performance or degree."
+    },
+    {
+      "itemID": "vn3w002",
+      "notItemIDs": [],
+      "reason": "観客 watching the play differs from the customer character 客 in dialogue."
+    }
+  ],
+  "newWordRoots": 0,
+  "newGrammarCards": 0,
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "segmentationScope": "Each explicit lexical binding and selected sense checked; kana loanwords annotated;4 bound grammar annotations gated separately. Not exhaustive automatic segmentation.",
+  "isolationScope": "Continuous20-character fragments cover full bodies across block boundaries, all80 earlier assessments and the new heldout reading."
+}
