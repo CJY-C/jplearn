@@ -40,6 +40,29 @@ def previous(path):
     return subprocess.check_output(['git', 'show', BASELINE + ':' + path], cwd=ROOT)
 
 
+
+@lru_cache(maxsize=1)
+def handoff_checkpoint():
+    path = ROOT / 'content/source-checks/n2-restriction-chapter.json'
+    if not path.exists():
+        return None
+    from check_n2_restriction import check_prior_changes as check_restriction
+    ledger = json.loads(path.read_text())
+    assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (
+        '862fa238d4a1b704ca8c0f3980c5fdb2d1150974',
+        '514d78eb6dd32a7dcb633926cad9a15f3961324f9b4694e55a9ce32f205826e2')
+    # Verify the live successor before selecting this historical checkpoint.
+    check_restriction()
+    return ledger['baselineCommit']
+
+
+def handoff_data(path):
+    checkpoint = handoff_checkpoint()
+    if checkpoint is None:
+        return (ROOT / path).read_bytes()
+    return subprocess.check_output(['git', 'show', checkpoint + ':' + path], cwd=ROOT)
+
+
 def source_path():
     authored, staged = ROOT / 'content/authoring' / MANUSCRIPT, ROOT / 'content/staging' / MANUSCRIPT
     assert authored.exists() != staged.exists(), 'Keep exactly one integration manuscript'
@@ -196,16 +219,16 @@ def source_review():
     assert len(manifest['entries']) == 119
     manifest['entries'].append(ENTRY)
     for name, meta in [('catalog.json', catalog), ('syllabus.json', syllabus), ('manuscripts.json', manifest)]:
-        actual = (ROOT / 'content' / name).read_bytes()
+        actual = handoff_data('content/' + name)
         assert (json.loads(actual) == meta if registered else actual == previous('content/' + name)), ('Unexpected metadata change', name)
     for unchanged in ['Version.xcconfig', 'content/manifest.json']:
-        assert (ROOT / unchanged).read_bytes() == previous(unchanged)
+        assert handoff_data(unchanged) == previous(unchanged)
     workflow = previous('.github/workflows/build.yml')
     marker = b'          python3 scripts/check_argument_bridge.py\n'
     assert workflow.count(marker) == 1
     updated = workflow.replace(marker, b'          python3 scripts/check_integration_bridge.py\n' + marker)
-    assert (ROOT / '.github/workflows/build.yml').read_bytes() == (updated if registered else workflow)
-    actual = (ROOT / RESOURCE).read_bytes()
+    assert handoff_data('.github/workflows/build.yml') == (updated if registered else workflow)
+    actual = handoff_data(RESOURCE)
     assert (json.loads(actual) == expected if registered else actual == before_bytes), 'Runtime differs from reconstruction'
     summary = dict(registered=registered, readings=3, practiceReadings=2, assessments=1, questions=9, documents=9,
                    crossDocumentQuestions=9, grammarWitnesses=21, newRoots=0, newGrammarCards=0, oldSourcesChecked=119,
@@ -220,13 +243,18 @@ def check_sources():
 
 
 def check_prior_changes(current=None):
+    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    later = None
+    if (ROOT / 'content/source-checks/n2-restriction-chapter.json').exists():
+        from check_n2_restriction import check_prior_changes as check_restriction
+        later = check_restriction(actual)
+        actual = json.loads(handoff_data(RESOURCE))
     expected, batch, summary = source_review()
     assert summary['registered'] is True
-    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     assert actual == expected, 'Integration reading or historical course differs from reconstruction'
     ledger = json.loads(LEDGER.read_text())
     assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (BASELINE, BASELINE_SHA256)
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger['runtimeSHA256']
+    assert sha(handoff_data(RESOURCE)) == ledger['runtimeSHA256']
     assert ledger['manuscripts'] == [MANUSCRIPT] and ledger['manifestAdditions'] == [ENTRY]
     assert ledger['newSourceSHA256'] == {MANUSCRIPT: sha(source_path().read_bytes())}
     assert ledger['reviewSHA256'] == {p: sha((ROOT / p).read_bytes()) for p in [REVIEW, REFERENCES]}
@@ -234,7 +262,8 @@ def check_prior_changes(current=None):
     assert ledger['newIDs'] == {k: [v['id'] for v in batch.get(k, [])] for k in COLLECTIONS}
     assert json.loads((ROOT / 'content/batches' / ENTRY['batch']).read_text()) == batch
     return dict(baselineCommit=BASELINE, oldSourcesChecked=119, newReadings=3, changedOldAssociations=0,
-                allOldCollectionsPreserved=True, versionUnchanged=True)
+                allOldCollectionsPreserved=True, versionUnchanged=True,
+                subsequentRestrictionChapterVerified=bool(later))
 
 
 if __name__ == '__main__':
