@@ -605,6 +605,21 @@
       "kind": "reading",
       "source": "n2-multigenre-integration-readings.tsv",
       "batch": "121-n2-multigenre-integration-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-restriction-reading-words.tsv",
+      "batch": "122-n2-restriction-reading-words.json"
+    },
+    {
+      "kind": "grammar",
+      "source": "n2-restriction-and-exceptions.tsv",
+      "batch": "123-n2-restriction-and-exceptions.json"
+    },
+    {
+      "kind": "reading",
+      "source": "n2-restriction-and-exceptions-readings.tsv",
+      "batch": "124-n2-restriction-and-exceptions-readings.json"
     }
   ],
   "vocabularySnapshots": [

@@ -1,0 +1,239 @@
+{
+  "status": "Primary selected senses and readings checked; original Chinese and contexts; independent review0",
+  "registered": true,
+  "baselineCommit": "862fa238d4a1b704ca8c0f3980c5fdb2d1150974",
+  "baselineResourceSHA256": "514d78eb6dd32a7dcb633926cad9a15f3961324f9b4694e55a9ce32f205826e2",
+  "manuscriptSHA256": "8f591aaf7e73fad07c8b585f727d06b610644258347269a0bb9d5c152c140319",
+  "dictionary": {
+    "id": "jmdict",
+    "distributionDate": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36",
+    "license": "EDRDG JMdict attribution in existing catalog"
+  },
+  "levelReference": {
+    "id": "openjlpt",
+    "commit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+    "path": "data/json/vocab/n2.json",
+    "scope": "Community secondary level metadata; not an official JLPT word list. 昼夜 unlisted, sequenced as a reading prerequisite, not claimed to be in the reference list."
+  },
+  "wordEntries": [
+    {
+      "itemID": "vn2m001",
+      "text": "送料",
+      "primaryReading": "そうりょう",
+      "level": "N2",
+      "authoredMeaning": "运费、邮寄费；运送物品所需的费用",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1402870,
+      "spellings": [
+        "送料"
+      ],
+      "readingFacts": [
+        {
+          "reading": "そうりょう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "postage",
+            "carriage",
+            "shipping charge"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "送料",
+          "reading": "そうりょう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1402870
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "物品本身的售价",
+        "按规定缴纳的税款"
+      ]
+    },
+    {
+      "itemID": "vn2m002",
+      "text": "昼夜",
+      "primaryReading": "ちゅうや",
+      "level": "N2",
+      "authoredMeaning": "昼夜；白天和夜间",
+      "authoredPartOfSpeech": "名词・副词",
+      "entryID": 1426430,
+      "spellings": [
+        "昼夜"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ちゅうや",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "adverb (fukushi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "day and night"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [],
+      "levelDecision": "Unlisted: project reading prerequisite",
+      "authoredDistractors": [
+        "白昼；一天中有日光的时段",
+        "夜间；一天中天黑后的时段"
+      ]
+    },
+    {
+      "itemID": "vn2m003",
+      "text": "学年",
+      "primaryReading": "がくねん",
+      "level": "N2",
+      "authoredMeaning": "年级；学生在学校所处的学习阶段",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1207030,
+      "spellings": [
+        "学年"
+      ],
+      "readingFacts": [
+        {
+          "reading": "がくねん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "year in school",
+            "grade in school"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "学年",
+          "reading": "がくねん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1207030
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "一个人的实际年龄",
+        "班级；按教学安排组成的小组"
+      ]
+    },
+    {
+      "itemID": "vn2m004",
+      "text": "郵送",
+      "primaryReading": "ゆうそう",
+      "level": "N2",
+      "authoredMeaning": "邮寄；通过邮政寄送物品或文件",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1542380,
+      "spellings": [
+        "郵送"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ゆうそう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "mailing",
+            "posting"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "郵送",
+          "reading": "ゆうそう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1542380
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "亲自到场领取物品",
+        "在网络上公开显示文件"
+      ]
+    }
+  ],
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false
+}

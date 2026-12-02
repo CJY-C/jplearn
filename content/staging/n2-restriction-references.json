@@ -1,0 +1,111 @@
+{
+  "status": "Scoped primary grammar facts, authored contexts; no copied source examples",
+  "checkedDate": "2026-12-03",
+  "references": [
+    {
+      "id": "ninjalrestriction2001",
+      "title": "国立国語研究所（2001）現代語複合辞用例集：限定・比較評価",
+      "url": "https://repository.ninjal.ac.jp/record/2322/files/gdghgz_200103.pdf",
+      "checkedScope": "核对A40的定义及注释（PDF103–104页）、A41开头（104页）、A44（108–109页）、B20和B25开头定义及部分用例（211、218页）；不声称通读相关后续页或整本，不复制语料。",
+      "attribution": "核对A40的定义及注释（PDF103–104页）、A41开头（104页）、A44（108–109页）、B20和B25开头定义及部分用例（211、218页）；不声称通读相关后续页或整本，不复制语料。"
+    },
+    {
+      "id": "jpflimitation",
+      "title": "国際交流基金：に限って／に限り／に限らず",
+      "url": "https://www.kyozai.jpf.go.jp/kyozai/material/BMA00059/ja/render.do",
+      "checkedScope": "核对HTML构造图、A–D及教师说明：对象限定、偏偏某时、对人物的信任、范围扩大与主观推荐；不复制例句，也不将所有形式机械互换。",
+      "attribution": "核对HTML构造图、A–D及教师说明：对象限定、偏偏某时、对人物的信任、范围扩大与主观推荐；不复制例句，也不将所有形式机械互换。"
+    },
+    {
+      "id": "jpfregardless",
+      "title": "国際交流基金：にかかわらず／にもかかわらず／にかかわりなく",
+      "url": "https://www.kyozai.jpf.go.jp/kyozai/material/BMA00023/ja/render.do",
+      "checkedScope": "核对HTML构造图、A–C及教师说明：条件无关与反预期分开，后者态度可有感谢或不满；不复制例句。",
+      "attribution": "核对HTML构造图、A–C及教师说明：条件无关与反预期分开，后者态度可有感谢或不满；不复制例句。"
+    },
+    {
+      "id": "jpfquestionless",
+      "title": "国際交流基金：は問わず／を問わず",
+      "url": "https://www.kyozai.jpf.go.jp/kyozai/material/BMA00013/ja/render.do",
+      "checkedScope": "核对HTML构造、基本解释及教师说明：所列差别不影响后项，亦可用相对情况的表达；不把它读成一次提问行为。",
+      "attribution": "核对HTML构造、基本解释及教师说明：所列差别不影响后项，亦可用相对情况的表达；不把它读成一次提问行为。"
+    },
+    {
+      "id": "bunproexclude",
+      "title": "Bunpro：を除いて",
+      "url": "https://bunpro.jp/ja/grammar_points/%E3%82%92%E9%99%A4%E3%81%84%E3%81%A6",
+      "checkedScope": "核对HTML34–57行的名词接续、を除き及を除く修饰名词；只据此核对集合排除，不复制例句。",
+      "attribution": "核对HTML34–57行的名词接续、を除き及を除く修饰名词；只据此核对集合排除，不复制例句。"
+    },
+    {
+      "id": "bunproinclusion",
+      "title": "Bunpro：はもとより",
+      "url": "https://bunpro.jp/ja/grammar_points/611",
+      "checkedScope": "核对HTML33–54行接续与追加意义，以及搜索返回的原本义说明；本组仅训练追加，未把原本义也计作掌握，不复制例句。",
+      "attribution": "核对HTML33–54行接续与追加意义，以及搜索返回的原本义说明；本组仅训练追加，未把原本义也计作掌握，不复制例句。"
+    },
+    {
+      "id": "bunproaside",
+      "title": "Bunpro：はともかく",
+      "url": "https://bunpro.jp/ja/grammar_points/577",
+      "checkedScope": "核对HTML33–52行及搜索返回的近义对比：先搁置讨论不等于从集合排除，含として变体；不复制例句。",
+      "attribution": "核对HTML33–52行及搜索返回的近义对比：先搁置讨论不等于从集合排除，含として变体；不复制例句。"
+    },
+    {
+      "id": "bunproputaside",
+      "title": "Bunpro：はさておき・はさておいて",
+      "url": "https://bunpro.jp/ja/grammar_points/848",
+      "checkedScope": "核对HTML33–57行的名词、かどうか／か接续、变体和暂置话题意义；平台标N1，项目N2参考清单另列N2，保留此差异，不作官方分级声明。",
+      "attribution": "核对HTML33–57行的名词、かどうか／か接续、变体和暂置话题意义；平台标N1，项目N2参考清单另列N2，保留此差异，不作官方分级声明。"
+    }
+  ],
+  "sourceScope": [
+    {
+      "id": "ninjalrestriction2001",
+      "publicationYear": 2001,
+      "localPDFSHA256": "eb02c6f07ffbaf09903c7c189557768f481de0cedfdcc75d21963df18f601bfa",
+      "read": "Local extracted text: A40 lines4528–4590 including notes; A41 opening4595–4605; A44 lines4794–4838; B20 opening9683–9698; B25 opening10015–10029.",
+      "notRead": "Most of book and later B20/B25 commentary"
+    },
+    {
+      "id": "jpflimitation",
+      "read": "HTML structure, A–D and teacher notes, lines15–75"
+    },
+    {
+      "id": "jpfregardless",
+      "read": "HTML structure and A–C/teacher notes, lines17–64"
+    },
+    {
+      "id": "jpfquestionless",
+      "read": "HTML structure, definition and teacher note, lines17–31"
+    },
+    {
+      "id": "bunproexclude",
+      "read": "HTML structure and introductory explanation lines34–57"
+    },
+    {
+      "id": "bunproinclusion",
+      "read": "HTML structure/introduction lines33–54 and search-returned original-meaning paragraph"
+    },
+    {
+      "id": "bunproaside",
+      "read": "HTML lines33–52 and search-returned related comparison"
+    },
+    {
+      "id": "bunproputaside",
+      "read": "HTML lines33–57",
+      "providerLevel": "N1",
+      "projectReferenceLevel": "N2"
+    }
+  ],
+  "bundledFullTexts": false,
+  "copiedSourceExamples": false,
+  "independentLanguageReviews": 0,
+  "designDecisions": [
+    "Equivalent forms share a function; adverse timing and person-specific confidence remain independent from formal restriction.",
+    "No grammar credit for a pattern only named in a note: all13 mapped patterns have authored practice and ordinary-reading witnesses.",
+    "Conditional independence does not remove unmentioned eligibility rules; counterexpectation is distinct from independence.",
+    "Small amount, a partial observation, a proposal or a guess do not establish a complete conclusion or zero value.",
+    "OpenJLPT level labels are secondary project sequencing, not an official exam word list."
+  ]
+}
