@@ -1,0 +1,582 @@
+{
+  "status": "Registered Original N2 argument bridge and47 prerequisite roots; independent language review0",
+  "registered": true,
+  "baselineCommit": "1191d28c7b20ebb852704ccb2e357f97a87547fe",
+  "baselineResourceSHA256": "0ec19e9e0a9d4c0fc0a09dc464176c3ea174569fcdd203f321ac92811286a4b5",
+  "manuscriptSHA256": {
+    "n2-argument-foundation-words.tsv": "e72c1de44be709dac062f58320a9a80e501140a21cc915a6acbf91aaae6083a1",
+    "n2-argument-stance-readings.tsv": "49080d7aa78342df0d276fe2199fd5d2c30e743d6d8aca030797de5f30195c27"
+  },
+  "wordReviewSHA256": "d11730d67b5eb6e7b70de22c0d4f8e68041beef41c6711e90a803a109ce025be",
+  "referencesSHA256": "537e4a543611a9c4810fffa9b4a0123a4bb4de86b7f3bfce67d456bc8b8885e0",
+  "previousAuthoringFilesChecked": 117,
+  "previousAuthoringIndexSHA256": "7ea01673345a91ba02d4ce178f83ce33d1cd61e0c966a018647e02c05b66db9a",
+  "questionEvidence": {
+    "rnba001q1": {
+      "answer": "是朋友的意见，介绍它并不表示书评作者赞成",
+      "ability": "quotedVoiceAndEndorsement",
+      "evidenceSentenceIDs": [
+        "rnba001sa",
+        "rnba001sb",
+        "rnba001sc"
+      ],
+      "reasoning": "最初明确写友人は…と言った，接着说明紹介したことは、賛成したことを意味しない。引入他人观点可为后续讨论作铺垫，位置靠前不使它自动成为作者认可的结论。",
+      "rejectedInferences": [
+        "是书评作者最终赞成的结论，因为它出现在开头",
+        "是两位小说作者共同发表的声明，书评作者已证实"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba001sa",
+          "text": "友人は"
+        },
+        {
+          "sentenceID": "rnba001sb",
+          "text": "紹介したことは、賛成したことを意味しない"
+        }
+      ]
+    },
+    "rnba001q2": {
+      "answer": "结合人物行动、结尾及具体描写方式判断主张",
+      "ability": "positiveAuthorPosition",
+      "evidenceSentenceIDs": [
+        "rnba001sd",
+        "rnba001sf"
+      ],
+      "reasoning": "作者明确说比较人物行动与最后场景，并在结尾提出不仅看写什么，还看怎样描写。这里有可支持的正面主张，并不是所有信息都无法判断。",
+      "rejectedInferences": [
+        "只统计同一句话出现的次数，完全不看谁说和谁听",
+        "只要背景城镇相同，就把全部人物的话当作作者主张"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba001sd",
+          "text": "人物の行動と最後の場面を比べる"
+        },
+        {
+          "sentenceID": "rnba001sf",
+          "text": "何を描くかだけでなく、どう描くか"
+        }
+      ]
+    },
+    "rnba001q3": {
+      "answer": "承认它可作比较入口，但认为它不足以单独证明主张相同",
+      "ability": "concessionAndSufficiency",
+      "evidenceSentenceIDs": [
+        "rnba001se",
+        "rnba001sf"
+      ],
+      "reasoning": "否定しているわけではない保留共同主题作为入口的价值；随后否定的是它单独充当充分说明。作者仍保留朋友的发言，不把有限让步扩大成全面赞成或全面否定。",
+      "rejectedInferences": [
+        "认为共同主题毫无意义，所以必须删除朋友的所有发言",
+        "认为共同主题已足够，不再需要看行动、反应或结尾"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba001se",
+          "text": "比較の入口としての意味がある"
+        },
+        {
+          "sentenceID": "rnba001se",
+          "text": "十分ではない"
+        }
+      ]
+    },
+    "rnba002q1": {
+      "answer": "回应赞成说明有必要，并进一步讨论怎样安排说明",
+      "ability": "agreementAndExtension",
+      "evidenceSentenceIDs": [
+        "rnba002sa",
+        "rnba002sb",
+        "rnba002sd"
+      ],
+      "reasoning": "来信说只看照片不明白工具用途；回应明确赞成说明必要，继而提出先短说明、后详细资料。它是在部分共同基础上推进讨论，不是把引用当成自己的全部主张。",
+      "rejectedInferences": [
+        "回应认为来信作者从未看展，所以无需考虑任何意见",
+        "回应把来信的话当成负责人已经完成扩充资料的报告"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba002sa",
+          "text": "写真だけでは"
+        },
+        {
+          "sentenceID": "rnba002sb",
+          "text": "意見には賛成する"
+        },
+        {
+          "sentenceID": "rnba002sd",
+          "text": "最初に短い説明を置き"
+        }
+      ]
+    },
+    "rnba002q2": {
+      "answer": "它们提供局部反馈，仍应了解实际读懂了什么和哪里困难",
+      "ability": "evidenceScope",
+      "evidenceSentenceIDs": [
+        "rnba002sc",
+        "rnba002sf"
+      ],
+      "reasoning": "表格呈现已收集感想的分布，不覆盖全员；文末又明确说人数增减不足以判断说明好坏。有限资料不能推出所有人的理解情况或唯一原因。",
+      "rejectedInferences": [
+        "表上有一种意见，就证明全部来访者只有这一种希望",
+        "人数一增加，就证明说明的全部内容已被每个人读懂"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba002sc",
+          "text": "全員の希望まで調べたものではない"
+        },
+        {
+          "sentenceID": "rnba002sf",
+          "text": "何が分かるようになったか、どこで困ったか"
+        }
+      ]
+    },
+    "rnba002q3": {
+      "answer": "先短说明、另备详细资料；负责人虽说将扩充，准备尚未完成",
+      "ability": "proposalAndImplementation",
+      "evidenceSentenceIDs": [
+        "rnba002sd",
+        "rnba002se",
+        "rnba002sf"
+      ],
+      "reasoning": "提案是分层安排信息，而不是一概减量或越多越好。ものの连接负责人表态与尚未完成的限制；后续计划不等于已经实施，更不证明实际效果。",
+      "rejectedInferences": [
+        "把全部内容一次放在入口；只要字多就足以保证理解",
+        "立即删掉全部详细资料；负责人已经照做且得到全员好评"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba002sd",
+          "text": "詳しい資料は別に用意する"
+        },
+        {
+          "sentenceID": "rnba002se",
+          "text": "まだ準備は終わっていない"
+        }
+      ]
+    },
+    "rnba003q1": {
+      "answer": "承认有速度上的优势，但不把它当作人人都划算的充分条件",
+      "ability": "claimSourceAndLimitedAgreement",
+      "evidenceSentenceIDs": [
+        "rnba003sa",
+        "rnba003sb",
+        "rnba003sc"
+      ],
+      "reasoning": "销售者的必ず得をする是被引用的结论。作者承认同条件试验中的速度差异，却明确保留不同需求与利害范围；部分证据有效，不等于其后全部推荐都成立。",
+      "rejectedInferences": [
+        "认为只要销售者有自身利益，记录里的速度差异也必然虚假",
+        "完全赞成销售者的推荐，认为较大的工具适用于任何条件"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba003sa",
+          "text": "売る人の説明には"
+        },
+        {
+          "sentenceID": "rnba003sb",
+          "text": "性能の違いまで否定するわけではない"
+        },
+        {
+          "sentenceID": "rnba003sc",
+          "text": "全て間違っているというものではない"
+        }
+      ]
+    },
+    "rnba003q2": {
+      "answer": "选择小工具，因为自己需要每天移动并处理少量材料",
+      "ability": "conditionedPositiveChoice",
+      "evidenceSentenceIDs": [
+        "rnba003sd",
+        "rnba003se"
+      ],
+      "reasoning": "作者明确说明自身工作条件，并说今回は小さい方を選ぶ。固定房间与大量材料是随后给另一类使用者的假设条件，不能移到作者本人身上。",
+      "rejectedInferences": [
+        "选择大工具，因为自己的工作始终在固定房间处理大量材料",
+        "拒绝作任何选择，因为文中只有别人的意见而没有作者判断"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba003sd",
+          "text": "少ない材料を毎日違う場所で扱う"
+        },
+        {
+          "sentenceID": "rnba003sd",
+          "text": "今回は小さい方を選ぶ"
+        }
+      ]
+    },
+    "rnba003q3": {
+      "answer": "说明判断采用的条件与标准，把价格、时间和搬运负担结合起来",
+      "ability": "authorCriterionAndScope",
+      "evidenceSentenceIDs": [
+        "rnba003se",
+        "rnba003sf"
+      ],
+      "reasoning": "作者要求先确认目的和条件，再决定比较标准，并纳入时间与搬运负担。结尾批评的是省略条件的单一排名，没有否定性能，也没有把自己的选择推广到所有人。",
+      "rejectedInferences": [
+        "只统计售价，忽略实际用途，因为实用与性能没有关系",
+        "给出不带任何条件的唯一排名，让所有人按同一名次选择"
+      ],
+      "anchors": [
+        {
+          "sentenceID": "rnba003se",
+          "text": "目的と条件を確かめた上で"
+        },
+        {
+          "sentenceID": "rnba003sf",
+          "text": "使う時間や運ぶ負担"
+        }
+      ]
+    }
+  },
+  "grammarWitnesses": {
+    "rnba001": {
+      "g008": {
+        "sentenceID": "rnba001sd",
+        "text": "それを言う人"
+      },
+      "g019": {
+        "sentenceID": "rnba001sd",
+        "text": "それを"
+      },
+      "gn430": {
+        "sentenceID": "rnba001sa",
+        "text": "だ」と言った"
+      },
+      "gn2a006": {
+        "sentenceID": "rnba001sc",
+        "text": "とは限らない"
+      },
+      "gn310": {
+        "sentenceID": "rnba001se",
+        "text": "否定しているわけではない"
+      },
+      "gn2c012": {
+        "sentenceID": "rnba001sb",
+        "text": "似ているものの"
+      },
+      "gn2b006": {
+        "sentenceID": "rnba001sb",
+        "text": "テーマからいうと"
+      }
+    },
+    "rnba002": {
+      "g008": {
+        "sentenceID": "rnba002sc",
+        "text": "会場で集めた感想"
+      },
+      "g019": {
+        "sentenceID": "rnba002sd",
+        "text": "その後"
+      },
+      "gn430": {
+        "sentenceID": "rnba002se",
+        "text": "拡充すると話した"
+      },
+      "gn2a012": {
+        "sentenceID": "rnba002sc",
+        "text": "表の上では"
+      },
+      "gn2b008": {
+        "sentenceID": "rnba002sb",
+        "text": "増やせばよいというものではない"
+      },
+      "gn310": {
+        "sentenceID": "rnba002se",
+        "text": "言っているわけではない"
+      },
+      "gn2c012": {
+        "sentenceID": "rnba002se",
+        "text": "話したものの"
+      },
+      "gn2b001": {
+        "sentenceID": "rnba002sc",
+        "text": "をもとに"
+      },
+      "gn419": {
+        "sentenceID": "rnba002se",
+        "text": "置き方"
+      }
+    },
+    "rnba003": {
+      "g008": {
+        "sentenceID": "rnba003sd",
+        "text": "作業を少し早く終えること"
+      },
+      "g019": {
+        "sentenceID": "rnba003sb",
+        "text": "それは示されている"
+      },
+      "gn430": {
+        "sentenceID": "rnba003sa",
+        "text": "得をする」とあった"
+      },
+      "gn2b006": {
+        "sentenceID": "rnba003sb",
+        "text": "速さからいうと"
+      },
+      "gn310": {
+        "sentenceID": "rnba003sb",
+        "text": "否定するわけではない"
+      },
+      "gn2c012": {
+        "sentenceID": "rnba003sd",
+        "text": "大切であるものの"
+      },
+      "gn2a011": {
+        "sentenceID": "rnba003se",
+        "text": "確かめた上で"
+      },
+      "gn2b008": {
+        "sentenceID": "rnba003sc",
+        "text": "間違っているというものではない"
+      },
+      "g029": {
+        "sentenceID": "rnba003se",
+        "text": "重さより作業の速さ"
+      }
+    }
+  },
+  "boundGrammarAnnotations": [
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l001",
+      "key": "a",
+      "surface": "限",
+      "reading": "かぎ",
+      "annotationIndex": 6,
+      "grammarID": "gn2a006"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l003",
+      "key": "b",
+      "surface": "限",
+      "reading": "かぎ",
+      "annotationIndex": 9,
+      "grammarID": "gn2a006"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l007",
+      "key": "a",
+      "surface": "的",
+      "reading": "てき",
+      "annotationIndex": 4,
+      "grammarID": "gn3b005"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l007",
+      "key": "b",
+      "surface": "的",
+      "reading": "てき",
+      "annotationIndex": 3,
+      "grammarID": "gn3b005"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l007",
+      "key": "b",
+      "surface": "直",
+      "reading": "なお",
+      "annotationIndex": 8,
+      "grammarID": "gn3b027"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l008",
+      "key": "a",
+      "surface": "的",
+      "reading": "てき",
+      "annotationIndex": 3,
+      "grammarID": "gn3b005"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l008",
+      "key": "b",
+      "surface": "的",
+      "reading": "てき",
+      "annotationIndex": 6,
+      "grammarID": "gn3b005"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l015",
+      "key": "a",
+      "surface": "方",
+      "reading": "かた",
+      "annotationIndex": 6,
+      "grammarID": "gn419"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l015",
+      "key": "b",
+      "surface": "方",
+      "reading": "かた",
+      "annotationIndex": 6,
+      "grammarID": "gn419"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l018",
+      "key": "b",
+      "surface": "方",
+      "reading": "かた",
+      "annotationIndex": 7,
+      "grammarID": "gn419"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l021",
+      "key": "b",
+      "surface": "方",
+      "reading": "かた",
+      "annotationIndex": 2,
+      "grammarID": "gn419"
+    },
+    {
+      "source": "n2-argument-foundation-words.tsv",
+      "targetID": "vn2l039",
+      "key": "a",
+      "surface": "限",
+      "reading": "かぎ",
+      "annotationIndex": 6,
+      "grammarID": "gn2a006"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba001",
+      "key": "c",
+      "surface": "限",
+      "reading": "かぎ",
+      "annotationIndex": 5,
+      "grammarID": "gn2a006"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba002",
+      "key": "b",
+      "surface": "方",
+      "reading": "かた",
+      "annotationIndex": 19,
+      "grammarID": "gn419"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba002",
+      "key": "c",
+      "surface": "もと",
+      "reading": "もと",
+      "annotationIndex": 3,
+      "grammarID": "gn2b001"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba002",
+      "key": "c",
+      "surface": "上",
+      "reading": "うえ",
+      "annotationIndex": 13,
+      "grammarID": "gn2a012"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba002",
+      "key": "e",
+      "surface": "方",
+      "reading": "かた",
+      "annotationIndex": 21,
+      "grammarID": "gn419"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba003",
+      "key": "a",
+      "surface": "方",
+      "reading": "ほう",
+      "annotationIndex": 11,
+      "grammarID": "g029"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba003",
+      "key": "b",
+      "surface": "方",
+      "reading": "ほう",
+      "annotationIndex": 3,
+      "grammarID": "g029"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba003",
+      "key": "d",
+      "surface": "方",
+      "reading": "ほう",
+      "annotationIndex": 18,
+      "grammarID": "g029"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba003",
+      "key": "d",
+      "surface": "方",
+      "reading": "ほう",
+      "annotationIndex": 23,
+      "grammarID": "g029"
+    },
+    {
+      "source": "n2-argument-stance-readings.tsv",
+      "targetID": "rnba003",
+      "key": "e",
+      "surface": "上",
+      "reading": "うえ",
+      "annotationIndex": 20,
+      "grammarID": "gn2a011"
+    }
+  ],
+  "unknownAnnotations": [],
+  "passageChecks": [
+    {
+      "id": "rnba001",
+      "purpose": "practice",
+      "japaneseCharacters": 500,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 131,
+      "unknownOccurrences": 0
+    },
+    {
+      "id": "rnba002",
+      "purpose": "practice",
+      "japaneseCharacters": 520,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 133,
+      "unknownOccurrences": 0
+    },
+    {
+      "id": "rnba003",
+      "purpose": "assessment",
+      "japaneseCharacters": 526,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 138,
+      "unknownOccurrences": 0
+    }
+  ],
+  "newWordRoots": 47,
+  "newGrammarCards": 0,
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "segmentationScope": "All explicit lexical annotations and selected dictionary senses checked. Bound morphemes link to existing grammar; not exhaustive automatic NLP segmentation.",
+  "isolationScope": "Continuous20-character fragments cover full bodies across block boundaries, including the94 new vocabulary contexts. No old assessment becomes training."
+}

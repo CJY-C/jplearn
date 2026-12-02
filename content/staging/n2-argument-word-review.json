@@ -1,0 +1,2755 @@
+{
+  "status": "Registered Original N2 prerequisite words; selected modern readings and senses checked; independent language review0",
+  "registered": true,
+  "baselineCommit": "1191d28c7b20ebb852704ccb2e357f97a87547fe",
+  "baselineResourceSHA256": "0ec19e9e0a9d4c0fc0a09dc464176c3ea174569fcdd203f321ac92811286a4b5",
+  "manuscriptSHA256": "e72c1de44be709dac062f58320a9a80e501140a21cc915a6acbf91aaae6083a1",
+  "dictionary": {
+    "id": "jmdict",
+    "distributionDate": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36",
+    "license": "EDRDG JMdict attribution in existing catalog"
+  },
+  "levelReference": {
+    "id": "openjlpt",
+    "commit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+    "path": "data/json/vocab/n2.json",
+    "scope": "Community secondary level metadata, not an official JLPT word list; no upstream examples copied"
+  },
+  "wordEntries": [
+    {
+      "itemID": "vn2l001",
+      "text": "テーマ",
+      "primaryReading": "てーま",
+      "level": "N2",
+      "authoredMeaning": "主题、题材；一篇文章或活动主要围绕的内容",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1078830,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "テーマ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "テマ",
+          "restrictions": [],
+          "information": [
+            "search-only kana form"
+          ]
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "theme",
+            "topic",
+            "subject matter",
+            "motif",
+            "project",
+            "slogan"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "テーマ",
+          "reading": "テーマ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1078830
+        }
+      ],
+      "authoredDistractors": [
+        "论点；笔者针对主题提出的具体看法",
+        "论据；用来支持某个看法的材料"
+      ]
+    },
+    {
+      "itemID": "vn2l002",
+      "text": "パターン",
+      "primaryReading": "ぱたーん",
+      "level": "N2",
+      "authoredMeaning": "模式、样式；事物表现出的构成或安排方式",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1101600,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "パターン",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "パタン",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "pattern"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "パターン",
+          "reading": "パターン",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1101600
+        }
+      ],
+      "authoredDistractors": [
+        "数量；某类事物共有多少个",
+        "原则；处理事情时遵循的准则"
+      ]
+    },
+    {
+      "itemID": "vn2l003",
+      "text": "投書",
+      "primaryReading": "とうしょ",
+      "level": "N2",
+      "authoredMeaning": "读者来信；寄给报刊等表达意见的信件",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1447270,
+      "spellings": [
+        "投書"
+      ],
+      "readingFacts": [
+        {
+          "reading": "とうしょ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "letter (e.g. of complaint)",
+            "letter to the editor",
+            "letter from a reader"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "投書",
+          "reading": "とうしょ",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs"
+          ],
+          "jmdict_id": 1447270
+        }
+      ],
+      "authoredDistractors": [
+        "社论；编辑代表报社发表的评论",
+        "回信；收信者给寄信人的书面答复"
+      ]
+    },
+    {
+      "itemID": "vn2l004",
+      "text": "解答",
+      "primaryReading": "かいとう",
+      "level": "N2",
+      "authoredMeaning": "解答、答案；对问题作出解答或给出的解法",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1199160,
+      "spellings": [
+        "解答"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かいとう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "answer",
+            "solution"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "解答",
+          "reading": "かいとう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1199160
+        }
+      ],
+      "authoredDistractors": [
+        "提问；为了得到答案而提出问题",
+        "回复；对他人的来信或联络作出答复"
+      ]
+    },
+    {
+      "itemID": "vn2l005",
+      "text": "要領",
+      "primaryReading": "ようりょう",
+      "level": "N2",
+      "authoredMeaning": "要点、要领；事情或说明的关键内容",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1546850,
+      "spellings": [
+        "要領"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ようりょう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "point",
+            "gist",
+            "essentials",
+            "tenets",
+            "outline"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "要領",
+          "reading": "ようりょう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1546850
+        }
+      ],
+      "authoredDistractors": [
+        "过程；事情从开始到结束的完整经过",
+        "证据；用来确认某个判断是否成立的材料"
+      ]
+    },
+    {
+      "itemID": "vn2l006",
+      "text": "標準",
+      "primaryReading": "ひょうじゅん",
+      "level": "N2",
+      "authoredMeaning": "标准；用来比较或判断的尺度、准则",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1488710,
+      "spellings": [
+        "標準"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ひょうじゅん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "standard",
+            "criterion",
+            "norm",
+            "model",
+            "mark"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "標準",
+          "reading": "ひょうじゅん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1488710
+        }
+      ],
+      "authoredDistractors": [
+        "平均值；一组数值加总后按数量计算的数",
+        "结果；按某个方法调查后得到的具体信息"
+      ]
+    },
+    {
+      "itemID": "vn2l007",
+      "text": "合理",
+      "primaryReading": "ごうり",
+      "level": "N2",
+      "authoredMeaning": "合理；合乎道理、能说明理由的性质",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1285330,
+      "spellings": [
+        "合理"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ごうり",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "rationality"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "合理",
+          "reading": "ごうり",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1285330
+        }
+      ],
+      "authoredDistractors": [
+        "便利；使用或行动时省事的性质",
+        "一致；不同人的想法或结果相互相同"
+      ]
+    },
+    {
+      "itemID": "vn2l008",
+      "text": "間接",
+      "primaryReading": "かんせつ",
+      "level": "N2",
+      "authoredMeaning": "间接；通过别的人、事物或中间环节发生联系",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1215520,
+      "spellings": [
+        "間接"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かんせつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "indirection",
+            "indirectness"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "間接",
+          "reading": "かんせつ",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1215520
+        }
+      ],
+      "authoredDistractors": [
+        "直接；不经过中间者而发生联系",
+        "无关；两件事情之间没有联系"
+      ]
+    },
+    {
+      "itemID": "vn2l009",
+      "text": "採点",
+      "primaryReading": "さいてん",
+      "level": "N2",
+      "authoredMeaning": "评分；根据答案或表现评定分数",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1294850,
+      "spellings": [
+        "採点"
+      ],
+      "readingFacts": [
+        {
+          "reading": "さいてん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "marking",
+            "grading",
+            "scoring"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "採点",
+          "reading": "さいてん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1294850
+        }
+      ],
+      "authoredDistractors": [
+        "出题；设计让别人作答的问题",
+        "作答；根据题目写出自己的答案"
+      ]
+    },
+    {
+      "itemID": "vn2l010",
+      "text": "筆記",
+      "primaryReading": "ひっき",
+      "level": "N2",
+      "authoredMeaning": "笔记、记录；用文字写下听到或看到的内容",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1487800,
+      "spellings": [
+        "筆記"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ひっき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "writing down",
+            "taking notes",
+            "copying",
+            "noting"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "筆記",
+          "reading": "ひっき",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1487800
+        }
+      ],
+      "authoredDistractors": [
+        "口述；用说话的方式说明内容",
+        "背诵；凭记忆把已经记住的内容说出来"
+      ]
+    },
+    {
+      "itemID": "vn2l011",
+      "text": "複写",
+      "primaryReading": "ふくしゃ",
+      "level": "N2",
+      "authoredMeaning": "复制、复印；照原有内容制作副本",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1501390,
+      "spellings": [
+        "複写"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ふくしゃ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "copying",
+            "duplication",
+            "reproduction",
+            "copy"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "複写",
+          "reading": "ふくしゃ",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1501390
+        }
+      ],
+      "authoredDistractors": [
+        "改写；换一种说法重新组织原有内容",
+        "摘要；把材料整理成较短的要点"
+      ]
+    },
+    {
+      "itemID": "vn2l012",
+      "text": "問答",
+      "primaryReading": "もんどう",
+      "level": "N2",
+      "authoredMeaning": "问答；提出问题并作答的往来",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1536060,
+      "spellings": [
+        "問答"
+      ],
+      "readingFacts": [
+        {
+          "reading": "もんどう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "questions and answers",
+            "dialogue"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "問答",
+          "reading": "もんどう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "jmdict_id": 1536060
+        }
+      ],
+      "authoredDistractors": [
+        "独白；一个人连续说话而无问答往来",
+        "讨论；交换意见，不特指提问与回答"
+      ]
+    },
+    {
+      "itemID": "vn2l013",
+      "text": "送り仮名",
+      "primaryReading": "おくりがな",
+      "level": "N2",
+      "authoredMeaning": "送假名；汉字后补足该词完整读法或词形的假名",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1402640,
+      "spellings": [
+        "送り仮名",
+        "送りがな"
+      ],
+      "readingFacts": [
+        {
+          "reading": "おくりがな",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "kana written after a kanji to complete the full (usually kun) reading of the word",
+            "declensional kana ending"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "送り仮名",
+          "reading": "おくりがな",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1402640
+        }
+      ],
+      "authoredDistractors": [
+        "振假名；标在汉字旁提示读法的假名",
+        "助词；标明词与词关系或语气的独立词"
+      ]
+    },
+    {
+      "itemID": "vn2l014",
+      "text": "振り仮名",
+      "primaryReading": "ふりがな",
+      "level": "N2",
+      "authoredMeaning": "假名注音；标在汉字旁边或上方、提示读法的假名",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1361150,
+      "spellings": [
+        "振り仮名",
+        "ふり仮名",
+        "振仮名",
+        "振りがな",
+        "フリ仮名"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ふりがな",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "フリガナ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "furigana",
+            "kana printed above or next to kanji to indicate pronunciation"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "振り仮名",
+          "reading": "ふりがな",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1361150
+        }
+      ],
+      "authoredDistractors": [
+        "送假名；接在汉字后组成词形的假名",
+        "罗马字；用拉丁字母表示日语发音的写法"
+      ]
+    },
+    {
+      "itemID": "vn2l015",
+      "text": "仮名遣い",
+      "primaryReading": "かなづかい",
+      "level": "N2",
+      "authoredMeaning": "假名用法、拼写；使用假名书写词语的方式",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1188100,
+      "spellings": [
+        "仮名遣い",
+        "仮名遣",
+        "かな遣い",
+        "かな使い",
+        "仮名使い"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かなづかい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "kana orthography",
+            "syllabary spelling"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "仮名遣い",
+          "reading": "かなづかい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1188100
+        }
+      ],
+      "authoredDistractors": [
+        "发音；说出词语时实际发出的声音",
+        "字形；同一个文字写出来的形状"
+      ]
+    },
+    {
+      "itemID": "vn2l016",
+      "text": "敬語",
+      "primaryReading": "けいご",
+      "level": "N2",
+      "authoredMeaning": "敬语；表达尊重或礼貌等关系的语言形式",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1250750,
+      "spellings": [
+        "敬語"
+      ],
+      "readingFacts": [
+        {
+          "reading": "けいご",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "honorific",
+            "term of respect",
+            "polite expression",
+            "honorific language"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "敬語",
+          "reading": "けいご",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1250750
+        }
+      ],
+      "authoredDistractors": [
+        "方言；某个地区习惯使用的表达",
+        "口语；日常交谈中常用的语言形式"
+      ]
+    },
+    {
+      "itemID": "vn2l017",
+      "text": "名詞",
+      "primaryReading": "めいし",
+      "level": "N2",
+      "authoredMeaning": "名词；指称人、事物、概念等的词类",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1531570,
+      "spellings": [
+        "名詞"
+      ],
+      "readingFacts": [
+        {
+          "reading": "めいし",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "なことば",
+          "restrictions": [],
+          "information": [
+            "out-dated or obsolete kana usage"
+          ]
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "noun"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "名詞",
+          "reading": "めいし",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1531570
+        }
+      ],
+      "authoredDistractors": [
+        "动词；主要表示动作或变化的一类词",
+        "副词；修饰动作、程度或整体表达的一类词"
+      ]
+    },
+    {
+      "itemID": "vn2l018",
+      "text": "副詞",
+      "primaryReading": "ふくし",
+      "level": "N2",
+      "authoredMeaning": "副词；表示程度、方式等、修饰其他表达的词类",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1500440,
+      "spellings": [
+        "副詞"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ふくし",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "adverb"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "副詞",
+          "reading": "ふくし",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1500440
+        }
+      ],
+      "authoredDistractors": [
+        "名词；指称人、事物或概念的一类词",
+        "助词；标明关系或语气的一类词"
+      ]
+    },
+    {
+      "itemID": "vn2l019",
+      "text": "形容詞",
+      "primaryReading": "けいようし",
+      "level": "N2",
+      "authoredMeaning": "形容词；本组以日语的い形容词为例",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1250430,
+      "spellings": [
+        "形容詞"
+      ],
+      "readingFacts": [
+        {
+          "reading": "けいようし",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "adjective",
+            "i-adjective (in Japanese)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "形容詞",
+          "reading": "けいようし",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1250430
+        }
+      ],
+      "authoredDistractors": [
+        "名词；指称人、事物或概念的一类词",
+        "な形容词；如静かだ、便利だ的类别"
+      ]
+    },
+    {
+      "itemID": "vn2l020",
+      "text": "形容動詞",
+      "primaryReading": "けいようどうし",
+      "level": "N2",
+      "authoredMeaning": "形容动词；日语语法中包括常见な形容词的一类词",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1250450,
+      "spellings": [
+        "形容動詞"
+      ],
+      "readingFacts": [
+        {
+          "reading": "けいようどうし",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "adjectival noun (in Japanese)",
+            "quasi-adjective",
+            "nominal adjective",
+            "na-, taru-, nari- or tari-adjective"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "形容動詞",
+          "reading": "けいようどうし",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1250450
+        }
+      ],
+      "authoredDistractors": [
+        "い形容词；如高い、寒い的类别",
+        "动词；表示动作并按时态等变化的一类词"
+      ]
+    },
+    {
+      "itemID": "vn2l021",
+      "text": "アクセント",
+      "primaryReading": "あくせんと",
+      "level": "N2",
+      "authoredMeaning": "重音；本组指词语内部的重音、高低配置",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1015310,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "アクセント",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "accent (on a syllable, word)",
+            "stress",
+            "pitch accent"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "アクセント",
+          "reading": "アクセント",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1015310
+        }
+      ],
+      "authoredDistractors": [
+        "音量；发声时声音有多响",
+        "节奏；声音长短、停顿在时间中的组织"
+      ]
+    },
+    {
+      "itemID": "vn2l022",
+      "text": "リズム",
+      "primaryReading": "りずむ",
+      "level": "N2",
+      "authoredMeaning": "节奏、韵律；声音或动作等在时间中的组织方式",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1141620,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "リズム",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "ルズム",
+          "restrictions": [],
+          "information": [
+            "word containing irregular kana usage"
+          ]
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "rhythm"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "リズム",
+          "reading": "リズム",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1141620
+        }
+      ],
+      "authoredDistractors": [
+        "速度；音乐或说话整体推进的快慢",
+        "音色；使不同声音听起来有区别的特征"
+      ]
+    },
+    {
+      "itemID": "vn2l023",
+      "text": "テンポ",
+      "primaryReading": "てんぽ",
+      "level": "N2",
+      "authoredMeaning": "速度、节拍速度；音乐或说话等推进的快慢",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1081120,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "テンポ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "tempo"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "テンポ",
+          "reading": "テンポ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1081120
+        }
+      ],
+      "authoredDistractors": [
+        "节奏；时值与停顿等的组织形式",
+        "音量；声音的响亮程度"
+      ]
+    },
+    {
+      "itemID": "vn2l024",
+      "text": "スケジュール",
+      "primaryReading": "すけじゅーる",
+      "level": "N2",
+      "authoredMeaning": "日程、安排；预先排定的活动计划",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1068870,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "スケジュール",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "schedule",
+            "program",
+            "calendar"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "スケジュール",
+          "reading": "スケジュール",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1068870
+        }
+      ],
+      "authoredDistractors": [
+        "记录；对已经发生的活动留下的记载",
+        "截止时间；某项工作最迟完成的时点"
+      ]
+    },
+    {
+      "itemID": "vn2l025",
+      "text": "順々",
+      "primaryReading": "じゅんじゅん",
+      "level": "N2",
+      "authoredMeaning": "依次、轮流；按顺序一个接一个地进行",
+      "authoredPartOfSpeech": "名词・副词",
+      "entryID": 1342230,
+      "spellings": [
+        "順々",
+        "順順"
+      ],
+      "readingFacts": [
+        {
+          "reading": "じゅんじゅん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "adverb (fukushi)",
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "in order",
+            "in turn"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "順々",
+          "reading": "じゅんじゅん",
+          "level": "N2",
+          "pos": [
+            "adv",
+            "n"
+          ],
+          "jmdict_id": 1342230
+        }
+      ],
+      "authoredDistractors": [
+        "同时；几件事情在同一时间进行",
+        "随机；不按特定次序选择或进行"
+      ]
+    },
+    {
+      "itemID": "vn2l026",
+      "text": "単数",
+      "primaryReading": "たんすう",
+      "level": "N2",
+      "authoredMeaning": "单数；本组指语法上与复数相对的数",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1417670,
+      "spellings": [
+        "単数"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たんすう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "singular (number)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "単数",
+          "reading": "たんすう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1417670
+        }
+      ],
+      "authoredDistractors": [
+        "奇数；不能被二整除的整数",
+        "复数；语法中表示多个对象的数"
+      ]
+    },
+    {
+      "itemID": "vn2l027",
+      "text": "小数",
+      "primaryReading": "しょうすう",
+      "level": "N2",
+      "authoredMeaning": "小数；以小数形式表示的数值",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1348370,
+      "spellings": [
+        "小数"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しょうすう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "fraction",
+            "decimal fraction"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "小数",
+          "reading": "しょうすう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1348370
+        }
+      ],
+      "authoredDistractors": [
+        "少数；数量较少的一部分",
+        "整数；不含小数部分的数"
+      ]
+    },
+    {
+      "itemID": "vn2l028",
+      "text": "分数",
+      "primaryReading": "ぶんすう",
+      "level": "N2",
+      "authoredMeaning": "分数；用分子和分母表示的数",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1503860,
+      "spellings": [
+        "分数"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぶんすう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "fraction"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "分数",
+          "reading": "ぶんすう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1503860
+        }
+      ],
+      "authoredDistractors": [
+        "得分；考试中评定表现的数值",
+        "小数；以十进位小数形式表示的数"
+      ]
+    },
+    {
+      "itemID": "vn2l029",
+      "text": "増減",
+      "primaryReading": "ぞうげん",
+      "level": "N2",
+      "authoredMeaning": "增减、变化；数量增加和减少",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1403200,
+      "spellings": [
+        "増減"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぞうげん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "increase and decrease",
+            "fluctuation"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "増減",
+          "reading": "ぞうげん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "jmdict_id": 1403200
+        }
+      ],
+      "authoredDistractors": [
+        "总量；某一时点所有数量的合计",
+        "比例；部分相对整体所占的份额"
+      ]
+    },
+    {
+      "itemID": "vn2l030",
+      "text": "等分",
+      "primaryReading": "とうぶん",
+      "level": "N2",
+      "authoredMeaning": "等分；把整体分成相等的若干份",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1449510,
+      "spellings": [
+        "等分"
+      ],
+      "readingFacts": [
+        {
+          "reading": "とうぶん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "division into equal parts",
+            "equal parts"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "等分",
+          "reading": "とうぶん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1449510
+        }
+      ],
+      "authoredDistractors": [
+        "按比例分配；依据各自份额分成不同大小",
+        "合并；把原来分开的部分放到一起"
+      ]
+    },
+    {
+      "itemID": "vn2l031",
+      "text": "分布",
+      "primaryReading": "ぶんぷ",
+      "level": "N2",
+      "authoredMeaning": "分布；事物或数值在范围中散布的情况",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1504160,
+      "spellings": [
+        "分布"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぶんぷ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "distribution"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "分布",
+          "reading": "ぶんぷ",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1504160
+        }
+      ],
+      "authoredDistractors": [
+        "总数；不区分位置或类别的数量合计",
+        "比例；某一部分相对于全部所占的份额"
+      ]
+    },
+    {
+      "itemID": "vn2l032",
+      "text": "膨大",
+      "primaryReading": "ぼうだい",
+      "level": "N2",
+      "authoredMeaning": "庞大、浩大；数量或规模非常大",
+      "authoredPartOfSpeech": "な形容词",
+      "entryID": 1603660,
+      "spellings": [
+        "膨大",
+        "厖大",
+        "尨大"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぼうだい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "adjectival nouns or quasi-adjectives (keiyodoshi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "huge",
+            "vast",
+            "enormous",
+            "colossal",
+            "extensive",
+            "large"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "膨大",
+          "reading": "ぼうだい",
+          "level": "N2",
+          "pos": [
+            "adj-na"
+          ],
+          "jmdict_id": 1603660
+        }
+      ],
+      "authoredDistractors": [
+        "复杂；结构或关系多而不易理解",
+        "充足；数量达到了当前需要的程度"
+      ]
+    },
+    {
+      "itemID": "vn2l033",
+      "text": "無数",
+      "primaryReading": "むすう",
+      "level": "N2",
+      "authoredMeaning": "无数、数不胜数；多得难以计数",
+      "authoredPartOfSpeech": "名词・な形容词",
+      "entryID": 1530280,
+      "spellings": [
+        "無数"
+      ],
+      "readingFacts": [
+        {
+          "reading": "むすう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "nouns which may take the genitive case particle 'no'",
+            "adjectival nouns or quasi-adjectives (keiyodoshi)",
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "innumerable",
+            "countless",
+            "numberless"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "無数",
+          "reading": "むすう",
+          "level": "N2",
+          "pos": [
+            "adj-no",
+            "adj-na",
+            "n"
+          ],
+          "jmdict_id": 1530280
+        }
+      ],
+      "authoredDistractors": [
+        "多数；某个群体中占大部分的数量",
+        "全部；一个范围内没有遗漏的整体"
+      ]
+    },
+    {
+      "itemID": "vn2l034",
+      "text": "過剰",
+      "primaryReading": "かじょう",
+      "level": "N2",
+      "authoredMeaning": "过剩、过度；超过需要或适当程度",
+      "authoredPartOfSpeech": "名词・な形容词",
+      "entryID": 1196170,
+      "spellings": [
+        "過剰"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かじょう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "adjectival nouns or quasi-adjectives (keiyodoshi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "excess",
+            "surplus",
+            "superabundance",
+            "overabundance"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "過剰",
+          "reading": "かじょう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-na"
+          ],
+          "jmdict_id": 1196170
+        }
+      ],
+      "authoredDistractors": [
+        "充足；达到所需要的数量或程度",
+        "不足；没有达到所需要的数量或程度"
+      ]
+    },
+    {
+      "itemID": "vn2l035",
+      "text": "拡張",
+      "primaryReading": "かくちょう",
+      "level": "N2",
+      "authoredMeaning": "扩张、扩展；扩大范围或规模",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1205220,
+      "spellings": [
+        "拡張"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かくちょう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "expansion",
+            "extension",
+            "enlargement"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "拡張",
+          "reading": "かくちょう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1205220
+        }
+      ],
+      "authoredDistractors": [
+        "延长；让持续的时间变得更长",
+        "缩小；让原来的面积或范围变小"
+      ]
+    },
+    {
+      "itemID": "vn2l036",
+      "text": "拡充",
+      "primaryReading": "かくじゅう",
+      "level": "N2",
+      "authoredMeaning": "扩充；扩大并充实内容、设施或体制等",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1205190,
+      "spellings": [
+        "拡充"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かくじゅう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "expansion"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "拡充",
+          "reading": "かくじゅう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1205190
+        }
+      ],
+      "authoredDistractors": [
+        "扩张；着重把面积或范围向外扩大",
+        "修订；改正原有内容中的错误"
+      ]
+    },
+    {
+      "itemID": "vn2l037",
+      "text": "並行",
+      "primaryReading": "へいこう",
+      "level": "N2",
+      "authoredMeaning": "并行、同时进行；在同一时期推进不同事项",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1508480,
+      "spellings": [
+        "並行",
+        "併行"
+      ],
+      "readingFacts": [
+        {
+          "reading": "へいこう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "running concurrently",
+            "occurring at the same time",
+            "keeping pace with"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "並行",
+          "reading": "へいこう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi",
+            "adj-no"
+          ],
+          "jmdict_id": 1508480
+        }
+      ],
+      "authoredDistractors": [
+        "接续；一项完成后再进行下一项",
+        "交替；轮流更换进行的对象或任务"
+      ]
+    },
+    {
+      "itemID": "vn2l038",
+      "text": "個体",
+      "primaryReading": "こたい",
+      "level": "N2",
+      "authoredMeaning": "个体；作为一个单位的生物个体或样本",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1264980,
+      "spellings": [
+        "個体"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こたい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "individual",
+            "specimen"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "個体",
+          "reading": "こたい",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1264980
+        }
+      ],
+      "authoredDistractors": [
+        "种类；根据共同特征归成的一类生物",
+        "固体；具有一定形状和体积的物质状态"
+      ]
+    },
+    {
+      "itemID": "vn2l039",
+      "text": "性能",
+      "primaryReading": "せいのう",
+      "level": "N2",
+      "authoredMeaning": "性能；机械、工具等发挥功能的能力或表现",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1375470,
+      "spellings": [
+        "性能"
+      ],
+      "readingFacts": [
+        {
+          "reading": "せいのう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "ability",
+            "performance",
+            "efficiency"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "性能",
+          "reading": "せいのう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1375470
+        }
+      ],
+      "authoredDistractors": [
+        "外观；物品可见的形状、颜色等特征",
+        "用途；物品被用来完成什么事情"
+      ]
+    },
+    {
+      "itemID": "vn2l040",
+      "text": "成分",
+      "primaryReading": "せいぶん",
+      "level": "N2",
+      "authoredMeaning": "成分、组成部分；构成某种物质的要素",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1375860,
+      "spellings": [
+        "成分"
+      ],
+      "readingFacts": [
+        {
+          "reading": "せいぶん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "ingredient",
+            "component",
+            "composition"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "成分",
+          "reading": "せいぶん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1375860
+        }
+      ],
+      "authoredDistractors": [
+        "材料；制作物品时采用的原料",
+        "含量；某种组成部分所占的数量"
+      ]
+    },
+    {
+      "itemID": "vn2l041",
+      "text": "性別",
+      "primaryReading": "せいべつ",
+      "level": "N2",
+      "authoredMeaning": "性别；关于性别的区分或信息",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1375520,
+      "spellings": [
+        "性別"
+      ],
+      "readingFacts": [
+        {
+          "reading": "せいべつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "(distinction of) sex",
+            "gender"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "性別",
+          "reading": "せいべつ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1375520
+        }
+      ],
+      "authoredDistractors": [
+        "年龄；一个人出生以来经过的年数",
+        "身份；一个人在某种关系中的地位或职责"
+      ]
+    },
+    {
+      "itemID": "vn2l042",
+      "text": "損得",
+      "primaryReading": "そんとく",
+      "level": "N2",
+      "authoredMeaning": "得失、利弊；损失与得到的好处",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1406770,
+      "spellings": [
+        "損得"
+      ],
+      "readingFacts": [
+        {
+          "reading": "そんとく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "loss and gain",
+            "advantage and disadvantage"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "損得",
+          "reading": "そんとく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1406770
+        }
+      ],
+      "authoredDistractors": [
+        "费用；做某件事需要付出的金钱",
+        "收支；收入和支出的项目或金额"
+      ]
+    },
+    {
+      "itemID": "vn2l043",
+      "text": "利害",
+      "primaryReading": "りがい",
+      "level": "N2",
+      "authoredMeaning": "利害关系；有关各方的利益与不利之处",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1549500,
+      "spellings": [
+        "利害"
+      ],
+      "readingFacts": [
+        {
+          "reading": "りがい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "advantages and disadvantages",
+            "interests (of parties)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "利害",
+          "reading": "りがい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1549500
+        }
+      ],
+      "authoredDistractors": [
+        "立场；看待问题时所处的身份与角度",
+        "意见；对某件事提出的看法或主张"
+      ]
+    },
+    {
+      "itemID": "vn2l044",
+      "text": "効力",
+      "primaryReading": "こうりょく",
+      "level": "N2",
+      "authoredMeaning": "效力、有效性；起作用的力量或约束力",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1275250,
+      "spellings": [
+        "効力"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こうりょく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "effect",
+            "efficacy",
+            "validity",
+            "potency"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "効力",
+          "reading": "こうりょく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1275250
+        }
+      ],
+      "authoredDistractors": [
+        "适用范围；规则涉及哪些人或事情",
+        "期限；某项安排或规定适用的时间"
+      ]
+    },
+    {
+      "itemID": "vn2l045",
+      "text": "実用",
+      "primaryReading": "じつよう",
+      "level": "N2",
+      "authoredMeaning": "实用、实际使用；在实际用途中的使用或用处",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1321480,
+      "spellings": [
+        "実用"
+      ],
+      "readingFacts": [
+        {
+          "reading": "じつよう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "practical use",
+            "utility"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "実用",
+          "reading": "じつよう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1321480
+        }
+      ],
+      "authoredDistractors": [
+        "装饰；以外观美观为主要目的的使用",
+        "试验；为了确认性能而进行的尝试"
+      ]
+    },
+    {
+      "itemID": "vn2l046",
+      "text": "中間",
+      "primaryReading": "ちゅうかん",
+      "level": "N2",
+      "authoredMeaning": "中间；两端之间的位置或部分",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1423680,
+      "spellings": [
+        "中間"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ちゅうかん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "middle",
+            "midway",
+            "halfway",
+            "centre",
+            "center"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "中間",
+          "reading": "ちゅうかん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1423680
+        }
+      ],
+      "authoredDistractors": [
+        "平均值；由一组数值计算出的平均水平",
+        "末尾；文章或过程最后的部分"
+      ]
+    },
+    {
+      "itemID": "vn2l047",
+      "text": "地点",
+      "primaryReading": "ちてん",
+      "level": "N2",
+      "authoredMeaning": "地点；某个具体的位置或场所",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1421380,
+      "spellings": [
+        "地点"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ちてん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "spot",
+            "point",
+            "place",
+            "position"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "地点",
+          "reading": "ちてん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1421380
+        }
+      ],
+      "authoredDistractors": [
+        "时点；事情发生在时间中的某一位置",
+        "立场；提出意见时采用的身份与角度"
+      ]
+    }
+  ],
+  "excludedCandidates": [
+    {
+      "text": "リポート",
+      "entryID": 1145990,
+      "existingRootIDs": [
+        "vn4i079"
+      ],
+      "reason": "Same dictionary lexeme under another written form"
+    },
+    {
+      "text": "規準",
+      "entryID": 1591210,
+      "existingRootIDs": [
+        "vn3b045"
+      ],
+      "reason": "Same dictionary lexeme under another written form"
+    },
+    {
+      "text": "交替",
+      "entryID": 1592990,
+      "existingRootIDs": [
+        "vn3i067"
+      ],
+      "reason": "Same dictionary lexeme under another written form"
+    },
+    {
+      "text": "狙い",
+      "entryID": 1396550,
+      "existingRootIDs": [
+        "vn3b065"
+      ],
+      "reason": "Productive noun from the existing 狙う; no separate root or card"
+    }
+  ],
+  "readingDecisions": [
+    {
+      "itemID": "vn2l001",
+      "decision": "The printed テーマ requires its long vowel; search-only テマ is not an accepted missing-long-vowel answer."
+    },
+    {
+      "itemID": "vn2l002",
+      "decision": "パタン is another written kana form; the displayed パターン keeps its long vowel."
+    },
+    {
+      "itemID": "vn2l017",
+      "decision": "Modern めいし only; out-dated なことば is not accepted in this teaching profile."
+    },
+    {
+      "itemID": "vn2l022",
+      "decision": "Irregular ルズム is a different kana spelling, not a pronunciation of the printed リズム."
+    },
+    {
+      "itemID": "vn2l026",
+      "decision": "Singular in grammar, sense2; not odd numbers."
+    },
+    {
+      "itemID": "vn2l027",
+      "decision": "Decimal mathematics sense2, not 少数 or the small-quantity sense."
+    },
+    {
+      "itemID": "vn2l037",
+      "decision": "Concurrent processes, sense2, not the side-by-side sense."
+    }
+  ],
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "distractorDesign": "Contrast concepts within the same domain: topic/claim/evidence, accent/rhythm/tempo, individual/species/solid, amount/change/distribution, content enrichment/range expansion; definitions are not evidence of measured learning gains."
+}

@@ -1,0 +1,60 @@
+{
+  "status": "Scoped primary research metadata and abstracts; no copied examples or bundled papers",
+  "checkedDate": "2026-12-02",
+  "references": [
+    {
+      "id": "tanaka2025citation",
+      "title": "田中佑：情報資源を提示する「ように」を用いた引用指導の可能性",
+      "url": "https://www.jstage.jst.go.jp/article/kokugoka/98/0/98_54/_article/-char/ja/",
+      "checkedScope": "仅核对HTML摘要和元数据，未读PDF或其引用文献；用于阅读任务设计，不证明本应用的学习效果。",
+      "attribution": "仅核对HTML摘要和元数据，未读PDF或其引用文献；用于阅读任务设计，不证明本应用的学习效果。"
+    },
+    {
+      "id": "kuwahara2025subject",
+      "title": "桑原陽子：論文読解における主語のとらえ方の変化",
+      "url": "https://www.jstage.jst.go.jp/article/jtje/27/0/27_67/_article/-char/ja/",
+      "checkedScope": "仅核对HTML摘要和元数据，未读PDF或其引用文献；用于阅读任务设计，不证明本应用的学习效果。",
+      "attribution": "仅核对HTML摘要和元数据，未读PDF或其引用文献；用于阅读任务设计，不证明本应用的学习效果。"
+    }
+  ],
+  "sourceScope": [
+    {
+      "title": "田中佑：情報資源を提示する「ように」を用いた引用指導の可能性",
+      "url": "https://www.jstage.jst.go.jp/article/kokugoka/98/0/98_54/_article/-char/ja/",
+      "publicationDate": "2025-09-30",
+      "webPublicationDate": "2025-09-30",
+      "doi": "10.20555/kokugoka.98.0_54",
+      "read": "HTML abstract and metadata only",
+      "notRead": "9-page PDF and cited materials",
+      "facts": [
+        "The abstract connects quotation, opinion, fact and concession.",
+        "It proposes pedagogical activities after usage analysis; the abstract does not establish this app learning gains.",
+        "Fact and opinion may overlap; avoid a mechanical quoted-text-equals-fact rule."
+      ]
+    },
+    {
+      "title": "桑原陽子：論文読解における主語のとらえ方の変化",
+      "url": "https://www.jstage.jst.go.jp/article/jtje/27/0/27_67/_article/-char/ja/",
+      "publicationDate": "2025-12-31",
+      "webPublicationDate": "2026-02-18",
+      "doi": "10.11448/jtje.27.67",
+      "read": "HTML abstract and metadata only",
+      "notRead": "8-page PDF",
+      "sample": "One intermediate non-kanji-background international graduate student observed for about six months",
+      "facts": [
+        "The case tracked changes in identifying subjects and long-distance dependencies.",
+        "The report does not justify generalizing a causal effect to Chinese-speaking iOS users."
+      ]
+    }
+  ],
+  "designDecisions": [
+    "Track author, quoted speaker, report source and endorsed claim separately.",
+    "Include an explicit supported author position, limited concession and bounded negation; do not make every answer merely unknown.",
+    "Assess whether N2 expression and lexical prerequisites need a chapter before the3 bridge readings; do not invent duplicate cards for equivalent taught forms.",
+    "N2:ni-motozuite is not automatically covered merely because 基づく is an existing word or をもとに has six contexts; inspect actual grammar practice evidence before changing coverage.",
+    "Use2 practice passages and1 unexposed assessment in different genres; preserve full-body20-character isolation and all old records."
+  ],
+  "bundledFullTexts": false,
+  "copiedSourceExamples": false,
+  "independentLanguageReviews": 0
+}

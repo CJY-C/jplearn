@@ -40,7 +40,8 @@ class TimeChapterTests(unittest.TestCase):
         self.assertEqual(mappings['N2:sai-ni']['itemIDs'], mappings['N2:ni-saishite']['itemIDs'])
 
     def test_source_vocabulary_snapshot_preserves_old_sense_without_weakening_the_resolver(self):
-        manifest = json.loads((ROOT / 'content/manuscripts.json').read_text())
+        pack = source_review()[0]
+        manifest = json.loads(handoff_data('content/manuscripts.json'))
         self.assertEqual(manifest['vocabularySnapshots'], [SNAPSHOT])
         records = manifest['entries']
         declared = {}
@@ -49,7 +50,7 @@ class TimeChapterTests(unittest.TestCase):
                 for line in (ROOT / 'content/authoring' / record['source']).read_text().splitlines()
                 if line.startswith('W\t')}
         all_declared = set().union(*declared.values())
-        static = {w['id'] for w in self.pack['items'] if w['kind'] == 'word'} - all_declared
+        static = {w['id'] for w in pack['items'] if w['kind'] == 'word'} - all_declared
         contexts = vocabulary_snapshots(records, manifest, static, declared)
         self.assertEqual(len(contexts), 110)
         allowed = contexts['n3-condition-prerequisites.tsv']
@@ -57,10 +58,10 @@ class TimeChapterTests(unittest.TestCase):
         self.assertNotIn('vn2k001', allowed)
         self.assertNotIn('n2-time-reading-words.tsv', contexts)
         with self.assertRaisesRegex(ValueError, 'Ambiguous word reference'):
-            resolve_word(word_lookup(self.pack['items']), 'そろい', 'そろい', 'そろう')
-        historical = [w for w in self.pack['items'] if w['kind'] != 'word' or w['id'] in allowed]
+            resolve_word(word_lookup(pack['items']), 'そろい', 'そろい', 'そろう')
+        historical = [w for w in pack['items'] if w['kind'] != 'word' or w['id'] in allowed]
         self.assertEqual(resolve_word(word_lookup(historical), 'そろい', 'そろい', 'そろう')['id'], 'vn3k065')
-        self.assertEqual(resolve_word(word_lookup(self.pack['items']), 'そろい', 'そろい', '@vn2k001')['id'], 'vn2k001')
+        self.assertEqual(resolve_word(word_lookup(pack['items']), 'そろい', 'そろい', '@vn2k001')['id'], 'vn2k001')
 
     def test_invalid_snapshot_boundaries_cannot_silently_change_the_reviewed_context(self):
         records = [dict(kind=kind, source=name) for kind, name in [
