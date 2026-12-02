@@ -590,12 +590,26 @@
       "kind": "reading",
       "source": "n2-honorific-relations-readings.tsv",
       "batch": "118-n2-honorific-relations-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-argument-foundation-words.tsv",
+      "batch": "119-n2-argument-foundation-words.json"
+    },
+    {
+      "kind": "reading",
+      "source": "n2-argument-stance-readings.tsv",
+      "batch": "120-n2-argument-stance-readings.json"
     }
   ],
   "vocabularySnapshots": [
     {
       "throughSource": "n2-narrative-perspective-readings.tsv",
       "wordSourcesThrough": "n2-possibility-reading-words.tsv"
+    },
+    {
+      "throughSource": "n2-honorific-relations-readings.tsv",
+      "wordSourcesThrough": "n2-time-reading-words.tsv"
     }
   ]
 }
