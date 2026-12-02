@@ -1,0 +1,672 @@
+{
+  "status": "Registered original honorific relationship reading trial; independent language review0",
+  "registered": true,
+  "baselineCommit": "58fd2263c3805df50e13b6c1038006f86933eafd",
+  "baselineResourceSHA256": "c8ab91c9e61f3babd54a7a12a7cb0dd186de4166590438bfe707be723347a19f",
+  "manuscriptSHA256": "aff4c747f8007f3fc7fa2b71af4adbd92f5df4689f96f35c48305e226c2d1324",
+  "referencesSHA256": "d5100b9290e4090de4f84f679bda28354d57c58fe7376140cc2cbf207aece417",
+  "previousAuthoringFilesChecked": 116,
+  "previousAuthoringIndexSHA256": "3fa00cce9f95f4478b058bd5beb0a057c28102a258ba97e1cac0ee6ded20e13b",
+  "primarySourceScope": [
+    {
+      "id": "bunka2007keigo",
+      "publicationDate": "2007-02-02",
+      "read": "PDF cover, contents and opening returned by open only",
+      "notRead": "Most of the82-page PDF"
+    },
+    {
+      "id": "bunkakeigobasics",
+      "read": "HTML opening and definitions returned through161; find-returned excerpts around125–172 and195–268, not a full-page read",
+      "notRead": "Remaining HTML sections and linked video",
+      "facts": [
+        "Respect may concern an actor, counterpart or addressee.",
+        "HumbleI and HumbleII have distinct targets and contextual exceptions.",
+        "Courtesy is distinct from the underlying action."
+      ]
+    }
+  ],
+  "questionEvidence": {
+    "rnbh001q1": {
+      "answer": "老师到场，工作人员为老师引导会场",
+      "ability": "honorificActor",
+      "evidenceSentenceIDs": [
+        "rnbh001sa",
+        "rnbh001sf"
+      ],
+      "reasoning": "邮件由职员发给老师，其中私是职员；いらっしゃる尊敬地说老师到场，ご案内します则由职员执行，不能只见敬语就把两项动作都交给老师。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh001sa",
+          "text": "職員から、作品を出す先生へ"
+        },
+        {
+          "sentenceID": "rnbh001sa",
+          "text": "先生がいらっしゃったら、私が会場をご案内します"
+        }
+      ],
+      "rejectedInferences": [
+        "两项都是老师的行动，私指收到邮件的老师",
+        "工作人员到场，老师替工作人员引导会场"
+      ]
+    },
+    "rnbh001q2": {
+      "answer": "老师回复了发送计划，介绍文还未送达",
+      "ability": "requestVersusCompletion",
+      "evidenceSentenceIDs": [
+        "rnbh001sb",
+        "rnbh001sc",
+        "rnbh001sd"
+      ],
+      "reasoning": "送っていただけませんか是在提出请求；老师明确说文章未写完，介绍文也尚未送达。职员同意改到翌日下午印刷，不能把请求、承诺和完成混成一件事。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh001sb",
+          "text": "今日の夕方までに送っていただけませんか"
+        },
+        {
+          "sentenceID": "rnbh001sc",
+          "text": "文はまだ書き終わっていません"
+        },
+        {
+          "sentenceID": "rnbh001sd",
+          "text": "予定を伝える返事で、印刷に使う文ではなかった"
+        }
+      ],
+      "rejectedInferences": [
+        "职员要求停止寄文，老师已拒绝参加展览",
+        "老师已经交齐介绍文，职员当天已印完"
+      ]
+    },
+    "rnbh001q3": {
+      "answer": "老师写并发送文章，职员印刷；礼貌表达没有调换角色",
+      "ability": "beneficiaryAndRespect",
+      "evidenceSentenceIDs": [
+        "rnbh001se",
+        "rnbh001sf"
+      ],
+      "reasoning": "前文已给出老师发送、职员阅读并印刷的动作；感谢句从老师受惠的角度尊敬地说职员做了印刷。双方可以互相使用礼貌表达，不必由此推断固定的地位高低或相互感情。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh001se",
+          "text": "先生は短い文章を送ってくださった"
+        },
+        {
+          "sentenceID": "rnbh001se",
+          "text": "職員はそれを読んでから、印刷し"
+        },
+        {
+          "sentenceID": "rnbh001sf",
+          "text": "私の文章を印刷してくださって、ありがとうございます"
+        }
+      ],
+      "rejectedInferences": [
+        "老师因使用くださる而成为印刷者，职员只负责写文",
+        "双方都说得礼貌，所以文章的作者和印刷者无法区分"
+      ]
+    },
+    "rnbh002q1": {
+      "answer": "职员保管黑包，我把黑包交给职员寄存",
+      "ability": "custodyAndHonorific",
+      "evidenceSentenceIDs": [
+        "rnbh002sa",
+        "rnbh002se"
+      ],
+      "reasoning": "お預かりします由职员说，预告职员替客人保管；随后我交包，最后职员凭札返还。不能因谦让表达就倒转預かる与預ける的参与者。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh002sa",
+          "text": "職員が「お部屋の準備はまだですが、お荷物だけ先にお預かりします」"
+        },
+        {
+          "sentenceID": "rnbh002sa",
+          "text": "私は黒いかばんを渡し"
+        },
+        {
+          "sentenceID": "rnbh002se",
+          "text": "私に渡してくださった"
+        }
+      ],
+      "rejectedInferences": [
+        "我替职员保管黑包，职员将私人物品交给我",
+        "妹妹保管职员的黑包，我只负责转述请求"
+      ]
+    },
+    "rnbh002q2": {
+      "answer": "请求提到妹妹，实际是我凭号码牌领回黑包",
+      "ability": "requestConditionAndOutcome",
+      "evidenceSentenceIDs": [
+        "rnbh002sb",
+        "rnbh002sc",
+        "rnbh002se"
+      ],
+      "reasoning": "ていただけませんか只是在请求；职员回答的是凭札交还的条件，并未报告妹妹已领取。后来叙述者本人拿札领回黑包，明确给出实际执行情况。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh002sb",
+          "text": "札を私に渡した"
+        },
+        {
+          "sentenceID": "rnbh002sc",
+          "text": "札を持っている方にお返しします"
+        },
+        {
+          "sentenceID": "rnbh002se",
+          "text": "私は札を持って受付に戻った"
+        }
+      ],
+      "rejectedInferences": [
+        "提出请求后就视为已完成，妹妹无需号码牌取走黑包",
+        "职员拒绝接受任何行李，所以黑包一直在我手中"
+      ]
+    },
+    "rnbh002q3": {
+      "answer": "妹妹把白纸袋搬进房间，我是受益者",
+      "ability": "benefactiveViewpoint",
+      "evidenceSentenceIDs": [
+        "rnbh002sd",
+        "rnbh002se",
+        "rnbh002sf"
+      ],
+      "reasoning": "电话中的行动者是妹妹，あげた从她提供帮助的一侧说；我后来以くれて向同一行动致谢。文中区分白纸袋与黑包，不把两次礼貌致谢合成同一件搬运行李的事。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh002sd",
+          "text": "妹は旅館に戻り、白い紙袋を"
+        },
+        {
+          "sentenceID": "rnbh002sd",
+          "text": "部屋まで運んであげたよ"
+        },
+        {
+          "sentenceID": "rnbh002sf",
+          "text": "私は妹に「部屋まで運んでくれてありがとう」"
+        }
+      ],
+      "rejectedInferences": [
+        "我把黑包搬给妹妹，妹妹以くれる自称受益者",
+        "职员把两件行李都送进房间，妹妹只负责打电话"
+      ]
+    },
+    "rnbh003q1": {
+      "answer": "编辑计划拜访作者，作者请求编辑带稿件",
+      "ability": "humbleActorAndRequest",
+      "evidenceSentenceIDs": [
+        "rnbh003sa",
+        "rnbh003sb",
+        "rnbh003sc"
+      ],
+      "reasoning": "寄给作者的首封信由编辑发出，伺います说编辑的拜访；回信由作者发出，请求编辑带来稿件。前两封信只提供计划和请求，不能替代来访后的记录。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh003sa",
+          "text": "差出人は編集者だった"
+        },
+        {
+          "sentenceID": "rnbh003sa",
+          "text": "先生の家に伺います"
+        },
+        {
+          "sentenceID": "rnbh003sb",
+          "text": "作者から編集者への返事"
+        },
+        {
+          "sentenceID": "rnbh003sb",
+          "text": "原稿を持って来ていただけませんか"
+        }
+      ],
+      "rejectedInferences": [
+        "作者计划拜访编辑，编辑请求作者把稿件寄往公司",
+        "两封信都由作者写，计划与请求已证明来访完成"
+      ]
+    },
+    "rnbh003q2": {
+      "answer": "编辑来访使作者受惠，尊敬地说读稿的是作者",
+      "ability": "beneficiaryAndThirdPartyRespect",
+      "evidenceSentenceIDs": [
+        "rnbh003sd",
+        "rnbh003se"
+      ],
+      "reasoning": "日记属于作者，来てくれた中的执行者明说是编辑；报告中先生がお読みになった描述作者读稿。报告的听者是同事，敬意指向的人不必就是正在听话的人。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh003sd",
+          "text": "作者が翌日に書いた日記"
+        },
+        {
+          "sentenceID": "rnbh003sd",
+          "text": "編集者が夕方に来てくれた"
+        },
+        {
+          "sentenceID": "rnbh003se",
+          "text": "編集者は同僚に"
+        },
+        {
+          "sentenceID": "rnbh003se",
+          "text": "先生がお読みになった原稿"
+        }
+      ],
+      "rejectedInferences": [
+        "同事替作者写稿，编辑因使用敬语而成为作者",
+        "作者来公司使编辑受惠，尊敬地说读稿的是同事"
+      ]
+    },
+    "rnbh003q3": {
+      "answer": "初访后尚未定修改处，后来成书不能改成当时已定",
+      "ability": "politePromiseAndChronology",
+      "evidenceSentenceIDs": [
+        "rnbh003sd",
+        "rnbh003se",
+        "rnbh003sf"
+      ],
+      "reasoning": "日记明确说尚未确定修改处；ご相談します是编辑面向老师的后续安排，不是向同事报告已定稿。后来完成的书不能补成初访时已决定全部内容的证据。",
+      "anchors": [
+        {
+          "sentenceID": "rnbh003sd",
+          "text": "直すところはまだ決めていない"
+        },
+        {
+          "sentenceID": "rnbh003se",
+          "text": "先生に改めてご相談します"
+        },
+        {
+          "sentenceID": "rnbh003sf",
+          "text": "最初の訪問で直すところが全て決まったとは言えなかった"
+        }
+      ],
+      "rejectedInferences": [
+        "编辑说将再请教老师，就证明同事已经决定全部修改",
+        "出现印好的书，就证明两封来访前的信已列出全部修改"
+      ]
+    }
+  },
+  "grammarWitnesses": {
+    "rnbh001": {
+      "g008": {
+        "sentenceID": "rnbh001sa",
+        "text": "会場で働く職員"
+      },
+      "g019": {
+        "sentenceID": "rnbh001sa",
+        "text": "私が会場をご案内します"
+      },
+      "g024": {
+        "sentenceID": "rnbh001sb",
+        "text": "ご返事をお待ちしています"
+      },
+      "g015": {
+        "sentenceID": "rnbh001sa",
+        "text": "先生がいらっしゃったら"
+      },
+      "gn404": {
+        "sentenceID": "rnbh001se",
+        "text": "送ってくださった"
+      },
+      "gn477": {
+        "sentenceID": "rnbh001sf",
+        "text": "文をお読みになり"
+      },
+      "gn478": {
+        "sentenceID": "rnbh001sa",
+        "text": "会場をご案内します"
+      },
+      "gn479": {
+        "sentenceID": "rnbh001sf",
+        "text": "会場でございます"
+      },
+      "gn493": {
+        "sentenceID": "rnbh001sb",
+        "text": "送っていただけませんか"
+      },
+      "gn430": {
+        "sentenceID": "rnbh001sf",
+        "text": "ありがとうございます」と職員に言った"
+      }
+    },
+    "rnbh002": {
+      "g008": {
+        "sentenceID": "rnbh002sb",
+        "text": "番号を書いた札"
+      },
+      "g019": {
+        "sentenceID": "rnbh002sd",
+        "text": "黒いかばんのことではなかった"
+      },
+      "g024": {
+        "sentenceID": "rnbh002sa",
+        "text": "待っていた"
+      },
+      "g015": {
+        "sentenceID": "rnbh002sc",
+        "text": "妹さんが先にいらっしゃっても"
+      },
+      "gn401": {
+        "sentenceID": "rnbh002sd",
+        "text": "運んであげたよ"
+      },
+      "gn402": {
+        "sentenceID": "rnbh002sf",
+        "text": "運んでくれてありがとう"
+      },
+      "gn404": {
+        "sentenceID": "rnbh002se",
+        "text": "渡してくださった"
+      },
+      "gn410": {
+        "sentenceID": "rnbh002sf",
+        "text": "紙袋が置いてあった"
+      },
+      "gn411": {
+        "sentenceID": "rnbh002sb",
+        "text": "戻った時に"
+      },
+      "gn426": {
+        "sentenceID": "rnbh002sb",
+        "text": "かばんは受付の奥へ運ばれ"
+      },
+      "gn478": {
+        "sentenceID": "rnbh002sa",
+        "text": "お荷物だけ先にお預かりします"
+      },
+      "gn479": {
+        "sentenceID": "rnbh002se",
+        "text": "かばんでございます"
+      },
+      "gn493": {
+        "sentenceID": "rnbh002sc",
+        "text": "渡していただけませんか"
+      },
+      "gn310": {
+        "sentenceID": "rnbh002sf",
+        "text": "同じ荷物を運んだわけではなかった"
+      },
+      "gn517": {
+        "sentenceID": "rnbh002sb",
+        "text": "見せてください"
+      }
+    },
+    "rnbh003": {
+      "g008": {
+        "sentenceID": "rnbh003sa",
+        "text": "作者に届いた古い手紙"
+      },
+      "g019": {
+        "sentenceID": "rnbh003sb",
+        "text": "作者から編集者への返事"
+      },
+      "g024": {
+        "sentenceID": "rnbh003se",
+        "text": "と報告していた"
+      },
+      "g015": {
+        "sentenceID": "rnbh003se",
+        "text": "先生がお読みになった原稿"
+      },
+      "gn402": {
+        "sentenceID": "rnbh003sd",
+        "text": "編集者が夕方に来てくれた"
+      },
+      "gn404": {
+        "sentenceID": "rnbh003sd",
+        "text": "持って来ていただいた原稿"
+      },
+      "gn410": {
+        "sentenceID": "rnbh003sa",
+        "text": "と書いてあった"
+      },
+      "gn426": {
+        "sentenceID": "rnbh003sc",
+        "text": "日付が書かれていた"
+      },
+      "gn477": {
+        "sentenceID": "rnbh003se",
+        "text": "お読みになった"
+      },
+      "gn478": {
+        "sentenceID": "rnbh003se",
+        "text": "先生に改めてご相談します"
+      },
+      "gn493": {
+        "sentenceID": "rnbh003sa",
+        "text": "話していただけませんか"
+      },
+      "gn430": {
+        "sentenceID": "rnbh003se",
+        "text": "先生に改めてご相談します」と報告していた"
+      },
+      "gn411": {
+        "sentenceID": "rnbh003sa",
+        "text": "作品を書いた時のこと"
+      },
+      "gn433": {
+        "sentenceID": "rnbh003sf",
+        "text": "全て決まったとは言えなかった"
+      }
+    }
+  },
+  "boundGrammarAnnotations": [
+    [
+      "rnbh002",
+      "b",
+      "時",
+      "とき"
+    ],
+    [
+      "rnbh002",
+      "e",
+      "時",
+      "とき"
+    ],
+    [
+      "rnbh003",
+      "a",
+      "時",
+      "とき"
+    ]
+  ],
+  "unknownAnnotations": [],
+  "semanticBindings": [
+    {
+      "itemID": "vn4802",
+      "notItemIDs": [
+        "vn4803"
+      ],
+      "reason": "Staff hold the guest bag; 預かる is custody, not depositing it with a custodian."
+    },
+    {
+      "itemID": "vn4803",
+      "notItemIDs": [
+        "vn4802"
+      ],
+      "reason": "The narrator deposits the black bag; the object does not become staff property."
+    },
+    {
+      "itemID": "vn5710",
+      "notItemIDs": [
+        "vn3x003"
+      ],
+      "reason": "方かた politely denotes the person holding the claim tag; it is not directionほう."
+    },
+    {
+      "itemID": "vn3m067",
+      "notItemIDs": [
+        "vn3m017"
+      ],
+      "reason": "その場 refers to physically reading together at the author home, rather than an abstract social situation."
+    },
+    {
+      "itemID": "v0119",
+      "notItemIDs": [
+        "v0117"
+      ],
+      "reason": "くださる is the respected giver/executor perspective; it does not make the beneficiary the printing or handing actor."
+    },
+    {
+      "itemID": "v0117",
+      "notItemIDs": [
+        "v0119"
+      ],
+      "reason": "いただく has the receiving side perspective. Request morphology does not by itself establish received help."
+    },
+    {
+      "itemID": "v0116",
+      "notItemIDs": [],
+      "reason": "先生の家に伺います describes the editor visiting the author, not the author visiting or the coworker being honored."
+    },
+    {
+      "itemID": "vn5026",
+      "notItemIDs": [],
+      "reason": "出かける is the taught whole verb; no invented grammar-only かけ suffix."
+    },
+    {
+      "itemID": "v0063",
+      "notItemIDs": [],
+      "reason": "返す refers to returning the physical bag. Email replying is expressed by 答える, without assigning an abstract reply sense to this target."
+    }
+  ],
+  "relationChecks": [
+    {
+      "questionID": "rnbh001q1",
+      "speaker": "職員",
+      "addressee": "先生",
+      "actor": "案内は職員、来場は先生",
+      "respectedPerson": "先生",
+      "beneficiary": "案内を受ける先生",
+      "status": "来場前の案内予定",
+      "decision": "The sender owns 私. The honorific arrival subject and humble guiding subject are different."
+    },
+    {
+      "questionID": "rnbh001q2",
+      "speaker": "職員の依頼と先生の返事",
+      "addressee": "先生と職員",
+      "actor": "文章を送るのは先生",
+      "respectedPerson": "依頼で立てる相手は先生",
+      "beneficiary": "文章を受け取る職員側",
+      "status": "夕方は返事だけ、文章未着",
+      "decision": "A courteous request and a promise to send tomorrow do not prove the writing was sent today."
+    },
+    {
+      "questionID": "rnbh001q3",
+      "speaker": "謝礼を述べる先生",
+      "addressee": "職員",
+      "actor": "印刷は職員",
+      "respectedPerson": "印刷してくださった職員",
+      "beneficiary": "先生",
+      "status": "翌日の送信と印刷は実行済み",
+      "decision": "Courtesy can run both ways; writing, sending and printing retain their executors without inferring private feelings or permanent rank."
+    },
+    {
+      "questionID": "rnbh002q1",
+      "speaker": "職員",
+      "addressee": "私",
+      "actor": "保管は職員、預けるのは私",
+      "respectedPerson": "客である私",
+      "beneficiary": "私",
+      "status": "黒いかばんを預かり、札で返却",
+      "decision": "お預かり does not swap the custodian with the depositor; the canonical targets 預かる and 預ける remain distinct."
+    },
+    {
+      "questionID": "rnbh002q2",
+      "speaker": "私の依頼と職員の返答",
+      "addressee": "職員と私",
+      "actor": "実際の受取人は私",
+      "respectedPerson": "客側",
+      "beneficiary": "私",
+      "status": "妹への依頼は条件付き、私が札で受け取った",
+      "decision": "The staff states a claim-tag condition, not a completed delivery to the sister."
+    },
+    {
+      "questionID": "rnbh002q3",
+      "speaker": "電話では妹、謝礼では私",
+      "addressee": "電話では私、謝礼では妹",
+      "actor": "妹",
+      "respectedPerson": "敬語の上下関係をこのあげるから推定しない",
+      "beneficiary": "私",
+      "object": "白い紙袋",
+      "status": "妹が部屋へ運搬済み",
+      "decision": "あげた does not require the narrator to be actor; くれて thanks the same sister for the same white bag, distinct from staff handling the black bag."
+    },
+    {
+      "questionID": "rnbh003q1",
+      "speaker": "最初は編集者、返事は作者",
+      "addressee": "最初は作者、返事は編集者",
+      "actor": "訪問予定者は編集者",
+      "respectedPerson": "伺うの向かう先は作者",
+      "beneficiary": "原稿持参を求める作者",
+      "status": "二通は訪問前",
+      "decision": "Track sender and recipient for each letter. The visit and manuscript request are prospective."
+    },
+    {
+      "questionID": "rnbh003q2",
+      "speaker": "日記は作者、報告は編集者",
+      "addressee": "報告の聞き手は同僚",
+      "actor": "来訪は編集者、尊敬表現の読稿者は作者",
+      "respectedPerson": "作者",
+      "listener": "同僚",
+      "beneficiary": "来訪と原稿持参を受ける作者",
+      "status": "日記と報告は来訪後",
+      "decision": "The honored reader is a third party, not automatically the coworker listening to the report; the author benefits from the editor visit."
+    },
+    {
+      "questionID": "rnbh003q3",
+      "speaker": "日記の作者と報告の編集者",
+      "addressee": "相談相手の作者と報告相手の同僚を分ける",
+      "actor": "相談の予定を立てるのは編集者",
+      "respectedPerson": "ご相談の相手は作者",
+      "beneficiary": "制作に関わる両者",
+      "status": "初訪では修正箇所未定、相談は後続予定",
+      "decision": "A finished book does not date all editorial decisions to the first visit; the promised consultation is not proof of an already completed agreement."
+    }
+  ],
+  "passageChecks": [
+    {
+      "id": "rnbh001",
+      "purpose": "practice",
+      "japaneseCharacters": 435,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 113,
+      "unknownOccurrences": 0
+    },
+    {
+      "id": "rnbh002",
+      "purpose": "practice",
+      "japaneseCharacters": 467,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 137,
+      "unknownOccurrences": 0
+    },
+    {
+      "id": "rnbh003",
+      "purpose": "assessment",
+      "japaneseCharacters": 509,
+      "blocks": 6,
+      "paragraphs": 2,
+      "questions": 3,
+      "occurrences": 140,
+      "unknownOccurrences": 0
+    }
+  ],
+  "rejectedMappings": [
+    {
+      "target": "付く",
+      "decision": "Do not assign the physical attaching/sticking sense to a missing email attachment; the reading states that the introduction text had not arrived."
+    },
+    {
+      "target": "ある",
+      "decision": "Do not label indefiniteある as existentialある; the opening explicitly gives the exhibition scene."
+    },
+    {
+      "target": "二通",
+      "decision": "Do not invent a standalone numeral-counter word or hide an untaught counter as known; use 手紙と返事 in this bridge."
+    }
+  ],
+  "segmentationScope": "Every explicit lexical annotation and selected sense checked;3 bound time annotations separately gated. Not complete automatic NLP segmentation.",
+  "isolationScope": "Continuous20-character fragments include full reading bodies across block boundaries and individual sentence blocks.",
+  "newWordRoots": 0,
+  "newGrammarCards": 0,
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false
+}
