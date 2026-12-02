@@ -1,0 +1,57 @@
+{
+  "status": "Registered multi-genre integration readings; independent language review0",
+  "baselineCommit": "526964b31118cc58e8961ab4aa82efa8f42b4a1b",
+  "baselineRuntimeSHA256": "24e8cb7b554674e1dc257234e20f229b0db4872418970e1c11a1995a3aaeb53e",
+  "runtimeSHA256": "514d78eb6dd32a7dcb633926cad9a15f3961324f9b4694e55a9ce32f205826e2",
+  "manuscripts": [
+    "n2-multigenre-integration-readings.tsv"
+  ],
+  "manifestAdditions": [
+    {
+      "kind": "reading",
+      "source": "n2-multigenre-integration-readings.tsv",
+      "batch": "121-n2-multigenre-integration-readings.json"
+    }
+  ],
+  "newSourceSHA256": {
+    "n2-multigenre-integration-readings.tsv": "c87c1e4e3ca0ca6ceb83e735b3eddf51223897246a43a9780da3f5d836dc18b1"
+  },
+  "reviewSHA256": {
+    "content/staging/n2-integration-review.json": "8bf175ba786312cd588702fb573bb567136894d2101616c10873466605fb9e80",
+    "content/staging/n2-integration-references.json": "0e4f646582e686fcd89955a4d4573b70f262bd02fdece0808b04b9eff0a5124e"
+  },
+  "previousAuthoringIndexSHA256": "6a0d9060da0925dd4acc3985d3ffc517ea3ff5720c67461d4380941580fb0276",
+  "newIDs": {
+    "items": [],
+    "sentences": [
+      "rnbi001sa",
+      "rnbi001sb",
+      "rnbi001sc",
+      "rnbi001sd",
+      "rnbi001se",
+      "rnbi001sf",
+      "rnbi002sa",
+      "rnbi002sb",
+      "rnbi002sc",
+      "rnbi002sd",
+      "rnbi002se",
+      "rnbi002sf",
+      "rnbi003sa",
+      "rnbi003sb",
+      "rnbi003sc",
+      "rnbi003sd",
+      "rnbi003se",
+      "rnbi003sf"
+    ],
+    "exercises": [],
+    "lessons": [],
+    "readings": [
+      "rnbi001",
+      "rnbi002",
+      "rnbi003"
+    ],
+    "introModules": [],
+    "learningRules": []
+  },
+  "versionUnchanged": true
+}
