@@ -40,6 +40,28 @@ def previous(path):
     return subprocess.check_output(['git', 'show', BASELINE + ':' + path], cwd=ROOT)
 
 
+@lru_cache(maxsize=1)
+def handoff_checkpoint():
+    path = ROOT / 'content/source-checks/n2-honorific-bridge.json'
+    if not path.exists():
+        return None
+    from check_honorific_bridge import check_prior_changes as check_honorific
+    ledger = json.loads(path.read_text())
+    assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (
+        '58fd2263c3805df50e13b6c1038006f86933eafd',
+        'c8ab91c9e61f3babd54a7a12a7cb0dd186de4166590438bfe707be723347a19f')
+    # Interpret the historical stage only after verifying its live successor.
+    check_honorific()
+    return ledger['baselineCommit']
+
+
+def handoff_data(path):
+    checkpoint = handoff_checkpoint()
+    if checkpoint is None:
+        return (ROOT / path).read_bytes()
+    return subprocess.check_output(['git', 'show', checkpoint + ':' + path], cwd=ROOT)
+
+
 def source_path():
     authored = ROOT / 'content/authoring' / MANUSCRIPT
     staged = ROOT / 'content/staging' / MANUSCRIPT
@@ -199,19 +221,19 @@ def source_review():
     assert len(manifest['entries']) == 115
     manifest['entries'].append(ENTRY)
     for name, meta in [('catalog.json', catalog), ('syllabus.json', syllabus), ('manuscripts.json', manifest)]:
-        actual = (ROOT / 'content' / name).read_bytes()
+        actual = handoff_data('content/' + name)
         if registered:
             assert json.loads(actual) == meta, (name, 'Unexpected registered metadata change')
         else:
             assert actual == previous('content/' + name), (name, 'Draft changed registered metadata')
     for unchanged in ['Version.xcconfig', 'content/manifest.json']:
-        assert (ROOT / unchanged).read_bytes() == previous(unchanged), unchanged
+        assert handoff_data(unchanged) == previous(unchanged), unchanged
     workflow = previous('.github/workflows/build.yml')
     marker = b'          python3 scripts/check_n2_time.py\n'
     assert workflow.count(marker) == 1
     next_workflow = workflow.replace(marker, b'          python3 scripts/check_description_bridge.py\n' + marker)
-    assert (ROOT / '.github/workflows/build.yml').read_bytes() == (next_workflow if registered else workflow)
-    actual = (ROOT / RESOURCE).read_bytes()
+    assert handoff_data('.github/workflows/build.yml') == (next_workflow if registered else workflow)
+    actual = handoff_data(RESOURCE)
     if registered:
         assert json.loads(actual) == expected, 'Description bridge or historical resource differs'
     else:
@@ -230,13 +252,18 @@ def check_sources():
 
 
 def check_prior_changes(current=None):
+    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    later = None
+    if (ROOT / 'content/source-checks/n2-honorific-bridge.json').exists():
+        from check_honorific_bridge import check_prior_changes as check_honorific
+        later = check_honorific(actual)
+        actual = json.loads(handoff_data(RESOURCE))
     expected, batch, summary = source_review()
     assert summary['registered'] is True
-    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     assert actual == expected, 'Description bridge or historical course differs from reconstruction'
     ledger = json.loads(LEDGER.read_text())
     assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (BASELINE, BASELINE_SHA256)
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger['runtimeSHA256']
+    assert sha(handoff_data(RESOURCE)) == ledger['runtimeSHA256']
     assert ledger['manuscripts'] == [MANUSCRIPT] and ledger['manifestAdditions'] == [ENTRY]
     assert ledger['newSourceSHA256'] == {MANUSCRIPT: sha(source_path().read_bytes())}
     assert ledger['reviewSHA256'] == {name: sha((ROOT / name).read_bytes()) for name in [REVIEW, REFERENCES]}
@@ -245,7 +272,8 @@ def check_prior_changes(current=None):
     assert ledger['newIDs'] == {key: [v['id'] for v in batch.get(key, [])] for key in COLLECTIONS}
     assert json.loads((ROOT / 'content/batches' / ENTRY['batch']).read_text()) == batch
     return dict(baselineCommit=BASELINE, oldSourcesChecked=115, newReadings=3,
-                changedOldAssociations=0, allOldCollectionsPreserved=True, versionUnchanged=True)
+                changedOldAssociations=0, allOldCollectionsPreserved=True, versionUnchanged=True,
+                subsequentHonorificBridgeVerified=bool(later))
 
 
 if __name__ == '__main__':

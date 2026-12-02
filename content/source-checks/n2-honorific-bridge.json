@@ -1,0 +1,57 @@
+{
+  "status": "Registered original honorific relationship reading trial; independent language review0",
+  "baselineCommit": "58fd2263c3805df50e13b6c1038006f86933eafd",
+  "baselineRuntimeSHA256": "c8ab91c9e61f3babd54a7a12a7cb0dd186de4166590438bfe707be723347a19f",
+  "runtimeSHA256": "0ec19e9e0a9d4c0fc0a09dc464176c3ea174569fcdd203f321ac92811286a4b5",
+  "manuscripts": [
+    "n2-honorific-relations-readings.tsv"
+  ],
+  "manifestAdditions": [
+    {
+      "kind": "reading",
+      "source": "n2-honorific-relations-readings.tsv",
+      "batch": "118-n2-honorific-relations-readings.json"
+    }
+  ],
+  "newSourceSHA256": {
+    "n2-honorific-relations-readings.tsv": "aff4c747f8007f3fc7fa2b71af4adbd92f5df4689f96f35c48305e226c2d1324"
+  },
+  "reviewSHA256": {
+    "content/staging/n2-honorific-review.json": "484df6201bc8c762b55e550a6fa6b3cdd205f503c410aa5d3c6718e5d3e0b421",
+    "content/staging/n2-honorific-references.json": "d5100b9290e4090de4f84f679bda28354d57c58fe7376140cc2cbf207aece417"
+  },
+  "previousAuthoringIndexSHA256": "3fa00cce9f95f4478b058bd5beb0a057c28102a258ba97e1cac0ee6ded20e13b",
+  "newIDs": {
+    "items": [],
+    "sentences": [
+      "rnbh001sa",
+      "rnbh001sb",
+      "rnbh001sc",
+      "rnbh001sd",
+      "rnbh001se",
+      "rnbh001sf",
+      "rnbh002sa",
+      "rnbh002sb",
+      "rnbh002sc",
+      "rnbh002sd",
+      "rnbh002se",
+      "rnbh002sf",
+      "rnbh003sa",
+      "rnbh003sb",
+      "rnbh003sc",
+      "rnbh003sd",
+      "rnbh003se",
+      "rnbh003sf"
+    ],
+    "exercises": [],
+    "lessons": [],
+    "readings": [
+      "rnbh001",
+      "rnbh002",
+      "rnbh003"
+    ],
+    "introModules": [],
+    "learningRules": []
+  },
+  "versionUnchanged": true
+}
