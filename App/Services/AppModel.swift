@@ -106,6 +106,17 @@ import LearningCore
         }
         folderName = defaults.string(forKey: "folderName") ?? ""
         #if DEBUG
+        if ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_ANNOTATION_SEQUENCE"] == "1",
+           let session = ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_SESSION"],
+           UUID(uuidString: session) != nil, checkpoint == nil {
+            let fixture = SessionCheckpoint(tasks: [
+                .recall(ReviewKey(itemID: "vn5001", skill: .reading)),
+                .recall(ReviewKey(itemID: "v0001", skill: .meaning)),
+                .exercise("e001a"), .exercise("e002a")
+            ])
+            try ExchangeCoding.encoder().encode(fixture).write(to: sessionURL, options: .atomic)
+            checkpoint = fixture
+        }
         if ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_LONG_READING"] == "1",
            ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_SESSION"] != nil, checkpoint == nil {
             let readingID = ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_READING_ID"] ?? "r024"

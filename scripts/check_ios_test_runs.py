@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that the two ordered simulator runs actually execute every native test."""
+"""Check that the ordered simulator runs actually execute every native test."""
 import argparse
 import json
 from pathlib import Path
@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PREFLIGHT = {
     'testCourseExamplesAndReadingPreviewShareTheSameAnnotationChoice',
     'testLibraryWordAndExamplesShareOneDefaultOffAnnotationSwitch',
+    'testManualAnnotationsResetBetweenWordAndSentenceQuestions',
+    'testManualAnnotationsResetForTheNextQuestionOfTheSameReading',
 }
 UI_CASE = re.compile(r"Test Case '-\[JPLearnUITests\.SmallScreenTests (test\w+)\]' passed")
 APP_CASE = re.compile(r"Test Case '-\[(JPLearnAppTests\.\w+) (test\w+)\]' passed")
@@ -23,7 +25,7 @@ def expected_ui():
 def verify_preflight(log):
     assert PREFLIGHT <= expected_ui(), 'A required annotation regression is missing from the suite'
     assert not FAILED_CASE.search(log), 'Annotation preflight contains a failed test'
-    assert set(UI_CASE.findall(log)) == PREFLIGHT, 'Annotation preflight did not pass exactly the two required tests'
+    assert set(UI_CASE.findall(log)) == PREFLIGHT, 'Annotation preflight did not pass every required regression'
     return dict(annotationPreflightPassed=len(PREFLIGHT))
 
 
