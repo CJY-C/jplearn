@@ -66,18 +66,25 @@ final class SmallScreenTests: XCTestCase {
         start.press(forDuration: 0.1, thenDragTo: end)
     }
 
-    @MainActor private func scrollListTo(_ element: XCUIElement) {
+    @MainActor private func scrollListTo(_ element: XCUIElement, towardTopWhenMissing: Bool = false) {
         let top = app.navigationBars.firstMatch.frame.maxY
         let tabBar = app.tabBars.firstMatch
         let bottom = tabBar.exists && tabBar.isHittable ? tabBar.frame.minY : app.frame.maxY - 12
         let viewport = CGRect(x: app.frame.minX, y: top, width: app.frame.width, height: bottom - top)
         for _ in 0..<12 {
             if element.exists && element.isHittable && viewport.contains(element.frame) { return }
-            let above = element.exists && element.frame.minY < viewport.minY
+            // List recycles distant cells, so a missing header has no usable frame.
+            let above = element.exists ? element.frame.minY < viewport.minY : towardTopWhenMissing
             let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: above ? 0.48 : 0.76))
             let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: above ? 0.76 : 0.48))
             start.press(forDuration: 0.1, thenDragTo: end)
         }
+    }
+
+    @MainActor private func annotationValue(_ element: XCUIElement, equals value: String,
+                                           file: StaticString = #filePath, line: UInt = #line) {
+        let updated = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == %@", value), object: element)
+        XCTAssertEqual(XCTWaiter.wait(for: [updated], timeout: 5), .completed, file: file, line: line)
     }
 
     @MainActor func testSettingsShowsInstalledAppVersionAndBuildNumberForUpdateVerification() {
@@ -254,10 +261,11 @@ final class SmallScreenTests: XCTestCase {
         let example = app.staticTexts["sentence.svn5001a.text"]
         scrollListTo(example)
         XCTAssertEqual(example.value as? String, "注音已关闭")
-        scrollListTo(toggle); toggle.tap()
+        scrollListTo(toggle, towardTopWhenMissing: true); visible(toggle); toggle.tap()
+        XCTAssertEqual(toggle.value as? String, "1")
         XCTAssertTrue(app.staticTexts["library.itemReading"].exists)
         scrollListTo(example)
-        XCTAssertEqual(example.value as? String, "注音已开启")
+        annotationValue(example, equals: "注音已开启")
         screenshot("SE3-Library-And-Example-Global-Annotations")
     }
 
@@ -276,9 +284,10 @@ final class SmallScreenTests: XCTestCase {
         scrollListTo(toggle); visible(toggle)
         XCTAssertEqual(toggle.value as? String, "1")
         toggle.tap()
-        let sentence = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "sentence.")).firstMatch
+        XCTAssertEqual(toggle.value as? String, "0")
+        let sentence = app.staticTexts["sentence.s041.text"]
         scrollListTo(sentence)
-        XCTAssertEqual(sentence.value as? String, "注音已关闭")
+        annotationValue(sentence, equals: "注音已关闭")
         screenshot("SE3-Reading-Preview-Global-Annotations")
     }
 

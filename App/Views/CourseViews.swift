@@ -193,6 +193,7 @@ struct CourseView: View {
 struct LessonDetailView: View {
     @EnvironmentObject private var model: AppModel
     let lesson: Lesson
+    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     @State private var session = false
     var body: some View {
         List {
@@ -213,7 +214,7 @@ struct LessonDetailView: View {
             }
             Section(header: Text("例句与拆解")) {
                 ForEach(lesson.sentenceIDs.compactMap { model.pack.sentence($0) }) { sentence in
-                    SentenceView(sentence: sentence)
+                    SentenceView(sentence: sentence, showAnnotations: $showAnnotations)
                 }
             }
             if let id = lesson.readingID, let reading = model.pack.readings.first(where: { $0.id == id }) {
@@ -232,9 +233,9 @@ struct LessonDetailView: View {
 struct SentenceView: View {
     @EnvironmentObject private var model: AppModel
     let sentence: AnnotatedSentence
+    @Binding var showAnnotations: Bool
     var showsAnnotationControl = true
     var speechTitle = "朗读例句"
-    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     @State private var selected: KnowledgeItem?
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -307,7 +308,8 @@ struct PassagePreview: View {
             }
             Section {
                 ForEach(reading.sentenceIDs.compactMap { model.pack.sentence($0) }) {
-                    SentenceView(sentence: $0, showsAnnotationControl: false, speechTitle: "朗读本段")
+                    SentenceView(sentence: $0, showAnnotations: $showAnnotations,
+                                 showsAnnotationControl: false, speechTitle: "朗读本段")
                 }
             }
             Section(header: Text("想一想")) {

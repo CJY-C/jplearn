@@ -118,7 +118,7 @@ struct ItemDetailView: View {
             if !examples.isEmpty {
                 Section(header: Text("例句")) {
                     ForEach(Array(examples.prefix(3))) {
-                        SentenceView(sentence: $0, showsAnnotationControl: false)
+                        SentenceView(sentence: $0, showAnnotations: $showAnnotations, showsAnnotationControl: false)
                     }
                 }
             }
