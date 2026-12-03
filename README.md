@@ -34,12 +34,12 @@
 - 课程资料搜索、收藏、笔记；带完整性校验的备份与幂等合并。
 - 用户授权的 iCloud Drive 文件夹交换；按事件合并，支持两机离线后汇合。
 - GitHub Actions 的内容检查、Swift 单元测试、iOS 集成测试、设备归档和 IPA 打包。
-- 仅手动运行GitHub Actions；发布时设置`publish_release=true`，检查及归档全部通过后提供Release和Actions artifact，旧版文件保留。
+- 新版本标签触发GitHub Actions构建与发布；也可手动设置`publish_release=true`。检查及归档全部通过后提供Release和Actions artifact，旧版文件保留。
 
 ## 通过 GitHub 构建
 
 1. 将项目放入自己的 GitHub 仓库，保留 `.github/workflows/build.yml`。
-2. 只有明确要求构建时，才在 **Actions → Validate and build iOS IPA → Run workflow** 中手动运行，选择要构建的分支。需要发布时勾选 `publish_release`，只验收时不勾选；代码推送、标签、pull request及定时任务均不触发。
+2. 推送与应用版本一致的新标签（例如`v0.21.1`）会构建并发布。也可在 **Actions → Validate and build iOS IPA → Run workflow** 中选择分支；需要发布时勾选`publish_release`，只验收时不勾选。普通代码、课程推送和pull request不触发打包。
 3. 工作流通过后，在 **Releases → 对应版本** 下载 `JPLearn.ipa`；同一次运行的 **Artifacts → JPLearn-提交哈希** 也保留压缩包，解压后取得同一IPA。本机可用 `gh run download <运行编号> -n JPLearn-<完整提交哈希> -D build/downloads/actions-<运行编号>` 下载已有产物，此命令不启动构建。
 4. 在已经安装 TrollStore 的兼容设备上打开 IPA 并安装。应用固定 Bundle ID 为 `dev.jplearn.reader`；后续通过TrollStore更新现有应用，安装后在设置核对版本和构建号。
 
@@ -47,7 +47,7 @@
 
 工作流明确使用 macOS 15、Xcode 16.4 和校验过 SHA-256 的 XcodeGen 2.46.0。XcodeGen 从 `project.yml` 生成 Xcode 工程及 Info.plist，SwiftPM 从根目录 `Package.swift` 加载核心模块。FSRS 依赖固定到提交 `4fbaf20184d62f82a9f44f343337c61a2c5483e9`。
 
-应用版本和构建号统一在 `Version.xcconfig` 设置。准备新版本时修改此文件、补充 `CHANGELOG.md` 并完成本地检查，然后推送代码。发布时手动选择已检查的分支并设置 `publish_release=true`；工作流依次执行内容、核心、iOS集成与SE3检查、设备归档和IPA打包，再生成包含版本化IPA及校验清单的artifact，并发布与应用版本一致的Release。未勾选时只保留artifact。旧标签、Release和IPA不覆盖；失败后先检查日志并修复，不盲目重跑。
+应用版本和构建号统一在 `Version.xcconfig` 设置。准备新版本时修改此文件、补充 `CHANGELOG.md` 并完成本地检查，然后推送代码。推送与应用版本一致的新版本标签，或手动选择已检查的分支并设置`publish_release=true`；工作流依次执行内容、核心、iOS集成与SE3检查、设备归档和IPA打包，再生成包含版本化IPA及校验清单的artifact，并发布与应用版本一致的Release。未勾选时只保留artifact。旧标签、Release和IPA不覆盖；失败后先检查日志并修复，不盲目重跑。
 
 版本标签校验的3项本地回归与工作流actionlint检查通过，覆盖标签／应用版本不一致、缺失或重复版本声明和手动分支运行。
 
