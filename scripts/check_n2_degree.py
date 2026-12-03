@@ -90,6 +90,20 @@ def expected_metadata(before, refs, coverage):
     marker = b'          python3 scripts/check_n2_nature.py\n'
     assert workflow.count(marker) == 1
     workflow = workflow.replace(marker, b'          python3 scripts/check_n2_degree.py\n' + marker)
+    # The user cancelled the private-repository quota convention. Preserve all
+    # content checks while applying the same explicit tag-release policy as the
+    # public hotfix branch; ordinary curriculum pushes still do not package.
+    public_release_policy = [
+        (b'# Builds run only when explicitly requested; source and tag pushes do not run CI.',
+         b'# New version tags publish after validation; ordinary source pushes do not build.'),
+        (b'on:\n  workflow_dispatch:', b"on:\n  push:\n    tags:\n      - 'v*'\n  workflow_dispatch:"),
+        (b'    timeout-minutes: 35', b'    timeout-minutes: 45'),
+        (b"    if: github.event_name == 'workflow_dispatch' && inputs.publish_release",
+         b"    if: (github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')) || (github.event_name == 'workflow_dispatch' && inputs.publish_release)"),
+    ]
+    for old, new in public_release_policy:
+        assert workflow.count(old) == 1
+        workflow = workflow.replace(old, new)
     return {'content/catalog.json': catalog, 'content/manuscripts.json': manifest,
             'content/syllabus.json': syllabus}, workflow
 
