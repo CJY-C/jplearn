@@ -40,13 +40,13 @@ class ArgumentBridgeTests(unittest.TestCase):
         self.assertTrue(any('节奏' in c for c in exercises['vn2l023']['choices']))
         self.assertEqual(proof['independentLanguageReviews'], 0)
         self.assertFalse(proof['nativeIOSCompiled'])
-        manifest = json.loads((ROOT / 'content/manuscripts.json').read_text())
+        manifest = json.loads(handoff_data('content/manuscripts.json'))
         self.assertEqual(manifest['vocabularySnapshots'][-1], SNAPSHOT)
         declared = {r['source']: {line.split('\t')[1]
                     for line in (ROOT / 'content/authoring' / r['source']).read_text().splitlines()
                     if line.startswith('W\t')} for r in manifest['entries']}
         all_declared = set().union(*declared.values())
-        static = {i['id'] for i in self.pack['items'] if i['kind'] == 'word'} - all_declared
+        static = {i['id'] for i in source_review()[0]['items'] if i['kind'] == 'word'} - all_declared
         contexts = vocabulary_snapshots(manifest['entries'], manifest, static, declared)
         new_ids = {f['itemID'] for f in review['wordEntries']}
         self.assertFalse(new_ids & contexts['n3-condition-prerequisites.tsv'])

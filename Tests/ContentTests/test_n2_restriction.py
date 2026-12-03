@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from audit_curriculum import audit
 from build_content import make_pack
-from check_n2_restriction import IDS, GIDS, REVIEW, WORD_REVIEW, REFERENCES, check_sources, check_prior_changes
+from check_n2_restriction import IDS, GIDS, REVIEW, WORD_REVIEW, REFERENCES, check_sources, check_prior_changes, source_review, handoff_data
 from check_integration_bridge import check_prior_changes as check_integration
 from check_argument_bridge import check_prior_changes as check_argument
 
@@ -85,7 +85,7 @@ class RestrictionChapterTests(unittest.TestCase):
         self.assertTrue(all(not heldout.intersection(i.get('exampleSentenceIDs', [])) for i in self.pack['items']))
         self.assertTrue(all(e['sentenceID'] not in heldout for e in self.pack['exercises']))
         self.assertTrue(all(l.get('readingID') not in IDS[-2:] and not heldout.intersection(l['sentenceIDs']) for l in self.pack['lessons']))
-        actual = audit(self.pack, json.loads((ROOT / 'content/syllabus.json').read_text()),
+        actual = audit(source_review()[0], json.loads(handoff_data('content/syllabus.json')),
                        json.loads((ROOT / 'content/reference/openjlpt-grammar.json').read_text()))
         n2 = actual['stages'][-1]
         self.assertEqual(n2['required'], dict(words=2500, knowledgePoints=140, readings=140, lessons=100, assessments=28))

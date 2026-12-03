@@ -1,0 +1,8125 @@
+{
+  "status": "Primary selected senses and readings checked; original Chinese, contrasts and contexts; independent review0",
+  "registered": true,
+  "baselineCommit": "94fc28967dd75597ae67ceadcbddc9da52a528a5",
+  "baselineResourceSHA256": "2d79d7d82d9d4048e9d72e4a43c7f3d0c3df1c0fc86b5cdf1faf8e711178bda5",
+  "previousAuthoringFilesChecked": 123,
+  "previousAuthoringIndexSHA256": "314c685bd0535e4fea307bcdf22ece2d8f94d998497fa0be5ece282c3e02f3a2",
+  "manuscriptsSHA256": {
+    "n3-nature-prerequisites.tsv": "c45f023bead49a9453f4bf1dba696aaef1f94eeb63fc10736859190ea3e2828f",
+    "n2-nature-prerequisites.tsv": "e39b475114e7809c8aff931609c415b4985281b1857c843bedc5c8f2d92d149c",
+    "n2-nature-and-materials.tsv": "cd9f7e8cb6da40b0fc86550eeb9f9b9c55e5bf4c71d031f1cf7c9b8d551b389c"
+  },
+  "referencesSHA256": "cb8b0bc95219f2b0dcc564d4f21797d7a0cabd1a9aa2413e9cd8dcdd49519063",
+  "dictionary": {
+    "id": "jmdict",
+    "distributionDate": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36",
+    "license": "EDRDG JMdict attribution in existing catalog"
+  },
+  "levelReference": {
+    "id": "openjlpt",
+    "commit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+    "paths": [
+      "data/json/vocab/n3.json",
+      "data/json/vocab/n2.json"
+    ],
+    "scope": "Community secondary sequencing metadata, not an official JLPT word list; 工程 unlisted and sequenced by project reading need."
+  },
+  "wordEntries": [
+    {
+      "itemID": "vn3y001",
+      "text": "服装",
+      "primaryReading": "ふくそう",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "服装、衣着；身上穿的衣物及其整体装束",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1500970,
+      "spellings": [
+        "服装"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ふくそう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "attire",
+            "dress",
+            "clothes",
+            "clothing",
+            "costume",
+            "garb"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "服装",
+          "reading": "ふくそう",
+          "level": "N3",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1500970
+        }
+      ],
+      "levelDecision": "N3 secondary reference",
+      "authoredDistractors": [
+        "面部表现出的表情",
+        "说话时发出的声音"
+      ],
+      "lessonID": "lvn3y01"
+    },
+    {
+      "itemID": "vn3y002",
+      "text": "農家",
+      "primaryReading": "のうか",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "农户、农家；从事农业生产的人家或农民",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1470620,
+      "spellings": [
+        "農家"
+      ],
+      "readingFacts": [
+        {
+          "reading": "のうか",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "farmer",
+            "farming family"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "農家",
+          "reading": "のうか",
+          "level": "N3",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1470620
+        }
+      ],
+      "levelDecision": "N3 secondary reference",
+      "authoredDistractors": [
+        "负责海上捕鱼的渔民",
+        "专门加工木材的木匠"
+      ],
+      "lessonID": "lvn3y01"
+    },
+    {
+      "itemID": "vn3y003",
+      "text": "食品",
+      "primaryReading": "しょくひん",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "食品；供人食用的食物或食物制品",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1358600,
+      "spellings": [
+        "食品"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しょくひん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "food",
+            "food products",
+            "foodstuffs"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "食品",
+          "reading": "しょくひん",
+          "level": "N3",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1358600
+        }
+      ],
+      "levelDecision": "N3 secondary reference",
+      "authoredDistractors": [
+        "在田间使用的农用工具",
+        "制成衣物的纺织材料"
+      ],
+      "lessonID": "lvn3y01"
+    },
+    {
+      "itemID": "vn3y004",
+      "text": "ベンチ",
+      "primaryReading": "べんち",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "长椅；可供人坐下休息的长条座椅",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1120280,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "ベンチ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "bench"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "ベンチ",
+          "reading": "ベンチ",
+          "level": "N3",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1120280
+        }
+      ],
+      "levelDecision": "N3 secondary reference",
+      "authoredDistractors": [
+        "存放衣物的带门柜子",
+        "通往上层的阶梯"
+      ],
+      "lessonID": "lvn3y01"
+    },
+    {
+      "itemID": "vn3y005",
+      "text": "空き",
+      "primaryReading": "あき",
+      "acceptedReadings": [],
+      "level": "N3",
+      "authoredMeaning": "空位、余地；物体内部尚未被占用的空间",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1609010,
+      "spellings": [
+        "空き",
+        "明き"
+      ],
+      "readingFacts": [
+        {
+          "reading": "あき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "space",
+            "room",
+            "gap",
+            "emptiness"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "空き",
+          "reading": "あき",
+          "level": "N3",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1609010
+        }
+      ],
+      "levelDecision": "N3 secondary reference",
+      "authoredDistractors": [
+        "已经塞满物品的部分",
+        "物品表面显出的光泽"
+      ],
+      "lessonID": "lvn3y01"
+    },
+    {
+      "itemID": "vn2n121",
+      "text": "井戸",
+      "primaryReading": "いど",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "水井；为取用地下水而挖成的井",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1160330,
+      "spellings": [
+        "井戸"
+      ],
+      "readingFacts": [
+        {
+          "reading": "いど",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "water well"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "井戸",
+          "reading": "いど",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1160330
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "跨越河流的桥梁",
+        "从高处落下的瀑布"
+      ],
+      "lessonID": "lvn2n25"
+    },
+    {
+      "itemID": "vn2n122",
+      "text": "蒔く",
+      "primaryReading": "まく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "播种；把种子撒入或种入土中",
+      "authoredPartOfSpeech": "他动词",
+      "entryID": 2611890,
+      "spellings": [
+        "蒔く",
+        "播く"
+      ],
+      "readingFacts": [
+        {
+          "reading": "まく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ku' ending",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to sow",
+            "to plant",
+            "to seed"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "蒔く",
+          "reading": "まく",
+          "level": "N2",
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "jmdict_id": 2611890
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "把绳子缠绕在物品周围",
+        "从田里采收成熟的作物"
+      ],
+      "lessonID": "lvn2n26"
+    },
+    {
+      "itemID": "vn2n123",
+      "text": "図鑑",
+      "primaryReading": "ずかん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "图鉴；用图画、照片等分类介绍事物的参考书",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1370370,
+      "spellings": [
+        "図鑑"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ずかん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "pictorial book",
+            "picture book",
+            "illustrated reference book",
+            "identification manual",
+            "field guide"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "図鑑",
+          "reading": "ずかん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1370370
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "按日期记录私事的日记",
+        "只按时刻排列的列车时刻表"
+      ],
+      "lessonID": "lvn2n25"
+    },
+    {
+      "itemID": "vn2n124",
+      "text": "戸棚",
+      "primaryReading": "とだな",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "橱柜、柜子；带门、供收纳物品的柜子",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1267050,
+      "spellings": [
+        "戸棚",
+        "戸だな"
+      ],
+      "readingFacts": [
+        {
+          "reading": "とだな",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "cupboard",
+            "locker",
+            "closet",
+            "wardrobe",
+            "cabinet"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "戸棚",
+          "reading": "とだな",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1267050
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "摆在公园里供人坐的长椅",
+        "房间上方覆盖的天花板"
+      ],
+      "lessonID": "lvn2n27"
+    },
+    {
+      "itemID": "vn2n125",
+      "text": "大工",
+      "primaryReading": "だいく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "木匠；从事木作、建造木屋等工作的人",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1413690,
+      "spellings": [
+        "大工"
+      ],
+      "readingFacts": [
+        {
+          "reading": "だいく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "carpenter"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "大工",
+          "reading": "だいく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1413690
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "种植作物的农户",
+        "以捕鱼为业的渔民"
+      ],
+      "lessonID": "lvn2n27"
+    },
+    {
+      "itemID": "vn2n126",
+      "text": "編む",
+      "primaryReading": "あむ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "编织；把线、绳等交错编成物品",
+      "authoredPartOfSpeech": "他动词",
+      "entryID": 1511950,
+      "spellings": [
+        "編む"
+      ],
+      "readingFacts": [
+        {
+          "reading": "あむ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'mu' ending",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to knit",
+            "to plait",
+            "to braid"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "編む",
+          "reading": "あむ",
+          "level": "N2",
+          "pos": [
+            "v5m",
+            "vt"
+          ],
+          "jmdict_id": 1511950
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "把布剪成几块",
+        "将容器里的水倒出"
+      ],
+      "lessonID": "lvn2n26"
+    },
+    {
+      "itemID": "vn2n127",
+      "text": "矢印",
+      "primaryReading": "やじるし",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "箭头符号；用来指示方向或关系的箭形标记",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1537770,
+      "spellings": [
+        "矢印"
+      ],
+      "readingFacts": [
+        {
+          "reading": "やじるし",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "arrow (symbol)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "矢印",
+          "reading": "やじるし",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1537770
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "表示过去日期的数字",
+        "标明地点名称的文字"
+      ],
+      "lessonID": "lvn2n25"
+    },
+    {
+      "itemID": "vn2n128",
+      "text": "工程",
+      "primaryReading": "こうてい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "工序、作业步骤；生产或工作进行的具体阶段",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1278200,
+      "spellings": [
+        "工程"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こうてい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "process",
+            "operation",
+            "stage of a process",
+            "progress of work"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [],
+      "levelDecision": "Unlisted; project N2 sequencing for production explanations",
+      "authoredDistractors": [
+        "学校里的操场",
+        "对某种意见表示赞同"
+      ],
+      "lessonID": "lvn2n26"
+    },
+    {
+      "itemID": "vn2n001",
+      "text": "温帯",
+      "primaryReading": "おんたい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "温带；介于炎热与严寒气候带之间的地区",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1183470,
+      "spellings": [
+        "温帯"
+      ],
+      "readingFacts": [
+        {
+          "reading": "おんたい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "temperate zone"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "温帯",
+          "reading": "おんたい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1183470
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "一年中天气变化的四个时节",
+        "围绕南北极的寒冷气候带"
+      ],
+      "lessonID": "lvn2n01"
+    },
+    {
+      "itemID": "vn2n002",
+      "text": "寒帯",
+      "primaryReading": "かんたい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "寒带；南北极附近气候严寒的地区",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1210460,
+      "spellings": [
+        "寒帯"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かんたい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "frigid zone"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "寒帯",
+          "reading": "かんたい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1210460
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "气候相对温和的温带地区",
+        "靠近赤道的炎热气候带"
+      ],
+      "lessonID": "lvn2n01"
+    },
+    {
+      "itemID": "vn2n003",
+      "text": "緯度",
+      "primaryReading": "いど",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "纬度；表示地点位于赤道以北或以南的角度",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1158490,
+      "spellings": [
+        "緯度"
+      ],
+      "readingFacts": [
+        {
+          "reading": "いど",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "latitude"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "緯度",
+          "reading": "いど",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1158490
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "经度；表示地点东西位置的角度",
+        "海拔；地点高出海面的高度"
+      ],
+      "lessonID": "lvn2n01"
+    },
+    {
+      "itemID": "vn2n004",
+      "text": "経度",
+      "primaryReading": "けいど",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "经度；表示地点相对于本初子午线的东西方向角度",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1251630,
+      "spellings": [
+        "経度"
+      ],
+      "readingFacts": [
+        {
+          "reading": "けいど",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "longitude"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "経度",
+          "reading": "けいど",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1251630
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "纬度；表示地点南北位置的角度",
+        "气压；周围空气所产生的压力"
+      ],
+      "lessonID": "lvn2n01"
+    },
+    {
+      "itemID": "vn2n005",
+      "text": "赤道",
+      "primaryReading": "せきどう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "赤道；地球上纬度为零、分隔南北半球的线",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1383560,
+      "spellings": [
+        "赤道"
+      ],
+      "readingFacts": [
+        {
+          "reading": "せきどう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "equator"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "赤道",
+          "reading": "せきどう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1383560
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "南北两极所在的地点",
+        "从北极连到南极的经线"
+      ],
+      "lessonID": "lvn2n01"
+    },
+    {
+      "itemID": "vn2n006",
+      "text": "南極",
+      "primaryReading": "なんきょく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "南极；地球南极点及其周围的南极地区",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1460180,
+      "spellings": [
+        "南極"
+      ],
+      "readingFacts": [
+        {
+          "reading": "なんきょく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "South Pole"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "the Antarctic",
+            "Antarctica"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "南極",
+          "reading": "なんきょく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1460180
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "地球北端的极点及其周围地区",
+        "地球上纬度为零的赤道线"
+      ],
+      "lessonID": "lvn2n02"
+    },
+    {
+      "itemID": "vn2n007",
+      "text": "北極",
+      "primaryReading": "ほっきょく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "北极；地球北极点及其周围的北极地区",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1520890,
+      "spellings": [
+        "北極"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ほっきょく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "North Pole"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "the Arctic"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "北極",
+          "reading": "ほっきょく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1520890
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "地球南端的极点及其周围地区",
+        "地球上连接同一经度地点的线"
+      ],
+      "lessonID": "lvn2n02"
+    },
+    {
+      "itemID": "vn2n008",
+      "text": "列島",
+      "primaryReading": "れっとう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "列岛；呈链状或带状分布的一群岛屿",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1558390,
+      "spellings": [
+        "列島"
+      ],
+      "readingFacts": [
+        {
+          "reading": "れっとう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "archipelago",
+            "chain of islands"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "列島",
+          "reading": "れっとう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1558390
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "三面临水且与大陆相连的陆地",
+        "四周被陆地包围的内陆低地"
+      ],
+      "lessonID": "lvn2n02"
+    },
+    {
+      "itemID": "vn2n009",
+      "text": "半島",
+      "primaryReading": "はんとう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "半岛；三面临水、另一面与较大陆地相连的陆地",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1479770,
+      "spellings": [
+        "半島"
+      ],
+      "readingFacts": [
+        {
+          "reading": "はんとう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "peninsula"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "半島",
+          "reading": "はんとう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1479770
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "四周都被水包围的岛屿",
+        "连接多个岛屿的海上航线"
+      ],
+      "lessonID": "lvn2n02"
+    },
+    {
+      "itemID": "vn2n010",
+      "text": "盆地",
+      "primaryReading": "ぼんち",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "盆地；四周较高而中间较低的地形",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1523760,
+      "spellings": [
+        "盆地"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぼんち",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "basin (e.g. between mountains)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "盆地",
+          "reading": "ぼんち",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1523760
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "地势宽广且较平坦的平野",
+        "向海中伸出且三面临水的陆地"
+      ],
+      "lessonID": "lvn2n03"
+    },
+    {
+      "itemID": "vn2n011",
+      "text": "平野",
+      "primaryReading": "へいや",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "平原；面积较广、地势较平坦的陆地",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1508030,
+      "spellings": [
+        "平野"
+      ],
+      "readingFacts": [
+        {
+          "reading": "へいや",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "plain",
+            "open field"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "平野",
+          "reading": "へいや",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1508030
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "群山环绕、中部下陷的盆地",
+        "山顶附近陡峭而狭窄的地带"
+      ],
+      "lessonID": "lvn2n03"
+    },
+    {
+      "itemID": "vn2n012",
+      "text": "地質",
+      "primaryReading": "ちしつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "地质；土地的岩石、地层等构成及性质",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1421130,
+      "spellings": [
+        "地質"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ちしつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "geological features"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "地質",
+          "reading": "ちしつ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1421130
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "地面上房屋的排列方式",
+        "空气在某一时刻的温度"
+      ],
+      "lessonID": "lvn2n03"
+    },
+    {
+      "itemID": "vn2n013",
+      "text": "地盤",
+      "primaryReading": "じばん",
+      "acceptedReadings": [
+        "ちばん"
+      ],
+      "level": "N2",
+      "authoredMeaning": "地基、地盘；地表土层等构成的地面基础",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1421420,
+      "spellings": [
+        "地盤"
+      ],
+      "readingFacts": [
+        {
+          "reading": "じばん",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "ちばん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "ground",
+            "crust (earth)",
+            "bed (gravel, river, etc.)"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "foundation (building, etc.)",
+            "base"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "地盤",
+          "reading": "じばん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1421420
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "支持某人的选举势力或政治基础",
+        "建筑物屋顶的表面材料"
+      ],
+      "lessonID": "lvn2n03"
+    },
+    {
+      "itemID": "vn2n014",
+      "text": "地帯",
+      "primaryReading": "ちたい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "地带；按某种特征划出的一片区域",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1421360,
+      "spellings": [
+        "地帯"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ちたい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "zone",
+            "area",
+            "belt",
+            "region"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "地帯",
+          "reading": "ちたい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1421360
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "表示时间先后顺序的阶段",
+        "从地面到屋顶的垂直高度"
+      ],
+      "lessonID": "lvn2n03"
+    },
+    {
+      "itemID": "vn2n015",
+      "text": "海洋",
+      "primaryReading": "かいよう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "海洋；广大的海域",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1201790,
+      "spellings": [
+        "海洋"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かいよう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "ocean",
+            "sea"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "海洋",
+          "reading": "かいよう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1201790
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "海边堆积起来的沙滩",
+        "陆地内部人工开凿的水道"
+      ],
+      "lessonID": "lvn2n04"
+    },
+    {
+      "itemID": "vn2n016",
+      "text": "流域",
+      "primaryReading": "りゅういき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "流域；河流汇集地表水并流经的区域",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1552230,
+      "spellings": [
+        "流域"
+      ],
+      "readingFacts": [
+        {
+          "reading": "りゅういき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "drainage basin",
+            "catchment basin",
+            "river basin",
+            "watershed",
+            "valley"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "流域",
+          "reading": "りゅういき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1552230
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "河面上某一只船所占的位置",
+        "河流入海处的一段海岸线"
+      ],
+      "lessonID": "lvn2n04"
+    },
+    {
+      "itemID": "vn2n017",
+      "text": "地下水",
+      "primaryReading": "ちかすい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "地下水；存在于地面以下土层或岩层中的水",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1622630,
+      "spellings": [
+        "地下水"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ちかすい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "groundwater",
+            "underground water"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "地下水",
+          "reading": "ちかすい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1622630
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "落在地面上的雨滴",
+        "流经城市的人工地表水道"
+      ],
+      "lessonID": "lvn2n04"
+    },
+    {
+      "itemID": "vn2n018",
+      "text": "淡水",
+      "primaryReading": "たんすい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "淡水；含盐量较低、区别于海水的水",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1418460,
+      "spellings": [
+        "淡水"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たんすい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "fresh water (i.e. not salt water)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "淡水",
+          "reading": "たんすい",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1418460
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "含盐量较高的海水",
+        "温度较高的天然泉水"
+      ],
+      "lessonID": "lvn2n04"
+    },
+    {
+      "itemID": "vn2n019",
+      "text": "運河",
+      "primaryReading": "うんが",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "运河；人工开凿、供通航等使用的水道",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1172710,
+      "spellings": [
+        "運河"
+      ],
+      "readingFacts": [
+        {
+          "reading": "うんが",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "(navigable) canal",
+            "waterway"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "運河",
+          "reading": "うんが",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1172710
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "自然形成且从山上流下的瀑布",
+        "地面以下储存水的土层"
+      ],
+      "lessonID": "lvn2n04"
+    },
+    {
+      "itemID": "vn2n020",
+      "text": "滝",
+      "primaryReading": "たき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "瀑布；水从高处向下跌落形成的水流",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1415520,
+      "spellings": [
+        "滝",
+        "瀧"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "waterfall"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "滝",
+          "reading": "たき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1415520
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "平缓流经城市的人工水道",
+        "四周被山围住的低洼地形"
+      ],
+      "lessonID": "lvn2n04"
+    },
+    {
+      "itemID": "vn2n021",
+      "text": "温泉",
+      "primaryReading": "おんせん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "温泉；天然热泉及利用热泉的浴场、温泉地",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1183450,
+      "spellings": [
+        "温泉"
+      ],
+      "readingFacts": [
+        {
+          "reading": "おんせん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "hot spring"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "onsen",
+            "hot spring resort",
+            "hot spring spa"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "温泉",
+          "reading": "おんせん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1183450
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "只在地下流动的常温水",
+        "夏季午后突然降下的阵雨"
+      ],
+      "lessonID": "lvn2n04"
+    },
+    {
+      "itemID": "vn2n022",
+      "text": "山林",
+      "primaryReading": "さんりん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "山林；山地的森林或林地",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1303230,
+      "spellings": [
+        "山林"
+      ],
+      "readingFacts": [
+        {
+          "reading": "さんりん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "mountain forest",
+            "forest on a mountain",
+            "forest land",
+            "woodland"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "山林",
+          "reading": "さんりん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1303230
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "没有树木覆盖的宽广海面",
+        "城市里平整的建筑屋顶"
+      ],
+      "lessonID": "lvn2n05"
+    },
+    {
+      "itemID": "vn2n023",
+      "text": "大木",
+      "primaryReading": "たいぼく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "大树；长得高大或粗壮的树木",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1415090,
+      "spellings": [
+        "大木"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たいぼく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "large tree"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "大木",
+          "reading": "たいぼく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1415090
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "刚从土中萌出的幼苗",
+        "用于建房而加工好的木料"
+      ],
+      "lessonID": "lvn2n05"
+    },
+    {
+      "itemID": "vn2n024",
+      "text": "並木",
+      "primaryReading": "なみき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "林荫树、行道树；沿路等成排种植的树木",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1599640,
+      "spellings": [
+        "並木",
+        "並樹",
+        "並み木"
+      ],
+      "readingFacts": [
+        {
+          "reading": "なみき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "roadside trees",
+            "row of trees"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "並木",
+          "reading": "なみき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1599640
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "森林中单独生长的一棵大树",
+        "砍下后堆放成排的建筑木材"
+      ],
+      "lessonID": "lvn2n05"
+    },
+    {
+      "itemID": "vn2n025",
+      "text": "杉",
+      "primaryReading": "すぎ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "杉；日本杉，一种常见的针叶树",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1373520,
+      "spellings": [
+        "杉",
+        "椙"
+      ],
+      "readingFacts": [
+        {
+          "reading": "すぎ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "スギ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "Japanese cedar (Cryptomeria japonica)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "杉",
+          "reading": "すぎ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1373520
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "茎通常中空、节明显的竹子",
+        "四季都会开花的草本植物"
+      ],
+      "lessonID": "lvn2n05"
+    },
+    {
+      "itemID": "vn2n026",
+      "text": "竹",
+      "primaryReading": "たけ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "竹；茎有节的竹类植物",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1422230,
+      "spellings": [
+        "竹"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たけ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "タケ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "bamboo (any grass of subfamily Bambusoideae)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "竹",
+          "reading": "たけ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1422230
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "叶片细长的日本杉",
+        "砌墙所用的长方形烧制砖块"
+      ],
+      "lessonID": "lvn2n05"
+    },
+    {
+      "itemID": "vn2n027",
+      "text": "植木",
+      "primaryReading": "うえき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "庭木、盆栽；供庭院或盆中栽培观赏的树木植物",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1587970,
+      "spellings": [
+        "植木",
+        "植え木"
+      ],
+      "readingFacts": [
+        {
+          "reading": "うえき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "garden plant",
+            "garden tree"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "potted plant"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "植木",
+          "reading": "うえき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1587970
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "只指砍伐后出售的建筑木料",
+        "堆放在花盆旁边的空容器"
+      ],
+      "lessonID": "lvn2n05"
+    },
+    {
+      "itemID": "vn2n028",
+      "text": "茂る",
+      "primaryReading": "しげる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "繁茂、长密；草木枝叶生长得浓密",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1533740,
+      "spellings": [
+        "茂る",
+        "繁る",
+        "滋る"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しげる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ru' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to grow thickly",
+            "to be in full leaf",
+            "to be rampant",
+            "to luxuriate",
+            "to be luxurious"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "茂る",
+          "reading": "しげる",
+          "level": "N2",
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "jmdict_id": 1533740
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "植物失去水分而枯萎",
+        "人为把草木剪得稀疏"
+      ],
+      "lessonID": "lvn2n06"
+    },
+    {
+      "itemID": "vn2n029",
+      "text": "枯れる",
+      "primaryReading": "かれる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "枯萎、枯死；植物失去生机或水分",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1267220,
+      "spellings": [
+        "枯れる"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かれる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to wither (of a plant)",
+            "to be blasted",
+            "to die"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "枯れる",
+          "reading": "かれる",
+          "level": "N2",
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "jmdict_id": 1267220
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "草木枝叶越长越浓密",
+        "果实由未熟变得成熟"
+      ],
+      "lessonID": "lvn2n06"
+    },
+    {
+      "itemID": "vn2n030",
+      "text": "生える",
+      "primaryReading": "はえる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "长出、萌生；草、毛发等从表面生长出来",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1378490,
+      "spellings": [
+        "生える"
+      ],
+      "readingFacts": [
+        {
+          "reading": "はえる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to grow",
+            "to spring up",
+            "to sprout"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "生える",
+          "reading": "はえる",
+          "level": "N2",
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "jmdict_id": 1378490
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "从原有表面脱落下来",
+        "把已经长成的东西拔除"
+      ],
+      "lessonID": "lvn2n06"
+    },
+    {
+      "itemID": "vn2n031",
+      "text": "実る",
+      "primaryReading": "みのる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "结果实、成熟；植物结出成熟果实，也用于努力取得成果",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1320850,
+      "spellings": [
+        "実る",
+        "稔る"
+      ],
+      "readingFacts": [
+        {
+          "reading": "みのる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ru' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to bear fruit",
+            "to ripen"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "Godan verb with 'ru' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to produce (good) results",
+            "to show results",
+            "to bear fruit"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "実る",
+          "reading": "みのる",
+          "level": "N2",
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "jmdict_id": 1320850
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "植物根部逐渐干枯死亡",
+        "果实还未形成就全部掉落"
+      ],
+      "lessonID": "lvn2n06"
+    },
+    {
+      "itemID": "vn2n032",
+      "text": "田植え",
+      "primaryReading": "たうえ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "插秧；将稻苗移栽到水田的农事",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1442810,
+      "spellings": [
+        "田植え",
+        "田植"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たうえ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "rice planting"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "田植え",
+          "reading": "たうえ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1442810
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "把成熟稻穗收割回家的工作",
+        "将山林树木砍成木料的工作"
+      ],
+      "lessonID": "lvn2n07"
+    },
+    {
+      "itemID": "vn2n033",
+      "text": "田んぼ",
+      "primaryReading": "たんぼ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "水田、稻田；种植稻子的田地",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1442840,
+      "spellings": [
+        "田んぼ",
+        "田圃",
+        "田畝",
+        "田ぼ"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たんぼ",
+          "restrictions": [
+            "田んぼ",
+            "田圃"
+          ],
+          "information": []
+        },
+        {
+          "reading": "でんぽ",
+          "restrictions": [
+            "田圃",
+            "田畝"
+          ],
+          "information": [
+            "out-dated or obsolete kana usage"
+          ]
+        },
+        {
+          "reading": "でんぼ",
+          "restrictions": [
+            "田圃",
+            "田畝"
+          ],
+          "information": [
+            "out-dated or obsolete kana usage"
+          ]
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "rice field",
+            "rice paddy",
+            "paddy field"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "田んぼ",
+          "reading": "たんぼ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1442840
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "供牲畜吃草的牧场",
+        "种植山林树木的坡地"
+      ],
+      "lessonID": "lvn2n07"
+    },
+    {
+      "itemID": "vn2n034",
+      "text": "耕地",
+      "primaryReading": "こうち",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "耕地；用于种植作物、经过开垦耕作的土地",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1280990,
+      "spellings": [
+        "耕地"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こうち",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "arable land",
+            "plantation",
+            "farmland"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "耕地",
+          "reading": "こうち",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1280990
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "供船通航的人工水道",
+        "已砌好墙面并盖上屋顶的房屋"
+      ],
+      "lessonID": "lvn2n07"
+    },
+    {
+      "itemID": "vn2n035",
+      "text": "耕す",
+      "primaryReading": "たがやす",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "耕作、翻耕；翻松土壤以便种植",
+      "authoredPartOfSpeech": "他动词",
+      "entryID": 1280950,
+      "spellings": [
+        "耕す"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たがやす",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'su' ending",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to till",
+            "to plow",
+            "to plough",
+            "to cultivate"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "耕す",
+          "reading": "たがやす",
+          "level": "N2",
+          "pos": [
+            "v5s",
+            "vt"
+          ],
+          "jmdict_id": 1280950
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "把收获的果实逐一装进箱子",
+        "把成熟植物从田里收割下来"
+      ],
+      "lessonID": "lvn2n07"
+    },
+    {
+      "itemID": "vn2n036",
+      "text": "農村",
+      "primaryReading": "のうそん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "农村；以农业生活和生产为主的村落地区",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1470730,
+      "spellings": [
+        "農村"
+      ],
+      "readingFacts": [
+        {
+          "reading": "のうそん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "agricultural community",
+            "farm village"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "農村",
+          "reading": "のうそん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1470730
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "以大型工厂为主的工业地带",
+        "供船舶装卸货物的海港"
+      ],
+      "lessonID": "lvn2n07"
+    },
+    {
+      "itemID": "vn2n037",
+      "text": "農産物",
+      "primaryReading": "のうさんぶつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "农产品；由农业生产得到的作物等产品",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1470710,
+      "spellings": [
+        "農産物"
+      ],
+      "readingFacts": [
+        {
+          "reading": "のうさんぶつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "agricultural produce"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "農産物",
+          "reading": "のうさんぶつ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1470710
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "从水域捕捞或养殖得到的水产品",
+        "从地下开采出的矿石材料"
+      ],
+      "lessonID": "lvn2n08"
+    },
+    {
+      "itemID": "vn2n038",
+      "text": "農薬",
+      "primaryReading": "のうやく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "农药；用于农业中防治病虫害等的药剂",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1470780,
+      "spellings": [
+        "農薬"
+      ],
+      "readingFacts": [
+        {
+          "reading": "のうやく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "agricultural chemical",
+            "agrochemical",
+            "agrichemical"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "農薬",
+          "reading": "のうやく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1470780
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "植物从土中吸收的全部养分",
+        "专供人服用的日常药物"
+      ],
+      "lessonID": "lvn2n08"
+    },
+    {
+      "itemID": "vn2n039",
+      "text": "産地",
+      "primaryReading": "さんち",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "产地；某种产品被生产或某种作物被种植的地区",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1303820,
+      "spellings": [
+        "産地"
+      ],
+      "readingFacts": [
+        {
+          "reading": "さんち",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "producing area",
+            "place of origin",
+            "growing district"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "産地",
+          "reading": "さんち",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1303820
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "商品本次出售的商店位置",
+        "植物最初自然分布的原生来源地"
+      ],
+      "lessonID": "lvn2n08"
+    },
+    {
+      "itemID": "vn2n040",
+      "text": "原産",
+      "primaryReading": "げんさん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "原产；某种动植物等最初的生长来源地",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1261470,
+      "spellings": [
+        "原産"
+      ],
+      "readingFacts": [
+        {
+          "reading": "げんさん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "place of origin",
+            "habitat"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "原産",
+          "reading": "げんさん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1261470
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "商品本次加工包装的工厂位置",
+        "购买者当前居住的地方"
+      ],
+      "lessonID": "lvn2n08"
+    },
+    {
+      "itemID": "vn2n041",
+      "text": "果実",
+      "primaryReading": "かじつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "果实；植物形成的果实、坚果等",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1192940,
+      "spellings": [
+        "果実"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かじつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "fruit",
+            "nut",
+            "berry"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "果実",
+          "reading": "かじつ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1192940
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "在土壤中吸收养分的根部",
+        "尚未开花前的幼苗"
+      ],
+      "lessonID": "lvn2n08"
+    },
+    {
+      "itemID": "vn2n042",
+      "text": "養分",
+      "primaryReading": "ようぶん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "养分；生物生长和维持生命所需的营养成分",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1662130,
+      "spellings": [
+        "養分"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ようぶん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "nutrient",
+            "nourishment"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "養分",
+          "reading": "ようぶん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1662130
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "用于量出液体多少的容器",
+        "物品表面反射出的光泽"
+      ],
+      "lessonID": "lvn2n08"
+    },
+    {
+      "itemID": "vn2n043",
+      "text": "牧場",
+      "primaryReading": "ぼくじょう",
+      "acceptedReadings": [
+        "まきば"
+      ],
+      "level": "N2",
+      "authoredMeaning": "牧场；饲养牲畜的农场或供牲畜吃草的场地",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1584250,
+      "spellings": [
+        "牧場"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぼくじょう",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "まきば",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "farm (livestock)",
+            "stock farm",
+            "ranch",
+            "station"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "pasture",
+            "meadow",
+            "grazing land"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "牧場",
+          "reading": "ぼくじょう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1584250
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "只种植稻子的水田",
+        "从地下挖掘矿石的地方"
+      ],
+      "lessonID": "lvn2n09"
+    },
+    {
+      "itemID": "vn2n044",
+      "text": "牧畜",
+      "primaryReading": "ぼくちく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "畜牧；饲养牛羊等牲畜的生产活动",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1521820,
+      "spellings": [
+        "牧畜"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぼくちく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "stock-farming",
+            "livestock farming",
+            "cattle breeding"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "牧畜",
+          "reading": "ぼくちく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1521820
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "从海河捕捞鱼贝的生产活动",
+        "种植并收获稻米的农事活动"
+      ],
+      "lessonID": "lvn2n09"
+    },
+    {
+      "itemID": "vn2n045",
+      "text": "漁業",
+      "primaryReading": "ぎょぎょう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "渔业；捕捞、养殖鱼贝等水生生物的行业",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1232990,
+      "spellings": [
+        "漁業"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ぎょぎょう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "fishing industry",
+            "fishery"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "漁業",
+          "reading": "ぎょぎょう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1232990
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "种植蔬菜或谷物的农业活动",
+        "开采山中矿物的生产行业"
+      ],
+      "lessonID": "lvn2n09"
+    },
+    {
+      "itemID": "vn2n046",
+      "text": "漁師",
+      "primaryReading": "りょうし",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "渔民、渔夫；以捕鱼等为业的人",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1233010,
+      "spellings": [
+        "漁師"
+      ],
+      "readingFacts": [
+        {
+          "reading": "りょうし",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "fisherman"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "漁師",
+          "reading": "りょうし",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1233010
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "种植作物并管理田地的人",
+        "在船上接待旅客的服务人员"
+      ],
+      "lessonID": "lvn2n09"
+    },
+    {
+      "itemID": "vn2n047",
+      "text": "水産",
+      "primaryReading": "すいさん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "水产；水域出产的生物产品及相关生产行业",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1609990,
+      "spellings": [
+        "水産"
+      ],
+      "readingFacts": [
+        {
+          "reading": "すいさん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or verb acting prenominally"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "aquatic products (e.g. seafood)",
+            "fisheries"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "水産",
+          "reading": "すいさん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1609990
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "田地里收获的农作物",
+        "山中砍下后加工成的木材"
+      ],
+      "lessonID": "lvn2n09"
+    },
+    {
+      "itemID": "vn2n048",
+      "text": "群れ",
+      "primaryReading": "むれ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "群；聚在一起的人或动物等群体",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1247510,
+      "spellings": [
+        "群れ"
+      ],
+      "readingFacts": [
+        {
+          "reading": "むれ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "group",
+            "crowd",
+            "flock",
+            "herd",
+            "bevy",
+            "school",
+            "swarm",
+            "cluster (e.g. of stars)",
+            "clump",
+            "pack (e.g. of dogs)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "群れ",
+          "reading": "むれ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1247510
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "与同类分开的单个个体",
+        "人工划出的地理边界线"
+      ],
+      "lessonID": "lvn2n10"
+    },
+    {
+      "itemID": "vn2n049",
+      "text": "金魚",
+      "primaryReading": "きんぎょ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "金鱼；常作观赏饲养的金鱼",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1242750,
+      "spellings": [
+        "金魚"
+      ],
+      "readingFacts": [
+        {
+          "reading": "きんぎょ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "キンギョ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "goldfish (Carassius auratus)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "金魚",
+          "reading": "きんぎょ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1242750
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "在海里捕获的一般食用贝类",
+        "在空中飞行的一类小昆虫"
+      ],
+      "lessonID": "lvn2n10"
+    },
+    {
+      "itemID": "vn2n050",
+      "text": "蚊",
+      "primaryReading": "か",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "蚊、蚊子；一种细小、有长口器的飞虫",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1196540,
+      "spellings": [
+        "蚊"
+      ],
+      "readingFacts": [
+        {
+          "reading": "か",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "カ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "mosquito"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "蚊",
+          "reading": "か",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1196540
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "在水中游动的一种观赏鱼",
+        "成群生活在草地上的绵羊"
+      ],
+      "lessonID": "lvn2n10"
+    },
+    {
+      "itemID": "vn2n051",
+      "text": "貝",
+      "primaryReading": "かい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "贝；贝类动物及其贝壳",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1203100,
+      "spellings": [
+        "貝",
+        "介"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "shellfish"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "seashell",
+            "shell"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "貝",
+          "reading": "かい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1203100
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "鸟类身体表面的羽毛",
+        "树干外侧的一层树皮"
+      ],
+      "lessonID": "lvn2n10"
+    },
+    {
+      "itemID": "vn2n052",
+      "text": "寿命",
+      "primaryReading": "じゅみょう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "寿命；生物能生存的时间或物品可使用的年限",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1330240,
+      "spellings": [
+        "寿命"
+      ],
+      "readingFacts": [
+        {
+          "reading": "じゅみょう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "lifespan",
+            "life",
+            "lifetime"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "life (of a battery, lightbulb, etc.)",
+            "service life",
+            "end of an object's (useful) life"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "寿命",
+          "reading": "じゅみょう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1330240
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "某个物体占据空间的大小",
+        "一项活动开始和结束之间的距离"
+      ],
+      "lessonID": "lvn2n10"
+    },
+    {
+      "itemID": "vn2n053",
+      "text": "生存",
+      "primaryReading": "せいぞん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "生存；活着并持续维持生命",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1379230,
+      "spellings": [
+        "生存"
+      ],
+      "readingFacts": [
+        {
+          "reading": "せいぞん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "existence",
+            "being",
+            "life",
+            "survival"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "生存",
+          "reading": "せいぞん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1379230
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "成熟物体逐渐变成碎片",
+        "生物停止生长并失去生命"
+      ],
+      "lessonID": "lvn2n10"
+    },
+    {
+      "itemID": "vn2n054",
+      "text": "快晴",
+      "primaryReading": "かいせい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "晴朗、快晴；天空少云的好天气",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1200060,
+      "spellings": [
+        "快晴",
+        "快霽"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かいせい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "clear weather",
+            "cloudless weather",
+            "good weather"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "快晴",
+          "reading": "かいせい",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1200060
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "云层很厚且整日下雨的天气",
+        "风雪强烈、视线受阻的天气"
+      ],
+      "lessonID": "lvn2n11"
+    },
+    {
+      "itemID": "vn2n055",
+      "text": "気圧",
+      "primaryReading": "きあつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "气压；空气所产生的压力",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1221880,
+      "spellings": [
+        "気圧"
+      ],
+      "readingFacts": [
+        {
+          "reading": "きあつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "atmospheric pressure",
+            "air pressure"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "気圧",
+          "reading": "きあつ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1221880
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "空气中水分的多少",
+        "太阳照射到地面的时长"
+      ],
+      "lessonID": "lvn2n11"
+    },
+    {
+      "itemID": "vn2n056",
+      "text": "四季",
+      "primaryReading": "しき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "四季；春夏秋冬四个季节",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1307130,
+      "spellings": [
+        "四季"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "the four seasons"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "四季",
+          "reading": "しき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1307130
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "白天、夜间两个时间段",
+        "东南西北四个方向"
+      ],
+      "lessonID": "lvn2n11"
+    },
+    {
+      "itemID": "vn2n057",
+      "text": "夕立",
+      "primaryReading": "ゆうだち",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "骤雨；夏季午后或傍晚突然出现的阵雨",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1542820,
+      "spellings": [
+        "夕立",
+        "夕立ち"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ゆうだち",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "(sudden, heavy) shower (on a summer afternoon or evening)",
+            "evening shower"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "夕立",
+          "reading": "ゆうだち",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1542820
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "冬季伴强风出现的暴风雪",
+        "一整天持续不变的晴朗天气"
+      ],
+      "lessonID": "lvn2n11"
+    },
+    {
+      "itemID": "vn2n058",
+      "text": "吹雪",
+      "primaryReading": "ふぶき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "暴风雪；强风卷着大量雪吹来的天气",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1370780,
+      "spellings": [
+        "吹雪",
+        "乱吹"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ふぶき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "snow storm",
+            "blizzard"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "吹雪",
+          "reading": "ふぶき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1370780
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "夏季午后突然降下的阵雨",
+        "水面上因温度变化出现的白雾"
+      ],
+      "lessonID": "lvn2n11"
+    },
+    {
+      "itemID": "vn2n059",
+      "text": "虹",
+      "primaryReading": "にじ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "彩虹；天空中出现的弧形多色光带",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1463740,
+      "spellings": [
+        "虹",
+        "霓"
+      ],
+      "readingFacts": [
+        {
+          "reading": "にじ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "rainbow"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "虹",
+          "reading": "にじ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1463740
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "夜空中细弯形状的月亮",
+        "日出前地面升起的白色水雾"
+      ],
+      "lessonID": "lvn2n11"
+    },
+    {
+      "itemID": "vn2n060",
+      "text": "日の出",
+      "primaryReading": "ひので",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "日出；太阳从地平线升起的时刻或现象",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1463790,
+      "spellings": [
+        "日の出"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ひので",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "sunrise"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "日の出",
+          "reading": "ひので",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1463790
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "太阳在傍晚落下的现象",
+        "月亮在夜空中移动的方向"
+      ],
+      "lessonID": "lvn2n12"
+    },
+    {
+      "itemID": "vn2n061",
+      "text": "日の入り",
+      "primaryReading": "ひのいり",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "日落；太阳在傍晚没入地平线的时刻或现象",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1463800,
+      "spellings": [
+        "日の入り"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ひのいり",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "sunset"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "日の入り",
+          "reading": "ひのいり",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1463800
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "太阳从地平线升起的现象",
+        "一天中太阳最高的时刻"
+      ],
+      "lessonID": "lvn2n12"
+    },
+    {
+      "itemID": "vn2n062",
+      "text": "三日月",
+      "primaryReading": "みかづき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "月牙、蛾眉月；阴历初三前后所见的细弯月形",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1301340,
+      "spellings": [
+        "三日月"
+      ],
+      "readingFacts": [
+        {
+          "reading": "みかづき",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "みかずき",
+          "restrictions": [],
+          "information": [
+            "search-only kana form"
+          ]
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "crescent moon",
+            "young moon"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "三日月",
+          "reading": "みかづき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1301340
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "像圆盘一样完整的满月",
+        "雨后天空中出现的彩虹"
+      ],
+      "lessonID": "lvn2n12"
+    },
+    {
+      "itemID": "vn2n063",
+      "text": "光線",
+      "primaryReading": "こうせん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "光线；射出或传播的光束",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1273030,
+      "spellings": [
+        "光線"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こうせん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "ray (of light)",
+            "beam",
+            "light"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "光線",
+          "reading": "こうせん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1273030
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "空气中含有的水分",
+        "表面发出声音时的振动"
+      ],
+      "lessonID": "lvn2n12"
+    },
+    {
+      "itemID": "vn2n064",
+      "text": "照る",
+      "primaryReading": "てる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "照耀、发光；太阳或月亮等发出光亮",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1350860,
+      "spellings": [
+        "照る"
+      ],
+      "readingFacts": [
+        {
+          "reading": "てる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ru' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to shine"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "照る",
+          "reading": "てる",
+          "level": "N2",
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "jmdict_id": 1350860
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "把发光物用布完全遮住",
+        "水分受热后变成气体"
+      ],
+      "lessonID": "lvn2n12"
+    },
+    {
+      "itemID": "vn2n065",
+      "text": "射す",
+      "primaryReading": "さす",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "照进、照射；光线从某方向进入或照到某处",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1322170,
+      "spellings": [
+        "射す"
+      ],
+      "readingFacts": [
+        {
+          "reading": "さす",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'su' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to shine"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "射す",
+          "reading": "さす",
+          "level": "N2",
+          "pos": [
+            "v5s",
+            "vi"
+          ],
+          "jmdict_id": 1322170
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "用尖锐物体刺入某物",
+        "把水或饮料倒进容器"
+      ],
+      "lessonID": "lvn2n12"
+    },
+    {
+      "itemID": "vn2n066",
+      "text": "凍える",
+      "primaryReading": "こごえる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "冻僵、冷得发抖；身体因严寒而麻木",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1446180,
+      "spellings": [
+        "凍える"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こごえる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to freeze (of one's body)",
+            "to be frozen",
+            "to become numb (with cold)",
+            "to be chilled"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "凍える",
+          "reading": "こごえる",
+          "level": "N2",
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "jmdict_id": 1446180
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "物体受热后融化成液体",
+        "通过运动使身体逐渐暖和"
+      ],
+      "lessonID": "lvn2n13"
+    },
+    {
+      "itemID": "vn2n067",
+      "text": "涼む",
+      "primaryReading": "すずむ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "纳凉、乘凉；待在凉爽处使身体凉快",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1554380,
+      "spellings": [
+        "涼む",
+        "凉む"
+      ],
+      "readingFacts": [
+        {
+          "reading": "すずむ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'mu' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to cool oneself",
+            "to cool off",
+            "to enjoy the cool air"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "涼む",
+          "reading": "すずむ",
+          "level": "N2",
+          "pos": [
+            "v5m",
+            "vi"
+          ],
+          "jmdict_id": 1554380
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "待在严寒中使身体冻僵",
+        "给物体加热使其温度升高"
+      ],
+      "lessonID": "lvn2n13"
+    },
+    {
+      "itemID": "vn2n068",
+      "text": "湿気",
+      "primaryReading": "しっけ",
+      "acceptedReadings": [
+        "しっき"
+      ],
+      "level": "N2",
+      "authoredMeaning": "湿气、潮气；空气或物体中含有的水分",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1320410,
+      "spellings": [
+        "湿気"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しっけ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "しっき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "moisture",
+            "humidity",
+            "dampness"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "湿気",
+          "reading": "しっけ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1320410
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "空气对周围产生的压力",
+        "光线照到物体表面的强度"
+      ],
+      "lessonID": "lvn2n13"
+    },
+    {
+      "itemID": "vn2n069",
+      "text": "湿る",
+      "primaryReading": "しめる",
+      "acceptedReadings": [
+        "しとる"
+      ],
+      "level": "N2",
+      "authoredMeaning": "受潮、变湿；含有水分而变得潮湿",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1320390,
+      "spellings": [
+        "湿る"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しめる",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "しとる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ru' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to become damp",
+            "to become moist",
+            "to become wet"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "湿る",
+          "reading": "しめる",
+          "level": "N2",
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "jmdict_id": 1320390
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "水分减少而变得干燥",
+        "温度降低而完全结成冰块"
+      ],
+      "lessonID": "lvn2n13"
+    },
+    {
+      "itemID": "vn2n070",
+      "text": "乾燥",
+      "primaryReading": "かんそう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "干燥；水分减少或使水分减少的状态、过程",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1209920,
+      "spellings": [
+        "乾燥"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かんそう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "dryness",
+            "aridity",
+            "drying (e.g. clothes)",
+            "dehydration",
+            "desiccation"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "乾燥",
+          "reading": "かんそう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "jmdict_id": 1209920
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "水分增多而变得潮湿",
+        "水温升高并出现明显沸腾"
+      ],
+      "lessonID": "lvn2n13"
+    },
+    {
+      "itemID": "vn2n071",
+      "text": "渇く",
+      "primaryReading": "かわく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "口渴；身体感到需要喝水",
+      "authoredPartOfSpeech": "自动词",
+      "entryID": 1208520,
+      "spellings": [
+        "渇く"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かわく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ku' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to be thirsty",
+            "to feel thirsty"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "渇く",
+          "reading": "かわく",
+          "level": "N2",
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "jmdict_id": 1208520
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "物品表面的水分逐渐干掉",
+        "将水加入液体使其浓度下降"
+      ],
+      "lessonID": "lvn2n13"
+    },
+    {
+      "itemID": "vn2n072",
+      "text": "液体",
+      "primaryReading": "えきたい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "液体；水、油等具有流动性的液态物质",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1175030,
+      "spellings": [
+        "液体"
+      ],
+      "readingFacts": [
+        {
+          "reading": "えきたい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "liquid"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "液体",
+          "reading": "えきたい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1175030
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "保持自身固定形状的固态物质",
+        "像空气那样的气态物质"
+      ],
+      "lessonID": "lvn2n14"
+    },
+    {
+      "itemID": "vn2n073",
+      "text": "気体",
+      "primaryReading": "きたい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "气体；空气等处于气态的物质",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1222460,
+      "spellings": [
+        "気体"
+      ],
+      "readingFacts": [
+        {
+          "reading": "きたい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "gas",
+            "vapour",
+            "vapor",
+            "gaseous body"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "気体",
+          "reading": "きたい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1222460
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "如水、油等可流动的液态物质",
+        "如石头等保持自身形状的固态物质"
+      ],
+      "lessonID": "lvn2n14"
+    },
+    {
+      "itemID": "vn2n074",
+      "text": "蒸気",
+      "primaryReading": "じょうき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "蒸气、蒸汽；液体变化为气体后形成的蒸气",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1356930,
+      "spellings": [
+        "蒸気",
+        "蒸汽"
+      ],
+      "readingFacts": [
+        {
+          "reading": "じょうき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "steam",
+            "vapour",
+            "vapor"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "蒸気",
+          "reading": "じょうき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1356930
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "液体中尚未融化的固体颗粒",
+        "物品表面反射出来的光泽"
+      ],
+      "lessonID": "lvn2n14"
+    },
+    {
+      "itemID": "vn2n075",
+      "text": "水蒸気",
+      "primaryReading": "すいじょうき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "水蒸气；水处于气态时的无色、肉眼不可见的状态",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1371660,
+      "spellings": [
+        "水蒸気"
+      ],
+      "readingFacts": [
+        {
+          "reading": "すいじょうき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "water vapour",
+            "water vapor",
+            "steam"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "水蒸気",
+          "reading": "すいじょうき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1371660
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "热水上方由微小水滴构成的白色雾气",
+        "液态水凝固形成的固态冰块"
+      ],
+      "lessonID": "lvn2n14"
+    },
+    {
+      "itemID": "vn2n076",
+      "text": "水分",
+      "primaryReading": "すいぶん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "水分；物体中所含的水或液体成分",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1372010,
+      "spellings": [
+        "水分"
+      ],
+      "readingFacts": [
+        {
+          "reading": "すいぶん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "water",
+            "liquid",
+            "fluid",
+            "moisture",
+            "humidity",
+            "sap",
+            "juice"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "水分",
+          "reading": "すいぶん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1372010
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "水面受到的空气压力",
+        "物体中所有固体的总重量"
+      ],
+      "lessonID": "lvn2n14"
+    },
+    {
+      "itemID": "vn2n077",
+      "text": "湯気",
+      "primaryReading": "ゆげ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "热气、白色水雾；热水等上方由细小水滴构成的雾气",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1448600,
+      "spellings": [
+        "湯気"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ゆげ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "steam",
+            "vapour",
+            "vapor"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "湯気",
+          "reading": "ゆげ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1448600
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "水处于肉眼不可见气态时的水蒸气",
+        "物体燃烧后产生的所有烟尘"
+      ],
+      "lessonID": "lvn2n14"
+    },
+    {
+      "itemID": "vn2n078",
+      "text": "蒸発",
+      "primaryReading": "じょうはつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "蒸发；液体逐渐变成气体的现象",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1356960,
+      "spellings": [
+        "蒸発"
+      ],
+      "readingFacts": [
+        {
+          "reading": "じょうはつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "evaporation"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "蒸発",
+          "reading": "じょうはつ",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1356960
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "水蒸气冷却后变成液态的现象",
+        "液体因温度下降而凝固的现象"
+      ],
+      "lessonID": "lvn2n14"
+    },
+    {
+      "itemID": "vn2n079",
+      "text": "圧縮",
+      "primaryReading": "あっしゅく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "压缩；使物体体积变小的过程",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1153080,
+      "spellings": [
+        "圧縮"
+      ],
+      "readingFacts": [
+        {
+          "reading": "あっしゅく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "compression"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "圧縮",
+          "reading": "あっしゅく",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1153080
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "使体积扩大而更疏松的过程",
+        "把一件物体切成相同形状的过程"
+      ],
+      "lessonID": "lvn2n15"
+    },
+    {
+      "itemID": "vn2n080",
+      "text": "原料",
+      "primaryReading": "げんりょう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "原料；制造产品所用的最初材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1262490,
+      "spellings": [
+        "原料"
+      ],
+      "readingFacts": [
+        {
+          "reading": "げんりょう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "raw materials",
+            "ingredient"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "原料",
+          "reading": "げんりょう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1262490
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "已经制作完成并出售的成品",
+        "包装上印着的商品销售价格"
+      ],
+      "lessonID": "lvn2n15"
+    },
+    {
+      "itemID": "vn2n081",
+      "text": "鉱物",
+      "primaryReading": "こうぶつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "矿物；构成岩石等的天然物质",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1282650,
+      "spellings": [
+        "鉱物",
+        "礦物"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こうぶつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "mineral"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "鉱物",
+          "reading": "こうぶつ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1282650
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "人工织成的衣料纤维",
+        "植物结出的种子或果实"
+      ],
+      "lessonID": "lvn2n15"
+    },
+    {
+      "itemID": "vn2n082",
+      "text": "加熱",
+      "primaryReading": "かねつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "加热；使物体受热的过程",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1190470,
+      "spellings": [
+        "加熱"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かねつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "heating",
+            "application of heat"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "加熱",
+          "reading": "かねつ",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1190470
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "让物体温度降低的冷却过程",
+        "把液体装进瓶中保存的过程"
+      ],
+      "lessonID": "lvn2n15"
+    },
+    {
+      "itemID": "vn2n083",
+      "text": "熱する",
+      "primaryReading": "ねっする",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "加热、使热；使物体的温度升高",
+      "authoredPartOfSpeech": "他动词",
+      "entryID": 1467730,
+      "spellings": [
+        "熱する"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ねっする",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "suru verb - special class",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to heat",
+            "to heat up"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "熱する",
+          "reading": "ねっする",
+          "level": "N2",
+          "pos": [
+            "vs-s",
+            "vt",
+            "vi"
+          ],
+          "jmdict_id": 1467730
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "使温度下降并逐渐冷却",
+        "给液体加水使其变得稀薄"
+      ],
+      "lessonID": "lvn2n15"
+    },
+    {
+      "itemID": "vn2n084",
+      "text": "薄める",
+      "primaryReading": "うすめる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "稀释、冲淡；使液体、颜色等的浓度或浓淡减小",
+      "authoredPartOfSpeech": "他动词",
+      "entryID": 1475500,
+      "spellings": [
+        "薄める"
+      ],
+      "readingFacts": [
+        {
+          "reading": "うすめる",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Ichidan verb",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "to dilute",
+            "to water down",
+            "to thin",
+            "to lighten (e.g. a color)",
+            "to make less strong (e.g. flavor, depth, etc.)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "薄める",
+          "reading": "うすめる",
+          "level": "N2",
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "jmdict_id": 1475500
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "减少水分使液体变得更浓",
+        "把物体切成许多薄片"
+      ],
+      "lessonID": "lvn2n15"
+    },
+    {
+      "itemID": "vn2n085",
+      "text": "濃度",
+      "primaryReading": "のうど",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "浓度；溶液或混合物中某成分的含量比例",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1469970,
+      "spellings": [
+        "濃度"
+      ],
+      "readingFacts": [
+        {
+          "reading": "のうど",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "concentration",
+            "density"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "濃度",
+          "reading": "のうど",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1469970
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "物品占据的空间总体积",
+        "空气压在物体上的压力"
+      ],
+      "lessonID": "lvn2n15"
+    },
+    {
+      "itemID": "vn2n086",
+      "text": "溶岩",
+      "primaryReading": "ようがん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "熔岩；从火山流出的高温熔融岩石及其冷却物",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1546120,
+      "spellings": [
+        "溶岩",
+        "熔岩"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ようがん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "lava"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "溶岩",
+          "reading": "ようがん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1546120
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "河流从高处跌落的水流",
+        "海岸上自然堆积的细沙"
+      ],
+      "lessonID": "lvn2n16"
+    },
+    {
+      "itemID": "vn2n087",
+      "text": "噴火",
+      "primaryReading": "ふんか",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "喷发；火山向外喷出岩浆、火山灰等的现象",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1504560,
+      "spellings": [
+        "噴火"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ふんか",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "eruption",
+            "volcanic eruption"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "噴火",
+          "reading": "ふんか",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1504560
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "地面上的水变成地下水的过程",
+        "雨水在山间汇集成河的过程"
+      ],
+      "lessonID": "lvn2n16"
+    },
+    {
+      "itemID": "vn2n088",
+      "text": "公害",
+      "primaryReading": "こうがい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "公害；生产或生活活动造成的污染等社会性环境危害",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1273420,
+      "spellings": [
+        "公害"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こうがい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "pollution",
+            "public nuisance",
+            "contamination"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "公害",
+          "reading": "こうがい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1273420
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "植物生长所需的普通营养成分",
+        "天空自然形成的云和雨"
+      ],
+      "lessonID": "lvn2n16"
+    },
+    {
+      "itemID": "vn2n089",
+      "text": "煙突",
+      "primaryReading": "えんとつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "烟囱；将炉灶等的烟排出的管道或高筒",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1177320,
+      "spellings": [
+        "煙突",
+        "烟突"
+      ],
+      "readingFacts": [
+        {
+          "reading": "えんとつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "chimney",
+            "smokestack",
+            "funnel (of a ship)",
+            "stovepipe"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "煙突",
+          "reading": "えんとつ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1177320
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "将地表水引到地下的排水沟",
+        "把电力输送到各处的电线"
+      ],
+      "lessonID": "lvn2n16"
+    },
+    {
+      "itemID": "vn2n090",
+      "text": "下水",
+      "primaryReading": "げすい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "下水、污水；使用后排出的水及其排水系统",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1185510,
+      "spellings": [
+        "下水"
+      ],
+      "readingFacts": [
+        {
+          "reading": "げすい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "drainage",
+            "ditch",
+            "gutter",
+            "sewerage"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "sewage",
+            "black water"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "下水",
+          "reading": "げすい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1185510
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "可供人们直接饮用的清水",
+        "地面下自然储存的地下水"
+      ],
+      "lessonID": "lvn2n16"
+    },
+    {
+      "itemID": "vn2n091",
+      "text": "材木",
+      "primaryReading": "ざいもく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "木材；用于建筑或制作物品的木料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1296660,
+      "spellings": [
+        "材木"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ざいもく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "wood (for building)",
+            "lumber",
+            "timber"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "材木",
+          "reading": "ざいもく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1296660
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "仍在地里生长的整棵树木",
+        "由水泥等混合后硬化的建筑材料"
+      ],
+      "lessonID": "lvn2n17"
+    },
+    {
+      "itemID": "vn2n092",
+      "text": "煉瓦",
+      "primaryReading": "れんが",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "砖；烧制或成形后供砌墙等使用的建筑块材",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1559090,
+      "spellings": [
+        "煉瓦"
+      ],
+      "readingFacts": [
+        {
+          "reading": "れんが",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "レンガ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "brick"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "煉瓦",
+          "reading": "れんが",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1559090
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "从树木切下后加工的木料",
+        "做衣料使用的柔软毛线"
+      ],
+      "lessonID": "lvn2n17"
+    },
+    {
+      "itemID": "vn2n093",
+      "text": "コンクリート",
+      "primaryReading": "こんくりーと",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "混凝土；由水泥、砂石和水等制成并硬化的建筑材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1051860,
+      "spellings": [
+        "混凝土"
+      ],
+      "readingFacts": [
+        {
+          "reading": "コンクリート",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "concrete"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "コンクリート",
+          "reading": "コンクリート",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1051860
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "主要由木材拼接成的板材",
+        "专指用于黏合砂石的水泥粉料"
+      ],
+      "lessonID": "lvn2n17"
+    },
+    {
+      "itemID": "vn2n094",
+      "text": "セメント",
+      "primaryReading": "せめんと",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "水泥；可用于黏合砂石等的粉状建筑材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1074740,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "セメント",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "cement"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "セメント",
+          "reading": "セメント",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1074740
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "含砂石并硬化后的整块混凝土",
+        "从岩石中直接开采出的金属铜"
+      ],
+      "lessonID": "lvn2n17"
+    },
+    {
+      "itemID": "vn2n095",
+      "text": "銅",
+      "primaryReading": "どう",
+      "acceptedReadings": [
+        "あか",
+        "あかがね"
+      ],
+      "level": "N2",
+      "authoredMeaning": "铜；一种常呈红褐色的金属材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1582390,
+      "spellings": [
+        "銅",
+        "赤金"
+      ],
+      "readingFacts": [
+        {
+          "reading": "どう",
+          "restrictions": [
+            "銅"
+          ],
+          "information": []
+        },
+        {
+          "reading": "あか",
+          "restrictions": [
+            "銅"
+          ],
+          "information": []
+        },
+        {
+          "reading": "あかがね",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "copper (Cu)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "銅",
+          "reading": "どう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1582390
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "表示疑问的怎样、如何",
+        "用来制作衣物的天然羊毛"
+      ],
+      "lessonID": "lvn2n17"
+    },
+    {
+      "itemID": "vn2n096",
+      "text": "ゴム",
+      "primaryReading": "ごむ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "橡胶；有弹性、可伸缩的材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1054570,
+      "spellings": [
+        "護謨"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ゴム",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "gum",
+            "rubber"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "ゴム",
+          "reading": "ゴム",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1054570
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "透明且易碎的玻璃材料",
+        "坚硬而常呈红褐色的铜材料"
+      ],
+      "lessonID": "lvn2n18"
+    },
+    {
+      "itemID": "vn2n097",
+      "text": "プラスチック",
+      "primaryReading": "ぷらすちっく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "塑料；可成形为多种物品的高分子材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1115670,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "プラスチック",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "プラスティック",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "プラッチック",
+          "restrictions": [],
+          "information": [
+            "search-only kana form"
+          ]
+        },
+        {
+          "reading": "プラスティク",
+          "restrictions": [],
+          "information": [
+            "search-only kana form"
+          ]
+        },
+        {
+          "reading": "プラチック",
+          "restrictions": [],
+          "information": [
+            "search-only kana form"
+          ]
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "plastic"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "プラスチック",
+          "reading": "プラスチック",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1115670
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "动物身上取得的天然毛皮",
+        "天然岩石中开采出的矿物"
+      ],
+      "lessonID": "lvn2n18"
+    },
+    {
+      "itemID": "vn2n098",
+      "text": "ビニール",
+      "primaryReading": "びにーる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "乙烯基塑料、塑料薄膜；日常所说的塑胶或薄膜材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1105580,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "ビニール",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "ビニル",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "バイナル",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "ヴァイナル",
+          "restrictions": [],
+          "information": [
+            "search-only kana form"
+          ]
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "vinyl",
+            "plastic"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "ビニール",
+          "reading": "ビニール",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1105580
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "只指用羊毛纺成的粗毛线",
+        "由矿石开采出的铜板材料"
+      ],
+      "lessonID": "lvn2n18"
+    },
+    {
+      "itemID": "vn2n099",
+      "text": "ナイロン",
+      "primaryReading": "ないろん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "尼龙；一种用于织物、绳索等的合成材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1089930,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "ナイロン",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "nylon"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "ナイロン",
+          "reading": "ナイロン",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1089930
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "从绵羊身上取得的天然毛纤维",
+        "由木头直接加工成的建筑木料"
+      ],
+      "lessonID": "lvn2n18"
+    },
+    {
+      "itemID": "vn2n100",
+      "text": "ウール",
+      "primaryReading": "うーる",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "羊毛、毛料；羊毛纺织材料的外来语称呼",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1025010,
+      "spellings": [],
+      "readingFacts": [
+        {
+          "reading": "ウール",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "wool"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "ウール",
+          "reading": "ウール",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1025010
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "由人工合成纤维制成的尼龙",
+        "由植物纤维制成的纸张"
+      ],
+      "lessonID": "lvn2n19"
+    },
+    {
+      "itemID": "vn2n101",
+      "text": "羊毛",
+      "primaryReading": "ようもう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "羊毛；从绵羊身上取得的毛纤维",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1546530,
+      "spellings": [
+        "羊毛"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ようもう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "wool"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "羊毛",
+          "reading": "ようもう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1546530
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "连着皮肤加工保存的整张毛皮",
+        "由塑料制成的透明薄膜"
+      ],
+      "lessonID": "lvn2n19"
+    },
+    {
+      "itemID": "vn2n102",
+      "text": "毛皮",
+      "primaryReading": "けがわ",
+      "acceptedReadings": [
+        "もうひ"
+      ],
+      "level": "N2",
+      "authoredMeaning": "毛皮；保留皮毛的动物皮或其制品材料",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1533930,
+      "spellings": [
+        "毛皮",
+        "毛革"
+      ],
+      "readingFacts": [
+        {
+          "reading": "けがわ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "もうひ",
+          "restrictions": [
+            "毛皮"
+          ],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "fur",
+            "skin",
+            "pelt"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "毛皮",
+          "reading": "けがわ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1533930
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "已经纺成线的羊毛",
+        "动物骨骼加工成的硬质材料"
+      ],
+      "lessonID": "lvn2n19"
+    },
+    {
+      "itemID": "vn2n103",
+      "text": "毛糸",
+      "primaryReading": "けいと",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "毛线；以羊毛等纺成、供编织使用的线",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1533860,
+      "spellings": [
+        "毛糸"
+      ],
+      "readingFacts": [
+        {
+          "reading": "けいと",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "knitting wool",
+            "woolen yarn",
+            "woollen yarn"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "毛糸",
+          "reading": "けいと",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1533860
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "仍连在动物皮肤上的整张毛皮",
+        "用于砌墙的粉状水泥"
+      ],
+      "lessonID": "lvn2n19"
+    },
+    {
+      "itemID": "vn2n104",
+      "text": "艶",
+      "primaryReading": "つや",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "光泽；物体表面柔和或润亮的反光",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1177680,
+      "spellings": [
+        "艶"
+      ],
+      "readingFacts": [
+        {
+          "reading": "つや",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "ツヤ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "gloss",
+            "luster",
+            "lustre",
+            "shine",
+            "sheen",
+            "polish"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "艶",
+          "reading": "つや",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1177680
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "物体内部所含的水分总量",
+        "敲击表面时产生的声音"
+      ],
+      "lessonID": "lvn2n20"
+    },
+    {
+      "itemID": "vn2n105",
+      "text": "粒",
+      "primaryReading": "つぶ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "颗粒、小粒；小而近圆的独立物体或小滴",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1552890,
+      "spellings": [
+        "粒"
+      ],
+      "readingFacts": [
+        {
+          "reading": "つぶ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "りゅう",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "つび",
+          "restrictions": [],
+          "information": [
+            "out-dated or obsolete kana usage"
+          ]
+        },
+        {
+          "reading": "つぼ",
+          "restrictions": [],
+          "information": [
+            "out-dated or obsolete kana usage"
+          ]
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [
+            "つぶ",
+            "つび",
+            "つぼ"
+          ],
+          "notes": [],
+          "glosses": [
+            "grain",
+            "bead",
+            "drop"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "粒",
+          "reading": "つぶ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1552890
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "紧密聚成的大块整体",
+        "由细线织成的整块布料"
+      ],
+      "lessonID": "lvn2n20"
+    },
+    {
+      "itemID": "vn2n106",
+      "text": "塊",
+      "primaryReading": "かたまり",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "块、团；聚成一团或一块的物体",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1590410,
+      "spellings": [
+        "塊",
+        "固まり",
+        "塊り",
+        "塊まり"
+      ],
+      "readingFacts": [
+        {
+          "reading": "かたまり",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "lump",
+            "mass",
+            "bundle",
+            "clump",
+            "clod",
+            "cluster"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "塊",
+          "reading": "かたまり",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1590410
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "一颗颗分开的细小颗粒",
+        "完全没有固定聚集部分的气体"
+      ],
+      "lessonID": "lvn2n20"
+    },
+    {
+      "itemID": "vn2n107",
+      "text": "混合",
+      "primaryReading": "こんごう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "混合；把不同成分混在一起",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1290360,
+      "spellings": [
+        "混合"
+      ],
+      "readingFacts": [
+        {
+          "reading": "こんごう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "mixing",
+            "mixture",
+            "meld"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "混合",
+          "reading": "こんごう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "jmdict_id": 1290360
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "将混在一起的成分分别取出",
+        "把单一物体削成细小的碎片"
+      ],
+      "lessonID": "lvn2n20"
+    },
+    {
+      "itemID": "vn2n108",
+      "text": "摩擦",
+      "primaryReading": "まさつ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "摩擦；接触面相互擦动或阻碍相对滑动的作用",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1523830,
+      "spellings": [
+        "摩擦"
+      ],
+      "readingFacts": [
+        {
+          "reading": "まさつ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "friction"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "rubbing",
+            "chafing"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "摩擦",
+          "reading": "まさつ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1523830
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "隔着距离且不接触的相互吸引",
+        "物体受热后变成气体的过程"
+      ],
+      "lessonID": "lvn2n20"
+    },
+    {
+      "itemID": "vn2n109",
+      "text": "体積",
+      "primaryReading": "たいせき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "体积；物体占据空间的大小",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1409560,
+      "spellings": [
+        "体積"
+      ],
+      "readingFacts": [
+        {
+          "reading": "たいせき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "capacity",
+            "volume"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "体積",
+          "reading": "たいせき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1409560
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "物体表面单个平面的面积",
+        "物品内所含某成分的浓度"
+      ],
+      "lessonID": "lvn2n21"
+    },
+    {
+      "itemID": "vn2n110",
+      "text": "容積",
+      "primaryReading": "ようせき",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "容积；容器等内部可容纳东西的空间大小",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1545420,
+      "spellings": [
+        "容積"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ようせき",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "capacity",
+            "volume"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "容積",
+          "reading": "ようせき",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1545420
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "物品最外层表面的颜色",
+        "容器本身由材料构成的总重量"
+      ],
+      "lessonID": "lvn2n21"
+    },
+    {
+      "itemID": "vn2n111",
+      "text": "真空",
+      "primaryReading": "しんくう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "真空；没有或几乎没有物质、气体的空间状态",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1363600,
+      "spellings": [
+        "真空"
+      ],
+      "readingFacts": [
+        {
+          "reading": "しんくう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "vacuum"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "真空",
+          "reading": "しんくう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1363600
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "密布水滴而形成的白色雾气",
+        "物体受到极强摩擦时的状态"
+      ],
+      "lessonID": "lvn2n21"
+    },
+    {
+      "itemID": "vn2n112",
+      "text": "水素",
+      "primaryReading": "すいそ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "氢；一种化学元素",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1371780,
+      "spellings": [
+        "水素"
+      ],
+      "readingFacts": [
+        {
+          "reading": "すいそ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "hydrogen (H)"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "水素",
+          "reading": "すいそ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1371780
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "空气对物体施加的气压",
+        "从热水上方升起的白色水雾"
+      ],
+      "lessonID": "lvn2n21"
+    },
+    {
+      "itemID": "vn2n113",
+      "text": "重力",
+      "primaryReading": "じゅうりょく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "重力；地球等天体附近使物体受吸引的作用",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1336980,
+      "spellings": [
+        "重力"
+      ],
+      "readingFacts": [
+        {
+          "reading": "じゅうりょく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "gravity",
+            "gravitation",
+            "gravitational pull"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "重力",
+          "reading": "じゅうりょく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1336980
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "接触表面互相擦动产生的摩擦",
+        "由气体四处扩散造成的湿气"
+      ],
+      "lessonID": "lvn2n22"
+    },
+    {
+      "itemID": "vn2n114",
+      "text": "引力",
+      "primaryReading": "いんりょく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "引力；物体间相互吸引的力",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1169720,
+      "spellings": [
+        "引力"
+      ],
+      "readingFacts": [
+        {
+          "reading": "いんりょく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "attraction (e.g. magnetic, gravitation)",
+            "affinity",
+            "gravitational pull"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "引力",
+          "reading": "いんりょく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1169720
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "物体接触时阻碍滑动的摩擦力",
+        "给物体持续加热的过程"
+      ],
+      "lessonID": "lvn2n22"
+    },
+    {
+      "itemID": "vn2n115",
+      "text": "酸性",
+      "primaryReading": "さんせい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "酸性；区别于中性等的酸的性质",
+      "authoredPartOfSpeech": "名词・な形容词",
+      "entryID": 1304330,
+      "spellings": [
+        "酸性"
+      ],
+      "readingFacts": [
+        {
+          "reading": "さんせい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "acidity"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "acidic"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "酸性",
+          "reading": "さんせい",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1304330
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "既不呈酸性也不呈碱性的中性",
+        "表示材料表面是否有光泽的性质"
+      ],
+      "lessonID": "lvn2n23"
+    },
+    {
+      "itemID": "vn2n116",
+      "text": "中性",
+      "primaryReading": "ちゅうせい",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "中性；在这里指既不呈酸性也不呈碱性的性质",
+      "authoredPartOfSpeech": "名词・な形容词",
+      "entryID": 1424710,
+      "spellings": [
+        "中性"
+      ],
+      "readingFacts": [
+        {
+          "reading": "ちゅうせい",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "nouns which may take the genitive case particle 'no'"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "neutrality (incl. chemical, electrical, etc.)",
+            "indifference"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "中性",
+          "reading": "ちゅうせい",
+          "level": "N2",
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "jmdict_id": 1424710
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "呈酸的一方性质",
+        "只指人不偏向任何意见的态度"
+      ],
+      "lessonID": "lvn2n23"
+    },
+    {
+      "itemID": "vn2n117",
+      "text": "電波",
+      "primaryReading": "でんぱ",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "电波；传播电磁信号的无线电波",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1443720,
+      "spellings": [
+        "電波"
+      ],
+      "readingFacts": [
+        {
+          "reading": "でんぱ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "デムパ",
+          "restrictions": [],
+          "information": []
+        },
+        {
+          "reading": "デンパ",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [
+            "でんぱ"
+          ],
+          "notes": [],
+          "glosses": [
+            "radio wave",
+            "reception",
+            "signal"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "電波",
+          "reading": "でんぱ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1443720
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "导体中流动的电流",
+        "按时间累计的用电量"
+      ],
+      "lessonID": "lvn2n24"
+    },
+    {
+      "itemID": "vn2n118",
+      "text": "電流",
+      "primaryReading": "でんりゅう",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "电流；电荷流动所形成的电流",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1443790,
+      "spellings": [
+        "電流"
+      ],
+      "readingFacts": [
+        {
+          "reading": "でんりゅう",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "electric current"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "電流",
+          "reading": "でんりゅう",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1443790
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "在空间传播信号的无线电波",
+        "电器每单位时间所使用的电功率"
+      ],
+      "lessonID": "lvn2n24"
+    },
+    {
+      "itemID": "vn2n119",
+      "text": "電力",
+      "primaryReading": "でんりょく",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "电力、电功率；每单位时间供给或使用电能的大小",
+      "authoredPartOfSpeech": "名词",
+      "entryID": 1443810,
+      "spellings": [
+        "電力"
+      ],
+      "readingFacts": [
+        {
+          "reading": "でんりょく",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "electric power"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "電力",
+          "reading": "でんりょく",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1443810
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "电荷流动形成的电流本身",
+        "随使用时间累计的全部电能量"
+      ],
+      "lessonID": "lvn2n24"
+    },
+    {
+      "itemID": "vn2n120",
+      "text": "発電",
+      "primaryReading": "はつでん",
+      "acceptedReadings": [],
+      "level": "N2",
+      "authoredMeaning": "发电；产生并供给电能的过程",
+      "authoredPartOfSpeech": "名词・する动词",
+      "entryID": 1477750,
+      "spellings": [
+        "発電",
+        "發電"
+      ],
+      "readingFacts": [
+        {
+          "reading": "はつでん",
+          "restrictions": [],
+          "information": []
+        }
+      ],
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "notes": [],
+          "glosses": [
+            "generation of electricity",
+            "power generation"
+          ]
+        }
+      ],
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "referenceFacts": [
+        {
+          "word": "発電",
+          "reading": "はつでん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "jmdict_id": 1477750
+        }
+      ],
+      "levelDecision": "N2 secondary reference",
+      "authoredDistractors": [
+        "将已经用过的电量作累计记录",
+        "利用电波接收声音信号的过程"
+      ],
+      "lessonID": "lvn2n24"
+    }
+  ],
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "exclusions": [
+    "No new root or credit for the existing 会う/遭う dictionary entry",
+    "No new credit for productive inflection, aliases or alternate readings",
+    "生長 not added as a second root for existing 成長",
+    "No assumption that dictionary recognition alone proves comprehension of original works"
+  ]
+}

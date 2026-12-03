@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from audit_curriculum import audit
 from build_content import make_pack
 from word_links import lexical_words
+from check_n2_nature import check_prior_changes as check_nature, previous as before_nature, RESOURCE
 
 
 class SimilarityChapterTests(unittest.TestCase):
@@ -97,7 +98,8 @@ class SimilarityChapterTests(unittest.TestCase):
             self.assertIn(target, [s["itemID"] for s in self.sentences[sid]["segments"]])
 
     def test_n3_source_delivery_passes_without_borrowing_the_n2_quota(self):
-        result = audit(self.pack, json.loads((ROOT / "content/syllabus.json").read_text()),
+        self.assertTrue(check_nature(self.pack)['allOldCollectionsPreserved'])
+        result = audit(json.loads(before_nature(RESOURCE)), json.loads((ROOT / "content/syllabus.json").read_text()),
                        json.loads((ROOT / "content/reference/openjlpt-grammar.json").read_text()))
         n3, n2 = result["stages"][2:]
         self.assertTrue(n3["complete"])

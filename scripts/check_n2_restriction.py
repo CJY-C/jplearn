@@ -48,6 +48,27 @@ def previous(path):
     return subprocess.check_output(['git', 'show', BASELINE + ':' + path], cwd=ROOT)
 
 
+@lru_cache(maxsize=1)
+def handoff_checkpoint():
+    path = ROOT / 'content/source-checks/n2-nature-vocabulary.json'
+    if not path.exists():
+        return None
+    from check_n2_nature import check_prior_changes as check_nature
+    ledger = json.loads(path.read_text())
+    assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (
+        '94fc28967dd75597ae67ceadcbddc9da52a528a5',
+        '2d79d7d82d9d4048e9d72e4a43c7f3d0c3df1c0fc86b5cdf1faf8e711178bda5')
+    check_nature()
+    return ledger['baselineCommit']
+
+
+def handoff_data(path):
+    checkpoint = handoff_checkpoint()
+    if checkpoint is None:
+        return (ROOT / path).read_bytes()
+    return subprocess.check_output(['git', 'show', checkpoint + ':' + path], cwd=ROOT)
+
+
 def source_path(name):
     authored, staged = ROOT / 'content/authoring' / name, ROOT / 'content/staging' / name
     assert authored.exists() != staged.exists(), ('Keep exactly one manuscript', name)
@@ -269,16 +290,16 @@ def source_review():
     assert len(manifest['entries']) == 120
     manifest['entries'] += ENTRIES
     for name, meta in [('catalog.json', catalog), ('syllabus.json', syllabus), ('manuscripts.json', manifest)]:
-        actual = (ROOT / 'content' / name).read_bytes()
+        actual = handoff_data('content/' + name)
         assert (json.loads(actual) == meta if registered else actual == previous('content/' + name)), (name, 'Unexpected metadata change')
     for name in ['Version.xcconfig', 'content/manifest.json']:
-        assert (ROOT / name).read_bytes() == previous(name)
+        assert handoff_data(name) == previous(name)
     workflow = previous('.github/workflows/build.yml')
     marker = b'          python3 scripts/check_integration_bridge.py\n'
     assert workflow.count(marker) == 1
     updated = workflow.replace(marker, b'          python3 scripts/check_n2_restriction.py\n' + marker)
-    assert (ROOT / '.github/workflows/build.yml').read_bytes() == (updated if registered else workflow)
-    actual = (ROOT / RESOURCE).read_bytes()
+    assert handoff_data('.github/workflows/build.yml') == (updated if registered else workflow)
+    actual = handoff_data(RESOURCE)
     assert (json.loads(actual) == index if registered else actual == previous(RESOURCE)), 'Runtime differs from exact reconstruction'
     combined = {k: [v for b in [wb, gb, rb] for v in b.get(k, [])] for k in COLLECTIONS}
     summary = dict(registered=registered, newRoots=4, newGrammarCards=12, grammarPatterns=13, grammarContexts=72,
@@ -295,13 +316,18 @@ def check_sources():
 
 
 def check_prior_changes(current=None):
+    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
+    later = None
+    if (ROOT / 'content/source-checks/n2-nature-vocabulary.json').exists():
+        from check_n2_nature import check_prior_changes as check_nature
+        later = check_nature(actual)
+        actual = json.loads(handoff_data(RESOURCE))
     expected, batches, combined, summary = source_review()
     assert summary['registered'] is True
-    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     assert actual == expected, 'Restriction chapter or historical course differs from reconstruction'
     ledger = json.loads(LEDGER.read_text())
     assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (BASELINE, BASELINE_SHA256)
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger['runtimeSHA256']
+    assert sha(handoff_data(RESOURCE)) == ledger['runtimeSHA256']
     assert ledger['manuscripts'] == FILES and ledger['manifestAdditions'] == ENTRIES
     assert ledger['newSourceSHA256'] == {name: sha(source_path(name).read_bytes()) for name in FILES}
     assert ledger['reviewSHA256'] == {name: sha((ROOT / name).read_bytes()) for name in [REVIEW, WORD_REVIEW, REFERENCES]}
@@ -310,7 +336,8 @@ def check_prior_changes(current=None):
     for entry, batch in zip(ENTRIES, batches):
         assert json.loads((ROOT / 'content/batches' / entry['batch']).read_text()) == batch
     return dict(baselineCommit=BASELINE, oldSourcesChecked=120, newRoots=4, newReadings=10, newGrammar=12,
-                changedOldAssociations=0, allOldCollectionsPreserved=True, versionUnchanged=True)
+                changedOldAssociations=0, allOldCollectionsPreserved=True, versionUnchanged=True,
+                subsequentNatureVocabularyVerified=bool(later))
 
 
 if __name__ == '__main__':
