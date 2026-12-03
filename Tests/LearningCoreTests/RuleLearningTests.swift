@@ -23,10 +23,16 @@ final class RuleLearningTests: XCTestCase {
     func testRulesPreserveRealVocabularyAndExceptionPractice() throws {
         let pack = try ContentPack.bundled()
         XCTAssertEqual(pack.learningRules?.count, 7)
-        XCTAssertEqual(pack.wordCount, 4277)
         XCTAssertEqual(pack.learningRules?.flatMap { $0.practiceSets.flatMap(\.questions) }.count, 84)
         let regular = Set(pack.learningRules!.flatMap(\.regularItemIDs))
         XCTAssertEqual(regular, Set(["v0158", "v0160", "vn5007", "v0161", "vn5013"]))
+        // Course-wide totals belong to the content audit; rules must continue
+        // to reference actual vocabulary as unrelated chapters are added.
+        for id in regular {
+            let word = try XCTUnwrap(pack.item(id))
+            XCTAssertEqual(word.kind, "word")
+            XCTAssertTrue(word.isLexeme)
+        }
         for id in ["vn5527", "vn5530", "vn5537", "vn5006", "vn6503", "v0159", "vn5726", "vn5172"] {
             XCTAssertFalse(regular.contains(id), "Exceptions, durations and lexicalized words stay independent")
         }
