@@ -66,7 +66,8 @@ final class SmallScreenTests: XCTestCase {
 
     @MainActor private func scrollListTo(_ element: XCUIElement) {
         let top = app.navigationBars.firstMatch.frame.maxY
-        let bottom = app.tabBars.firstMatch.frame.minY
+        let tabBar = app.tabBars.firstMatch
+        let bottom = tabBar.exists && tabBar.isHittable ? tabBar.frame.minY : app.frame.maxY - 12
         let viewport = CGRect(x: app.frame.minX, y: top, width: app.frame.width, height: bottom - top)
         for _ in 0..<12 {
             if element.exists && element.isHittable && viewport.contains(element.frame) { return }
@@ -75,6 +76,17 @@ final class SmallScreenTests: XCTestCase {
             let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: above ? 0.76 : 0.48))
             start.press(forDuration: 0.1, thenDragTo: end)
         }
+    }
+
+    @MainActor func testSettingsShowsInstalledAppVersionAndBuildNumberForUpdateVerification() {
+        launch()
+        app.buttons["设置"].tap()
+        let installed = app.staticTexts["settings.installedVersion"]
+        scrollListTo(installed)
+        XCTAssertTrue(installed.waitForExistence(timeout: 5))
+        XCTAssertNotNil(installed.label.range(of: "^日语拾阶 · [0-9]+\\.[0-9]+\\.[0-9]+（[0-9]+）$",
+                                            options: .regularExpression))
+        screenshot("SE3-Installed-Version-And-Build")
     }
 
     @MainActor func testRecallAndRatingControlsFitOnSE3() {

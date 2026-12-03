@@ -93,6 +93,7 @@ jobs:
       - name: Package TrollStore IPA
         id: package
         run: |
+          python3 scripts/build_release.py stamp --app build/JPLearn.xcarchive/Products/Applications/JPLearn.app --commit "$GITHUB_SHA" --run-id "$GITHUB_RUN_ID"
           python3 scripts/check_archive.py build/JPLearn.xcarchive/Products/Applications/JPLearn.app
           app_version=$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' build/JPLearn.xcarchive/Products/Applications/JPLearn.app/Info.plist)
           printf 'app_version=%s\n' "$app_version" >> "$GITHUB_OUTPUT"
@@ -100,11 +101,13 @@ jobs:
           cp -R build/JPLearn.xcarchive/Products/Applications/JPLearn.app build/ipa/Payload/
           cd build/ipa
           ditto -c -k --keepParent Payload ../JPLearn.ipa
+          cd ../..
+          python3 scripts/build_release.py prepare --ipa build/JPLearn.ipa --output build/distribution --commit "$GITHUB_SHA"
       - name: Upload IPA
         uses: actions/upload-artifact@v4
         with:
           name: JPLearn-${{ github.sha }}
-          path: build/JPLearn.ipa
+          path: build/distribution/*
           if-no-files-found: error
       - name: Upload test results
         if: always()

@@ -6,6 +6,8 @@
 
 最新可下载版本为 **[0.21.0 / build32](https://github.com/CJY-C/jplearn/releases/tag/v0.21.0)**，已通过133项内容、172项核心、19项iOS集成和26项SE3界面检查，共350项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.0/JPLearn.ipa)，最低iOS15.5，旧版文件保留。
 
+当前热修复分支为**0.21.1 / build34**，课程保持0.21.0，增加覆盖更新的本机恢复副本、设置恢复和安装包身份核对。详见[覆盖更新说明](docs/UPDATING.md)。本分支尚未构建或发布新IPA；完整N5–N2内容扩充继续在课程分支进行。
+
 本版课程包为**0.21.0**，应用为**0.21.0 / build32**：4277个词汇根、另38个义项、372个知识点、6376道词句题、356篇阅读与865个单元。N5、N4、N3达到项目数量与结构门槛；N2与六项原版衔接仍在制作，见[课程实施表](docs/CURRICULUM.md)。材料尚未独立日语审校。0.21.0已通过原生检查并发布IPA；旧系统真机、设备语音及双机同步仍需另行验收。
 
 开发课程新增[会话省略与口语缩略衔接](content/source-checks/n2-dialogue-bridge.json)：三篇原创对话、九道证据题，其中两篇练习、一篇未见检测；比较省略对象、说话来源、请求与已经完成的动作。复用已学词句，不增加重复词卡。首项衔接的三篇数量与结构门槛达标，其余五项仍待制作。
@@ -39,13 +41,13 @@
 1. 将项目放入自己的 GitHub 仓库，保留 `.github/workflows/build.yml`。
 2. 只有明确要求构建时，才在 **Actions → Validate and build iOS IPA → Run workflow** 中手动运行，选择要构建的分支。需要发布时勾选 `publish_release`，只验收时不勾选；代码推送、标签、pull request及定时任务均不触发。
 3. 工作流通过后，在 **Releases → 对应版本** 下载 `JPLearn.ipa`；同一次运行的 **Artifacts → JPLearn-提交哈希** 也保留压缩包，解压后取得同一IPA。本机可用 `gh run download <运行编号> -n JPLearn-<完整提交哈希> -D build/downloads/actions-<运行编号>` 下载已有产物，此命令不启动构建。
-4. 在已经安装 TrollStore 的兼容设备上打开 IPA 并安装。应用固定 Bundle ID 为 `dev.jplearn.reader`，后续同 ID 更新可保留应用数据。
+4. 在已经安装 TrollStore 的兼容设备上打开 IPA 并安装。应用固定 Bundle ID 为 `dev.jplearn.reader`；后续通过TrollStore更新现有应用，安装后在设置核对版本和构建号。
 
 构建不需要 Apple 开发者证书、Team ID 或仓库签名 secrets。此产物用于 TrollStore；普通系统安装需要另外配置合法签名。
 
 工作流明确使用 macOS 15、Xcode 16.4 和校验过 SHA-256 的 XcodeGen 2.46.0。XcodeGen 从 `project.yml` 生成 Xcode 工程及 Info.plist，SwiftPM 从根目录 `Package.swift` 加载核心模块。FSRS 依赖固定到提交 `4fbaf20184d62f82a9f44f343337c61a2c5483e9`。
 
-应用版本和构建号统一在 `Version.xcconfig` 设置。准备新版本时修改此文件、补充 `CHANGELOG.md` 并完成本地检查，然后推送代码。发布时手动选择已检查的分支并设置 `publish_release=true`；工作流依次执行内容、核心、iOS集成与SE3检查、设备归档和IPA打包，再生成artifact并发布与应用版本一致的Release。未勾选时只保留artifact。旧标签、Release和IPA不覆盖；失败后先检查日志并修复，不盲目重跑。
+应用版本和构建号统一在 `Version.xcconfig` 设置。准备新版本时修改此文件、补充 `CHANGELOG.md` 并完成本地检查，然后推送代码。发布时手动选择已检查的分支并设置 `publish_release=true`；工作流依次执行内容、核心、iOS集成与SE3检查、设备归档和IPA打包，再生成包含版本化IPA及校验清单的artifact，并发布与应用版本一致的Release。未勾选时只保留artifact。旧标签、Release和IPA不覆盖；失败后先检查日志并修复，不盲目重跑。
 
 版本标签校验的3项本地回归与工作流actionlint检查通过，覆盖标签／应用版本不一致、缺失或重复版本声明和手动分支运行。
 

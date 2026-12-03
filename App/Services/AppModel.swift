@@ -1,4 +1,5 @@
 import SwiftUI
+import Combine
 import LearningCore
 
 @MainActor final class AppModel: ObservableObject {
@@ -8,6 +9,11 @@ import LearningCore
     let deviceID: UUID
     private let store: EventStore
     private let checkpointURL: URL
+    private let defaults: UserDefaults
+    private let recovery: LocalRecovery
+    private let recoveryQueue = DispatchQueue(label: "dev.jplearn.recovery", qos: .utility)
+    private var recoveryWork: DispatchWorkItem?
+    private var preferenceObserver: AnyCancellable?
     @Published private(set) var events: [LearningEvent]
     @Published private(set) var checkpoint: SessionCheckpoint?
     @Published var errorMessage: String?
@@ -23,11 +29,9 @@ import LearningCore
 
     var snapshot: LearningSnapshot { LearningSnapshot(events: events) }
 
-    init(storageDirectory: URL? = nil) throws {
+    init(storageDirectory: URL? = nil, recoveryDirectory: URL? = nil, defaults: UserDefaults = .standard) throws {
         pack = try ContentPack.bundled()
-        let defaults = UserDefaults.standard
-        if let value = defaults.string(forKey: "deviceID"), let id = UUID(uuidString: value) { deviceID = id }
-        else { let generated = UUID(); deviceID = generated; defaults.set(generated.uuidString, forKey: "deviceID") }
+        self.defaults = defaults
         let directory = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask,
                                                     appropriateFor: nil, create: true)
         var dataDirectory = storageDirectory ?? directory.appendingPathComponent("JPLearn", isDirectory: true)
@@ -37,9 +41,26 @@ import LearningCore
         }
         #endif
         try FileManager.default.createDirectory(at: dataDirectory, withIntermediateDirectories: true)
+        let copyDirectory: URL
+        if let recoveryDirectory = recoveryDirectory { copyDirectory = recoveryDirectory }
+        else if storageDirectory != nil || dataDirectory.lastPathComponent.hasPrefix("JPLearn-UITests-") {
+            copyDirectory = dataDirectory.appendingPathComponent("Recovery", isDirectory: true)
+        } else {
+            let documents = try FileManager.default.url(for: .documentDirectory, in: .userDomainMask,
+                                                        appropriateFor: nil, create: true)
+            copyDirectory = documents.appendingPathComponent("JPLearn-Recovery", isDirectory: true)
+        }
+        let localRecovery = LocalRecovery(directory: copyDirectory)
+        recovery = localRecovery
+        try localRecovery.restoreMissingPreferences(to: defaults)
+        if let value = defaults.string(forKey: "deviceID"), let id = UUID(uuidString: value) { deviceID = id }
+        else { let generated = UUID(); deviceID = generated; defaults.set(generated.uuidString, forKey: "deviceID") }
         let eventStore = try EventStore(directory: dataDirectory)
         store = eventStore
-        var loadedEvents = try eventStore.load()
+        let journal = try eventStore.load()
+        let recovered = try localRecovery.mergingEvents(journal)
+        try ReviewScheduler().validateHistory(recovered)
+        var loadedEvents = recovered == journal ? journal : try eventStore.append(recovered, existing: journal)
         #if DEBUG
         if ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_KNOWN_VOCABULARY"] == "1",
            ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_SESSION"] != nil, loadedEvents.isEmpty {
@@ -125,7 +146,43 @@ import LearningCore
                                            targetID: id.uuidString, durationSeconds: interval.duration)])
         }
         studyClock.onError = { [weak self] error in self?.errorMessage = error.localizedDescription }
+        do {
+            try localRecovery.saveEvents(loadedEvents, contentVersion: pack.version)
+            try localRecovery.savePreferences(LocalRecovery.preferences(in: defaults))
+        } catch {
+            errorMessage = "学习记录已保存在本机，但恢复副本未能更新：" + error.localizedDescription
+        }
+        preferenceObserver = NotificationCenter.default.publisher(for: UserDefaults.didChangeNotification, object: defaults)
+            .receive(on: RunLoop.main).sink { [weak self] _ in self?.scheduleRecovery() }
     }
+
+    private func scheduleRecovery() {
+        recoveryWork?.cancel()
+        let events = events, version = pack.version, preferences = LocalRecovery.preferences(in: defaults)
+        let recovery = recovery
+        let work = DispatchWorkItem { [weak self] in
+            do {
+                try recovery.saveEvents(events, contentVersion: version)
+                try recovery.savePreferences(preferences)
+            } catch {
+                DispatchQueue.main.async { self?.errorMessage = "学习记录已保存在本机，但恢复副本未能更新：" + error.localizedDescription }
+            }
+        }
+        recoveryWork = work
+        recoveryQueue.asyncAfter(deadline: .now() + 0.5, execute: work)
+    }
+
+    /// Flush before suspension or explicit settings dismissal; queued writes never touch Core Data.
+    func flushRecovery() throws {
+        recoveryWork?.cancel()
+        let events = events, version = pack.version, preferences = LocalRecovery.preferences(in: defaults)
+        try recoveryQueue.sync {
+            try recovery.saveEvents(events, contentVersion: version)
+            try recovery.savePreferences(preferences)
+        }
+    }
+
+    deinit { recoveryWork?.cancel() }
 
     func perform(_ action: () throws -> Void) {
         do { try action() } catch { errorMessage = error.localizedDescription }
@@ -136,6 +193,7 @@ import LearningCore
         let merged = try EventMerge.merge(events, incoming)
         if incoming.contains(where: { $0.kind == .review }) { try ReviewScheduler().validateHistory(merged) }
         events = try store.append(incoming, existing: events)
+        scheduleRecovery()
         if incoming.contains(where: { [.review, .readingAttempt, .placement, .lessonCompleted].contains($0.kind) }) {
             cachedPlanKey = nil
             if incoming.contains(where: { [.review, .placement].contains($0.kind) }) {
@@ -155,7 +213,7 @@ import LearningCore
     func plannedTasks(minutes: Int, newWordLimit: Int? = nil) throws -> [SessionTask] {
         let remaining = StudyTime.remainingSeconds(targetMinutes: minutes, studiedSeconds: StudyTime.today(events: events))
         let plannedMinutes = remaining > 0 ? max(1, Int(ceil(remaining / 60))) : minutes
-        let limit = newWordLimit ?? (UserDefaults.standard.object(forKey: "dailyNewWords") as? Int ?? 10)
+        let limit = newWordLimit ?? (defaults.object(forKey: "dailyNewWords") as? Int ?? 10)
         let key = "\(Int(Date().timeIntervalSince1970 / 30)):\(plannedMinutes):\(limit)"
         if cachedPlanKey == key { return cachedPlan }
         let result = try SessionPlanner.make(pack: pack, events: events, minutes: plannedMinutes, newWordLimit: limit)
@@ -461,18 +519,20 @@ import LearningCore
         guard url.startAccessingSecurityScopedResource() else { throw LearningError.invalid("无法访问所选文件夹。") }
         defer { url.stopAccessingSecurityScopedResource() }
         let bookmark = try url.bookmarkData(options: .minimalBookmark, includingResourceValuesForKeys: nil, relativeTo: nil)
-        UserDefaults.standard.set(bookmark, forKey: "syncBookmark")
-        UserDefaults.standard.set(url.lastPathComponent, forKey: "folderName")
+        defaults.set(bookmark, forKey: "syncBookmark")
+        defaults.set(url.lastPathComponent, forKey: "folderName")
         folderName = url.lastPathComponent
         syncMessage = "已连接文件夹，等待交换记录"
+        try flushRecovery()
     }
     func disconnectFolder() {
-        UserDefaults.standard.removeObject(forKey: "syncBookmark")
-        UserDefaults.standard.removeObject(forKey: "folderName")
+        defaults.removeObject(forKey: "syncBookmark")
+        defaults.removeObject(forKey: "folderName")
         folderName = ""; syncMessage = "同步已关闭，本机记录已保存"
+        perform { try flushRecovery() }
     }
     func sync() async {
-        guard !isSyncing, let bookmark = UserDefaults.standard.data(forKey: "syncBookmark") else { return }
+        guard !isSyncing, let bookmark = defaults.data(forKey: "syncBookmark") else { return }
         isSyncing = true
         syncMessage = "正在交换学习记录…"
         defer { isSyncing = false }
