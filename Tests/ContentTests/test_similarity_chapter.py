@@ -99,7 +99,7 @@ class SimilarityChapterTests(unittest.TestCase):
 
     def test_n3_source_delivery_passes_without_borrowing_the_n2_quota(self):
         self.assertTrue(check_nature(self.pack)['allOldCollectionsPreserved'])
-        result = audit(json.loads(before_nature(RESOURCE)), json.loads((ROOT / "content/syllabus.json").read_text()),
+        result = audit(json.loads(before_nature(RESOURCE)), json.loads(before_nature("content/syllabus.json")),
                        json.loads((ROOT / "content/reference/openjlpt-grammar.json").read_text()))
         n3, n2 = result["stages"][2:]
         self.assertTrue(n3["complete"])

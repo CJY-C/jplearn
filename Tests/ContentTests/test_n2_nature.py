@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from audit_curriculum import audit
 from build_content import make_pack
-from check_n2_nature import IDS, REVIEW, REFERENCES, check_sources, check_prior_changes, source_path, FILES
+from check_n2_nature import IDS, REVIEW, REFERENCES, check_sources, check_prior_changes, source_path, FILES, source_review, handoff_data
 from check_n2_restriction import check_prior_changes as check_restriction
 from check_integration_bridge import check_prior_changes as check_integration
 from compile_words import compile_manuscript
@@ -101,7 +101,7 @@ class NatureVocabularyTests(unittest.TestCase):
                     compile_manuscript(path, self.pack)
 
     def test_full_original_requirements_remain_unmet_without_lowering_the_n2_scope(self):
-        result = audit(self.pack, json.loads((ROOT / 'content/syllabus.json').read_text()),
+        result = audit(source_review()[0], json.loads(handoff_data('content/syllabus.json')),
                        json.loads((ROOT / 'content/reference/openjlpt-grammar.json').read_text()))
         n2 = result['stages'][-1]
         self.assertEqual(result['stages'][2]['actual']['words'], 1706)
