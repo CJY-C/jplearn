@@ -6,6 +6,7 @@ struct SessionView: View {
     @EnvironmentObject private var clock: StudyClock
     @Environment(\.dismiss) private var dismiss
     @AppStorage("dailyMinutes") private var minutes = 20
+    @State private var annotations = QuestionAnnotations()
     private var studiedToday: TimeInterval { StudyTime.today(events: model.events, live: clock.pendingInterval) }
     private var goalReached: Bool { studiedToday >= Double(minutes * 60) }
     private var moreAvailable: Bool { ((try? model.plannedTasks(minutes: minutes).isEmpty) == false) }
@@ -113,20 +114,23 @@ struct SessionView: View {
         switch entry.task {
         case .recall(let key):
             if let item = model.pack.item(key.itemID) {
-                RecallCard(item: item, skill: key.skill, previouslyAssisted: assisted, onAssistance: { assist(entry) }) {
+                RecallCard(item: item, skill: key.skill, showAnnotations: annotationBinding(for: entry),
+                           previouslyAssisted: assisted, onAssistance: { assist(entry) }) {
                     answer(entry, $0, $1)
                 }
             } else { missing }
         case .exercise(let id):
             if let exercise = model.pack.exercise(id), let sentence = model.pack.sentence(exercise.sentenceID) {
-                StructureCard(exercise: exercise, sentence: sentence, previouslyAssisted: assisted,
+                StructureCard(exercise: exercise, sentence: sentence, showAnnotations: annotationBinding(for: entry),
+                              previouslyAssisted: assisted,
                               onAssistance: { assist(entry) }, onSelection: { record(entry, $0, $1) }) {
                     answer(entry, $0, $1)
                 }
             } else { missing }
         case .reading(let id):
             if let reading = model.pack.readings.first(where: { $0.id == id }) {
-                ReadingCard(reading: reading, entryID: entry.id, previouslyAssisted: assisted,
+                ReadingCard(reading: reading, entryID: entry.id, showAnnotations: annotationBinding(for: entry),
+                            previouslyAssisted: assisted,
                             onAssistance: { assist(entry) })
             } else { missing }
         case .rule(let id):
@@ -134,6 +138,17 @@ struct SessionView: View {
                 RulePracticeCard(rule: rule, practiceSet: set, entryID: entry.id)
             } else { missing }
         }
+    }
+    private func annotationBinding(for entry: SessionEntry) -> Binding<Bool> {
+        Binding(get: {
+            guard model.checkpoint?.current?.id == entry.id else { return false }
+            let question = PracticeQuestionID(entryID: entry.id, questionIndex: model.checkpoint?.questionIndex ?? 0)
+            return annotations.isVisible(for: question)
+        }, set: { visible in
+            guard model.checkpoint?.current?.id == entry.id else { return }
+            let question = PracticeQuestionID(entryID: entry.id, questionIndex: model.checkpoint?.questionIndex ?? 0)
+            annotations.setVisible(visible, for: question)
+        })
     }
     private func leave() {
         model.perform { try clock.setVisible(false); model.speech.stop(); dismiss() }
@@ -159,6 +174,7 @@ private struct RecallCard: View {
     @EnvironmentObject private var model: AppModel
     let item: KnowledgeItem
     let skill: Skill
+    @Binding var showAnnotations: Bool
     let previouslyAssisted: Bool
     let onAssistance: () -> Void
     let onAnswer: (Int, Bool) -> Void
@@ -168,7 +184,6 @@ private struct RecallCard: View {
     @State private var revealed = false
     @State private var assisted = false
     @State private var typedCorrect: Bool?
-    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     @FocusState private var typing: Bool
     @ScaledMetric(relativeTo: .largeTitle) private var wordSize: CGFloat = 42
     private var needsAgain: Bool { assisted || previouslyAssisted || typedCorrect == false }
@@ -332,6 +347,7 @@ private struct StructureCard: View {
     @EnvironmentObject private var model: AppModel
     let exercise: Exercise
     let sentence: AnnotatedSentence
+    @Binding var showAnnotations: Bool
     let previouslyAssisted: Bool
     let onAssistance: () -> Void
     let onSelection: (Int, Bool) -> Void
@@ -340,7 +356,6 @@ private struct StructureCard: View {
     @State private var showHint = false
     @State private var selected: KnowledgeItem?
     @State private var choice: Int?
-    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     private var usedHelp: Bool { assisted || previouslyAssisted }
 
     var body: some View {
@@ -413,10 +428,10 @@ private struct ReadingCard: View {
     @EnvironmentObject private var model: AppModel
     let reading: ReadingPassage
     let entryID: UUID
+    @Binding var showAnnotations: Bool
     let previouslyAssisted: Bool
     let onAssistance: () -> Void
     @State private var assisted = false
-    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     @State private var selected: KnowledgeItem?
     @State private var choice: Int?
     private var usedHelp: Bool { assisted || previouslyAssisted }
@@ -520,7 +535,9 @@ private struct ReadingCard: View {
         .onDisappear { model.speech.stop() }
     }
     private func recordAnnotationHelp() {
-        if showAnnotations && hasAnnotations && choice == nil { onAssistance(); assisted = true }
+        // Reading the annotated passage during feedback can help later questions.
+        // Preserve that help without rewriting an answer already submitted.
+        if showAnnotations && hasAnnotations { onAssistance(); assisted = true }
     }
     private func lookup(_ id: String) {
         if choice == nil { onAssistance(); assisted = true }

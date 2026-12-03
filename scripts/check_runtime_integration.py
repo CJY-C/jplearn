@@ -13,7 +13,8 @@ import tarfile
 
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = '22f3b0d52f6a89c95529ed60347fc5b3cf30ff60'
-HOTFIX = 'ec52c2160f39250de7411103b21a45efb58ac090'
+HOTFIX = '7c7b41b2baa16ccd8c62c309932ea460b73d590b'
+WORKFLOW_BASE = 'af4b3fcc9d96652d829004f805ff9ae6bead6c91'
 RESOURCE = 'Sources/LearningCore/Resources/foundation.json'
 RESOURCE_SHA256 = '6d97748d357f7dc67bdd01d668a532175a0d8c3aadbb77b2c30b72674b2bcbfe'
 LEDGER = 'content/source-checks/runtime-integration-0.22.json'
@@ -29,6 +30,9 @@ COPIED_PATHS = [
     'Tests/LearningCoreTests/ReadingAnnotationsTests.swift', 'scripts/build_release.py',
     'scripts/check_archive.py', 'scripts/check_ios_test_runs.py',
     'scripts/publish_release.py', 'scripts/publish_release.sh',
+    'Sources/LearningCore/QuestionAnnotations.swift',
+    'Tests/LearningCoreTests/QuestionAnnotationsTests.swift',
+    'Tests/JPLearnAppTests/ReadingProgressTests.swift',
 ]
 MIGRATED_TESTS = ['Tests/LearningCoreTests/RestrictionChapterTests.swift',
                   'Tests/LearningCoreTests/IntegrationBridgeTests.swift']
@@ -46,7 +50,7 @@ def historical(commit, path):
 @lru_cache(maxsize=1)
 def expected_workflow():
     old = historical(BASELINE, '.github/workflows/build.yml')
-    hotfix = historical(HOTFIX, '.github/workflows/build.yml')
+    hotfix = historical(WORKFLOW_BASE, '.github/workflows/build.yml')
     marker = b'      - name: Validate authored content and curriculum coverage\n        run: |\n'
     old_block = old.split(marker, 1)[1].split(b'      - name:', 1)[0]
     hotfix_block = hotfix.split(marker, 1)[1].split(b'      - name:', 1)[0]
@@ -70,8 +74,9 @@ def migrated_test(path):
 
 def expected_ledger():
     return dict(format='dev.jplearn.runtime-integration', schemaVersion=1,
-                baselineCommit=BASELINE, hotfixCommit=HOTFIX, resourceSHA256=RESOURCE_SHA256,
-                version='0.22.0', build=35, native022Executed=False,
+                baselineCommit=BASELINE, hotfixCommit=HOTFIX, workflowBaseCommit=WORKFLOW_BASE,
+                buildTrigger='workflow_dispatch', resourceSHA256=RESOURCE_SHA256,
+                version='0.22.0', build=37, native022Executed=False,
                 copiedSourceSHA256={path: sha(historical(HOTFIX, path)) for path in COPIED_PATHS},
                 migratedTestsSHA256={path: sha(migrated_test(path)) for path in MIGRATED_TESTS},
                 workflowSHA256=sha(expected_workflow()), independentLanguageReviews=0)
@@ -98,9 +103,10 @@ def check_prior_changes(resource=None, workflow=None):
     source = check_sources()
     actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
     assert sha(actual) == RESOURCE_SHA256, 'Runtime integration cannot change the course'
-    version = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 35\n'
+    version = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 37\n'
     assert (ROOT / 'Version.xcconfig').read_bytes() == version
     live_workflow = (ROOT / '.github/workflows/build.yml').read_bytes() if workflow is None else workflow
+    assert (ROOT / 'AGENTS.md').read_bytes() == historical(WORKFLOW_BASE, 'AGENTS.md')
     assert live_workflow == expected_workflow(), 'Content and staged native checks must remain complete'
     for path in COPIED_PATHS:
         assert (ROOT / path).read_bytes() == historical(HOTFIX, path), ('Hotfix parity changed', path)
@@ -108,7 +114,7 @@ def check_prior_changes(resource=None, workflow=None):
         assert (ROOT / path).read_bytes() == migrated_test(path), ('Annotation assertions changed', path)
     assert json.loads((ROOT / LEDGER).read_text()) == expected_ledger()
     return dict(**source, copiedHotfixFiles=len(COPIED_PATHS), migratedAnnotationTests=2,
-                courseUnchanged=True, build=35, native022Executed=False)
+                courseUnchanged=True, build=37, buildTrigger='workflow_dispatch', native022Executed=False)
 
 
 if __name__ == '__main__':

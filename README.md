@@ -6,7 +6,7 @@
 
 最新可下载版本为 **[0.21.1 / build34](https://github.com/CJY-C/jplearn/releases/tag/v0.21.1)**，已通过145项内容、183项核心、23项iOS集成和33项SE3界面检查，共384项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.1/JPLearn-0.21.1-build34.ipa)，最低iOS15.5，旧版文件保留。
 
-当前开发版为**0.22.0 / build35**，课程包0.22.0：4481个词汇根、另39个义项、409个知识点、6803道词句题、401篇阅读与945个单元。N5、N4、N3达到项目数量与结构门槛；N2与原版阅读衔接继续制作，见[课程实施表](docs/CURRICULUM.md)。材料尚未独立日语审校，0.22.0未运行原生构建；上面的0.21.1下载不包含叙事、时间结果、描写、敬语、论述、多文体整合阅读、限定例外章、自然材料词汇批与程度评价章。
+当前开发版为**0.22.0 / build37**，课程包0.22.0：4481个词汇根、另39个义项、409个知识点、6803道词句题、401篇阅读与945个单元。N5、N4、N3达到项目数量与结构门槛；N2与原版阅读衔接继续制作，见[课程实施表](docs/CURRICULUM.md)。材料尚未独立日语审校，0.22.0未运行原生构建；上面的0.21.1下载不包含叙事、时间结果、描写、敬语、论述、多文体整合阅读、限定例外章、自然材料词汇批与程度评价章。
 
 开发课程新增[会话省略与口语缩略衔接](content/source-checks/n2-dialogue-bridge.json)：三篇原创对话、九道证据题，其中两篇练习、一篇未见检测；比较省略对象、说话来源、请求与已经完成的动作。复用已学词句，不增加重复词卡。会话衔接的三篇数量与结构门槛达标；加上叙事、描写和敬语衔接后，四项达到各三篇，其余两项仍待制作。
 
@@ -36,7 +36,7 @@
 - 新增[限定、例外与判断范围章](content/staging/n2-restriction-and-exceptions.md)：12个功能、72道语境题、8篇练习与2篇检测、20道证据题；补4个前置词和8个双语语境。同形不同义分别回忆，近义形式合组迁移。
 - 词义与需要认读的字形分别复习；字面已给出读音的纯平假名词练词义，保留片假名认读和汉字读音。每词至少两个语境例句，每个句型至少六个练习。
 - 读音揭示后用词组注音和高亮语境加强字音联系，按送假名对齐，不推测单字读法。
-- 全局注音开关默认关闭，覆盖汉字、片假名、混合词的词卡、例句、短文、阅读预览及资料；手动选择跨页和重启保留。开启后关闭仍保留辅助标记。
+- 汉字、片假名和混合词的注音默认关闭。练习手动打开后，下一道词卡、句型或阅读题自动关闭；资料、课程例句及阅读预览记住查阅选择。已用辅助的记录保留。
 - 练习例句可单独朗读，文章可朗读全文；提供慢速与停止，沿用所选日语声音。朗读读取日语正文，答题前使用语音计为辅助。
 - 同形多义词用日语语境区分，词义分别回忆；同一词的追加义项不重复计入词数，字形与可接受读音完全相同才共用认读；新字形仍单独练习。
 - 六个假名及音拍诊断，另增三个重音模块；多题阅读逐题保存，阶段检测使用日常练习之外的材料。
@@ -50,12 +50,12 @@
 - 用户授权的 iCloud Drive 文件夹交换；按事件合并，支持两机离线后汇合。
 - [覆盖更新与运行时修复](docs/RUNTIME_INTEGRATION.md)：本机恢复副本按记录编号合并、去重，当前设置优先；设置显示版本、构建号和打包来源，IPA附哈希清单并保留旧版。
 - GitHub Actions 的内容检查、Swift 单元测试、iOS 集成测试、设备归档和 IPA 打包。
-- 新版本标签自动构建并发布；保留手动运行，手动发布时设置`publish_release=true`。检查及归档全部通过后提供Release和Actions artifact，旧版文件保留。
+- 按当前AGENTS约定，仅在用户要求构建、打包或更新IPA时手动运行工作流；发布时设置`publish_release=true`。检查及归档全部通过后提供Release和Actions artifact，旧版文件保留。
 
 ## 通过 GitHub 构建
 
 1. 将项目放入自己的 GitHub 仓库，保留 `.github/workflows/build.yml`。
-2. 推送与应用版本一致的 `vX.Y.Z` 标签会构建并发布新版本；也可在 **Actions → Validate and build iOS IPA → Run workflow** 手动选择分支，需要发布时勾选 `publish_release`，只验收时不勾选。普通代码推送、pull request及定时任务不触发。
+2. 用户要求构建后，在 **Actions → Validate and build iOS IPA → Run workflow** 手动选择已检查的分支，需要发布时勾选 `publish_release`，只验收时不勾选。仅保留workflow_dispatch，代码、标签、pull request及定时任务不触发。
 3. 工作流通过后，在 **Releases → 对应版本** 下载 `JPLearn-<版本>-build<构建号>.ipa` 和 `release-manifest.json`；同一次运行的 **Artifacts → JPLearn-提交哈希** 也保留压缩包，解压后取得同一IPA。本机可用 `gh run download <运行编号> -n JPLearn-<完整提交哈希> -D build/downloads/actions-<运行编号>` 下载已有产物，此命令不启动构建。
 4. 在已经安装 TrollStore 的兼容设备上打开 IPA 并安装。应用固定 Bundle ID 为 `dev.jplearn.reader`，后续同 ID 更新可保留应用数据。
 
@@ -63,7 +63,7 @@
 
 工作流明确使用 macOS 15、Xcode 16.4 和校验过 SHA-256 的 XcodeGen 2.46.0。XcodeGen 从 `project.yml` 生成 Xcode 工程及 Info.plist，SwiftPM 从根目录 `Package.swift` 加载核心模块。FSRS 依赖固定到提交 `4fbaf20184d62f82a9f44f343337c61a2c5483e9`。
 
-应用版本和构建号统一在 `Version.xcconfig` 设置。准备新版本时修改此文件、补充 `CHANGELOG.md` 并完成本地检查，然后推送代码。发布时推送与应用版本一致的新标签，或手动选择已检查的分支并设置 `publish_release=true`；工作流依次执行内容、核心、iOS集成与SE3检查、设备归档和IPA打包，再生成artifact并发布与应用版本一致的Release。未勾选时只保留artifact。旧标签、Release和IPA不覆盖；失败后先检查日志并修复，不盲目重跑。
+应用版本和构建号统一在 `Version.xcconfig` 设置。准备新版本时修改此文件、补充 `CHANGELOG.md` 并完成本地检查，然后推送代码。用户要求构建或更新IPA后，手动选择已检查的分支并设置 `publish_release=true`；工作流依次执行内容、核心、iOS集成与SE3检查、设备归档和IPA打包，再生成artifact并发布与应用版本一致的Release。未勾选时只保留artifact。旧标签、Release和IPA不覆盖；失败后先检查日志并修复，不盲目重跑。
 
 版本标签校验的3项本地回归与工作流actionlint检查通过，覆盖标签／应用版本不一致、缺失或重复版本声明和手动分支运行。
 

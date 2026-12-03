@@ -13,9 +13,10 @@ from check_runtime_integration import check_prior_changes, expected_workflow
 class RuntimeIntegrationTests(unittest.TestCase):
     def test_hotfix_parity_preserves_the_verified_course_and_separates_native_acceptance(self):
         result = check_prior_changes()
-        self.assertEqual(result['copiedHotfixFiles'], 24)
+        self.assertEqual(result['copiedHotfixFiles'], 27)
         self.assertEqual(result['oldAuthoringFilesPreserved'], 128)
-        self.assertEqual(result['build'], 35)
+        self.assertEqual(result['build'], 37)
+        self.assertEqual(result['buildTrigger'], 'workflow_dispatch')
         self.assertTrue(result['courseUnchanged'])
         self.assertFalse(result['native022Executed'])
         self.assertTrue(check_degree()['allOldCollectionsPreserved'])
@@ -29,6 +30,9 @@ class RuntimeIntegrationTests(unittest.TestCase):
         with self.assertRaises(AssertionError):
             check_degree(changed)
         workflow = expected_workflow()
+        self.assertIn(b'on:\n  workflow_dispatch:', workflow)
+        for event in ['push', 'pull_request', 'schedule']:
+            self.assertNotIn(('\n  '+event+':').encode(), workflow)
         check = b'          python3 scripts/check_ios_test_runs.py preflight build/annotation-smoke.log\n'
         self.assertEqual(workflow.count(check), 1)
         with self.assertRaises(AssertionError):

@@ -80,6 +80,31 @@ final class ReadingProgressTests: XCTestCase {
         XCTAssertTrue(try ReviewScheduler().dueKeys(events: model.events, pack: model.pack).isEmpty)
     }
 
+    @MainActor func testReadingHelpAfterFeedbackPreservesTheSubmittedAnswerAndSurvivesReopening() throws {
+        let folder = try directory()
+        let model = try AppModel(storageDirectory: folder)
+        let reading = try XCTUnwrap(model.pack.readings.first { $0.id == "r033" })
+        try model.startAssessment(reading)
+        let entry = try XCTUnwrap(model.checkpoint?.current?.id), first = reading.allQuestions[0]
+        try model.recordReadingSelection(entryID: entry, questionID: first.id,
+                                         selection: first.answerIndex, assisted: false)
+        let submitted = try XCTUnwrap(model.events.first { $0.kind == .questionAttempt })
+        XCTAssertFalse(submitted.assisted)
+        XCTAssertEqual(submitted.correct, true)
+        try model.markAssisted(entryID: entry)
+        XCTAssertEqual(model.events.first { $0.id == submitted.id }, submitted)
+        let restored = try AppModel(storageDirectory: folder)
+        try restored.resumeSession()
+        XCTAssertEqual(restored.checkpoint?.questionIndex, 1)
+        XCTAssertTrue(restored.checkpoint?.assistedEntryIDs.contains(entry) == true)
+        let next = reading.allQuestions[1]
+        try restored.recordReadingSelection(entryID: entry, questionID: next.id,
+                                             selection: next.answerIndex, assisted: false)
+        XCTAssertEqual(restored.events.first { $0.id == submitted.id }, submitted)
+        XCTAssertTrue(try XCTUnwrap(restored.events.first { $0.targetID == next.id }).assisted)
+        XCTAssertEqual(restored.events.first { $0.kind == .readingAttempt }?.value, "incorrect")
+    }
+
     @MainActor func testMorningPassageDoesNotRepeatAfterEndingOnAnswerFeedback() throws {
         let folder = try directory(), pack = try ContentPack.bundled()
         let reading = try XCTUnwrap(pack.readings.first { $0.id == "r009" })

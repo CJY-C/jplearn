@@ -41,10 +41,10 @@ struct SettingsView: View {
                     .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("日语显示")) {
-                Toggle("显示假名注音", isOn: $showAnnotations)
+                Toggle("查阅时显示假名注音", isOn: $showAnnotations)
                     .accessibilityIdentifier("settings.furigana")
                 Toggle("显示罗马音辅助", isOn: $showRomaji)
-                Text("注音默认关闭。词卡、例句、短文和资料共用此开关，并记住选择；读音题揭晓后仍显示正确读音。答题前查看注音会记为辅助学习。")
+                Text("资料、课程例句和阅读预览记住查阅选择。练习每题默认关闭注音，手动打开后下一题自动关闭；已用辅助的记录保留，读音题揭晓后仍显示正确读音。")
                     .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("系统日语朗读")) {
