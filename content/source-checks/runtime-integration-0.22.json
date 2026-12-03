@@ -1,0 +1,42 @@
+{
+  "format": "dev.jplearn.runtime-integration",
+  "schemaVersion": 1,
+  "baselineCommit": "22f3b0d52f6a89c95529ed60347fc5b3cf30ff60",
+  "hotfixCommit": "ec52c2160f39250de7411103b21a45efb58ac090",
+  "resourceSHA256": "6d97748d357f7dc67bdd01d668a532175a0d8c3aadbb77b2c30b72674b2bcbfe",
+  "version": "0.22.0",
+  "build": 35,
+  "native022Executed": false,
+  "copiedSourceSHA256": {
+    "App/JPLearnApp.swift": "9407539bcd52a53aaa06c160fd3e1286828ad67d174864ada35a52468f8fc2b6",
+    "App/Services/AppModel.swift": "1a82e2ae35c8185f908129b179668fc7c70a7107729ef1bda80af42d9a5a1c1c",
+    "App/Views/CourseViews.swift": "49f1fba81c38756874f7f50fa3bd3f0376097018057d484335fdbedcdf400fcf",
+    "App/Views/LibraryView.swift": "42c41b400b2e1efc452f6ca82a2f51f645320eb2f713f44478176ec5ec805d8c",
+    "App/Views/RubyText.swift": "5c810ff9ea5f16b7ecc0c358758a88404e0d78a213d93fe8d531ba6efad1f1e7",
+    "App/Views/SessionView.swift": "ed8bc53f4a6c8c02b490890ac8efb68688468226ba836f24ddf332b80e96398a",
+    "App/Views/SettingsView.swift": "008f20916a94a443ab38fd2dd5c4c20fae6eb39237f2c4a3ef18f527c983f6f9",
+    "App/Views/TextControls.swift": "020739588f21764c93330cc7d51cbd1bc738ca5eeee60e136172493160bfe161",
+    "Sources/LearningCore/InstalledBuild.swift": "8859c123cb051a64c7cb871ca19083a5429d2b856a4d37ae3a992b6d9731aa8c",
+    "Sources/LearningCore/LocalRecovery.swift": "abe1a5cf41f1d813b038226ca028be94b2bd034a54fc09aad284e52b83f7f009",
+    "Sources/LearningCore/ReadingAnnotations.swift": "bb1f8b7dbdb9dbfe7d2c2917ecb7ee268943d08d6b9328cb83bdfe3f026aaca0",
+    "Tests/ContentTests/release_fixtures.py": "c06ac23039fc0f2d870b7ed05b30a22e04a6181bc15218ab5a0c5dff4fc5764b",
+    "Tests/ContentTests/test_build_release.py": "b9429db2917d859ac604467e85965f8ae54efff6d477da132f0b4eaff50da95e",
+    "Tests/ContentTests/test_release_publication.py": "6c8653e6a03ee9cc302115d771562f3a4178bd4c19d4e8e6928e1bbb296316c1",
+    "Tests/JPLearnAppTests/UpgradeRecoveryTests.swift": "347c032b9720503a2f42c985a27d7b9f0633639a52da4a25cb8bc82be8284ce8",
+    "Tests/JPLearnUITests/SmallScreenTests.swift": "46bdf7d46eaec8028fddc34f94cf808d1be27cdd2011fded999251846b155853",
+    "Tests/LearningCoreTests/InstalledBuildTests.swift": "acbf1dd79895aea4d59cbc148a7050f3817f02b8408d2ecf3989a12178720980",
+    "Tests/LearningCoreTests/LocalRecoveryTests.swift": "3591551cc1c3d1772fe06321981feaaf22f9d0ff36790d1543cf0e6f4541df9a",
+    "Tests/LearningCoreTests/ReadingAnnotationsTests.swift": "a9dcc59f489d612295b6918fd4396502583e02a65182cd530e0f3eb0880f9e6e",
+    "scripts/build_release.py": "6c7eb734110e83d2f519f506a4d7e3496ddd9ba1987562ebb16c1632cf546ad4",
+    "scripts/check_archive.py": "ab18fc38548b0c12fd96111cb1c380b92c94b1e1acb82d1843e2e18ec4ad4517",
+    "scripts/check_ios_test_runs.py": "b40ccf9a416a2e0b1f901d29b45128049796b03887170af430ae62ce3410b229",
+    "scripts/publish_release.py": "300a937d2e52a24e9d2d76faafe8151089147686f6e9fec017e2e25bd89a2148",
+    "scripts/publish_release.sh": "1738e7b39fc5939d017ed70500e817ed77b8477bcad5758e5562f6915b2f34a3"
+  },
+  "migratedTestsSHA256": {
+    "Tests/LearningCoreTests/RestrictionChapterTests.swift": "aaf3245ab4e8ea986bcf05cbd66e73146ee18a118638e9a82676b0c1d55924ab",
+    "Tests/LearningCoreTests/IntegrationBridgeTests.swift": "4664c3878e6075beec0a69128d103a734a7b4cd087bce038f2d6cc032a33348f"
+  },
+  "workflowSHA256": "be2a5900f27546b8ebc480113e4b654654b84d01cd9938cefc60eeb21479901c",
+  "independentLanguageReviews": 0
+}

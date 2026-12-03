@@ -6,11 +6,13 @@ final class SmallScreenTests: XCTestCase {
     override func setUpWithError() throws {
         continueAfterFailure = false
     }
-    @MainActor private func launch(knownVocabulary: Bool = false, exhausted: Bool = false, longReading: Bool = false, readingID: String? = nil, wordID: String? = nil, exerciseID: String? = nil, ruleSetID: String? = nil, largeText: Bool = false) {
+    @MainActor private func launch(knownVocabulary: Bool = false, exhausted: Bool = false, longReading: Bool = false, readingID: String? = nil, wordID: String? = nil, exerciseID: String? = nil, ruleSetID: String? = nil, largeText: Bool = false, annotationsEnabled: Bool = false) {
         XCUIDevice.shared.orientation = .portrait
         app = XCUIApplication()
         if largeText { app.launchArguments += ["-UIPreferredContentSizeCategoryName", UIContentSizeCategory.extraExtraExtraLarge.rawValue] }
         app.launchEnvironment["JPLEARN_UI_TEST_SESSION"] = UUID().uuidString
+        app.launchEnvironment["JPLEARN_UI_TEST_RESET_ANNOTATIONS"] = "1"
+        app.launchEnvironment["JPLEARN_UI_TEST_ANNOTATIONS"] = annotationsEnabled ? "1" : "0"
         if knownVocabulary || exhausted || longReading || readingID != nil { app.launchEnvironment["JPLEARN_UI_TEST_KNOWN_VOCABULARY"] = "1" }
         if exhausted { app.launchEnvironment["JPLEARN_UI_TEST_EXHAUSTED"] = "1" }
         if longReading || readingID != nil { app.launchEnvironment["JPLEARN_UI_TEST_LONG_READING"] = "1" }
@@ -64,17 +66,53 @@ final class SmallScreenTests: XCTestCase {
         start.press(forDuration: 0.1, thenDragTo: end)
     }
 
-    @MainActor private func scrollListTo(_ element: XCUIElement) {
+    @MainActor private func scrollListTo(_ element: XCUIElement, towardTopWhenMissing: Bool = false) {
         let top = app.navigationBars.firstMatch.frame.maxY
-        let bottom = app.tabBars.firstMatch.frame.minY
+        let tabBar = app.tabBars.firstMatch
+        let bottom = tabBar.exists && tabBar.isHittable ? tabBar.frame.minY : app.frame.maxY - 12
         let viewport = CGRect(x: app.frame.minX, y: top, width: app.frame.width, height: bottom - top)
         for _ in 0..<12 {
             if element.exists && element.isHittable && viewport.contains(element.frame) { return }
-            let above = element.exists && element.frame.minY < viewport.minY
+            // List recycles distant cells, so a missing header has no usable frame.
+            let above = element.exists ? element.frame.minY < viewport.minY : towardTopWhenMissing
             let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: above ? 0.48 : 0.76))
             let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: above ? 0.76 : 0.48))
             start.press(forDuration: 0.1, thenDragTo: end)
         }
+    }
+
+    @MainActor private func annotationValue(_ element: XCUIElement, equals value: String,
+                                           file: StaticString = #filePath, line: UInt = #line) {
+        let updated = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == %@", value), object: element)
+        let result = XCTWaiter.wait(for: [updated], timeout: 5)
+        if result != .completed {
+            print(app.debugDescription)
+            screenshot("SE3-Annotation-State-Not-Updated")
+        }
+        XCTAssertEqual(result, .completed, file: file, line: line)
+    }
+
+    @MainActor private func changeAnnotations(_ toggle: XCUIElement, to value: String,
+                                             file: StaticString = #filePath, line: UInt = #line) {
+        visible(toggle, file: file, line: line)
+        if toggle.frame.width > 70 {
+            print(app.debugDescription)
+            screenshot("SE3-Annotation-Switch-Merged-With-Row")
+        }
+        XCTAssertLessThanOrEqual(toggle.frame.width, 70, "The touch target must be the switch itself", file: file, line: line)
+        toggle.tap()
+        annotationValue(toggle, equals: value, file: file, line: line)
+    }
+
+    @MainActor func testSettingsShowsInstalledAppVersionAndBuildNumberForUpdateVerification() {
+        launch()
+        app.buttons["设置"].tap()
+        let installed = app.staticTexts["settings.installedVersion"]
+        scrollListTo(installed)
+        XCTAssertTrue(installed.waitForExistence(timeout: 5))
+        XCTAssertNotNil(installed.label.range(of: "^日语拾阶 · [0-9]+\\.[0-9]+\\.[0-9]+（[0-9]+）$",
+                                            options: .regularExpression))
+        screenshot("SE3-Installed-Version-And-Build")
     }
 
     @MainActor func testRecallAndRatingControlsFitOnSE3() {
@@ -97,7 +135,7 @@ final class SmallScreenTests: XCTestCase {
     @MainActor func testKatakanaWordAnnotationStartsOffAndTurningItOffKeepsAssistance() {
         launch(wordID: "vn5001")
         app.buttons["today.start"].tap()
-        let toggle = app.switches["study.katakanaFurigana"]
+        let toggle = app.switches["study.furigana"]
         visible(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
         XCTAssertFalse(app.staticTexts["study.wordReadingGuide"].exists)
@@ -115,7 +153,7 @@ final class SmallScreenTests: XCTestCase {
     @MainActor func testReadingKatakanaToggleAndAudioKeepAnswerButtonsFixed() {
         launch(readingID: "rn5001")
         app.buttons["today.start"].tap()
-        let toggle = app.switches["study.katakanaFurigana"]
+        let toggle = app.switches["study.readingFurigana"]
         visible(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
         visible(app.buttons["study.readingAudio.play"])
@@ -152,6 +190,121 @@ final class SmallScreenTests: XCTestCase {
         XCTAssertEqual(toggle.value as? String, "0")
         visibleChoices()
         screenshot("SE3-Reading-Furigana-Off")
+    }
+
+    @MainActor func testAnnotationsEnabledAfterFeedbackCountAsHelpForTheNextReadingQuestion() {
+        launch(readingID: "r025")
+        app.buttons["today.start"].tap()
+        app.buttons["study.choice.0"].tap()
+        let toggle = app.switches["study.readingFurigana"]
+        toggle.tap()
+        app.buttons["study.continue"].tap()
+        XCTAssertTrue(app.staticTexts["理解 2 / 2"].waitForExistence(timeout: 5))
+        toggle.tap()
+        XCTAssertEqual(toggle.value as? String, "0")
+        XCTAssertTrue(app.staticTexts["辅助学习"].exists)
+        visibleChoices()
+    }
+
+    @MainActor func testSentenceAnnotationsStartOffAndManualHelpKeepsChoicesFixed() {
+        launch(exerciseID: "e001a")
+        app.buttons["today.start"].tap()
+        let sentence = app.staticTexts["study.sentence"]
+        let toggle = app.switches["study.furigana"]
+        visible(toggle)
+        XCTAssertEqual(toggle.value as? String, "0")
+        XCTAssertEqual(sentence.value as? String, "注音已关闭")
+        visibleChoices()
+        let fixed = app.buttons["study.choice.0"].frame
+        toggle.tap()
+        XCTAssertEqual(sentence.value as? String, "注音已开启")
+        XCTAssertEqual(fixed, app.buttons["study.choice.0"].frame)
+        toggle.tap()
+        XCTAssertEqual(sentence.value as? String, "注音已关闭")
+        XCTAssertTrue(app.staticTexts["辅助学习"].exists)
+        screenshot("SE3-Sentence-Annotations-Off-After-Help")
+    }
+
+    @MainActor func testAlreadyEnabledGlobalAnnotationsCountAsHelpOnANewCard() {
+        launch(wordID: "vn5001", annotationsEnabled: true)
+        app.buttons["today.start"].tap()
+        let toggle = app.switches["study.furigana"]
+        visible(toggle)
+        XCTAssertEqual(toggle.value as? String, "1")
+        XCTAssertEqual(app.staticTexts["study.wordReadingGuide"].value as? String, "注音已开启")
+        toggle.tap()
+        app.buttons["study.reveal"].tap()
+        visible(app.buttons["study.continue"])
+        XCTAssertFalse(app.buttons["study.grade.3"].exists)
+    }
+
+    @MainActor func testGlobalAnnotationChoiceAndAssistanceSurviveSettingsAndRelaunch() {
+        launch(wordID: "v0001")
+        app.buttons["today.start"].tap()
+        app.switches["study.furigana"].tap()
+        app.buttons["study.close"].tap()
+        app.buttons["设置"].tap()
+        let setting = app.switches["settings.furigana"]
+        scrollListTo(setting)
+        XCTAssertEqual(setting.value as? String, "1")
+        app.buttons["完成"].tap()
+        app.terminate()
+        app.launchEnvironment.removeValue(forKey: "JPLEARN_UI_TEST_RESET_ANNOTATIONS")
+        app.launch()
+        XCTAssertTrue(app.buttons["today.start"].waitForExistence(timeout: 10))
+        app.buttons["today.start"].tap()
+        let toggle = app.switches["study.furigana"]
+        visible(toggle)
+        XCTAssertEqual(toggle.value as? String, "1")
+        toggle.tap()
+        app.buttons["study.reveal"].tap()
+        visible(app.buttons["study.continue"])
+        XCTAssertFalse(app.buttons["study.grade.3"].exists)
+        screenshot("SE3-Global-Annotations-Relaunch")
+    }
+
+    @MainActor func testLibraryWordAndExamplesShareOneDefaultOffAnnotationSwitch() {
+        launch()
+        app.tabBars.buttons["资料"].tap()
+        let search = app.searchFields.firstMatch
+        visible(search)
+        search.tap(); search.typeText("カメラ\n")
+        let camera = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "カメラ")).firstMatch
+        visible(camera); camera.tap()
+        let toggle = app.switches["library.itemFurigana"]
+        visible(toggle)
+        XCTAssertEqual(toggle.value as? String, "0")
+        XCTAssertFalse(app.staticTexts["library.itemReading"].exists)
+        let example = app.staticTexts["sentence.svn5001a.text"]
+        scrollListTo(example)
+        XCTAssertEqual(example.value as? String, "注音已关闭")
+        scrollListTo(toggle, towardTopWhenMissing: true)
+        changeAnnotations(toggle, to: "1")
+        XCTAssertTrue(app.staticTexts["library.itemReading"].exists)
+        scrollListTo(example)
+        annotationValue(example, equals: "注音已开启")
+        screenshot("SE3-Library-And-Example-Global-Annotations")
+    }
+
+    @MainActor func testCourseExamplesAndReadingPreviewShareTheSameAnnotationChoice() {
+        launch()
+        app.tabBars.buttons["课程"].tap()
+        let lesson = app.buttons["course.lesson.l002"]
+        scrollListTo(lesson); visible(lesson); lesson.tap()
+        let control = app.switches.matching(NSPredicate(format: "identifier BEGINSWITH %@", "sentence.")).firstMatch
+        scrollListTo(control); visible(control)
+        XCTAssertEqual(control.value as? String, "0")
+        control.tap()
+        let preview = app.buttons["lesson.l002.reading"]
+        scrollListTo(preview); visible(preview); preview.tap()
+        let toggle = app.switches["reading.previewFurigana"]
+        scrollListTo(toggle); visible(toggle)
+        XCTAssertEqual(toggle.value as? String, "1")
+        changeAnnotations(toggle, to: "0")
+        let sentence = app.staticTexts["sentence.s041.text"]
+        scrollListTo(sentence)
+        annotationValue(sentence, equals: "注音已关闭")
+        screenshot("SE3-Reading-Preview-Global-Annotations")
     }
 
     @MainActor func testAccentReferenceAppearsOnlyAfterRecallAndKeepsRatingsVisible() {

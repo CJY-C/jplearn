@@ -82,8 +82,8 @@ final class RestrictionChapterTests: XCTestCase {
             XCTAssertFalse(spoken.contains("["))
             for segment in blocks.flatMap(\.segments) where ReadingAnnotations.isKatakana(segment.text) {
                 loanwords += 1
-                XCTAssertFalse(ReadingAnnotations.isVisible(segment, showReading: true))
-                XCTAssertTrue(ReadingAnnotations.isVisible(segment, showReading: false, showKatakana: true))
+                XCTAssertFalse(ReadingAnnotations.isVisible(segment))
+                XCTAssertTrue(ReadingAnnotations.isVisible(segment, showAnnotations: true))
             }
         }
         XCTAssertGreaterThan(loanwords, 0)

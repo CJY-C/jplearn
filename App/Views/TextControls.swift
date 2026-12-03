@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 import LearningCore
 
 struct AssistanceLabel: View {
@@ -7,19 +8,91 @@ struct AssistanceLabel: View {
     }
 }
 
-struct KatakanaReadingControl: View {
+struct ReadingAnnotationControl: View {
     @Binding var isOn: Bool
-    var identifier = "study.katakanaFurigana"
-    var onEnable: () -> Void = {}
+    var identifier = "study.furigana"
 
     var body: some View {
         HStack(spacing: 6) {
-            Text("片假名注音").font(.caption).foregroundColor(.secondary).accessibilityHidden(true)
-            Toggle("片假名注音", isOn: $isOn)
-                .labelsHidden().tint(.accentColor).fixedSize().frame(minHeight: 44)
-                .accessibilityIdentifier(identifier)
-                .onChange(of: isOn) { if $0 { onEnable() } }
-        }.fixedSize(horizontal: true, vertical: false)
+            Text("注音").font(.caption).foregroundColor(.secondary).accessibilityHidden(true)
+            ReadingAnnotationSwitch(isOn: $isOn, identifier: identifier)
+                .frame(width: 51, height: 44)
+        }
+        .fixedSize(horizontal: true, vertical: false)
+        // Keep the native switch as a child instead of promoting it to the
+        // accessibility element of a full-width List row.
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier(identifier + ".container")
+    }
+}
+
+private struct ReadingAnnotationSwitch: UIViewRepresentable {
+    @Binding var isOn: Bool
+    let identifier: String
+
+    func makeCoordinator() -> Coordinator { Coordinator(isOn: $isOn) }
+
+    func makeUIView(context: Context) -> ReadingAnnotationSwitchHost {
+        let host = ReadingAnnotationSwitchHost(frame: .zero)
+        let control = host.control
+        control.onTintColor = UIColor(named: "AccentColor") ?? .systemTeal
+        control.accessibilityLabel = "显示假名注音"
+        control.addTarget(context.coordinator, action: #selector(Coordinator.changed(_:)), for: .valueChanged)
+        return host
+    }
+
+    func updateUIView(_ host: ReadingAnnotationSwitchHost, context: Context) {
+        let control = host.control
+        context.coordinator.isOn = $isOn
+        control.accessibilityIdentifier = identifier
+        control.isEnabled = context.environment.isEnabled
+        if control.isOn != isOn { control.setOn(isOn, animated: false) }
+    }
+
+    final class Coordinator: NSObject {
+        var isOn: Binding<Bool>
+        init(isOn: Binding<Bool>) { self.isOn = isOn }
+        @MainActor @objc func changed(_ control: UISwitch) { isOn.wrappedValue = control.isOn }
+    }
+}
+
+private final class ReadingAnnotationSwitchHost: UIView {
+    let control = UISwitch()
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        configure()
+    }
+
+    required init?(coder: NSCoder) {
+        super.init(coder: coder)
+        configure()
+    }
+
+    private func configure() {
+        addSubview(control)
+        isAccessibilityElement = false
+        accessibilityElements = [control]
+        setContentHuggingPriority(.required, for: .horizontal)
+    }
+
+    override var intrinsicContentSize: CGSize {
+        CGSize(width: control.intrinsicContentSize.width, height: 44)
+    }
+
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        let size = control.intrinsicContentSize
+        control.frame = CGRect(x: (bounds.width - size.width) / 2,
+                               y: (bounds.height - size.height) / 2,
+                               width: size.width, height: size.height)
+        // UIKit derives this child control's accessibility frame from its
+        // native view hierarchy, including the current scroll position.
+        #if DEBUG
+        if UUID(uuidString: ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_SESSION"] ?? "") != nil {
+            print("Annotation switch layout: \(control.accessibilityIdentifier ?? "unset") host=\(bounds) switch=\(control.frame) screen=\(control.accessibilityFrame)")
+        }
+        #endif
     }
 }
 

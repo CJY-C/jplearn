@@ -82,8 +82,8 @@ final class IntegrationBridgeTests: XCTestCase {
                 }
                 XCTAssertFalse(loanwords.isEmpty)
                 for word in loanwords {
-                    XCTAssertFalse(ReadingAnnotations.isVisible(word, showReading: true))
-                    XCTAssertTrue(ReadingAnnotations.isVisible(word, showReading: false, showKatakana: true))
+                    XCTAssertFalse(ReadingAnnotations.isVisible(word))
+                    XCTAssertTrue(ReadingAnnotations.isVisible(word, showAnnotations: true))
                 }
             }
         }
