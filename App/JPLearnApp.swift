@@ -36,6 +36,14 @@ import LearningCore
 
     @MainActor private func load() {
         do {
+            #if DEBUG
+            let environment = ProcessInfo.processInfo.environment
+            if let id = environment["JPLEARN_UI_TEST_SESSION"], UUID(uuidString: id) != nil,
+               environment["JPLEARN_UI_TEST_RESET_ANNOTATIONS"] == "1" {
+                UserDefaults.standard.set(environment["JPLEARN_UI_TEST_ANNOTATIONS"] == "1",
+                                          forKey: ReadingAnnotations.preferenceKey)
+            }
+            #endif
             let loaded = try AppModel()
             model = loaded
             startupError = nil

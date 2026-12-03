@@ -7,18 +7,16 @@ struct AssistanceLabel: View {
     }
 }
 
-struct KatakanaReadingControl: View {
+struct ReadingAnnotationControl: View {
     @Binding var isOn: Bool
-    var identifier = "study.katakanaFurigana"
-    var onEnable: () -> Void = {}
+    var identifier = "study.furigana"
 
     var body: some View {
         HStack(spacing: 6) {
-            Text("片假名注音").font(.caption).foregroundColor(.secondary).accessibilityHidden(true)
-            Toggle("片假名注音", isOn: $isOn)
+            Text("注音").font(.caption).foregroundColor(.secondary).accessibilityHidden(true)
+            Toggle("显示假名注音", isOn: $isOn)
                 .labelsHidden().tint(.accentColor).fixedSize().frame(minHeight: 44)
                 .accessibilityIdentifier(identifier)
-                .onChange(of: isOn) { if $0 { onEnable() } }
         }.fixedSize(horizontal: true, vertical: false)
     }
 }

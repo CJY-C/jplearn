@@ -12,7 +12,7 @@ public final class LocalRecovery {
         let values: [String: Preference]
     }
     public static let preferenceKeys = ["dailyMinutes", "dailyNewWords", "showRomaji", "showFurigana",
-        "showKatakanaFurigana", "voiceID", "deviceID", "syncBookmark", "folderName"]
+        "showKatakanaFurigana", ReadingAnnotations.preferenceKey, "voiceID", "deviceID", "syncBookmark", "folderName"]
     private let directory: URL
     public init(directory: URL) { self.directory = directory }
     public var eventsURL: URL { directory.appendingPathComponent("learning-records.json") }
@@ -24,7 +24,8 @@ public final class LocalRecovery {
             guard defaults.object(forKey: key) != nil else { continue }
             switch key {
             case "dailyMinutes", "dailyNewWords": values[key] = .integer(defaults.integer(forKey: key))
-            case "showRomaji", "showFurigana", "showKatakanaFurigana": values[key] = .flag(defaults.bool(forKey: key))
+            case "showRomaji", "showFurigana", "showKatakanaFurigana", ReadingAnnotations.preferenceKey:
+                values[key] = .flag(defaults.bool(forKey: key))
             case "syncBookmark": if let value = defaults.data(forKey: key) { values[key] = .bytes(value) }
             default: if let value = defaults.string(forKey: key) { values[key] = .text(value) }
             }
@@ -92,7 +93,8 @@ public final class LocalRecovery {
             switch (key, value) {
             case ("dailyMinutes", .integer(let value)): valid = (1...1_440).contains(value)
             case ("dailyNewWords", .integer(let value)): valid = (0...100).contains(value)
-            case ("showRomaji", .flag), ("showFurigana", .flag), ("showKatakanaFurigana", .flag): valid = true
+            case ("showRomaji", .flag), ("showFurigana", .flag), ("showKatakanaFurigana", .flag),
+                 (ReadingAnnotations.preferenceKey, .flag): valid = true
             case ("deviceID", .text(let value)): valid = UUID(uuidString: value) != nil
             case ("voiceID", .text(let value)), ("folderName", .text(let value)): valid = value.utf8.count <= 10_000
             case ("syncBookmark", .bytes(let value)): valid = value.count <= 1_000_000

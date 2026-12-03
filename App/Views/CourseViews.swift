@@ -157,7 +157,7 @@ struct CourseView: View {
                                         .accessibilityLabel("已完成")
                                 }
                             }.padding(.vertical, 4)
-                        }
+                        }.accessibilityIdentifier("course.lesson." + lesson.id)
                     }
                     if lessons.isEmpty { Text("课程正在制作中").foregroundColor(.secondary) }
                     let items = model.pack.items.filter { $0.level.lowercased() == stage.id }
@@ -219,6 +219,7 @@ struct LessonDetailView: View {
             if let id = lesson.readingID, let reading = model.pack.readings.first(where: { $0.id == id }) {
                 Section(header: Text("短篇阅读")) {
                     NavigationLink(reading.title, destination: PassagePreview(reading: reading))
+                        .accessibilityIdentifier("lesson." + lesson.id + ".reading")
                 }
             }
         }
@@ -231,24 +232,20 @@ struct LessonDetailView: View {
 struct SentenceView: View {
     @EnvironmentObject private var model: AppModel
     let sentence: AnnotatedSentence
-    var katakanaReading: Binding<Bool>? = nil
-    var readingVisibility: Binding<Bool>? = nil
-    var showsKatakanaControl = true
+    var showsAnnotationControl = true
     var speechTitle = "朗读例句"
-    @AppStorage("showFurigana") private var showFurigana = true
-    @State private var showKatakanaReading = false
+    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     @State private var selected: KnowledgeItem?
-    private var katakana: Binding<Bool> { katakanaReading ?? $showKatakanaReading }
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            if showsKatakanaControl && ReadingAnnotations.hasKatakana(in: sentence.segments) {
+            if showsAnnotationControl && ReadingAnnotations.hasReadings(in: sentence.segments) {
                 HStack {
                     Spacer()
-                    KatakanaReadingControl(isOn: katakana, identifier: "sentence.\(sentence.id).katakanaFurigana")
+                    ReadingAnnotationControl(isOn: $showAnnotations, identifier: "sentence.\(sentence.id).furigana")
                 }
             }
-            RubyText(segments: sentence.segments, showReading: readingVisibility?.wrappedValue ?? showFurigana,
-                showKatakanaReading: katakana.wrappedValue) { id in selected = model.pack.item(id) }
+            RubyText(segments: sentence.segments, showReading: showAnnotations) { id in selected = model.pack.item(id) }
+                .accessibilityIdentifier("sentence.\(sentence.id).text")
             HStack {
                 SpeechControls(speech: model.speech, title: speechTitle, sourceID: "sentence:" + sentence.id,
                     identifier: "sentence.\(sentence.id).audio", compact: true) { SpeechText.sentence(sentence) }
@@ -273,8 +270,7 @@ struct SentenceView: View {
 struct PassagePreview: View {
     @EnvironmentObject private var model: AppModel
     let reading: ReadingPassage
-    @State private var showReading = false
-    @State private var showKatakanaReading = false
+    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     var body: some View {
         List {
             Section {
@@ -303,21 +299,15 @@ struct PassagePreview: View {
             }
             Section {
                 HStack {
-                    Toggle("假名注音", isOn: $showReading).font(.caption).tint(.accentColor)
-                        .accessibilityIdentifier("reading.previewFurigana")
-                    if reading.sentenceIDs.compactMap({ model.pack.sentence($0) }).contains(where: {
-                        ReadingAnnotations.hasKatakana(in: $0.segments)
-                    }) {
-                        KatakanaReadingControl(isOn: $showKatakanaReading, identifier: "reading.previewKatakanaFurigana")
-                    }
+                    ReadingAnnotationControl(isOn: $showAnnotations, identifier: "reading.previewFurigana")
+                    Spacer()
                 }
                 SpeechControls(speech: model.speech, title: "朗读全文", sourceID: "reading:" + reading.id,
                     identifier: "reading.previewAudio") { try SpeechText.reading(reading, pack: model.pack) }
             }
             Section {
                 ForEach(reading.sentenceIDs.compactMap { model.pack.sentence($0) }) {
-                    SentenceView(sentence: $0, katakanaReading: $showKatakanaReading, readingVisibility: $showReading,
-                        showsKatakanaControl: false, speechTitle: "朗读本段")
+                    SentenceView(sentence: $0, showsAnnotationControl: false, speechTitle: "朗读本段")
                 }
             }
             Section(header: Text("想一想")) {

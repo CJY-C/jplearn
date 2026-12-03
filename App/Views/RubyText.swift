@@ -4,15 +4,14 @@ import LearningCore
 
 struct RubyText: View {
     let segments: [RubySegment]
-    var showReading = true
-    var showKatakanaReading = false
+    var showReading = false
     var pointSize: CGFloat = 23
     var emphasizedItemID: String? = nil
     var onWord: ((String) -> Void)?
     @State private var height: CGFloat = 60
     @Environment(\.sizeCategory) private var sizeCategory
     var body: some View {
-        RubyRepresentable(segments: segments, showReading: showReading, showKatakanaReading: showKatakanaReading, height: $height,
+        RubyRepresentable(segments: segments, showReading: showReading, height: $height,
                           sizeCategory: sizeCategory, pointSize: pointSize,
                           emphasizedItemID: emphasizedItemID, onWord: onWord)
             .frame(height: height)
@@ -22,7 +21,6 @@ struct RubyText: View {
 private struct RubyRepresentable: UIViewRepresentable {
     let segments: [RubySegment]
     let showReading: Bool
-    let showKatakanaReading: Bool
     @Binding var height: CGFloat
     let sizeCategory: ContentSizeCategory
     let pointSize: CGFloat
@@ -31,7 +29,7 @@ private struct RubyRepresentable: UIViewRepresentable {
 
     func makeUIView(context: Context) -> RubyLabel { RubyLabel() }
     func updateUIView(_ view: RubyLabel, context: Context) {
-        view.configure(segments: segments, showReading: showReading, showKatakanaReading: showKatakanaReading, pointSize: pointSize,
+        view.configure(segments: segments, showReading: showReading, pointSize: pointSize,
                        emphasizedItemID: emphasizedItemID)
         view.onWord = onWord
         let binding = $height
@@ -58,7 +56,7 @@ private final class RubyLabel: UIView {
     }
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
 
-    func configure(segments: [RubySegment], showReading: Bool, showKatakanaReading: Bool, pointSize: CGFloat, emphasizedItemID: String?) {
+    func configure(segments: [RubySegment], showReading: Bool, pointSize: CGFloat, emphasizedItemID: String?) {
         let string = NSMutableAttributedString(string: "")
         links = []
         let font = UIFontMetrics(forTextStyle: .title3).scaledFont(for: UIFont.systemFont(ofSize: pointSize))
@@ -71,7 +69,7 @@ private final class RubyLabel: UIView {
             let text = NSMutableAttributedString(string: segment.text, attributes: [
                 .font: font, .foregroundColor: color, .paragraphStyle: paragraph
             ])
-            if ReadingAnnotations.isVisible(segment, showReading: showReading, showKatakana: showKatakanaReading), let reading = segment.reading {
+            if ReadingAnnotations.isVisible(segment, showAnnotations: showReading), let reading = segment.reading {
                 let ruby = CTRubyAnnotationCreateWithAttributes(.auto, .auto, .before, reading as CFString,
                     [kCTRubyAnnotationSizeFactorAttributeName as String: 0.5,
                      kCTForegroundColorAttributeName as String: color.cgColor] as CFDictionary)
@@ -83,6 +81,8 @@ private final class RubyLabel: UIView {
         }
         attributed = string
         accessibilityLabel = segments.map(\.text).joined()
+        accessibilityValue = segments.contains { ReadingAnnotations.isVisible($0, showAnnotations: showReading) }
+            ? "注音已开启" : "注音已关闭"
         accessibilityHint = "词语释义也可在下方的词语列表中查看"
         setNeedsDisplay()
     }
