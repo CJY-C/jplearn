@@ -4,9 +4,9 @@
 
 [GitHub 仓库](https://github.com/CJY-C/jplearn) · [版本与 IPA 下载](https://github.com/CJY-C/jplearn/releases) · [构建记录](https://github.com/CJY-C/jplearn/actions/workflows/build.yml)
 
-最新可下载版本为 **[0.21.1 / build34](https://github.com/CJY-C/jplearn/releases/tag/v0.21.1)**，已通过145项内容、183项核心、23项iOS集成和33项SE3界面检查，共384项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.1/JPLearn-0.21.1-build34.ipa)，最低iOS15.5，旧版文件保留。
+最新可下载版本为 **[0.21.2 / build36](https://github.com/CJY-C/jplearn/releases/tag/v0.21.2)**，已通过145项内容、187项核心、24项iOS集成和35项SE3界面检查，共391项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.2/JPLearn-0.21.2-build36.ipa)，最低iOS15.5，旧版文件保留。
 
-当前开发版为**0.22.0 / build37**，课程包0.22.0：4481个词汇根、另39个义项、409个知识点、6803道词句题、401篇阅读与945个单元。N5、N4、N3达到项目数量与结构门槛；N2与原版阅读衔接继续制作，见[课程实施表](docs/CURRICULUM.md)。材料尚未独立日语审校，0.22.0未运行原生构建；上面的0.21.1下载不包含叙事、时间结果、描写、敬语、论述、多文体整合阅读、限定例外章、自然材料词汇批与程度评价章。
+当前开发版为**0.22.0 / build37**，课程包0.22.0：4481个词汇根、另39个义项、409个知识点、6803道词句题、401篇阅读与945个单元。N5、N4、N3达到项目数量与结构门槛；N2与原版阅读衔接继续制作，见[课程实施表](docs/CURRICULUM.md)。材料尚未独立日语审校，0.22.0未运行原生构建；上面的0.21.2下载不包含叙事、时间结果、描写、敬语、论述、多文体整合阅读、限定例外章、自然材料词汇批与程度评价章。
 
 开发课程新增[会话省略与口语缩略衔接](content/source-checks/n2-dialogue-bridge.json)：三篇原创对话、九道证据题，其中两篇练习、一篇未见检测；比较省略对象、说话来源、请求与已经完成的动作。复用已学词句，不增加重复词卡。会话衔接的三篇数量与结构门槛达标；加上叙事、描写和敬语衔接后，四项达到各三篇，其余两项仍待制作。
 
