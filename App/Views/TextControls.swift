@@ -86,9 +86,8 @@ private final class ReadingAnnotationSwitchHost: UIView {
         control.frame = CGRect(x: (bounds.width - size.width) / 2,
                                y: (bounds.height - size.height) / 2,
                                width: size.width, height: size.height)
-        // The switch is a UIKit child, so List cannot replace its native frame
-        // with the hosting cell. Container coordinates also follow scrolling.
-        control.accessibilityFrameInContainerSpace = control.frame
+        // UIKit derives this child control's accessibility frame from its
+        // native view hierarchy, including the current scroll position.
         #if DEBUG
         if UUID(uuidString: ProcessInfo.processInfo.environment["JPLEARN_UI_TEST_SESSION"] ?? "") != nil {
             print("Annotation switch layout: \(control.accessibilityIdentifier ?? "unset") host=\(bounds) switch=\(control.frame) screen=\(control.accessibilityFrame)")
