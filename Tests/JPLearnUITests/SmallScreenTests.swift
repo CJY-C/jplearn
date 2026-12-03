@@ -95,6 +95,10 @@ final class SmallScreenTests: XCTestCase {
     @MainActor private func changeAnnotations(_ toggle: XCUIElement, to value: String,
                                              file: StaticString = #filePath, line: UInt = #line) {
         visible(toggle, file: file, line: line)
+        if toggle.frame.width > 70 {
+            print(app.debugDescription)
+            screenshot("SE3-Annotation-Switch-Merged-With-Row")
+        }
         XCTAssertLessThanOrEqual(toggle.frame.width, 70, "The touch target must be the switch itself", file: file, line: line)
         toggle.tap()
         annotationValue(toggle, equals: value, file: file, line: line)

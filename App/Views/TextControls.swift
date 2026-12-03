@@ -17,7 +17,12 @@ struct ReadingAnnotationControl: View {
             Text("注音").font(.caption).foregroundColor(.secondary).accessibilityHidden(true)
             ReadingAnnotationSwitch(isOn: $isOn, identifier: identifier)
                 .frame(width: 51, height: 44)
-        }.fixedSize(horizontal: true, vertical: false)
+        }
+        .fixedSize(horizontal: true, vertical: false)
+        // Keep the native switch as a child instead of promoting it to the
+        // accessibility element of a full-width List row.
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier(identifier + ".container")
     }
 }
 
