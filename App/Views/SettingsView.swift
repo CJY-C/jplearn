@@ -84,17 +84,29 @@ struct SettingsView: View {
                     model.perform { backup = BackupDocument(data: try model.exportBackup()); exportFile = true }
                 }
                 Button("合并备份") { importFile = true }
+                Text("学习记录和设置另有本机恢复副本，覆盖更新后自动核对。卸载会删除本机副本；导出的学习备份可用于之后恢复记录。")
+                    .font(.caption).foregroundColor(.secondary)
                 Text("合并会保留本机学习记录，重复记录只计入一次。备份包含笔记与收藏。")
                     .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("关于")) {
-                Text("日语拾阶 · \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")")
+                let installed = InstalledBuild(info: Bundle.main.infoDictionary ?? [:])
+                Text("日语拾阶 · " + installed.displayName)
+                    .accessibilityIdentifier("settings.installedVersion")
+                if let revision = installed.shortRevision {
+                    Text("构建 " + revision).font(.caption).foregroundColor(.secondary)
+                }
+                Text("已保存 \(model.events.count) 条本机记录")
+                    .font(.caption).foregroundColor(.secondary)
+                Text("更新后可将此处的版本与构建号和下载页面核对。")
+                    .font(.caption).foregroundColor(.secondary)
                 Text("课程 \(model.pack.version) · \(model.pack.wordCount) 个词 · \(model.pack.lessons.count) 个单元")
                     .font(.callout).foregroundColor(.secondary)
                 Text(model.pack.notice).font(.caption).foregroundColor(.secondary)
                 NavigationLink("学习方法与参考资料", destination: AboutView())
             }
         }
+        .onDisappear { model.perform { try model.flushRecovery() } }
         .navigationTitle("设置").navigationBarTitleDisplayMode(.inline)
         .onAppear { voiceChoices = model.speech.voiceOptions }
         .onChange(of: scenePhase) { phase in

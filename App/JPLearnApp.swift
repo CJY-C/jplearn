@@ -26,7 +26,10 @@ import LearningCore
                 if let model = model { model.perform { try model.studyClock.setForeground(phase == .active) } }
                 if phase == .active {
                     Task { await model?.sync() }
-                } else { model?.speech.stop() }
+                } else {
+                    model?.speech.stop()
+                    if let model = model { model.perform { try model.flushRecovery() } }
+                }
             }
         }
     }
