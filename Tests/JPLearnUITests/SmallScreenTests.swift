@@ -84,7 +84,20 @@ final class SmallScreenTests: XCTestCase {
     @MainActor private func annotationValue(_ element: XCUIElement, equals value: String,
                                            file: StaticString = #filePath, line: UInt = #line) {
         let updated = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == %@", value), object: element)
-        XCTAssertEqual(XCTWaiter.wait(for: [updated], timeout: 5), .completed, file: file, line: line)
+        let result = XCTWaiter.wait(for: [updated], timeout: 5)
+        if result != .completed {
+            print(app.debugDescription)
+            screenshot("SE3-Annotation-State-Not-Updated")
+        }
+        XCTAssertEqual(result, .completed, file: file, line: line)
+    }
+
+    @MainActor private func changeAnnotations(_ toggle: XCUIElement, to value: String,
+                                             file: StaticString = #filePath, line: UInt = #line) {
+        visible(toggle, file: file, line: line)
+        XCTAssertLessThanOrEqual(toggle.frame.width, 70, "The touch target must be the switch itself", file: file, line: line)
+        toggle.tap()
+        annotationValue(toggle, equals: value, file: file, line: line)
     }
 
     @MainActor func testSettingsShowsInstalledAppVersionAndBuildNumberForUpdateVerification() {
@@ -261,8 +274,8 @@ final class SmallScreenTests: XCTestCase {
         let example = app.staticTexts["sentence.svn5001a.text"]
         scrollListTo(example)
         XCTAssertEqual(example.value as? String, "注音已关闭")
-        scrollListTo(toggle, towardTopWhenMissing: true); visible(toggle); toggle.tap()
-        XCTAssertEqual(toggle.value as? String, "1")
+        scrollListTo(toggle, towardTopWhenMissing: true)
+        changeAnnotations(toggle, to: "1")
         XCTAssertTrue(app.staticTexts["library.itemReading"].exists)
         scrollListTo(example)
         annotationValue(example, equals: "注音已开启")
@@ -283,8 +296,7 @@ final class SmallScreenTests: XCTestCase {
         let toggle = app.switches["reading.previewFurigana"]
         scrollListTo(toggle); visible(toggle)
         XCTAssertEqual(toggle.value as? String, "1")
-        toggle.tap()
-        XCTAssertEqual(toggle.value as? String, "0")
+        changeAnnotations(toggle, to: "0")
         let sentence = app.staticTexts["sentence.s041.text"]
         scrollListTo(sentence)
         annotationValue(sentence, equals: "注音已关闭")

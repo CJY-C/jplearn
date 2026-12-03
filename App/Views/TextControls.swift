@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 import LearningCore
 
 struct AssistanceLabel: View {
@@ -14,10 +15,37 @@ struct ReadingAnnotationControl: View {
     var body: some View {
         HStack(spacing: 6) {
             Text("注音").font(.caption).foregroundColor(.secondary).accessibilityHidden(true)
-            Toggle("显示假名注音", isOn: $isOn)
-                .labelsHidden().tint(.accentColor).fixedSize().frame(minHeight: 44)
-                .accessibilityIdentifier(identifier)
+            ReadingAnnotationSwitch(isOn: $isOn, identifier: identifier)
+                .frame(width: 51, height: 44)
         }.fixedSize(horizontal: true, vertical: false)
+    }
+}
+
+private struct ReadingAnnotationSwitch: UIViewRepresentable {
+    @Binding var isOn: Bool
+    let identifier: String
+
+    func makeCoordinator() -> Coordinator { Coordinator(isOn: $isOn) }
+
+    func makeUIView(context: Context) -> UISwitch {
+        let control = UISwitch()
+        control.onTintColor = UIColor(named: "AccentColor") ?? .systemTeal
+        control.accessibilityLabel = "显示假名注音"
+        control.addTarget(context.coordinator, action: #selector(Coordinator.changed(_:)), for: .valueChanged)
+        return control
+    }
+
+    func updateUIView(_ control: UISwitch, context: Context) {
+        context.coordinator.isOn = $isOn
+        control.accessibilityIdentifier = identifier
+        control.isEnabled = context.environment.isEnabled
+        if control.isOn != isOn { control.setOn(isOn, animated: false) }
+    }
+
+    final class Coordinator: NSObject {
+        var isOn: Binding<Bool>
+        init(isOn: Binding<Bool>) { self.isOn = isOn }
+        @MainActor @objc func changed(_ control: UISwitch) { isOn.wrappedValue = control.isOn }
     }
 }
 
