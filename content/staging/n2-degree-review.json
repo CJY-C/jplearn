@@ -1,0 +1,346 @@
+{
+  "status": "Registered degree/emotion chapter; original trial content, independent Japanese review0",
+  "registered": true,
+  "baselineCommit": "7d2154e0a514dd10a32e32bc826838103fb56853",
+  "baselineResourceSHA256": "9df53ec511bc3a99be46645d1d8d133a9f2d64f527ab83a65488e287d1cfbd10",
+  "previousAuthoringFilesChecked": 126,
+  "previousAuthoringIndexSHA256": "ca654de83783dcd2a32dc64494d9137e8ee8dad066a56abe0e8c33c2a7413ec0",
+  "manuscriptsSHA256": {
+    "n2-degree-and-emotion.tsv": "9ef7e757c223f36354620b03074e1ea2954c14b527351c3061125cec6e2f68f6",
+    "n2-degree-readings.tsv": "4715f86538c8716020c2701e07fb38540407935ddca839e615d88fa99bf176fb"
+  },
+  "referencesSHA256": "4f4f9a81e8d563c57a66702a538f14fc7ddc00de9ead722f003566cb30125c17",
+  "newWordRootCredit": 0,
+  "newFunctions": 13,
+  "newGrammarContexts": 78,
+  "newReadings": 10,
+  "practiceReadings": 8,
+  "assessments": 2,
+  "questions": 20,
+  "annotatedOccurrences": 2143,
+  "unknownOccurrences": 0,
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "criticalSenseBindings": [
+    {
+      "sentenceID": "sgn2h008c",
+      "surface": "高",
+      "itemID": "v0041",
+      "reason": "价格高，不借用水平或音高义"
+    },
+    {
+      "sentenceID": "sgn2h013f",
+      "surface": "十分",
+      "itemID": "vn4o008",
+      "reason": "充分，不是十分钟"
+    },
+    {
+      "sentenceID": "sgn2h002b",
+      "surface": "写",
+      "itemID": "vn4i152",
+      "reason": "照片成像，不借抄写义"
+    },
+    {
+      "sentenceID": "rn2701sa",
+      "surface": "開",
+      "itemID": "vn4o001",
+      "reason": "展开书本，不借举办或软件打开义"
+    },
+    {
+      "sentenceID": "rn2701sc",
+      "surface": "抱",
+      "itemID": "vn3u015",
+      "reason": "怀有印象，不借身体拥抱义"
+    },
+    {
+      "sentenceID": "rn2701sf",
+      "surface": "空",
+      "itemID": "vn5180",
+      "reason": "天空，不是空置"
+    },
+    {
+      "sentenceID": "rn2703sa",
+      "surface": "開",
+      "itemID": "vn4o002",
+      "reason": "举办活动，不借门打开义"
+    },
+    {
+      "sentenceID": "rn2703sc",
+      "surface": "受け取",
+      "itemID": "vn3g010",
+      "reason": "理解为，不借接收物品义"
+    },
+    {
+      "sentenceID": "rn2703sd",
+      "surface": "抜",
+      "itemID": "vn4961",
+      "reason": "遗漏，不借脱落或穿过义"
+    },
+    {
+      "sentenceID": "rn2704sa",
+      "surface": "開",
+      "itemID": "v0106",
+      "reason": "门处于开启状态，不借展开或举办义"
+    },
+    {
+      "sentenceID": "rn2706se",
+      "surface": "点",
+      "itemID": "vn3a101",
+      "reason": "关注的方面，不借得分义"
+    },
+    {
+      "sentenceID": "rn2708sa",
+      "surface": "受け取",
+      "itemID": "vn3g010",
+      "reason": "对话解释，不借收取物件义"
+    },
+    {
+      "sentenceID": "rn2709sb",
+      "surface": "触",
+      "itemID": "vn4j001",
+      "reason": "树枝触墙，不借文化体验义"
+    }
+  ],
+  "forbiddenSenseBindings": [
+    {
+      "sentenceID": "rn2708sa",
+      "itemID": "vn3l106",
+      "reason": "阅读不用实物穿过的通す"
+    },
+    {
+      "sentenceID": "rn2708sb",
+      "itemID": "vn3g055",
+      "reason": "情节不用音乐播放的流れる"
+    },
+    {
+      "sentenceID": "rn2704se",
+      "itemID": "vn5758",
+      "reason": "降低声音不用掉落物体的落とす"
+    }
+  ],
+  "reuseExistingFunctions": [
+    {
+      "itemID": "gn373",
+      "pattern": "N2:sei-ka",
+      "practiceWitnesses": [
+        "rn2707sb",
+        "rn2707sd"
+      ],
+      "reason": "原规则和sgn373d已有不确定归因，不新增重复知识点"
+    },
+    {
+      "itemID": "gn2b004",
+      "pattern": "N2:kara-shite",
+      "practiceWitnesses": [
+        "rn2706sc"
+      ],
+      "reason": "沿用证据视角；起点强调由gn2h011分开辨认"
+    }
+  ],
+  "allOldCollectionsPreserved": true,
+  "allOldWordEvidenceUnchanged": true,
+  "fragmentCharacters": 20,
+  "oldHeldoutReadingsProtected": 83,
+  "newAssessmentsIsolated": true,
+  "countsAreAuthoredAnnotationsNotExhaustiveSegmentation": true,
+  "patternFunctions": [
+    {
+      "referenceID": "N2:ka-no-you-da",
+      "grammarIDs": [
+        "gn2h001"
+      ],
+      "formRegex": "かのよう",
+      "practiceWitnesses": [
+        "rn2701sb",
+        "rn2701sd"
+      ]
+    },
+    {
+      "referenceID": "N2:mono-ga-aru",
+      "grammarIDs": [
+        "gn2h002"
+      ],
+      "formRegex": "ものがあ",
+      "practiceWitnesses": [
+        "rn2701sc",
+        "rn2708se"
+      ]
+    },
+    {
+      "referenceID": "N2:koto-ka",
+      "grammarIDs": [
+        "gn2h003"
+      ],
+      "formRegex": "こと(?:か|だろう)",
+      "practiceWitnesses": [
+        "rn2702sb",
+        "rn2702sc"
+      ]
+    },
+    {
+      "referenceID": "N2:koto-ni-wa",
+      "grammarIDs": [
+        "gn2h004"
+      ],
+      "formRegex": "ことに(?:は)?、",
+      "practiceWitnesses": [
+        "rn2702sa",
+        "rn2702se"
+      ]
+    },
+    {
+      "referenceID": "N2:amari-ni",
+      "grammarIDs": [
+        "gn2h005"
+      ],
+      "formRegex": "あまり",
+      "practiceWitnesses": [
+        "rn2703sb",
+        "rn2703sd"
+      ]
+    },
+    {
+      "referenceID": "N2:te-naranai",
+      "grammarIDs": [
+        "gn2h006"
+      ],
+      "formRegex": "(?:て|で)なら(?:ない|ず|なかった)",
+      "practiceWitnesses": [
+        "rn2703sc"
+      ]
+    },
+    {
+      "referenceID": "N2:ge",
+      "grammarIDs": [
+        "gn2h007"
+      ],
+      "formRegex": "(?:不安|寂し|うれし|楽し|得意)げ",
+      "practiceWitnesses": [
+        "rn2704sb",
+        "rn2704sc"
+      ]
+    },
+    {
+      "referenceID": "N2:dake-atte-dake-ni",
+      "grammarIDs": [
+        "gn2h008",
+        "gn2h009"
+      ],
+      "formRegex": "だけ(?:あって|に)",
+      "practiceWitnesses": [
+        "rn2705sb",
+        "rn2705sd"
+      ]
+    },
+    {
+      "referenceID": "N2:dake-no-koto-wa-aru",
+      "grammarIDs": [
+        "gn2h008"
+      ],
+      "formRegex": "だけのことはあ",
+      "practiceWitnesses": [
+        "rn2705sc",
+        "rn2705se"
+      ]
+    },
+    {
+      "referenceID": "N2:ue-ni",
+      "grammarIDs": [
+        "gn2h010"
+      ],
+      "formRegex": "上に",
+      "practiceWitnesses": [
+        "rn2706sb",
+        "rn2706sd"
+      ]
+    },
+    {
+      "referenceID": "N2:bakari-ka",
+      "grammarIDs": [
+        "gn2h010"
+      ],
+      "formRegex": "ばかりか",
+      "practiceWitnesses": [
+        "rn2706sd",
+        "rn2706se"
+      ]
+    },
+    {
+      "referenceID": "N2:kara-shite",
+      "grammarIDs": [
+        "gn2h011",
+        "gn2b004"
+      ],
+      "formRegex": "からして",
+      "practiceWitnesses": [
+        "rn2706sa",
+        "rn2706sc"
+      ]
+    },
+    {
+      "referenceID": "N2:bakari-ni",
+      "grammarIDs": [
+        "gn2h012"
+      ],
+      "formRegex": "ばかりに",
+      "practiceWitnesses": [
+        "rn2707sc"
+      ]
+    },
+    {
+      "referenceID": "N2:koto-wa-ga",
+      "grammarIDs": [
+        "gn2h013"
+      ],
+      "formRegex": "ことは",
+      "practiceWitnesses": [
+        "rn2708sa",
+        "rn2708sb"
+      ]
+    },
+    {
+      "referenceID": "N2:sei-ka",
+      "grammarIDs": [
+        "gn373"
+      ],
+      "formRegex": "せいか",
+      "practiceWitnesses": [
+        "rn2707sb",
+        "rn2707sd"
+      ]
+    }
+  ],
+  "referencePatternsAdded": 15,
+  "variantWitnesses": [
+    {
+      "sentenceID": "sgn2h001c",
+      "form": "劇場であるかのよう",
+      "role": "名词接续"
+    },
+    {
+      "sentenceID": "sgn2h001e",
+      "form": "平気であるかのよう",
+      "role": "な形容词接续"
+    },
+    {
+      "sentenceID": "sgn2h005d",
+      "form": "心配なあまり",
+      "role": "な形容词接续"
+    },
+    {
+      "sentenceID": "rn2703sb",
+      "form": "急ぐあまり",
+      "role": "动词接续"
+    },
+    {
+      "sentenceID": "sgn2h005a",
+      "form": "緊張のあまり",
+      "role": "名词接续"
+    },
+    {
+      "sentenceID": "sgn2h005c",
+      "form": "あまりの暑さに",
+      "role": "程度名词接续"
+    }
+  ]
+}
