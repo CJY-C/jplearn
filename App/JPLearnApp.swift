@@ -26,13 +26,24 @@ import LearningCore
                 if let model = model { model.perform { try model.studyClock.setForeground(phase == .active) } }
                 if phase == .active {
                     Task { await model?.sync() }
-                } else { model?.speech.stop() }
+                } else {
+                    model?.speech.stop()
+                    if let model = model { model.perform { try model.flushRecovery() } }
+                }
             }
         }
     }
 
     @MainActor private func load() {
         do {
+            #if DEBUG
+            let environment = ProcessInfo.processInfo.environment
+            if let id = environment["JPLEARN_UI_TEST_SESSION"], UUID(uuidString: id) != nil,
+               environment["JPLEARN_UI_TEST_RESET_ANNOTATIONS"] == "1" {
+                UserDefaults.standard.set(environment["JPLEARN_UI_TEST_ANNOTATIONS"] == "1",
+                                          forKey: ReadingAnnotations.preferenceKey)
+            }
+            #endif
             let loaded = try AppModel()
             model = loaded
             startupError = nil

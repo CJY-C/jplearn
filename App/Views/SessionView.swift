@@ -6,6 +6,7 @@ struct SessionView: View {
     @EnvironmentObject private var clock: StudyClock
     @Environment(\.dismiss) private var dismiss
     @AppStorage("dailyMinutes") private var minutes = 20
+    @State private var annotations = QuestionAnnotations()
     private var studiedToday: TimeInterval { StudyTime.today(events: model.events, live: clock.pendingInterval) }
     private var goalReached: Bool { studiedToday >= Double(minutes * 60) }
     private var moreAvailable: Bool { ((try? model.plannedTasks(minutes: minutes).isEmpty) == false) }
@@ -113,20 +114,23 @@ struct SessionView: View {
         switch entry.task {
         case .recall(let key):
             if let item = model.pack.item(key.itemID) {
-                RecallCard(item: item, skill: key.skill, previouslyAssisted: assisted, onAssistance: { assist(entry) }) {
+                RecallCard(item: item, skill: key.skill, showAnnotations: annotationBinding(for: entry),
+                           previouslyAssisted: assisted, onAssistance: { assist(entry) }) {
                     answer(entry, $0, $1)
                 }
             } else { missing }
         case .exercise(let id):
             if let exercise = model.pack.exercise(id), let sentence = model.pack.sentence(exercise.sentenceID) {
-                StructureCard(exercise: exercise, sentence: sentence, previouslyAssisted: assisted,
+                StructureCard(exercise: exercise, sentence: sentence, showAnnotations: annotationBinding(for: entry),
+                              previouslyAssisted: assisted,
                               onAssistance: { assist(entry) }, onSelection: { record(entry, $0, $1) }) {
                     answer(entry, $0, $1)
                 }
             } else { missing }
         case .reading(let id):
             if let reading = model.pack.readings.first(where: { $0.id == id }) {
-                ReadingCard(reading: reading, entryID: entry.id, previouslyAssisted: assisted,
+                ReadingCard(reading: reading, entryID: entry.id, showAnnotations: annotationBinding(for: entry),
+                            previouslyAssisted: assisted,
                             onAssistance: { assist(entry) })
             } else { missing }
         case .rule(let id):
@@ -134,6 +138,17 @@ struct SessionView: View {
                 RulePracticeCard(rule: rule, practiceSet: set, entryID: entry.id)
             } else { missing }
         }
+    }
+    private func annotationBinding(for entry: SessionEntry) -> Binding<Bool> {
+        Binding(get: {
+            guard model.checkpoint?.current?.id == entry.id else { return false }
+            let question = PracticeQuestionID(entryID: entry.id, questionIndex: model.checkpoint?.questionIndex ?? 0)
+            return annotations.isVisible(for: question)
+        }, set: { visible in
+            guard model.checkpoint?.current?.id == entry.id else { return }
+            let question = PracticeQuestionID(entryID: entry.id, questionIndex: model.checkpoint?.questionIndex ?? 0)
+            annotations.setVisible(visible, for: question)
+        })
     }
     private func leave() {
         model.perform { try clock.setVisible(false); model.speech.stop(); dismiss() }
@@ -159,6 +174,7 @@ private struct RecallCard: View {
     @EnvironmentObject private var model: AppModel
     let item: KnowledgeItem
     let skill: Skill
+    @Binding var showAnnotations: Bool
     let previouslyAssisted: Bool
     let onAssistance: () -> Void
     let onAnswer: (Int, Bool) -> Void
@@ -168,7 +184,6 @@ private struct RecallCard: View {
     @State private var revealed = false
     @State private var assisted = false
     @State private var typedCorrect: Bool?
-    @State private var showKatakanaReading = false
     @FocusState private var typing: Bool
     @ScaledMetric(relativeTo: .largeTitle) private var wordSize: CGFloat = 42
     private var needsAgain: Bool { assisted || previouslyAssisted || typedCorrect == false }
@@ -182,12 +197,12 @@ private struct RecallCard: View {
         guard revealed, senseContext == nil, let id = item.exampleSentenceIDs?.first else { return nil }
         return model.pack.sentence(id)
     }
-    private var isKatakana: Bool { ReadingAnnotations.isKatakana(item.text) }
     private var wordSegments: [RubySegment] {
         ReadingAnnotations.wordSegments(item)
     }
-    private var hasKatakana: Bool {
-        isKatakana || ReadingAnnotations.hasKatakana(in: (senseContext ?? readingContext)?.segments ?? [])
+    private var hasAnnotations: Bool {
+        ReadingAnnotations.hasReadings(in: wordSegments) ||
+            ReadingAnnotations.hasReadings(in: (senseContext ?? readingContext)?.segments ?? [])
     }
 
     var body: some View {
@@ -197,15 +212,13 @@ private struct RecallCard: View {
                     Text(skill.title).font(.caption.weight(.medium)).foregroundColor(.secondary)
                     if assisted || previouslyAssisted { AssistanceLabel() }
                     Spacer()
-                    if hasKatakana && !typing {
-                        KatakanaReadingControl(isOn: $showKatakanaReading) {
-                            if !revealed { onAssistance(); assisted = true }
-                        }
+                    if hasAnnotations && !typing {
+                        ReadingAnnotationControl(isOn: $showAnnotations)
                     }
                     Text(item.level).font(.caption).foregroundColor(.secondary)
                 }
-                if skill == .meaning || revealed || showKatakanaReading {
-                    RubyText(segments: wordSegments, showKatakanaReading: showKatakanaReading,
+                if skill == .meaning || revealed || showAnnotations {
+                    RubyText(segments: wordSegments, showReading: showAnnotations || (revealed && skill == .reading),
                              pointSize: compact ? 34 : 42)
                         .accessibilityIdentifier("study.wordReadingGuide")
                 } else {
@@ -215,10 +228,10 @@ private struct RecallCard: View {
                 if skill == .reading && !revealed, let cue = item.readingCue {
                     Text(cue).font(.subheadline).foregroundColor(.secondary)
                 }
-                if (skill == .meaning || revealed) && (!isKatakana || showKatakanaReading || revealed) {
+                if (skill == .meaning || revealed) && (showAnnotations || revealed) {
                     HStack(spacing: 8) {
                         VStack(alignment: .leading, spacing: 3) {
-                            if !isKatakana || showKatakanaReading {
+                            if showAnnotations || (revealed && skill == .reading) {
                                 Text(item.reading).font(.title3).foregroundColor(.secondary)
                                 if revealed, let alternatives = item.acceptedReadings, !alternatives.isEmpty {
                                     Text("也读作：" + alternatives.joined(separator: "、")).font(.caption).foregroundColor(.secondary)
@@ -231,7 +244,7 @@ private struct RecallCard: View {
                     }
                 }
                 if let context = senseContext {
-                    RubyText(segments: context.segments, showKatakanaReading: showKatakanaReading)
+                    RubyText(segments: context.segments, showReading: showAnnotations)
                         .accessibilityIdentifier("study.senseContext")
                         .accessibilityHint("根据例句回想这个用法的词义")
                     SpeechControls(speech: model.speech, title: "朗读例句", sourceID: "sentence:" + context.id,
@@ -242,7 +255,9 @@ private struct RecallCard: View {
                 }
                 if revealed {
                     Divider().padding(.vertical, 2)
-                    if let accents = item.pitchAccents, !accents.isEmpty { PitchAccentView(accents: accents) }
+                    if showAnnotations || skill == .reading, let accents = item.pitchAccents, !accents.isEmpty {
+                        PitchAccentView(accents: accents)
+                    }
                     Text(item.meaning).font(.title3.weight(.semibold)).fixedSize(horizontal: false, vertical: true)
                     Text(item.explanation).font(.callout).foregroundColor(.secondary).fixedSize(horizontal: false, vertical: true)
                     if let correct = typedCorrect {
@@ -251,7 +266,7 @@ private struct RecallCard: View {
                     }
                     if let context = readingContext {
                         Text(skill == .reading ? "放回句子里认读" : "放回句子里理解").font(.caption.weight(.medium)).foregroundColor(.secondary)
-                        RubyText(segments: context.segments, showKatakanaReading: showKatakanaReading, emphasizedItemID: item.id)
+                        RubyText(segments: context.segments, showReading: showAnnotations, emphasizedItemID: item.id)
                             .accessibilityIdentifier("study.readingContext")
                         SpeechControls(speech: model.speech, title: "朗读例句", sourceID: "sentence:" + context.id,
                             identifier: "study.exampleAudio") { SpeechText.sentence(context) }
@@ -294,6 +309,13 @@ private struct RecallCard: View {
                 }
             }
         }
+        .onAppear { recordAnnotationHelp() }
+        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
+    }
+    private func recordAnnotationHelp() {
+        if showAnnotations && hasAnnotations && !revealed {
+            onAssistance(); assisted = true
+        }
     }
     private func reveal(checkTyped: Bool = true) {
         typing = false
@@ -325,6 +347,7 @@ private struct StructureCard: View {
     @EnvironmentObject private var model: AppModel
     let exercise: Exercise
     let sentence: AnnotatedSentence
+    @Binding var showAnnotations: Bool
     let previouslyAssisted: Bool
     let onAssistance: () -> Void
     let onSelection: (Int, Bool) -> Void
@@ -333,7 +356,6 @@ private struct StructureCard: View {
     @State private var showHint = false
     @State private var selected: KnowledgeItem?
     @State private var choice: Int?
-    @State private var showKatakanaReading = false
     private var usedHelp: Bool { assisted || previouslyAssisted }
 
     var body: some View {
@@ -345,13 +367,12 @@ private struct StructureCard: View {
                     Text(exercise.transfer ? "换个句子试试" : "读懂句子").font(.caption.weight(.medium)).foregroundColor(.secondary)
                     if usedHelp { AssistanceLabel() }
                     Spacer()
-                    if ReadingAnnotations.hasKatakana(in: sentence.segments) {
-                        KatakanaReadingControl(isOn: $showKatakanaReading) {
-                            if choice == nil { onAssistance(); assisted = true }
-                        }
+                    if ReadingAnnotations.hasReadings(in: sentence.segments) {
+                        ReadingAnnotationControl(isOn: $showAnnotations)
                     }
                 }
-                RubyText(segments: sentence.segments, showKatakanaReading: showKatakanaReading) { lookup($0) }
+                RubyText(segments: sentence.segments, showReading: showAnnotations) { lookup($0) }
+                    .accessibilityIdentifier("study.sentence")
                 Text(exercise.prompt).font(.headline).fixedSize(horizontal: false, vertical: true)
                 HStack {
                     LookupMenu(sentenceIDs: [sentence.id]) { lookup($0) }
@@ -389,6 +410,13 @@ private struct StructureCard: View {
             }
         }
         .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
+        .onAppear { recordAnnotationHelp() }
+        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
+    }
+    private func recordAnnotationHelp() {
+        if showAnnotations && ReadingAnnotations.hasReadings(in: sentence.segments) && choice == nil {
+            onAssistance(); assisted = true
+        }
     }
     private func lookup(_ id: String) {
         if choice == nil { onAssistance(); assisted = true }
@@ -400,17 +428,16 @@ private struct ReadingCard: View {
     @EnvironmentObject private var model: AppModel
     let reading: ReadingPassage
     let entryID: UUID
+    @Binding var showAnnotations: Bool
     let previouslyAssisted: Bool
     let onAssistance: () -> Void
     @State private var assisted = false
-    @State private var showReading = false
-    @State private var showKatakanaReading = false
     @State private var selected: KnowledgeItem?
     @State private var choice: Int?
-    private var usedHelp: Bool { assisted || previouslyAssisted || showReading || showKatakanaReading }
-    private var hasKatakana: Bool {
+    private var usedHelp: Bool { assisted || previouslyAssisted }
+    private var hasAnnotations: Bool {
         reading.sentenceIDs.compactMap { model.pack.sentence($0) }.contains {
-            ReadingAnnotations.hasKatakana(in: $0.segments)
+            ReadingAnnotations.hasReadings(in: $0.segments)
         }
     }
     private var index: Int { model.checkpoint?.questionIndex ?? 0 }
@@ -424,21 +451,8 @@ private struct ReadingCard: View {
                 LookupMenu(sentenceIDs: reading.sentenceIDs) { lookup($0) }
             }.padding(.horizontal, 18).padding(.bottom, 8)
             HStack {
-                Text("假名注音").font(.caption).accessibilityHidden(true)
-                if !hasKatakana { Spacer() }
-                Toggle("假名注音", isOn: $showReading)
-                    .labelsHidden().tint(.accentColor)
-                    .fixedSize().frame(minHeight: 44)
-                    .accessibilityIdentifier("study.readingFurigana")
-                    .onChange(of: showReading) { enabled in
-                        if enabled { onAssistance(); assisted = true }
-                    }
-                if hasKatakana {
-                    Spacer(minLength: 12)
-                    KatakanaReadingControl(isOn: $showKatakanaReading) {
-                        onAssistance(); assisted = true
-                    }
-                }
+                if hasAnnotations { ReadingAnnotationControl(isOn: $showAnnotations, identifier: "study.readingFurigana") }
+                Spacer()
             }.frame(minHeight: 44).padding(.horizontal, 18).padding(.bottom, 4)
             let readiness = ReadingReadiness.assess(reading, pack: model.pack, knowledge: model.readingKnowledge)
             Text("实词覆盖 \(readiness.percentage)% · 待学 \(readiness.unfamiliarWords.count) 词")
@@ -467,8 +481,8 @@ private struct ReadingCard: View {
                                 .font(.caption).foregroundColor(.secondary)
                         }
                         ForEach(reading.sentenceIDs.compactMap { model.pack.sentence($0) }) { sentence in
-                            RubyText(segments: sentence.segments, showReading: showReading,
-                                showKatakanaReading: showKatakanaReading) { lookup($0) }
+                            RubyText(segments: sentence.segments, showReading: showAnnotations) { lookup($0) }
+                                .accessibilityIdentifier("study.readingSentence.\(sentence.id)")
                                 .background(choice != nil && reading.questions != nil && question.evidenceSentenceIDs.contains(sentence.id)
                                     ? Color.accentColor.opacity(0.08) : Color.clear)
                         }
@@ -515,8 +529,15 @@ private struct ReadingCard: View {
             }.background(Color(UIColor.systemBackground))
         }
         .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
-        .onChange(of: index) { _ in choice = nil }
+        .onAppear { recordAnnotationHelp() }
+        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
+        .onChange(of: index) { _ in choice = nil; recordAnnotationHelp() }
         .onDisappear { model.speech.stop() }
+    }
+    private func recordAnnotationHelp() {
+        // Reading the annotated passage during feedback can help later questions.
+        // Preserve that help without rewriting an answer already submitted.
+        if showAnnotations && hasAnnotations { onAssistance(); assisted = true }
     }
     private func lookup(_ id: String) {
         if choice == nil { onAssistance(); assisted = true }

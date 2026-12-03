@@ -59,6 +59,23 @@ def previous(path):
     return subprocess.check_output(['git', 'show', BASELINE + ':' + path], cwd=ROOT)
 
 
+@lru_cache(maxsize=1)
+def runtime_checkpoint():
+    if not (ROOT / 'content/source-checks/runtime-integration-0.22.json').exists():
+        return None
+    from check_runtime_integration import BASELINE as checkpoint, check_prior_changes as check_runtime
+    assert checkpoint == '22f3b0d52f6a89c95529ed60347fc5b3cf30ff60'
+    check_runtime()
+    return checkpoint
+
+
+def runtime_metadata(path):
+    checkpoint = runtime_checkpoint()
+    if checkpoint is None:
+        return (ROOT / path).read_bytes()
+    return subprocess.check_output(['git', 'show', checkpoint + ':' + path], cwd=ROOT)
+
+
 def source_path(name):
     paths = [ROOT / 'content' / folder / name for folder in ['authoring', 'staging']]
     assert sum(p.exists() for p in paths) == 1, ('Keep exactly one manuscript', name)
@@ -221,9 +238,9 @@ def source_review():
     for path, expected in metadata.items():
         actual = (ROOT / path).read_bytes()
         assert (json.loads(actual) == expected if registered else actual == previous(path)), path
-    assert (ROOT / '.github/workflows/build.yml').read_bytes() == (workflow if registered else previous('.github/workflows/build.yml'))
+    assert runtime_metadata('.github/workflows/build.yml') == (workflow if registered else previous('.github/workflows/build.yml'))
     for path in ['Version.xcconfig', 'content/manifest.json']:
-        assert (ROOT / path).read_bytes() == previous(path), path
+        assert runtime_metadata(path) == previous(path), path
     runtime = (ROOT / RESOURCE).read_bytes()
     assert (json.loads(runtime) == index if registered else runtime == previous(RESOURCE)), 'Runtime differs from exact degree reconstruction'
     report = json.loads(previous(LEGACY_REPORT))
@@ -243,6 +260,9 @@ def check_sources():
 
 
 def check_prior_changes(current=None):
+    if (ROOT / 'content/source-checks/runtime-integration-0.22.json').exists():
+        from check_runtime_integration import check_prior_changes as check_runtime
+        check_runtime()
     expected, batches, combined, summary = source_review()
     assert summary['registered'] is True
     actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())

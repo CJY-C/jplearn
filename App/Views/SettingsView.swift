@@ -20,7 +20,7 @@ struct SettingsView: View {
     @AppStorage("dailyMinutes") private var minutes = 20
     @AppStorage("dailyNewWords") private var dailyNewWords = 10
     @AppStorage("showRomaji") private var showRomaji = false
-    @AppStorage("showFurigana") private var showFurigana = true
+    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     @AppStorage("voiceID") private var voiceID = ""
     @State private var selectFolder = false
     @State private var importFile = false
@@ -41,8 +41,11 @@ struct SettingsView: View {
                     .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("日语显示")) {
-                Toggle("查阅时显示注音", isOn: $showFurigana)
+                Toggle("查阅时显示假名注音", isOn: $showAnnotations)
+                    .accessibilityIdentifier("settings.furigana")
                 Toggle("显示罗马音辅助", isOn: $showRomaji)
+                Text("资料、课程例句和阅读预览记住查阅选择。练习每题默认关闭注音，手动打开后下一题自动关闭；已用辅助的记录保留，读音题揭晓后仍显示正确读音。")
+                    .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("系统日语朗读")) {
                 Picker("声音", selection: $voiceID) {
@@ -84,17 +87,29 @@ struct SettingsView: View {
                     model.perform { backup = BackupDocument(data: try model.exportBackup()); exportFile = true }
                 }
                 Button("合并备份") { importFile = true }
+                Text("学习记录和设置另有本机恢复副本，覆盖更新后自动核对。卸载会删除本机副本；导出的学习备份可用于之后恢复记录。")
+                    .font(.caption).foregroundColor(.secondary)
                 Text("合并会保留本机学习记录，重复记录只计入一次。备份包含笔记与收藏。")
                     .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("关于")) {
-                Text("日语拾阶 · \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")")
+                let installed = InstalledBuild(info: Bundle.main.infoDictionary ?? [:])
+                Text("日语拾阶 · " + installed.displayName)
+                    .accessibilityIdentifier("settings.installedVersion")
+                if let revision = installed.shortRevision {
+                    Text("构建 " + revision).font(.caption).foregroundColor(.secondary)
+                }
+                Text("已保存 \(model.events.count) 条本机记录")
+                    .font(.caption).foregroundColor(.secondary)
+                Text("更新后可将此处的版本与构建号和下载页面核对。")
+                    .font(.caption).foregroundColor(.secondary)
                 Text("课程 \(model.pack.version) · \(model.pack.wordCount) 个词 · \(model.pack.lessons.count) 个单元")
                     .font(.callout).foregroundColor(.secondary)
                 Text(model.pack.notice).font(.caption).foregroundColor(.secondary)
                 NavigationLink("学习方法与参考资料", destination: AboutView())
             }
         }
+        .onDisappear { model.perform { try model.flushRecovery() } }
         .navigationTitle("设置").navigationBarTitleDisplayMode(.inline)
         .onAppear { voiceChoices = model.speech.voiceOptions }
         .onChange(of: scenePhase) { phase in
