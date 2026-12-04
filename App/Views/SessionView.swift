@@ -139,15 +139,17 @@ struct SessionView: View {
             } else { missing }
         }
     }
+    private var currentPracticeQuestion: PracticeQuestionID? {
+        guard let checkpoint = model.checkpoint, let entry = checkpoint.current else { return nil }
+        return PracticeQuestionID(entryID: entry.id, questionIndex: checkpoint.questionIndex ?? 0)
+    }
     private func annotationBinding(for entry: SessionEntry) -> Binding<Bool> {
-        Binding(get: {
-            guard model.checkpoint?.current?.id == entry.id else { return false }
-            let question = PracticeQuestionID(entryID: entry.id, questionIndex: model.checkpoint?.questionIndex ?? 0)
-            return annotations.isVisible(for: question)
-        }, set: { visible in
-            guard model.checkpoint?.current?.id == entry.id else { return }
-            let question = PracticeQuestionID(entryID: entry.id, questionIndex: model.checkpoint?.questionIndex ?? 0)
-            annotations.setVisible(visible, for: question)
+        let question = PracticeQuestionID(entryID: entry.id, questionIndex: model.checkpoint?.questionIndex ?? 0)
+        // Read State while building the card so SwiftUI tracks the visible value.
+        // Both closures belong to this rendered question, even after advancing.
+        let visible = annotations.isVisible(for: question)
+        return Binding(get: { visible }, set: { visible in
+            annotations.setVisible(visible, for: question, currentQuestion: currentPracticeQuestion)
         })
     }
     private func leave() {

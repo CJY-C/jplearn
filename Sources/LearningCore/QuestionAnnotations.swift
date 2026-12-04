@@ -23,4 +23,11 @@ public struct QuestionAnnotations {
     public mutating func setVisible(_ visible: Bool, for question: PracticeQuestionID) {
         visibleQuestion = visible ? question : nil
     }
+
+    /// Ignore callbacks from a control that still belongs to an earlier question.
+    public mutating func setVisible(_ visible: Bool, for question: PracticeQuestionID,
+                                    currentQuestion: PracticeQuestionID?) {
+        guard question == currentQuestion else { return }
+        setVisible(visible, for: question)
+    }
 }
