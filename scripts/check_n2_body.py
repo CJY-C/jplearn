@@ -55,6 +55,27 @@ def source_path(name):
     return next(p for p in paths if p.exists())
 
 
+def continuation_checkpoint(resource=None,workflow=None):
+    if not (ROOT/'content/source-checks/n2-continuation-chapter.json').exists():return None
+    from check_n2_continuation import BASELINE as checkpoint, check_prior_changes as check_continuation
+    assert checkpoint=='a6c9329a06fb6a98fe735e83f34273e765422784'
+    # Validate the live successor, including caller-supplied mutations, before
+    # inspecting this chapter's historical registration checkpoint.
+    check_continuation(resource=resource,workflow=workflow)
+    return checkpoint
+
+
+@lru_cache(maxsize=None)
+def checkpoint_bytes(checkpoint,path):
+    return subprocess.check_output(['git','show',checkpoint+':'+path],cwd=ROOT)
+
+
+def body_metadata(path):
+    if (ROOT/'content/source-checks/n2-continuation-chapter.json').exists():
+        return checkpoint_bytes('a6c9329a06fb6a98fe735e83f34273e765422784',path)
+    return (ROOT/path).read_bytes()
+
+
 def expected_manifest():
     manifest=json.loads(previous('content/manuscripts.json'))
     manifest['entries'] += ENTRIES
@@ -244,30 +265,32 @@ def check_history(registered):
     assert sha(json.dumps(hashes,sort_keys=True).encode())==review['previousAuthoringIndexSHA256']
     for name,data in archived_content().items():
         if registered and name in ['content/manuscripts.json',LEGACY]:continue
-        assert (ROOT/name).read_bytes()==data, ('Historical content changed',name)
+        assert body_metadata(name)==data, ('Historical content changed',name)
     assert {n:sha(source_path(n).read_bytes()) for n in FILES}==review['manuscriptsSHA256']
     assert all(source_path(n).parent==ROOT/'content'/('authoring' if registered else 'staging') for n in FILES)
     return len(archived_content())
 
 
 def check_sources():
+    continuation_checkpoint()
     index,batches,combined,summary=source_review()
     check_history(summary['registered'])
     return summary
 
 
 def check_prior_changes(resource=None,workflow=None):
+    checkpoint=continuation_checkpoint(resource=resource,workflow=workflow)
     index,batches,combined,summary=source_review()
     assert summary['registered'] is True
     count=check_history(True)
-    actual=(ROOT/RESOURCE).read_bytes() if resource is None else resource
+    actual=body_metadata(RESOURCE) if checkpoint is not None or resource is None else resource
     assert json.loads(actual)==index, 'Body vocabulary or historical course differs from reconstruction'
     assert (ROOT/'Version.xcconfig').read_bytes()==previous('Version.xcconfig')
-    actual_workflow=(ROOT/'.github/workflows/build.yml').read_bytes() if workflow is None else workflow
+    actual_workflow=body_metadata('.github/workflows/build.yml') if checkpoint is not None or workflow is None else workflow
     assert actual_workflow==expected_workflow(), 'Body content and existing native checks must remain'
-    assert json.loads((ROOT/'content/manuscripts.json').read_text())==expected_manifest()
-    report=json.loads(previous(LEGACY));report['runtimeResourceSHA256']=sha((ROOT/RESOURCE).read_bytes())
-    assert json.loads((ROOT/LEGACY).read_text())==report
+    assert json.loads(body_metadata('content/manuscripts.json'))==expected_manifest()
+    report=json.loads(previous(LEGACY));report['runtimeResourceSHA256']=sha(body_metadata(RESOURCE))
+    assert json.loads(body_metadata(LEGACY))==report
     assert json.loads((ROOT/LEDGER).read_text())==expected_ledger()
     for entry,batch in zip(ENTRIES,batches):
         assert json.loads((ROOT/'content/batches'/entry['batch']).read_text())==batch

@@ -1,0 +1,159 @@
+{
+  "registered": true,
+  "baselineCommit": "a6c9329a06fb6a98fe735e83f34273e765422784",
+  "baselineResourceSHA256": "1dec96a0c4cc95c1225a36a8b94ac30dceea560bbece406aa1f8bc74ba82c30b",
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "newWordRootCredit": 0,
+  "copiedSourceExamples": false,
+  "manuscriptsSHA256": {
+    "n2-continuation-and-intent.tsv": "578f278a691ff813ce8ce801591b0f7077dcc02462081b260ab959889cbfeda6",
+    "n2-continuation-readings.tsv": "ffe1ce2a2920c36beba0c5bccb4c15b914acaeb9b9f56b9bd8d4b274af2941da"
+  },
+  "referencesSHA256": "566adef27aa94f8be4808697b8525bd7eebf2381661458e3f145de9d2871e02d",
+  "annotatedOccurrences": 1308,
+  "unknownOccurrences": 0,
+  "previousAuthoringFilesChecked": 130,
+  "previousAuthoringIndexSHA256": "5ef3a5ecc4e17c3d1677ccf3f9dd7e9d1d5c83a49debb52d1423d0621d1c3697",
+  "oldHeldoutReadingsProtected": 85,
+  "fragmentCharacters": 20,
+  "acrossBlockBoundaries": true,
+  "criticalSenseBindings": [
+    {
+      "sentenceID": "sgn2i001c",
+      "surface": "止",
+      "itemID": "v0320",
+      "reason": "停止水流，非放弃行为"
+    },
+    {
+      "sentenceID": "sgn2i004e",
+      "surface": "十分",
+      "itemID": "vn4o008",
+      "reason": "充分程度，非十分钟"
+    },
+    {
+      "sentenceID": "sgn2i005e",
+      "surface": "初",
+      "itemID": "vn5358",
+      "reason": "起初，非首次经历"
+    },
+    {
+      "sentenceID": "sgn2i004b",
+      "surface": "得",
+      "itemID": "vn3e019",
+      "reason": "获得经验"
+    },
+    {
+      "sentenceID": "rn2801sd",
+      "surface": "表",
+      "itemID": "vn4o006",
+      "reason": "检查表格，非表面"
+    },
+    {
+      "sentenceID": "rn2801sd",
+      "surface": "聞",
+      "itemID": "vn5054",
+      "reason": "听起来，非主动听取"
+    },
+    {
+      "sentenceID": "rn2801se",
+      "surface": "付",
+      "itemID": "vn3i084",
+      "reason": "添加说明，非物理粘贴"
+    },
+    {
+      "sentenceID": "rn2802sb",
+      "surface": "まとめ",
+      "itemID": "vn4r001",
+      "reason": "整理方案内容，非物理归拢或统一处理时间"
+    },
+    {
+      "sentenceID": "rn2803se",
+      "surface": "点",
+      "itemID": "vn3a101",
+      "reason": "客人问到的要点，非分数"
+    },
+    {
+      "sentenceID": "rn2803sf",
+      "surface": "他",
+      "itemID": "vn5128",
+      "reason": "其他人"
+    },
+    {
+      "sentenceID": "rn2806sa",
+      "surface": "開",
+      "itemID": "vn4o002",
+      "reason": "举行会议，非展开书本或文件"
+    },
+    {
+      "sentenceID": "rn2806se",
+      "surface": "働",
+      "itemID": "vn3i082",
+      "reason": "句子的作用功能"
+    },
+    {
+      "sentenceID": "rn2807sd",
+      "surface": "受け取",
+      "itemID": "vn6157",
+      "reason": "领取钥匙，非解释话语"
+    },
+    {
+      "sentenceID": "rn2807sd",
+      "surface": "抱",
+      "itemID": "vn4855",
+      "reason": "实际抱着货物"
+    },
+    {
+      "sentenceID": "rn2808sf",
+      "surface": "近",
+      "itemID": "vn6206",
+      "reason": "时刻临近的动词，非近い的无条件派生"
+    },
+    {
+      "sentenceID": "rn2808se",
+      "surface": "禁止",
+      "itemID": "vn3e032",
+      "reason": "禁止整理这一解释被否定"
+    }
+  ],
+  "forbiddenSenseBindings": [
+    {
+      "sentenceID": "sgn2i004e",
+      "itemID": "vn5031"
+    },
+    {
+      "sentenceID": "rn2801sd",
+      "itemID": "vn6200"
+    },
+    {
+      "sentenceID": "rn2801se",
+      "itemID": "vn4q001"
+    },
+    {
+      "sentenceID": "rn2802sb",
+      "itemID": "vn3n007"
+    },
+    {
+      "sentenceID": "rn2802sb",
+      "itemID": "vn4r002"
+    },
+    {
+      "sentenceID": "rn2803se",
+      "itemID": "vn3a133"
+    },
+    {
+      "sentenceID": "rn2806sa",
+      "itemID": "vn4o003"
+    },
+    {
+      "sentenceID": "rn2807sd",
+      "itemID": "vn3g010"
+    }
+  ],
+  "scopeNotes": [
+    "极深心理状态与完遂分开理解，常规接续共用，不按每个组合建立新词根。",
+    "数字二与单位時間分别连接既有知识，一枚亦复用一与枚，不加入虚假的二時間／一枚新词根。",
+    "0陌生指显式标注出现，不声称自动分词完整或学习者已经掌握。",
+    "N3仍可能存在参考表词汇未收录，既有门槛达标不等于逐项官方词表穷尽。"
+  ]
+}
