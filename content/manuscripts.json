@@ -620,6 +620,21 @@
       "kind": "reading",
       "source": "n2-restriction-and-exceptions-readings.tsv",
       "batch": "124-n2-restriction-and-exceptions-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n3-nature-prerequisites.tsv",
+      "batch": "125-n3-nature-prerequisites.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-nature-prerequisites.tsv",
+      "batch": "126-n2-nature-prerequisites.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-nature-and-materials.tsv",
+      "batch": "127-n2-nature-and-materials.json"
     }
   ],
   "vocabularySnapshots": [
@@ -630,6 +645,10 @@
     {
       "throughSource": "n2-honorific-relations-readings.tsv",
       "wordSourcesThrough": "n2-time-reading-words.tsv"
+    },
+    {
+      "throughSource": "n2-restriction-and-exceptions-readings.tsv",
+      "wordSourcesThrough": "n2-restriction-reading-words.tsv"
     }
   ]
 }

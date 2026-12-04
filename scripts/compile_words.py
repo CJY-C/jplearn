@@ -12,6 +12,7 @@ R: word id, register or politeness label.
 G: word id, canonical word id (an additional, independently trained sense).
 J: word id, checked JMdict entry number, source locator. Explicitly allows an
    additional sense to use a different written form from its canonical word.
+B: word id, additional checked source id, locator (e.g. a scientific usage note).
 This compiler never manufactures sentences or translates source material.
 """
 import argparse
@@ -27,6 +28,7 @@ from word_links import kana, validate_lexemes, word_lookup
 def compile_manuscript(path, pack):
     lessons, words, examples, alternatives, cues, notes, registers, owners = {}, {}, {}, {}, {}, {}, {}, {}
     identities = {}
+    checked_sources = {}
     level, has_header = "N5", False
     for number, line in enumerate(path.read_text().splitlines(), 1):
         if not line or line.startswith("#"): continue
@@ -75,10 +77,16 @@ def compile_manuscript(path, pack):
                 _, wid, entry, locator = fields
                 assert wid not in identities and int(entry) > 0 and locator
                 identities[wid] = (int(entry), locator)
-            else: raise ValueError("expected H, L, W, E, A, D, N, R, G or J")
+            elif fields[0] == "B":
+                _, wid, source, locator = fields
+                assert locator and source in {r['id'] for r in pack['references']}, 'Unknown or empty checked source'
+                sources = checked_sources.setdefault(wid, {})
+                assert source not in sources, 'Duplicate checked source for word'
+                sources[source] = locator
+            else: raise ValueError("expected H, L, W, E, A, D, N, R, G, J or B")
         except (ValueError, AssertionError) as error:
             raise ValueError(f"{path}:{number}: {error}") from error
-    assert all(wid in words for wid, _ in examples) and (set(alternatives) | set(cues) | set(notes) | set(registers) | set(owners) | set(identities)) <= words.keys()
+    assert all(wid in words for wid, _ in examples) and (set(alternatives) | set(cues) | set(notes) | set(registers) | set(owners) | set(identities) | set(checked_sources)) <= words.keys()
     indexed = [w for w in pack["items"] if w["kind"] == "word" and w["id"] not in words]
     for word in words.values():
         if word["id"] in alternatives:
@@ -131,6 +139,10 @@ def compile_manuscript(path, pack):
             batch["items"][-1]["citations"] = batch["items"][-1]["citations"] + [
                 dict(sourceID="jmdict", locator=f"JMdict entry {entry}；{locator}", status="sourceChecked")]
         if wid in notes: batch["items"][-1]["explanation"] += "\n" + notes[wid]
+        for source, locator in checked_sources.get(wid, {}).items():
+            if source not in batch['items'][-1]['sourceIDs']:
+                batch['items'][-1]['sourceIDs'].append(source)
+            batch['items'][-1]['citations'].append(dict(sourceID=source, locator=locator, status='sourceChecked'))
         if wid in owners:
             batch["items"][-1]["lexemeID"] = owners[wid]
             batch["items"][-1]["prerequisiteIDs"] = [owners[wid]]
