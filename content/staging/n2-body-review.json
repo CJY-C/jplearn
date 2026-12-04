@@ -1,0 +1,6988 @@
+{
+  "status": "Registered body/health vocabulary; selected primary senses and reading constraints checked; independent review0",
+  "registered": true,
+  "baselineCommit": "a0e99f17b6c6f93c8621e190e137db7cd5671a25",
+  "baselineResourceSHA256": "6d97748d357f7dc67bdd01d668a532175a0d8c3aadbb77b2c30b72674b2bcbfe",
+  "previousAuthoringFilesChecked": 128,
+  "previousAuthoringIndexSHA256": "3135b4db3ab064d5b15b9e06c86152e0a824fa3341a5abedb53d085fcc9a3676",
+  "manuscriptsSHA256": {
+    "n3-body-prerequisites.tsv": "91e17617491930c045bccec0a64065ae166c560ff959531dae5a6d4bf929c35a",
+    "n2-body-and-perception.tsv": "f9950d42c91375820c46a7a2cb1476213639ddebdfa160dd5afe1097bb8e7e34"
+  },
+  "dictionary": {
+    "id": "jmdict",
+    "distributionDate": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36",
+    "license": "EDRDG JMdict attribution in existing catalog"
+  },
+  "dictionaryEntries": {
+    "1126040": {
+      "entryID": 1126040,
+      "spellings": [],
+      "readings": [
+        {
+          "reading": "ポンプ",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "gai1"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "pump",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1159730": {
+      "entryID": 1159730,
+      "spellings": [
+        {
+          "text": "医院",
+          "information": [],
+          "priorities": [
+            "news1",
+            "nf12"
+          ]
+        },
+        {
+          "text": "醫院",
+          "information": [
+            "search-only kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "いいん",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "news1",
+            "nf12"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "doctor's office",
+              "type": null
+            },
+            {
+              "text": "doctor's surgery",
+              "type": null
+            },
+            {
+              "text": "clinic",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1203380": {
+      "entryID": 1203380,
+      "spellings": [
+        {
+          "text": "外科",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf07"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "げか",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf07"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "surgery (branch of medicine)",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "department of surgery",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1214030": {
+      "entryID": 1214030,
+      "spellings": [
+        {
+          "text": "看病",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf22"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "かんびょう",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf22"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "nursing (a patient)",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1228100": {
+      "entryID": 1228100,
+      "spellings": [
+        {
+          "text": "休養",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf13"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "きゅうよう",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf13"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "rest",
+              "type": null
+            },
+            {
+              "text": "relaxation",
+              "type": null
+            },
+            {
+              "text": "recreation",
+              "type": null
+            },
+            {
+              "text": "recuperation",
+              "type": null
+            },
+            {
+              "text": "convalescence",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1303480": {
+      "entryID": 1303480,
+      "spellings": [
+        {
+          "text": "散らばる",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf43"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "ちらばる",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf43"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ru' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to be scattered about",
+              "type": null
+            },
+            {
+              "text": "to disperse",
+              "type": null
+            },
+            {
+              "text": "to be littered (with)",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1327770": {
+      "entryID": 1327770,
+      "spellings": [
+        {
+          "text": "手首",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf19"
+          ]
+        },
+        {
+          "text": "手頸",
+          "information": [
+            "rarely used kanji form"
+          ],
+          "priorities": []
+        },
+        {
+          "text": "手頚",
+          "information": [
+            "search-only kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "てくび",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf19"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "wrist",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1341340": {
+      "entryID": 1341340,
+      "spellings": [
+        {
+          "text": "循環",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf11"
+          ]
+        },
+        {
+          "text": "循還",
+          "information": [
+            "search-only kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "じゅんかん",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf11"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "circulation",
+              "type": null
+            },
+            {
+              "text": "rotation",
+              "type": null
+            },
+            {
+              "text": "cycle",
+              "type": null
+            },
+            {
+              "text": "loop",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1350140": {
+      "entryID": 1350140,
+      "spellings": [
+        {
+          "text": "消化",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf12"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "しょうか",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf12"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "digestion (of food)",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "digestion (of information)",
+              "type": null
+            },
+            {
+              "text": "assimilation",
+              "type": null
+            },
+            {
+              "text": "thorough understanding",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "consumption",
+              "type": null
+            },
+            {
+              "text": "absorption",
+              "type": null
+            },
+            {
+              "text": "using up",
+              "type": null
+            },
+            {
+              "text": "meeting (e.g. a quota)",
+              "type": null
+            },
+            {
+              "text": "completion",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 4,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "archaic"
+          ],
+          "dialect": [],
+          "notes": [
+            "orig. meaning"
+          ],
+          "glosses": [
+            {
+              "text": "losing one's form and turning into something else",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1350270": {
+      "entryID": 1350270,
+      "spellings": [
+        {
+          "text": "消毒",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf19"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "しょうどく",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf19"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "disinfection",
+              "type": null
+            },
+            {
+              "text": "sterilization",
+              "type": null
+            },
+            {
+              "text": "sterilisation",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1365480": {
+      "entryID": 1365480,
+      "spellings": [
+        {
+          "text": "診断",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf05"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "しんだん",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf05"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "diagnosis",
+              "type": null
+            },
+            {
+              "text": "medical examination",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1378320": {
+      "entryID": 1378320,
+      "spellings": [
+        {
+          "text": "清掃",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf09"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "せいそう",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf09"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "cleaning",
+              "type": null
+            },
+            {
+              "text": "clean-up",
+              "type": null
+            },
+            {
+              "text": "garbage collection",
+              "type": null
+            },
+            {
+              "text": "scavenging",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1391070": {
+      "entryID": 1391070,
+      "spellings": [
+        {
+          "text": "洗面所",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf28"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "せんめんじょ",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf28"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "washroom",
+              "type": null
+            },
+            {
+              "text": "bathroom",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1409580": {
+      "entryID": 1409580,
+      "spellings": [
+        {
+          "text": "体操",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf07"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "たいそう",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf07"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "gymnastics",
+              "type": null
+            },
+            {
+              "text": "physical exercises",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "abbreviation"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "artistic gymnastics",
+              "type": null
+            },
+            {
+              "text": "gymnastics competition",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "obsolete term"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "physical education (class)",
+              "type": null
+            },
+            {
+              "text": "PE",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1426370": {
+      "entryID": 1426370,
+      "spellings": [
+        {
+          "text": "昼寝",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf22"
+          ]
+        },
+        {
+          "text": "昼寐",
+          "information": [
+            "search-only kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "ひるね",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf22"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "(afternoon) nap",
+              "type": null
+            },
+            {
+              "text": "sleeping during the day",
+              "type": null
+            },
+            {
+              "text": "siesta",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1442110": {
+      "entryID": 1442110,
+      "spellings": [
+        {
+          "text": "伝染",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf35"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "でんせん",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf35"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "contagion",
+              "type": null
+            },
+            {
+              "text": "infection",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1457830": {
+      "entryID": 1457830,
+      "spellings": [
+        {
+          "text": "内科",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf11"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "ないか",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf11"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "internal medicine",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "department of internal medicine",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1487380": {
+      "entryID": 1487380,
+      "spellings": [
+        {
+          "text": "肘",
+          "information": [],
+          "priorities": [
+            "ichi1"
+          ]
+        },
+        {
+          "text": "肱",
+          "information": [
+            "rarely used kanji form"
+          ],
+          "priorities": []
+        },
+        {
+          "text": "臂",
+          "information": [
+            "rarely used kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "ひじ",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1"
+          ]
+        },
+        {
+          "reading": "ヒジ",
+          "restrictions": [],
+          "information": [],
+          "priorities": []
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "elbow",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1492160": {
+      "entryID": 1492160,
+      "spellings": [
+        {
+          "text": "不潔",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf30"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "ふけつ",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf30"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "adjectival nouns or quasi-adjectives (keiyodoshi)",
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "unclean",
+              "type": null
+            },
+            {
+              "text": "dirty",
+              "type": null
+            },
+            {
+              "text": "unsanitary",
+              "type": null
+            },
+            {
+              "text": "filthy",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "adjectival nouns or quasi-adjectives (keiyodoshi)",
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "indecent",
+              "type": null
+            },
+            {
+              "text": "dirty (story, money, etc.)",
+              "type": null
+            },
+            {
+              "text": "obscene",
+              "type": null
+            },
+            {
+              "text": "immoral",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1513410": {
+      "entryID": 1513410,
+      "spellings": [
+        {
+          "text": "保健",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf04"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "ほけん",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf04"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "preservation of health",
+              "type": null
+            },
+            {
+              "text": "hygiene",
+              "type": null
+            },
+            {
+              "text": "sanitation",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "health education (school subject)",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1538250": {
+      "entryID": 1538250,
+      "spellings": [
+        {
+          "text": "薬指",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf38"
+          ]
+        },
+        {
+          "text": "くすり指",
+          "information": [
+            "search-only kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "くすりゆび",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf38"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "ring finger",
+              "type": null
+            },
+            {
+              "text": "third finger",
+              "type": null
+            },
+            {
+              "text": "fourth finger (esp. in piano-playing)",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "fourth toe",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1538280": {
+      "entryID": 1538280,
+      "spellings": [
+        {
+          "text": "薬品",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf10"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "やくひん",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf10"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "medicine",
+              "type": null
+            },
+            {
+              "text": "drug",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "chemical (agent)",
+              "type": null
+            },
+            {
+              "text": "chemicals",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1552140": {
+      "entryID": 1552140,
+      "spellings": [
+        {
+          "text": "流れる",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf47"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "ながれる",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf47"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to stream",
+              "type": null
+            },
+            {
+              "text": "to flow (liquid, time, etc.)",
+              "type": null
+            },
+            {
+              "text": "to run (ink)",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to be washed away",
+              "type": null
+            },
+            {
+              "text": "to be carried",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to drift",
+              "type": null
+            },
+            {
+              "text": "to float (e.g. clouds)",
+              "type": null
+            },
+            {
+              "text": "to wander",
+              "type": null
+            },
+            {
+              "text": "to stray",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 4,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to sweep (e.g. rumour, fire)",
+              "type": null
+            },
+            {
+              "text": "to spread",
+              "type": null
+            },
+            {
+              "text": "to circulate",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 5,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to be heard (e.g. music)",
+              "type": null
+            },
+            {
+              "text": "to be played",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 6,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to lapse (e.g. into indolence, despair)",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 7,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to pass",
+              "type": null
+            },
+            {
+              "text": "to elapse",
+              "type": null
+            },
+            {
+              "text": "to be transmitted",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 8,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to be called off",
+              "type": null
+            },
+            {
+              "text": "to be forfeited",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 9,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to disappear",
+              "type": null
+            },
+            {
+              "text": "to be removed",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1569570": {
+      "entryID": 1569570,
+      "spellings": [
+        {
+          "text": "痒い",
+          "information": [],
+          "priorities": [
+            "ichi1"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "かゆい",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1"
+          ]
+        },
+        {
+          "reading": "かいい",
+          "restrictions": [],
+          "information": [],
+          "priorities": []
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "adjective (keiyoushi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "word usually written using kana alone"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "itchy",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1569920": {
+      "entryID": 1569920,
+      "spellings": [
+        {
+          "text": "瞼",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf44"
+          ]
+        },
+        {
+          "text": "目蓋",
+          "information": [
+            "rarely used kanji form"
+          ],
+          "priorities": []
+        },
+        {
+          "text": "眼蓋",
+          "information": [
+            "search-only kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "まぶた",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf44"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "word usually written using kana alone"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "eyelid",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1577310": {
+      "entryID": 1577310,
+      "spellings": [
+        {
+          "text": "火傷",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf33"
+          ]
+        },
+        {
+          "text": "熱傷",
+          "information": [
+            "search-only kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "やけど",
+          "restrictions": [],
+          "information": [
+            "gikun (meaning as reading) or jukujikun (special kanji reading)"
+          ],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf33"
+          ]
+        },
+        {
+          "reading": "ヤケド",
+          "restrictions": [],
+          "information": [
+            "search-only kana form"
+          ],
+          "priorities": []
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "word usually written using kana alone"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "burn",
+              "type": null
+            },
+            {
+              "text": "scald",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "word usually written using kana alone"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "getting one's fingers burned (e.g. poor investment, mixing with the wrong people)",
+              "type": "fig"
+            }
+          ]
+        }
+      ]
+    },
+    "1577650": {
+      "entryID": 1577650,
+      "spellings": [
+        {
+          "text": "管",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf03"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "かん",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf03"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "pipe",
+              "type": null
+            },
+            {
+              "text": "tube",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "wind instrument",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [
+            "anatomy"
+          ],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "vessel",
+              "type": null
+            },
+            {
+              "text": "duct",
+              "type": null
+            },
+            {
+              "text": "tract",
+              "type": null
+            },
+            {
+              "text": "canal",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 4,
+          "pos": [
+            "counter"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "counter for tube-shaped objects",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1580310": {
+      "entryID": 1580310,
+      "spellings": [
+        {
+          "text": "消耗",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf24"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "しょうもう",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news1",
+            "nf24"
+          ]
+        },
+        {
+          "reading": "しょうこう",
+          "restrictions": [],
+          "information": [],
+          "priorities": []
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "exhaustion",
+              "type": null
+            },
+            {
+              "text": "consumption",
+              "type": null
+            },
+            {
+              "text": "using up",
+              "type": null
+            },
+            {
+              "text": "dissipation",
+              "type": null
+            },
+            {
+              "text": "waste",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "1603360": {
+      "entryID": 1603360,
+      "spellings": [
+        {
+          "text": "包帯",
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf26"
+          ]
+        },
+        {
+          "text": "繃帯",
+          "information": [
+            "rarely used kanji form"
+          ],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "ほうたい",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1",
+            "news2",
+            "nf26"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "bandage",
+              "type": null
+            },
+            {
+              "text": "dressing",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "2859761": {
+      "entryID": 2859761,
+      "spellings": [
+        {
+          "text": "火傷",
+          "information": [],
+          "priorities": []
+        }
+      ],
+      "readings": [
+        {
+          "reading": "かしょう",
+          "restrictions": [],
+          "information": [],
+          "priorities": []
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "burn",
+              "type": null
+            },
+            {
+              "text": "scald",
+              "type": null
+            }
+          ]
+        }
+      ]
+    },
+    "2868440": {
+      "entryID": 2868440,
+      "spellings": [
+        {
+          "text": "管",
+          "information": [],
+          "priorities": [
+            "ichi1"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "reading": "くだ",
+          "restrictions": [],
+          "information": [],
+          "priorities": [
+            "ichi1"
+          ]
+        }
+      ],
+      "senses": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "pipe",
+              "type": null
+            },
+            {
+              "text": "tube",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "bobbin (in a shuttle or spinning wheel)",
+              "type": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "levelReference": {
+    "id": "openjlpt",
+    "commit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+    "scope": "Secondary community tags only. Project reading prerequisites retain different or missing community levels; no N2 quota credit.",
+    "filesSHA256": {
+      "n5.json": "cbb221c9a3a92108fcd02fb088d9afacc70bc8c96570d5730425de0a49dad5f3",
+      "n4.json": "b38512a6dc1e06a3615f377b3e58184c4a85b6f769c2e3f58f2a4ef0e1810927",
+      "n3.json": "17ca6bcbba9d212c3c9d38c38cecc2adef0fd8718cb7157bb48dd9d3a1724948",
+      "n2.json": "4c7053d1b61f71ca4004252cafdf89439c65531900e7bab6c53078802acf3c5b",
+      "n1.json": "09325eb676ec26044e9019afb5ddd460a394a0d8cb51b0b34d30d03124c131ff"
+    }
+  },
+  "wordEntries": [
+    {
+      "itemID": "vn2p001",
+      "text": "痒い",
+      "primaryReading": "かゆい",
+      "acceptedReadings": [
+        "かいい"
+      ],
+      "readingSources": [
+        {
+          "reading": "かゆい",
+          "entryID": 1569570,
+          "senseOrdinals": [
+            1
+          ]
+        },
+        {
+          "reading": "かいい",
+          "entryID": 1569570,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "痒、发痒",
+      "authoredPartOfSpeech": "い形容词",
+      "authoredDistractors": [
+        "疼痛、刺痛",
+        "麻木、没有知觉"
+      ],
+      "entryID": 1569570,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "adjective (keiyoushi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "word usually written using kana alone"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "itchy",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1569570,
+        "spellings": [
+          {
+            "text": "痒い",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かゆい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "reading": "かいい",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adjective (keiyoushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "word usually written using kana alone"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "itchy",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "bbd1639a14",
+          "word": "かゆい",
+          "reading": "かゆい",
+          "level": "N2",
+          "pos": [
+            "adj-i"
+          ],
+          "jmdict_id": 1569570
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "本组以かゆい为主要读音，词典另载かいい也接受，不另设词卡；常见假名写法かゆい与痒い属于同一词。"
+    },
+    {
+      "itemID": "vn2p002",
+      "text": "看病",
+      "primaryReading": "かんびょう",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "かんびょう",
+          "entryID": 1214030,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "照料患病的人；护理病人",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "检查并判断病情",
+        "办理住院手续"
+      ],
+      "entryID": 1214030,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "nursing (a patient)",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1214030,
+        "spellings": [
+          {
+            "text": "看病",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かんびょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "nursing (a patient)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "770fa07e45",
+          "word": "看病",
+          "reading": "かんびょう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1214030
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "看病强调照料患病的人，診断强调判断病情；不能由看病一词推断照料者一定是医生。"
+    },
+    {
+      "itemID": "vn2p003",
+      "text": "休養",
+      "primaryReading": "きゅうよう",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "きゅうよう",
+          "entryID": 1228100,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "休养；通过休息调养身心",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "集中进行体能训练",
+        "按顺序接受检查"
+      ],
+      "entryID": 1228100,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "rest",
+              "type": null
+            },
+            {
+              "text": "relaxation",
+              "type": null
+            },
+            {
+              "text": "recreation",
+              "type": null
+            },
+            {
+              "text": "recuperation",
+              "type": null
+            },
+            {
+              "text": "convalescence",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1228100,
+        "spellings": [
+          {
+            "text": "休養",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きゅうよう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "rest",
+                "type": null
+              },
+              {
+                "text": "relaxation",
+                "type": null
+              },
+              {
+                "text": "recreation",
+                "type": null
+              },
+              {
+                "text": "recuperation",
+                "type": null
+              },
+              {
+                "text": "convalescence",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "5ea19069bc",
+          "word": "休養",
+          "reading": "きゅうよう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1228100
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "休養关注休息与恢复，昼寝指白天睡觉；休养并不自动等于某个时长的午睡。"
+    },
+    {
+      "itemID": "vn2p004",
+      "text": "薬指",
+      "primaryReading": "くすりゆび",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "くすりゆび",
+          "entryID": 1538250,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "无名指",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "拇指",
+        "小指"
+      ],
+      "entryID": 1538250,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "ring finger",
+              "type": null
+            },
+            {
+              "text": "third finger",
+              "type": null
+            },
+            {
+              "text": "fourth finger (esp. in piano-playing)",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1538250,
+        "spellings": [
+          {
+            "text": "薬指",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf38"
+            ]
+          },
+          {
+            "text": "くすり指",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "くすりゆび",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf38"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ring finger",
+                "type": null
+              },
+              {
+                "text": "third finger",
+                "type": null
+              },
+              {
+                "text": "fourth finger (esp. in piano-playing)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fourth toe",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "1575a46d86",
+          "word": "薬指",
+          "reading": "くすりゆび",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1538250
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "本组只练手部的无名指，不把词典中脚趾的另一义项算作已经掌握。"
+    },
+    {
+      "itemID": "vn2p005",
+      "text": "外科",
+      "primaryReading": "げか",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "げか",
+          "entryID": 1203380,
+          "senseOrdinals": [
+            1,
+            2
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "外科；医学分科及相应科室",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "内科；医学分科及相应科室",
+        "配药和售药的药房"
+      ],
+      "entryID": 1203380,
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "surgery (branch of medicine)",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "department of surgery",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1203380,
+        "spellings": [
+          {
+            "text": "外科",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "げか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "surgery (branch of medicine)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "department of surgery",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "57119864ae",
+          "word": "外科",
+          "reading": "げか",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1203380
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "医学分科和相应科室在两个语境中合组辨认，与内科作对照。"
+    },
+    {
+      "itemID": "vn2p006",
+      "text": "循環",
+      "primaryReading": "じゅんかん",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "じゅんかん",
+          "entryID": 1341340,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "循环；沿一定路径反复流动或运行",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "集中积存、不再流动",
+        "液体逐渐蒸发消失"
+      ],
+      "entryID": 1341340,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "circulation",
+              "type": null
+            },
+            {
+              "text": "rotation",
+              "type": null
+            },
+            {
+              "text": "cycle",
+              "type": null
+            },
+            {
+              "text": "loop",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1341340,
+        "spellings": [
+          {
+            "text": "循環",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          },
+          {
+            "text": "循還",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じゅんかん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "circulation",
+                "type": null
+              },
+              {
+                "text": "rotation",
+                "type": null
+              },
+              {
+                "text": "cycle",
+                "type": null
+              },
+              {
+                "text": "loop",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "d894086d17",
+          "word": "循環",
+          "reading": "じゅんかん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1341340
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "从水在管内和血液在身体中的循环迁移同一核心；看到循环不等于知道具体路线或次数。"
+    },
+    {
+      "itemID": "vn2p007",
+      "text": "消化",
+      "primaryReading": "しょうか",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "しょうか",
+          "entryID": 1350140,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "消化；身体分解、吸收食物的过程",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "对物品进行消毒",
+        "把食物的残渣清理掉"
+      ],
+      "entryID": 1350140,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "digestion (of food)",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1350140,
+        "spellings": [
+          {
+            "text": "消化",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょうか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "digestion (of food)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "digestion (of information)",
+                "type": null
+              },
+              {
+                "text": "assimilation",
+                "type": null
+              },
+              {
+                "text": "thorough understanding",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "consumption",
+                "type": null
+              },
+              {
+                "text": "absorption",
+                "type": null
+              },
+              {
+                "text": "using up",
+                "type": null
+              },
+              {
+                "text": "meeting (e.g. a quota)",
+                "type": null
+              },
+              {
+                "text": "completion",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "archaic"
+            ],
+            "dialect": [],
+            "notes": [
+              "orig. meaning"
+            ],
+            "glosses": [
+              {
+                "text": "losing one's form and turning into something else",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "cd88dd47e4",
+          "word": "消化",
+          "reading": "しょうか",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1350140
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "本组练食物消化。知识、说明的理解吸收另设词义目标，与本词共用读音而不共用词义掌握。"
+    },
+    {
+      "itemID": "vn2p008",
+      "text": "消毒",
+      "primaryReading": "しょうどく",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "しょうどく",
+          "entryID": 1350270,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "消毒；对物品等进行去除病菌的处理",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "清扫、清洁作业",
+        "分解并吸收食物"
+      ],
+      "entryID": 1350270,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "disinfection",
+              "type": null
+            },
+            {
+              "text": "sterilization",
+              "type": null
+            },
+            {
+              "text": "sterilisation",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1350270,
+        "spellings": [
+          {
+            "text": "消毒",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょうどく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "disinfection",
+                "type": null
+              },
+              {
+                "text": "sterilization",
+                "type": null
+              },
+              {
+                "text": "sterilisation",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "60a9dc46c6",
+          "word": "消毒",
+          "reading": "しょうどく",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1350270
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "与清掃比较文中动作：清掃是清洁作业，消毒是消毒处理，不能只见相同对象就互换意思。"
+    },
+    {
+      "itemID": "vn2p009",
+      "text": "消耗",
+      "primaryReading": "しょうもう",
+      "acceptedReadings": [
+        "しょうこう"
+      ],
+      "readingSources": [
+        {
+          "reading": "しょうもう",
+          "entryID": 1580310,
+          "senseOrdinals": [
+            1
+          ]
+        },
+        {
+          "reading": "しょうこう",
+          "entryID": 1580310,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "消耗；体力或物资逐渐用去、减少",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "补充所需物资或力量",
+        "原样保留、没有减少"
+      ],
+      "entryID": 1580310,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "exhaustion",
+              "type": null
+            },
+            {
+              "text": "consumption",
+              "type": null
+            },
+            {
+              "text": "using up",
+              "type": null
+            },
+            {
+              "text": "dissipation",
+              "type": null
+            },
+            {
+              "text": "waste",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1580310,
+        "spellings": [
+          {
+            "text": "消耗",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょうもう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          },
+          {
+            "reading": "しょうこう",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "exhaustion",
+                "type": null
+              },
+              {
+                "text": "consumption",
+                "type": null
+              },
+              {
+                "text": "using up",
+                "type": null
+              },
+              {
+                "text": "dissipation",
+                "type": null
+              },
+              {
+                "text": "waste",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "7a39116c89",
+          "word": "消耗",
+          "reading": "しょうもう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "jmdict_id": 1580310
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "体力和电池的消耗沿用逐渐用去的核心。主读しょうもう，词典另载しょうこう也接受，不增加卡片。"
+    },
+    {
+      "itemID": "vn2p010",
+      "text": "診断",
+      "primaryReading": "しんだん",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "しんだん",
+          "entryID": 1365480,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "诊断；医生检查并判断病情",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "在生活上照料病人",
+        "为病人办理出院手续"
+      ],
+      "entryID": 1365480,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "diagnosis",
+              "type": null
+            },
+            {
+              "text": "medical examination",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1365480,
+        "spellings": [
+          {
+            "text": "診断",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しんだん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "diagnosis",
+                "type": null
+              },
+              {
+                "text": "medical examination",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "564d959643",
+          "word": "診断",
+          "reading": "しんだん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1365480
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "先辨认作出诊断的人、传达结果的人与接受消息的人；不把看病的照料动作等同于诊断。"
+    },
+    {
+      "itemID": "vn2p011",
+      "text": "清掃",
+      "primaryReading": "せいそう",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "せいそう",
+          "entryID": 1378320,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "清扫；清洁场所或物品的作业",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "对病情作出诊断",
+        "把用具分给参加者"
+      ],
+      "entryID": 1378320,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "cleaning",
+              "type": null
+            },
+            {
+              "text": "clean-up",
+              "type": null
+            },
+            {
+              "text": "garbage collection",
+              "type": null
+            },
+            {
+              "text": "scavenging",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1378320,
+        "spellings": [
+          {
+            "text": "清掃",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せいそう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "cleaning",
+                "type": null
+              },
+              {
+                "text": "clean-up",
+                "type": null
+              },
+              {
+                "text": "garbage collection",
+                "type": null
+              },
+              {
+                "text": "scavenging",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "63e012c794",
+          "word": "清掃",
+          "reading": "せいそう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1378320
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "清掃中读せいそうちゅう，中是已教的进行中后缀；不连接到名词中なか，不新增组合词卡。"
+    },
+    {
+      "itemID": "vn2p012",
+      "text": "体操",
+      "primaryReading": "たいそう",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "たいそう",
+          "entryID": 1409580,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "体操、做操；有组织的身体操练",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "白天短时间睡觉",
+        "查看活动日程"
+      ],
+      "entryID": 1409580,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "gymnastics",
+              "type": null
+            },
+            {
+              "text": "physical exercises",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1409580,
+        "spellings": [
+          {
+            "text": "体操",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "たいそう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "gymnastics",
+                "type": null
+              },
+              {
+                "text": "physical exercises",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "abbreviation"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "artistic gymnastics",
+                "type": null
+              },
+              {
+                "text": "gymnastics competition",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "obsolete term"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "physical education (class)",
+                "type": null
+              },
+              {
+                "text": "PE",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "56cd51f84a",
+          "word": "体操",
+          "reading": "たいそう",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1409580
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "两个语境都练做操与身体操练，不由体操一词自动推断正在参加竞技比赛。"
+    },
+    {
+      "itemID": "vn2p013",
+      "text": "手首",
+      "primaryReading": "てくび",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "てくび",
+          "entryID": 1327770,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "手腕",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "手肘",
+        "脚踝"
+      ],
+      "entryID": 1327770,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "wrist",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1327770,
+        "spellings": [
+          {
+            "text": "手首",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          },
+          {
+            "text": "手頸",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "手頚",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "てくび",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "wrist",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "ad6b662376",
+          "word": "手首",
+          "reading": "てくび",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1327770
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "手首在手与手臂相接的位置，与肘作对照，不按汉字的首猜成指尖。"
+    },
+    {
+      "itemID": "vn2p014",
+      "text": "伝染",
+      "primaryReading": "でんせん",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "でんせん",
+          "entryID": 1442110,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "传染；疾病从一个个体传播给其他个体",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "病情自然好转",
+        "食物在体内被消化"
+      ],
+      "entryID": 1442110,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "contagion",
+              "type": null
+            },
+            {
+              "text": "infection",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1442110,
+        "spellings": [
+          {
+            "text": "伝染",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf35"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "でんせん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf35"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "contagion",
+                "type": null
+              },
+              {
+                "text": "infection",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "024a87f7b7",
+          "word": "伝染",
+          "reading": "でんせん",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1442110
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "本组限定疾病传染的语境，不把其他传播或情绪感染等用法自动计为掌握。"
+    },
+    {
+      "itemID": "vn2p015",
+      "text": "内科",
+      "primaryReading": "ないか",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ないか",
+          "entryID": 1457830,
+          "senseOrdinals": [
+            1,
+            2
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "内科；医学分科及相应科室",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "外科；医学分科及相应科室",
+        "购买药品的药房"
+      ],
+      "entryID": 1457830,
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "internal medicine",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "department of internal medicine",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1457830,
+        "spellings": [
+          {
+            "text": "内科",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ないか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "internal medicine",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "department of internal medicine",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "2bbdfd22f6",
+          "word": "内科",
+          "reading": "ないか",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1457830
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "医学分科和相应科室合组练习，结合受付、医院等判断文中地点。"
+    },
+    {
+      "itemID": "vn2p016",
+      "text": "肘",
+      "primaryReading": "ひじ",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ひじ",
+          "entryID": 1487380,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "手肘、肘部",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "手腕",
+        "肩膀"
+      ],
+      "entryID": 1487380,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "elbow",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1487380,
+        "spellings": [
+          {
+            "text": "肘",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "肱",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "臂",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひじ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "reading": "ヒジ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "elbow",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "33cd091e92",
+          "word": "肘",
+          "reading": "ひじ",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1487380
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "与手首分开辨认；触到旁人和放在桌面上的都是肘部，动作主语仍看整句。"
+    },
+    {
+      "itemID": "vn2p017",
+      "text": "昼寝",
+      "primaryReading": "ひるね",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ひるね",
+          "entryID": 1426370,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "午睡；白天短时间睡觉",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "夜里难以入睡",
+        "清晨起床做操"
+      ],
+      "entryID": 1426370,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "(afternoon) nap",
+              "type": null
+            },
+            {
+              "text": "sleeping during the day",
+              "type": null
+            },
+            {
+              "text": "siesta",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1426370,
+        "spellings": [
+          {
+            "text": "昼寝",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          },
+          {
+            "text": "昼寐",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひるね",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(afternoon) nap",
+                "type": null
+              },
+              {
+                "text": "sleeping during the day",
+                "type": null
+              },
+              {
+                "text": "siesta",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "4dcfec8f3b",
+          "word": "昼寝",
+          "reading": "ひるね",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1426370
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "昼寝指白天睡觉，不限在自己家里；旅途中在住处午睡仍属于本组核心。"
+    },
+    {
+      "itemID": "vn2p018",
+      "text": "不潔",
+      "primaryReading": "ふけつ",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ふけつ",
+          "entryID": 1492160,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "不清洁、不卫生",
+      "authoredPartOfSpeech": "な形容词・名词",
+      "authoredDistractors": [
+        "干净、卫生",
+        "宽敞、明亮"
+      ],
+      "entryID": 1492160,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "adjectival nouns or quasi-adjectives (keiyodoshi)",
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "unclean",
+              "type": null
+            },
+            {
+              "text": "dirty",
+              "type": null
+            },
+            {
+              "text": "unsanitary",
+              "type": null
+            },
+            {
+              "text": "filthy",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1492160,
+        "spellings": [
+          {
+            "text": "不潔",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふけつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "unclean",
+                "type": null
+              },
+              {
+                "text": "dirty",
+                "type": null
+              },
+              {
+                "text": "unsanitary",
+                "type": null
+              },
+              {
+                "text": "filthy",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "indecent",
+                "type": null
+              },
+              {
+                "text": "dirty (story, money, etc.)",
+                "type": null
+              },
+              {
+                "text": "obscene",
+                "type": null
+              },
+              {
+                "text": "immoral",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "bc08ae4b7c",
+          "word": "不潔",
+          "reading": "ふけつ",
+          "level": "N2",
+          "pos": [
+            "adj-na",
+            "n"
+          ],
+          "jmdict_id": 1492160
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "本组只练物品与环境不清洁的具体状态，不合并品行不正等评价人的其他用法。"
+    },
+    {
+      "itemID": "vn2p019",
+      "text": "包帯",
+      "primaryReading": "ほうたい",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ほうたい",
+          "entryID": 1603360,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "绷带；包扎身体用的长条布料等",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "保护手部的手套",
+        "装药品用的袋子"
+      ],
+      "entryID": 1603360,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "bandage",
+              "type": null
+            },
+            {
+              "text": "dressing",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1603360,
+        "spellings": [
+          {
+            "text": "包帯",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          },
+          {
+            "text": "繃帯",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほうたい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bandage",
+                "type": null
+              },
+              {
+                "text": "dressing",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "f77bd3fe09",
+          "word": "包帯",
+          "reading": "ほうたい",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1603360
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "与包む、巻く及药品的语境联系，辨认包扎材料，不把包帯读成装药的袋子。"
+    },
+    {
+      "itemID": "vn2p020",
+      "text": "保健",
+      "primaryReading": "ほけん",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ほけん",
+          "entryID": 1513410,
+          "senseOrdinals": [
+            1,
+            2
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "保健；维护、增进健康及相关教育",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "购买保险以获得保障",
+        "医生对病情作出诊断"
+      ],
+      "entryID": 1513410,
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "preservation of health",
+              "type": null
+            },
+            {
+              "text": "hygiene",
+              "type": null
+            },
+            {
+              "text": "sanitation",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "health education (school subject)",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1513410,
+        "spellings": [
+          {
+            "text": "保健",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほけん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "preservation of health",
+                "type": null
+              },
+              {
+                "text": "hygiene",
+                "type": null
+              },
+              {
+                "text": "sanitation",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "health education (school subject)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "3a92a937ea",
+          "word": "保健",
+          "reading": "ほけん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1513410
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "保健与保険同音，但含义和学习记录分开。健康维护及学校保健教育在两个场景中合组练习。"
+    },
+    {
+      "itemID": "vn2p021",
+      "text": "瞼",
+      "primaryReading": "まぶた",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "まぶた",
+          "entryID": 1569920,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "眼睑、眼皮",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "眉毛",
+        "眼珠"
+      ],
+      "entryID": 1569920,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "word usually written using kana alone"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "eyelid",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1569920,
+        "spellings": [
+          {
+            "text": "瞼",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf44"
+            ]
+          },
+          {
+            "text": "目蓋",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "眼蓋",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まぶた",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf44"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "word usually written using kana alone"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "eyelid",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "5cf71aab8a",
+          "word": "まぶた",
+          "reading": "まぶた",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1569920
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "常写作まぶた，瞼是同一词的汉字写法；不为假名写法另设词根或重复读音目标。"
+    },
+    {
+      "itemID": "vn2p022",
+      "text": "薬品",
+      "primaryReading": "やくひん",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "やくひん",
+          "entryID": 1538280,
+          "senseOrdinals": [
+            1,
+            2
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "药品、药剂；用于治疗或实验等的药物与化学药剂",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "保存实验记录的纸张",
+        "专门购买药物的店铺"
+      ],
+      "entryID": 1538280,
+      "senseOrdinals": [
+        1,
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "medicine",
+              "type": null
+            },
+            {
+              "text": "drug",
+              "type": null
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "chemical (agent)",
+              "type": null
+            },
+            {
+              "text": "chemicals",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1538280,
+        "spellings": [
+          {
+            "text": "薬品",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やくひん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "medicine",
+                "type": null
+              },
+              {
+                "text": "drug",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "chemical (agent)",
+                "type": null
+              },
+              {
+                "text": "chemicals",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "03d04bc918",
+          "word": "薬品",
+          "reading": "やくひん",
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1538280
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "药房和实验语境沿用药物、药剂这一核心概念；不机械地拆成两个重复词根。"
+    },
+    {
+      "itemID": "vn2p023",
+      "text": "火傷",
+      "primaryReading": "やけど",
+      "acceptedReadings": [
+        "かしょう"
+      ],
+      "readingSources": [
+        {
+          "reading": "やけど",
+          "entryID": 1577310,
+          "senseOrdinals": [
+            1
+          ]
+        },
+        {
+          "reading": "かしょう",
+          "entryID": 2859761,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "烧伤、烫伤",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "受寒而引起的发冷",
+        "被虫叮咬后的发痒"
+      ],
+      "entryID": 1577310,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [
+            "word usually written using kana alone"
+          ],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "burn",
+              "type": null
+            },
+            {
+              "text": "scald",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1577310,
+        "spellings": [
+          {
+            "text": "火傷",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf33"
+            ]
+          },
+          {
+            "text": "熱傷",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やけど",
+            "restrictions": [],
+            "information": [
+              "gikun (meaning as reading) or jukujikun (special kanji reading)"
+            ],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf33"
+            ]
+          },
+          {
+            "reading": "ヤケド",
+            "restrictions": [],
+            "information": [
+              "search-only kana form"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "word usually written using kana alone"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "burn",
+                "type": null
+              },
+              {
+                "text": "scald",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "word usually written using kana alone"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "getting one's fingers burned (e.g. poor investment, mixing with the wrong people)",
+                "type": "fig"
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "ebea673dd1",
+          "word": "火傷",
+          "reading": "やけど",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1577310
+        },
+        {
+          "id": "35398ed297",
+          "word": "火傷",
+          "reading": "かしょう",
+          "level": "N1",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 2859761
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "本组以やけど为主读，此时两字合读，不给火和傷分别虚构读音。另一词典条目的同字同义读音かしょう也接受，不新增词卡；假名やけど不另计词根，本组不练比喻的吃亏、受损义。"
+    },
+    {
+      "itemID": "vn2p024",
+      "text": "消化",
+      "primaryReading": "しょうか",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "しょうか",
+          "entryID": 1350140,
+          "senseOrdinals": [
+            2
+          ]
+        }
+      ],
+      "level": "N2",
+      "authoredMeaning": "理解、吸收；把知识或内容充分理解并化为己用",
+      "authoredPartOfSpeech": "名词・する动词",
+      "authoredDistractors": [
+        "把食物在身体内分解吸收",
+        "把说明中的内容全部删去"
+      ],
+      "entryID": 1350140,
+      "senseOrdinals": [
+        2
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 2,
+          "pos": [
+            "noun (common) (futsuumeishi)",
+            "noun or participle which takes the aux. verb suru",
+            "transitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "digestion (of information)",
+              "type": null
+            },
+            {
+              "text": "assimilation",
+              "type": null
+            },
+            {
+              "text": "thorough understanding",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1350140,
+        "spellings": [
+          {
+            "text": "消化",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょうか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "digestion (of food)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "digestion (of information)",
+                "type": null
+              },
+              {
+                "text": "assimilation",
+                "type": null
+              },
+              {
+                "text": "thorough understanding",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "consumption",
+                "type": null
+              },
+              {
+                "text": "absorption",
+                "type": null
+              },
+              {
+                "text": "using up",
+                "type": null
+              },
+              {
+                "text": "meeting (e.g. a quota)",
+                "type": null
+              },
+              {
+                "text": "completion",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "archaic"
+            ],
+            "dialect": [],
+            "notes": [
+              "orig. meaning"
+            ],
+            "glosses": [
+              {
+                "text": "losing one's form and turning into something else",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [
+        "vn2p007"
+      ],
+      "newRootCredit": false,
+      "lexemeID": "vn2p007",
+      "referenceFacts": [
+        {
+          "id": "cd88dd47e4",
+          "word": "消化",
+          "reading": "しょうか",
+          "level": "N2",
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "jmdict_id": 1350140
+        }
+      ],
+      "levelDecision": "N2 secondary sequencing reference; not official JLPT scope",
+      "usageNote": "本组练理解、吸收信息；与食物消化共用读音，词义分别独立回忆，看到原字形不能直接算掌握另一用法。"
+    },
+    {
+      "itemID": "vn3z001",
+      "text": "ポンプ",
+      "primaryReading": "ぽんぷ",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ぽんぷ",
+          "entryID": 1126040,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N3",
+      "authoredMeaning": "泵；输送液体等的装置",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "使液体沿途流动的管子",
+        "把液体装起来的容器"
+      ],
+      "entryID": 1126040,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "pump",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1126040,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "ポンプ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "pump",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "184ff21342",
+          "word": "ポンプ",
+          "reading": "ポンプ",
+          "level": "N1",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1126040
+        }
+      ],
+      "levelDecision": "N3 project reading prerequisite; community tags retained, no N2 root credit",
+      "usageNote": "本组作为循环、水流语境的前置词。社区参考列为N1，项目按阅读所需安排在前置组；不抵扣N2词额。"
+    },
+    {
+      "itemID": "vn3z002",
+      "text": "管",
+      "primaryReading": "くだ",
+      "acceptedReadings": [
+        "かん"
+      ],
+      "readingSources": [
+        {
+          "reading": "くだ",
+          "entryID": 2868440,
+          "senseOrdinals": [
+            1
+          ]
+        },
+        {
+          "reading": "かん",
+          "entryID": 1577650,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N3",
+      "authoredMeaning": "管子；供水等通过的中空细长物",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "输送液体的泵",
+        "把液体收集起来的容器"
+      ],
+      "entryID": 2868440,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "pipe",
+              "type": null
+            },
+            {
+              "text": "tube",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 2868440,
+        "spellings": [
+          {
+            "text": "管",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "くだ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "pipe",
+                "type": null
+              },
+              {
+                "text": "tube",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bobbin (in a shuttle or spinning wheel)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [
+        {
+          "id": "14d9875a05",
+          "word": "管",
+          "reading": "くだ",
+          "level": "N3",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 2868440
+        },
+        {
+          "id": "8ac22c99b5",
+          "word": "管",
+          "reading": "かん",
+          "level": "N1",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1577650
+        }
+      ],
+      "levelDecision": "N3 project reading prerequisite; community tags retained, no N2 root credit",
+      "usageNote": "本组主读くだ，也接受同字同义的かん，后者由另一词典条目的管子义核对。两读不增加词根；不练线轴、乐器或计数义。"
+    },
+    {
+      "itemID": "vn3z003",
+      "text": "医院",
+      "primaryReading": "いいん",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "いいん",
+          "entryID": 1159730,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N3",
+      "authoredMeaning": "诊所",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "购买药物的药房",
+        "护理病人这一动作"
+      ],
+      "entryID": 1159730,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "doctor's office",
+              "type": null
+            },
+            {
+              "text": "doctor's surgery",
+              "type": null
+            },
+            {
+              "text": "clinic",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1159730,
+        "spellings": [
+          {
+            "text": "医院",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          },
+          {
+            "text": "醫院",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いいん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "doctor's office",
+                "type": null
+              },
+              {
+                "text": "doctor's surgery",
+                "type": null
+              },
+              {
+                "text": "clinic",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [],
+      "levelDecision": "N3 project reading prerequisite; community tags retained, no N2 root credit",
+      "usageNote": "本组按诊所义理解医院，配合受付、药袋、开门时间等语境辨认；不凭汉字直接替换成中文的医院概念。"
+    },
+    {
+      "itemID": "vn3z004",
+      "text": "散らばる",
+      "primaryReading": "ちらばる",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ちらばる",
+          "entryID": 1303480,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N3",
+      "authoredMeaning": "四散、散落；东西分布在各处",
+      "authoredPartOfSpeech": "自动词",
+      "authoredDistractors": [
+        "把散落的东西收拢在一起",
+        "物品按顺序整齐排好"
+      ],
+      "entryID": 1303480,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Godan verb with 'ru' ending",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to be scattered about",
+              "type": null
+            },
+            {
+              "text": "to disperse",
+              "type": null
+            },
+            {
+              "text": "to be littered (with)",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1303480,
+        "spellings": [
+          {
+            "text": "散らばる",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちらばる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be scattered about",
+                "type": null
+              },
+              {
+                "text": "to disperse",
+                "type": null
+              },
+              {
+                "text": "to be littered (with)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [],
+      "levelDecision": "N3 project reading prerequisite; community tags retained, no N2 root credit",
+      "usageNote": "物件分散在各处的自动词，与主动弄散的动作分开。先恢复纸张、垃圾与施事者各自的角色。"
+    },
+    {
+      "itemID": "vn3z005",
+      "text": "洗面所",
+      "primaryReading": "せんめんじょ",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "せんめんじょ",
+          "entryID": 1391070,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N3",
+      "authoredMeaning": "盥洗室；洗脸、洗手等的地方",
+      "authoredPartOfSpeech": "名词",
+      "authoredDistractors": [
+        "准备并烹调食物的地方",
+        "接待访客、询问事情的窗口"
+      ],
+      "entryID": 1391070,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "noun (common) (futsuumeishi)"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "washroom",
+              "type": null
+            },
+            {
+              "text": "bathroom",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1391070,
+        "spellings": [
+          {
+            "text": "洗面所",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf28"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せんめんじょ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf28"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "washroom",
+                "type": null
+              },
+              {
+                "text": "bathroom",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [],
+      "newRootCredit": true,
+      "lexemeID": null,
+      "referenceFacts": [],
+      "levelDecision": "N3 project reading prerequisite; community tags retained, no N2 root credit",
+      "usageNote": "本组练洗脸、洗手等的空间，与厨房、接待窗口比较，不单独练其他场所名称。"
+    },
+    {
+      "itemID": "vn3z006",
+      "text": "流れる",
+      "primaryReading": "ながれる",
+      "acceptedReadings": [],
+      "readingSources": [
+        {
+          "reading": "ながれる",
+          "entryID": 1552140,
+          "senseOrdinals": [
+            1
+          ]
+        }
+      ],
+      "level": "N3",
+      "authoredMeaning": "流动；水等液体沿着路径移动",
+      "authoredPartOfSpeech": "自动词",
+      "authoredDistractors": [
+        "音乐传出或连续播放",
+        "把水固定存放、不再移动"
+      ],
+      "entryID": 1552140,
+      "senseOrdinals": [
+        1
+      ],
+      "selectedSenseFacts": [
+        {
+          "ordinal": 1,
+          "pos": [
+            "Ichidan verb",
+            "intransitive verb"
+          ],
+          "spellings": [],
+          "readings": [],
+          "fields": [],
+          "misc": [],
+          "dialect": [],
+          "notes": [],
+          "glosses": [
+            {
+              "text": "to stream",
+              "type": null
+            },
+            {
+              "text": "to flow (liquid, time, etc.)",
+              "type": null
+            },
+            {
+              "text": "to run (ink)",
+              "type": null
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1552140,
+        "spellings": [
+          {
+            "text": "流れる",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf47"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ながれる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf47"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to stream",
+                "type": null
+              },
+              {
+                "text": "to flow (liquid, time, etc.)",
+                "type": null
+              },
+              {
+                "text": "to run (ink)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be washed away",
+                "type": null
+              },
+              {
+                "text": "to be carried",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to drift",
+                "type": null
+              },
+              {
+                "text": "to float (e.g. clouds)",
+                "type": null
+              },
+              {
+                "text": "to wander",
+                "type": null
+              },
+              {
+                "text": "to stray",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to sweep (e.g. rumour, fire)",
+                "type": null
+              },
+              {
+                "text": "to spread",
+                "type": null
+              },
+              {
+                "text": "to circulate",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 5,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be heard (e.g. music)",
+                "type": null
+              },
+              {
+                "text": "to be played",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 6,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to lapse (e.g. into indolence, despair)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 7,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to pass",
+                "type": null
+              },
+              {
+                "text": "to elapse",
+                "type": null
+              },
+              {
+                "text": "to be transmitted",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 8,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be called off",
+                "type": null
+              },
+              {
+                "text": "to be forfeited",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 9,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to disappear",
+                "type": null
+              },
+              {
+                "text": "to be removed",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "existingRootIDs": [
+        "vn3g055"
+      ],
+      "newRootCredit": false,
+      "lexemeID": "vn3g055",
+      "referenceFacts": [
+        {
+          "id": "b7b23bf678",
+          "word": "流れる",
+          "reading": "ながれる",
+          "level": "N3",
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "jmdict_id": 1552140
+        }
+      ],
+      "levelDecision": "N3 project reading prerequisite; community tags retained, no N2 root credit",
+      "usageNote": "水的物理流动与音乐传出各练词义；共用旧流れる的认读，不把听到音乐的复习当成已会水流义。"
+    }
+  ],
+  "semanticBindings": [
+    {
+      "sentenceID": "svn3z001a",
+      "surface": "流",
+      "itemID": "vn3z006",
+      "forbiddenItemIDs": [
+        "vn3g055"
+      ]
+    },
+    {
+      "sentenceID": "svn3z002a",
+      "surface": "流",
+      "itemID": "vn3z006",
+      "forbiddenItemIDs": [
+        "vn3g055"
+      ]
+    },
+    {
+      "sentenceID": "svn3z006a",
+      "surface": "流",
+      "itemID": "vn3z006",
+      "forbiddenItemIDs": [
+        "vn3g055"
+      ]
+    },
+    {
+      "sentenceID": "svn3z006b",
+      "surface": "流",
+      "itemID": "vn3z006",
+      "forbiddenItemIDs": [
+        "vn3g055"
+      ]
+    },
+    {
+      "sentenceID": "svn3z001b",
+      "surface": "交換",
+      "itemID": "vn3i070",
+      "forbiddenItemIDs": [
+        "vn3p004"
+      ]
+    },
+    {
+      "sentenceID": "svn2p016a",
+      "surface": "当",
+      "itemID": "vn3l025",
+      "forbiddenItemIDs": [
+        "vn3l123",
+        "vn3l124"
+      ]
+    },
+    {
+      "sentenceID": "svn2p024b",
+      "surface": "まとめ",
+      "itemID": "vn4r001",
+      "forbiddenItemIDs": [
+        "vn3n007",
+        "vn4r002"
+      ]
+    },
+    {
+      "sentenceID": "svn2p023b",
+      "surface": "触",
+      "itemID": "vn4j001",
+      "forbiddenItemIDs": [
+        "vn3p003"
+      ]
+    },
+    {
+      "sentenceID": "svn2p018b",
+      "surface": "写",
+      "itemID": "vn4i152",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p021b",
+      "surface": "開",
+      "itemID": "vn4o001",
+      "forbiddenItemIDs": [
+        "v0106",
+        "vn4o002",
+        "vn4o003"
+      ]
+    },
+    {
+      "sentenceID": "svn2p017a",
+      "surface": "覚",
+      "itemID": "vn4905",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p005b",
+      "surface": "一日",
+      "itemID": "vn5527",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p003b",
+      "surface": "一日",
+      "itemID": "vn5527",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p024a",
+      "surface": "十分",
+      "itemID": "vn4o008",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p019a",
+      "surface": "巻",
+      "itemID": "vn5u001",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p007a",
+      "surface": "消化",
+      "itemID": "vn2p007",
+      "forbiddenItemIDs": [
+        "vn2p024"
+      ]
+    },
+    {
+      "sentenceID": "svn2p007b",
+      "surface": "消化",
+      "itemID": "vn2p007",
+      "forbiddenItemIDs": [
+        "vn2p024"
+      ]
+    },
+    {
+      "sentenceID": "svn2p024a",
+      "surface": "消化",
+      "itemID": "vn2p024",
+      "forbiddenItemIDs": [
+        "vn2p007"
+      ]
+    },
+    {
+      "sentenceID": "svn2p024b",
+      "surface": "消化",
+      "itemID": "vn2p024",
+      "forbiddenItemIDs": [
+        "vn2p007"
+      ]
+    },
+    {
+      "sentenceID": "svn2p015b",
+      "surface": "医院",
+      "itemID": "vn3z003",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p006a",
+      "surface": "管",
+      "itemID": "vn3z002",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p006a",
+      "surface": "ポンプ",
+      "itemID": "vn3z001",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p018a",
+      "surface": "散",
+      "itemID": "vn3z004",
+      "forbiddenItemIDs": []
+    },
+    {
+      "sentenceID": "svn2p018b",
+      "surface": "洗面所",
+      "itemID": "vn3z005",
+      "forbiddenItemIDs": []
+    }
+  ],
+  "grammarExclusions": [
+    {
+      "sentenceID": "svn2p011b",
+      "surface": "中",
+      "reading": "ちゅう",
+      "grammarID": "gn420",
+      "jmdictEntryID": 1620400,
+      "senseOrdinal": 4,
+      "reason": "Ongoing-activity suffix already taught, not the noun 中なか"
+    }
+  ],
+  "oldHeldoutReadingsProtected": 85,
+  "fragmentCharacters": 20,
+  "acrossBlockBoundaries": true,
+  "reusedExistingRoots": [
+    {
+      "referenceWord": "まぶしい",
+      "itemID": "vn4949",
+      "newRootCredit": 0
+    }
+  ],
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "copiedSourceExamples": false,
+  "bundledFullDictionary": false,
+  "annotatedOccurrences": 389
+}

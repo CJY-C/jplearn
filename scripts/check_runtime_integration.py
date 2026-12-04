@@ -72,6 +72,15 @@ def migrated_test(path):
     return source
 
 
+def body_checkpoint(resource=None, workflow=None):
+    if not (ROOT / 'content/source-checks/n2-body-vocabulary.json').exists():
+        return None
+    from check_n2_body import BASELINE as checkpoint, check_prior_changes as check_body
+    assert checkpoint == 'a0e99f17b6c6f93c8621e190e137db7cd5671a25'
+    check_body(resource=resource, workflow=workflow)
+    return checkpoint
+
+
 def expected_ledger():
     return dict(format='dev.jplearn.runtime-integration', schemaVersion=1,
                 baselineCommit=BASELINE, hotfixCommit=HOTFIX, workflowBaseCommit=WORKFLOW_BASE,
@@ -84,6 +93,7 @@ def expected_ledger():
 
 @lru_cache(maxsize=1)
 def check_sources():
+    checkpoint = body_checkpoint()
     baseline = historical(BASELINE, RESOURCE)
     assert sha(baseline) == RESOURCE_SHA256
     archived = subprocess.check_output(['git', 'archive', BASELINE, 'content'], cwd=ROOT)
@@ -92,7 +102,8 @@ def check_sources():
         for member in archive.getmembers():
             if not member.isfile():
                 continue
-            assert (ROOT / member.name).read_bytes() == archive.extractfile(member).read(), member.name
+            data = historical(checkpoint, member.name) if checkpoint else (ROOT / member.name).read_bytes()
+            assert data == archive.extractfile(member).read(), member.name
             count += 1
             sources += member.name.startswith('content/authoring/') and member.name.endswith('.tsv')
     assert sources == 128
@@ -100,12 +111,13 @@ def check_sources():
 
 
 def check_prior_changes(resource=None, workflow=None):
+    checkpoint = body_checkpoint(resource=resource, workflow=workflow)
     source = check_sources()
-    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    actual = historical(checkpoint, RESOURCE) if checkpoint else ((ROOT / RESOURCE).read_bytes() if resource is None else resource)
     assert sha(actual) == RESOURCE_SHA256, 'Runtime integration cannot change the course'
     version = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 37\n'
     assert (ROOT / 'Version.xcconfig').read_bytes() == version
-    live_workflow = (ROOT / '.github/workflows/build.yml').read_bytes() if workflow is None else workflow
+    live_workflow = historical(checkpoint, '.github/workflows/build.yml') if checkpoint else ((ROOT / '.github/workflows/build.yml').read_bytes() if workflow is None else workflow)
     assert (ROOT / 'AGENTS.md').read_bytes() == historical(WORKFLOW_BASE, 'AGENTS.md')
     assert live_workflow == expected_workflow(), 'Content and staged native checks must remain complete'
     for path in COPIED_PATHS:
@@ -114,7 +126,8 @@ def check_prior_changes(resource=None, workflow=None):
         assert (ROOT / path).read_bytes() == migrated_test(path), ('Annotation assertions changed', path)
     assert json.loads((ROOT / LEDGER).read_text()) == expected_ledger()
     return dict(**source, copiedHotfixFiles=len(COPIED_PATHS), migratedAnnotationTests=2,
-                courseUnchanged=True, build=37, buildTrigger='workflow_dispatch', native022Executed=False)
+                courseUnchanged=True, build=37, buildTrigger='workflow_dispatch', native022Executed=False,
+                subsequentBodyChapterVerified=bool(checkpoint))
 
 
 if __name__ == '__main__':
