@@ -665,6 +665,16 @@
       "kind": "reading",
       "source": "n2-continuation-readings.tsv",
       "batch": "133-n2-continuation-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n3-food-prerequisites.tsv",
+      "batch": "134-n3-food-prerequisites.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-food-and-household.tsv",
+      "batch": "135-n2-food-and-household.json"
     }
   ],
   "vocabularySnapshots": [
@@ -683,6 +693,10 @@
     {
       "throughSource": "n2-degree-readings.tsv",
       "wordSourcesThrough": "n2-nature-and-materials.tsv"
+    },
+    {
+      "throughSource": "n2-continuation-readings.tsv",
+      "wordSourcesThrough": "n2-body-and-perception.tsv"
     }
   ]
 }
