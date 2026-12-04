@@ -62,6 +62,25 @@ def source_path(name):
     return next(p for p in paths if p.exists())
 
 
+def food_checkpoint(resource=None,workflow=None):
+    if not (ROOT/'content/source-checks/n2-food-vocabulary.json').exists():return None
+    from check_n2_food import BASELINE as checkpoint, check_prior_changes as check_food
+    assert checkpoint=='490fdbaba1b622030e486c60b9a46e2a3ccece46'
+    check_food(resource=resource,workflow=workflow)
+    return checkpoint
+
+
+@lru_cache(maxsize=None)
+def checkpoint_bytes(checkpoint,path):
+    return subprocess.check_output(['git','show',checkpoint+':'+path],cwd=ROOT)
+
+
+def continuation_metadata(path):
+    if (ROOT/'content/source-checks/n2-food-vocabulary.json').exists():
+        return checkpoint_bytes('490fdbaba1b622030e486c60b9a46e2a3ccece46',path)
+    return (ROOT/path).read_bytes()
+
+
 def plain(sentence):
     return ''.join(s['text'] for s in sentence['segments'])
 
@@ -185,22 +204,24 @@ def expected_ledger():
 
 
 def check_sources():
+    food_checkpoint()
     return source_review()[-1]
 
 
 def check_prior_changes(resource=None,workflow=None):
+    checkpoint=food_checkpoint(resource=resource,workflow=workflow)
     index,batches,coverage,combined,summary=source_review()
     assert summary['registered'] is True
-    actual=(ROOT/RESOURCE).read_bytes() if resource is None else resource
+    actual=continuation_metadata(RESOURCE) if checkpoint is not None or resource is None else resource
     assert json.loads(actual)==index,'Current continuation chapter or earlier course differs from reconstruction'
     expected=expected_metadata(json.loads((ROOT/REFERENCES).read_text()),coverage)
     report=json.loads(previous(LEGACY));report['runtimeResourceSHA256']=expected_ledger()['runtimeSHA256'];expected[LEGACY]=report
     for name,prior in archived_content().items():
-        data=(ROOT/name).read_bytes()
+        data=continuation_metadata(name)
         assert (json.loads(data)==expected[name] if name in expected else data==prior),('Old source changed',name)
     assert (ROOT/'Version.xcconfig').read_bytes()==previous('Version.xcconfig')
     assert (ROOT/'content/manifest.json').read_bytes()==previous('content/manifest.json')
-    actual_workflow=(ROOT/'.github/workflows/build.yml').read_bytes() if workflow is None else workflow
+    actual_workflow=continuation_metadata('.github/workflows/build.yml') if checkpoint is not None or workflow is None else workflow
     assert actual_workflow==expected_workflow(),'Keep manual workflow and all earlier content/native checks'
     assert json.loads((ROOT/LEDGER).read_text())==expected_ledger()
     for entry,batch in zip(ENTRIES,batches):
