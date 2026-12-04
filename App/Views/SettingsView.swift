@@ -20,7 +20,7 @@ struct SettingsView: View {
     @AppStorage("dailyMinutes") private var minutes = 20
     @AppStorage("dailyNewWords") private var dailyNewWords = 10
     @AppStorage("showRomaji") private var showRomaji = false
-    @AppStorage("showFurigana") private var showFurigana = true
+    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     @AppStorage("voiceID") private var voiceID = ""
     @State private var selectFolder = false
     @State private var importFile = false
@@ -41,8 +41,11 @@ struct SettingsView: View {
                     .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("日语显示")) {
-                Toggle("查阅时显示注音", isOn: $showFurigana)
+                Toggle("显示假名注音", isOn: $showAnnotations)
+                    .accessibilityIdentifier("settings.furigana")
                 Toggle("显示罗马音辅助", isOn: $showRomaji)
+                Text("注音默认关闭。词卡、例句、短文和资料共用此开关，并记住选择；读音题揭晓后仍显示正确读音。答题前查看注音会记为辅助学习。")
+                    .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("系统日语朗读")) {
                 Picker("声音", selection: $voiceID) {

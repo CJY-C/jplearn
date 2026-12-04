@@ -1,6 +1,22 @@
 import Foundation
 
 public enum ReadingAnnotations {
+    // A separate key keeps the old, default-on lookup preference from enabling
+    // annotations when an existing installation first receives this behavior.
+    public static let preferenceKey = "showReadingAnnotations"
+
+    public static func isEnabled(in defaults: UserDefaults) -> Bool {
+        defaults.bool(forKey: preferenceKey)
+    }
+
+    public static func hasReadings(in segments: [RubySegment]) -> Bool {
+        segments.contains { $0.reading?.isEmpty == false }
+    }
+
+    public static func isVisible(_ segment: RubySegment, showAnnotations: Bool = false) -> Bool {
+        showAnnotations && segment.reading?.isEmpty == false
+    }
+
     public static func wordSegments(_ item: KnowledgeItem) -> [RubySegment] {
         if isKatakana(item.text) {
             return [RubySegment(text: item.text, reading: item.reading, itemID: item.id)]
@@ -22,14 +38,4 @@ public enum ReadingAnnotations {
         }
     }
 
-    public static func hasKatakana(in segments: [RubySegment]) -> Bool {
-        segments.contains { $0.reading?.isEmpty == false && isKatakana($0.text) }
-    }
-
-    public static func isVisible(_ segment: RubySegment, showReading: Bool,
-                                 showKatakana: Bool = false) -> Bool {
-        guard showReading || showKatakana, segment.reading?.isEmpty == false else { return false }
-        if showReading && showKatakana { return true }
-        return isKatakana(segment.text) ? showKatakana : showReading
-    }
 }

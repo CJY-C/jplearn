@@ -3,11 +3,14 @@ import LearningCore
 
 struct ItemRow: View {
     let item: KnowledgeItem
+    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
             HStack {
                 Text(item.text).font(.headline)
-                if item.kind == "word" { Text(item.reading).font(.caption).foregroundColor(.secondary) }
+                if item.kind == "word" && showAnnotations {
+                    Text(item.reading).font(.caption).foregroundColor(.secondary)
+                }
                 Spacer()
                 Text(item.level).font(.caption2).foregroundColor(.secondary)
             }
@@ -20,6 +23,7 @@ struct LibraryView: View {
     @EnvironmentObject private var model: AppModel
     @State private var query = ""
     @State private var filter = "全部"
+    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     private var items: [KnowledgeItem] {
         model.pack.items.filter { item in
             let category = filter == "全部" || (filter == "词汇" && item.kind == "word") ||
@@ -34,6 +38,7 @@ struct LibraryView: View {
                 Picker("显示内容", selection: $filter) {
                     ForEach(["全部", "词汇", "表达", "收藏"], id: \.self) { Text($0).tag($0) }
                 }.pickerStyle(.segmented)
+                ReadingAnnotationControl(isOn: $showAnnotations, identifier: "library.furigana")
             }
             Section(header: Text("课程资料 · \(items.count) 项")) {
                 if items.isEmpty { Text("没有匹配的内容").foregroundColor(.secondary) }
@@ -49,8 +54,7 @@ struct ItemDetailView: View {
     @EnvironmentObject private var model: AppModel
     @Environment(\.dismiss) private var dismiss
     let item: KnowledgeItem
-    @State private var showKatakanaReading = false
-    private var isKatakana: Bool { ReadingAnnotations.isKatakana(item.text) }
+    @AppStorage(ReadingAnnotations.preferenceKey) private var showAnnotations = false
     @AppStorage("showRomaji") private var showRomaji = false
     @AppStorage("voiceID") private var voiceID = ""
     @State private var note = ""
@@ -59,20 +63,21 @@ struct ItemDetailView: View {
         List {
             Section {
                 Text(item.text).font(.largeTitle)
-                if isKatakana {
-                    KatakanaReadingControl(isOn: $showKatakanaReading, identifier: "library.katakanaFurigana")
-                }
-                if !isKatakana || showKatakanaReading {
-                    if !item.reading.isEmpty { Text(item.reading).font(.title3).foregroundColor(.secondary) }
+                ReadingAnnotationControl(isOn: $showAnnotations, identifier: "library.itemFurigana")
+                if showAnnotations {
+                    if !item.reading.isEmpty {
+                        Text(item.reading).font(.title3).foregroundColor(.secondary)
+                            .accessibilityIdentifier("library.itemReading")
+                    }
                     if showRomaji && !item.romaji.isEmpty { Text(item.romaji).foregroundColor(.secondary) }
                     if let alternatives = item.acceptedReadings, !alternatives.isEmpty {
                         Text("也读作：" + alternatives.joined(separator: "、")).font(.callout).foregroundColor(.secondary)
                     }
                 }
                 Text(item.meaning).font(.headline)
-                if let accents = item.pitchAccents, !accents.isEmpty {
+                if showAnnotations, let accents = item.pitchAccents, !accents.isEmpty {
                     PitchAccentView(accents: accents, detailed: true)
-                } else if item.kind == "word" {
+                } else if item.kind == "word" && (item.pitchAccents ?? []).isEmpty {
                     Text("重音：待核对").font(.caption).foregroundColor(.secondary)
                 }
                 if let partOfSpeech = item.partOfSpeech {
@@ -113,8 +118,7 @@ struct ItemDetailView: View {
             if !examples.isEmpty {
                 Section(header: Text("例句")) {
                     ForEach(Array(examples.prefix(3))) {
-                        SentenceView(sentence: $0, katakanaReading: isKatakana ? $showKatakanaReading : nil,
-                            showsKatakanaControl: !isKatakana)
+                        SentenceView(sentence: $0, showAnnotations: $showAnnotations, showsAnnotationControl: false)
                     }
                 }
             }

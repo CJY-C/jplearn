@@ -48,6 +48,24 @@ final class LocalRecoveryTests: XCTestCase {
         XCTAssertNil(reopened.object(forKey: "syncBookmark"))
     }
 
+    func testGlobalAnnotationChoiceSurvivesPreferenceLossAndDoesNotOverrideCurrentChoice() throws {
+        let store = LocalRecovery(directory: try folder()), original = defaults(), restored = defaults()
+        original.set(true, forKey: "showFurigana")
+        XCTAssertFalse(ReadingAnnotations.isEnabled(in: original))
+        original.set(true, forKey: ReadingAnnotations.preferenceKey)
+        try store.savePreferences(LocalRecovery.preferences(in: original))
+        try store.restoreMissingPreferences(to: restored)
+        XCTAssertTrue(ReadingAnnotations.isEnabled(in: restored))
+        restored.set(false, forKey: ReadingAnnotations.preferenceKey)
+        try store.restoreMissingPreferences(to: restored)
+        XCTAssertFalse(ReadingAnnotations.isEnabled(in: restored))
+        try store.savePreferences(LocalRecovery.preferences(in: restored))
+        let reopened = defaults()
+        try store.restoreMissingPreferences(to: reopened)
+        XCTAssertNotNil(reopened.object(forKey: ReadingAnnotations.preferenceKey))
+        XCTAssertFalse(ReadingAnnotations.isEnabled(in: reopened))
+    }
+
     func testRecoveryMergesAfterPrimaryStorageLossWithoutInventingReviewsOrDiscardingNewEvents() throws {
         let directory = try folder(), first = event(), newer = event()
         try LocalRecovery(directory: directory).saveEvents([first], contentVersion: "0.21.0")
