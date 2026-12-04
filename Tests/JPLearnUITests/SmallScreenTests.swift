@@ -282,6 +282,7 @@ final class SmallScreenTests: XCTestCase {
         annotationValue(app.staticTexts["study.sentence"], equals: "注音已关闭")
         changeAnnotations(toggle, to: "1")
         app.buttons["study.choice.0"].tap()
+        annotationValue(toggle, equals: "1")
         app.buttons["study.continue"].tap()
         annotationValue(toggle, equals: "0")
         annotationValue(app.staticTexts["study.sentence"], equals: "注音已关闭")
@@ -302,6 +303,10 @@ final class SmallScreenTests: XCTestCase {
         let body = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "study.readingSentence.")).firstMatch
         annotationValue(body, equals: "注音已关闭")
         XCTAssertTrue(app.staticTexts["辅助学习"].exists)
+        changeAnnotations(toggle, to: "1")
+        annotationValue(body, equals: "注音已开启")
+        changeAnnotations(toggle, to: "0")
+        annotationValue(body, equals: "注音已关闭")
         visibleChoices()
         screenshot("SE3-Reading-Annotations-Reset-For-Next-Question")
     }
