@@ -645,6 +645,16 @@
       "kind": "reading",
       "source": "n2-degree-readings.tsv",
       "batch": "129-n2-degree-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n3-body-prerequisites.tsv",
+      "batch": "130-n3-body-prerequisites.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-body-and-perception.tsv",
+      "batch": "131-n2-body-and-perception.json"
     }
   ],
   "vocabularySnapshots": [
@@ -659,6 +669,10 @@
     {
       "throughSource": "n2-restriction-and-exceptions-readings.tsv",
       "wordSourcesThrough": "n2-restriction-reading-words.tsv"
+    },
+    {
+      "throughSource": "n2-degree-readings.tsv",
+      "wordSourcesThrough": "n2-nature-and-materials.tsv"
     }
   ]
 }

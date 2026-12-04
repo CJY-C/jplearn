@@ -236,17 +236,17 @@ def source_review():
     assert all(not fragments(new_bodies[r['id']]) & training for r in rb['readings'] if r['purpose'] == 'assessment')
     metadata, workflow = expected_metadata(before, refs, coverage)
     for path, expected in metadata.items():
-        actual = (ROOT / path).read_bytes()
+        actual = runtime_metadata(path)
         assert (json.loads(actual) == expected if registered else actual == previous(path)), path
     assert runtime_metadata('.github/workflows/build.yml') == (workflow if registered else previous('.github/workflows/build.yml'))
     for path in ['Version.xcconfig', 'content/manifest.json']:
         assert runtime_metadata(path) == previous(path), path
-    runtime = (ROOT / RESOURCE).read_bytes()
+    runtime = runtime_metadata(RESOURCE)
     assert (json.loads(runtime) == index if registered else runtime == previous(RESOURCE)), 'Runtime differs from exact degree reconstruction'
     report = json.loads(previous(LEGACY_REPORT))
     if registered:
         report['runtimeResourceSHA256'] = sha(runtime)
-    assert json.loads((ROOT / LEGACY_REPORT).read_text()) == report, 'Only the resource hash may refresh in the earlier report'
+    assert json.loads(runtime_metadata(LEGACY_REPORT)) == report, 'Only the resource hash may refresh in the earlier report'
     summary = dict(registered=registered, newWordRoots=0, newGrammar=13, grammarContexts=78, newReadings=10,
         practiceReadings=8, assessments=2, questions=20, lessons=13, referencePatterns=15, annotatedOccurrences=occurrences,
         unknownOccurrences=0, criticalSenseBindings=13, oldSourcesChecked=126, oldHeldoutReadingsChecked=83,
@@ -260,23 +260,25 @@ def check_sources():
 
 
 def check_prior_changes(current=None):
+    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     if (ROOT / 'content/source-checks/runtime-integration-0.22.json').exists():
         from check_runtime_integration import check_prior_changes as check_runtime
-        check_runtime()
+        encoded = (json.dumps(actual, ensure_ascii=False, indent=2) + '\n').encode()
+        check_runtime(resource=encoded)
+        actual = json.loads(runtime_metadata(RESOURCE))
     expected, batches, combined, summary = source_review()
     assert summary['registered'] is True
-    actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     assert actual == expected, 'Degree chapter or historical course differs from reconstruction'
     ledger = json.loads(LEDGER.read_text())
     assert (ledger['baselineCommit'], ledger['baselineRuntimeSHA256']) == (BASELINE, BASELINE_SHA256)
-    assert sha((ROOT / RESOURCE).read_bytes()) == ledger['runtimeSHA256']
+    assert sha(runtime_metadata(RESOURCE)) == ledger['runtimeSHA256']
     assert ledger['manuscripts'] == FILES and ledger['manifestAdditions'] == ENTRIES
     assert ledger['newSourceSHA256'] == {name: sha(source_path(name).read_bytes()) for name in FILES}
     assert ledger['reviewSHA256'] == {path: sha((ROOT / path).read_bytes()) for path in [REVIEW, REFERENCES]}
     assert ledger['newIDs'] == {key: [v['id'] for v in combined[key]] for key in COLLECTIONS}
     assert ledger['previousAuthoringIndexSHA256'] == json.loads((ROOT / REVIEW).read_text())['previousAuthoringIndexSHA256']
     assert ledger['legacyReportRefresh'] == dict(path=LEGACY_REPORT, beforeSHA256=sha(previous(LEGACY_REPORT)),
-        afterSHA256=sha((ROOT / LEGACY_REPORT).read_bytes()), allowedFields=['runtimeResourceSHA256'])
+        afterSHA256=sha(runtime_metadata(LEGACY_REPORT)), allowedFields=['runtimeResourceSHA256'])
     for entry, batch in zip(ENTRIES, batches):
         assert json.loads((ROOT / 'content/batches' / entry['batch']).read_text()) == batch
     return dict(baselineCommit=BASELINE, oldSourcesChecked=126, newWordRoots=0, newGrammar=13, newReadings=10,

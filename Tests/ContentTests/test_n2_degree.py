@@ -59,12 +59,27 @@ class DegreeEmotionTests(unittest.TestCase):
                     check(changed)
 
     def test_current_audit_preserves_full_n2_requirements_and_reports_remaining_gaps(self):
-        result = audit(self.pack, json.loads((ROOT / 'content/syllabus.json').read_text()),
-                       json.loads((ROOT / 'content/reference/openjlpt-grammar.json').read_text()))
+        syllabus = json.loads((ROOT / 'content/syllabus.json').read_text())
+        reference = json.loads((ROOT / 'content/reference/openjlpt-grammar.json').read_text())
+        result = audit(self.pack, syllabus, reference)
         n2 = result['stages'][-1]
         self.assertEqual(n2['required'], dict(words=2500, knowledgePoints=140, readings=140, lessons=100, assessments=28))
-        self.assertEqual(n2['actual'], dict(words=740, knowledgePoints=97, readings=91, lessons=229, assessments=21))
-        self.assertEqual((n2['grammarPatterns']['covered'], n2['grammarPatterns']['required']), (94, 123))
-        self.assertEqual(result['stages'][2]['actual']['words'], 1706)
-        self.assertFalse(result['complete'])
+        # The live report must grow with later chapters. Its requirements stay
+        # fixed; whole-course totals from this chapter are historical snapshots.
+        n2_items = [i for i in self.pack['items'] if i['level'] == 'N2']
+        n2_readings = [r for r in self.pack['readings'] if r['level'] == 'N2']
+        expected = dict(words=sum(i['kind'] == 'word' and not i.get('lexemeID') for i in n2_items),
+                        knowledgePoints=sum(i['kind'] == 'grammar' for i in n2_items),
+                        readings=len(n2_readings), lessons=sum(l['level'] == 'N2' for l in self.pack['lessons']),
+                        assessments=sum(r.get('purpose') == 'assessment' for r in n2_readings))
+        self.assertEqual(n2['actual'], expected)
+        self.assertEqual(n2['deficits'], {k: required - expected[k] for k, required in n2['required'].items()
+                                         if expected[k] < required})
+        required_patterns = {'N2:' + p['id'] for p in reference['patterns'] if p['level'] == 'N2'}
+        self.assertEqual(n2['grammarPatterns']['required'], 123)
+        self.assertEqual(set(n2['grammarPatterns']['missing']), required_patterns - syllabus['grammarCoverage'].keys())
+        self.assertEqual(result['stages'][2]['actual']['words'],
+                         sum(i['kind'] == 'word' and i['level'] == 'N3' and not i.get('lexemeID') for i in self.pack['items']))
+        if n2['deficits'] or n2['grammarPatterns']['missing']:
+            self.assertFalse(result['complete'])
         self.assertFalse(result['errors'])
