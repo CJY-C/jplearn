@@ -124,8 +124,7 @@ final class SmallScreenTests: XCTestCase {
         screenshot("SE3-Today")
         app.buttons["today.start"].tap()
         visible(app.buttons["study.reveal"])
-        XCTAssertFalse(app.scrollViews["study.textScroll"].exists)
-        XCTAssertFalse(app.staticTexts["study.wordReadingGuide"].exists, "Reading recall must not reveal furigana early")
+        annotationValue(app.staticTexts["study.wordReadingGuide"], equals: "注音已关闭")
         app.buttons["study.reveal"].tap()
         XCTAssertTrue(app.staticTexts["study.wordReadingGuide"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["study.readingContext"].exists)
@@ -139,7 +138,7 @@ final class SmallScreenTests: XCTestCase {
         let toggle = app.switches["study.furigana"]
         visible(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
-        XCTAssertFalse(app.staticTexts["study.wordReadingGuide"].exists)
+        annotationValue(app.staticTexts["study.wordReadingGuide"], equals: "注音已关闭")
         toggle.tap()
         XCTAssertEqual(toggle.value as? String, "1")
         XCTAssertTrue(app.staticTexts["study.wordReadingGuide"].waitForExistence(timeout: 5))
@@ -231,10 +230,37 @@ final class SmallScreenTests: XCTestCase {
         let toggle = app.switches["study.furigana"]
         visible(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
-        XCTAssertFalse(app.staticTexts["study.wordReadingGuide"].exists)
+        annotationValue(app.staticTexts["study.wordReadingGuide"], equals: "注音已关闭")
         XCTAssertFalse(app.staticTexts["辅助学习"].exists)
         app.buttons["study.reveal"].tap()
         visible(app.buttons["study.grade.3"])
+    }
+
+    @MainActor func testTodayShowsLearningRouteAndPendingContentsBeforeStarting() {
+        launch()
+        visible(app.staticTexts["today.route"])
+        visible(app.staticTexts["today.plan"])
+        XCTAssertTrue(app.staticTexts["today.plan"].label.contains("新词"))
+        screenshot("SE3-Today-Route-And-Plan")
+    }
+
+    @MainActor func testRecallWordWidthStaysStableThroughRevealAndAnnotationChanges() {
+        launch(wordID: "v0001")
+        app.buttons["today.start"].tap()
+        let word = app.staticTexts["study.wordReadingGuide"]
+        visible(word)
+        annotationValue(word, equals: "注音已关闭")
+        let width = word.frame.width
+        screenshot("SE3-Word-Before-Reveal")
+        changeAnnotations(app.switches["study.furigana"], to: "1")
+        annotationValue(word, equals: "注音已开启")
+        XCTAssertEqual(word.frame.width, width, accuracy: 1)
+        app.buttons["study.reveal"].tap()
+        XCTAssertEqual(word.frame.width, width, accuracy: 1)
+        changeAnnotations(app.switches["study.furigana"], to: "0")
+        XCTAssertEqual(word.frame.width, width, accuracy: 1)
+        visible(app.buttons["study.continue"])
+        screenshot("SE3-Word-After-Reveal")
     }
 
     @MainActor func testPracticeAnnotationsCloseOnRelaunchButRecordedHelpSurvives() {

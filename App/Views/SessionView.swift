@@ -187,9 +187,7 @@ private struct RecallCard: View {
     @State private var assisted = false
     @State private var typedCorrect: Bool?
     @FocusState private var typing: Bool
-    @ScaledMetric(relativeTo: .largeTitle) private var wordSize: CGFloat = 42
     private var needsAgain: Bool { assisted || previouslyAssisted || typedCorrect == false }
-    private var hasLongExplanation: Bool { revealed && (item.explanation.count > 80 || item.meaning.count > 28) }
     private var senseContext: AnnotatedSentence? {
         guard skill == .meaning, model.pack.hasSenseVariants(item),
               let id = item.exampleSentenceIDs?.first else { return nil }
@@ -208,7 +206,7 @@ private struct RecallCard: View {
     }
 
     var body: some View {
-        StudyCardLayout(scrolling: hasLongExplanation || senseContext != nil || readingContext != nil) { compact in
+        StudyCardLayout(scrolling: true) { compact in
             VStack(alignment: .leading, spacing: compact ? 10 : 16) {
                 HStack {
                     Text(skill.title).font(.caption.weight(.medium)).foregroundColor(.secondary)
@@ -219,14 +217,11 @@ private struct RecallCard: View {
                     }
                     Text(item.level).font(.caption).foregroundColor(.secondary)
                 }
-                if skill == .meaning || revealed || showAnnotations {
-                    RubyText(segments: wordSegments, showReading: showAnnotations || (revealed && skill == .reading),
-                             pointSize: compact ? 34 : 42)
-                        .accessibilityIdentifier("study.wordReadingGuide")
-                } else {
-                    Text(item.text).font(.system(size: compact ? wordSize * 0.81 : wordSize, weight: .medium))
-                        .minimumScaleFactor(0.75).lineLimit(2)
-                }
+                // Keep the same renderer and font when revealing or toggling a hint.
+                // The available height changes with the bottom answer controls.
+                RubyText(segments: wordSegments, showReading: showAnnotations || (revealed && skill == .reading),
+                         pointSize: 42)
+                    .accessibilityIdentifier("study.wordReadingGuide")
                 if skill == .reading && !revealed, let cue = item.readingCue {
                     Text(cue).font(.subheadline).foregroundColor(.secondary)
                 }

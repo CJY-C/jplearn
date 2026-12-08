@@ -45,7 +45,8 @@ struct TodayView: View {
     }
 
     private var content: some View {
-        VStack(alignment: .leading, spacing: 14) {
+        let overview = model.learningOverview(minutes: minutes, newWordLimit: dailyNewWords)
+        return VStack(alignment: .leading, spacing: 14) {
             HStack {
                 Text("今天读一点").font(.title2.weight(.semibold))
                 Spacer()
@@ -73,22 +74,27 @@ struct TodayView: View {
                 Spacer()
                 Image(systemName: "leaf").foregroundColor(.accentColor)
             }.padding(.horizontal, 4)
-            if let lesson = model.pack.lessons.first(where: { !model.snapshot.completedLessons.contains($0.id) }) {
+            if let lesson = model.pack.lessons.first(where: { $0.id == overview.nextLessonID }) {
                 NavigationLink(destination: LessonDetailView(lesson: lesson)) {
                     HStack(spacing: 12) {
                         Image(systemName: "book.closed").foregroundColor(.accentColor)
                         VStack(alignment: .leading, spacing: 4) {
-                            Text("接着学习").font(.caption).foregroundColor(.secondary)
+                            Text("学习路线 · \(lesson.level) · 已练 \(overview.practisedItemsInLesson)/\(overview.totalItemsInLesson)")
+                                .font(.caption).foregroundColor(.secondary)
                             Text(lesson.title).font(.subheadline.weight(.medium)).foregroundColor(.primary)
+                                .accessibilityIdentifier("today.route")
+                            Text(overview.planDescription).font(.caption).foregroundColor(.secondary)
+                                .accessibilityIdentifier("today.plan")
                         }
                         Spacer()
                         Image(systemName: "chevron.right").font(.caption).foregroundColor(.secondary)
                     }.padding(16).background(Color(UIColor.secondarySystemGroupedBackground))
                         .clipShape(RoundedRectangle(cornerRadius: 15, style: .continuous))
                 }.buttonStyle(.plain)
+            } else {
+                Text(overview.planDescription).font(.subheadline).foregroundColor(.secondary)
+                    .accessibilityIdentifier("today.plan")
             }
-            Text(available ? "学习时计时，暂停或离开时自动停下。" : "到期后再复习，也可以在课程中主动学习新内容。")
-                .font(.caption).foregroundColor(.secondary)
             Spacer(minLength: 0)
         }.padding(.horizontal, 18).padding(.top, 14)
     }
