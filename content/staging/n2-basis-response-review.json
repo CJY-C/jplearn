@@ -1,0 +1,1246 @@
+{
+  "status": "Unregistered original grammar and prerequisite draft; readings and language review pending",
+  "baselineCommit": "2a837a821f282a18f81dd53252966a4ba1de08e4",
+  "baselineResourceSHA256": "1030be9520e7910fb911a27cd9a014380f65cb4b15120ea1c2ddcdb695c20ef6",
+  "registered": false,
+  "referencePatternCredit": 0,
+  "newN2WordRootCredit": 0,
+  "grammarFunctionCredit": 0,
+  "independentLanguageReviews": 0,
+  "nativeIOSCompiled": false,
+  "manuscriptsSHA256": {
+    "n3-basis-response-prerequisites.tsv": "7924b37d7dbea10219fdb18b1dc5213b8453b9a93032dce5dc534f1948c3d716",
+    "n2-basis-response-and-scope.tsv": "d87cba0e9cf53c47cb4895eb90b0b6c6c3b01ea3b621e7487263e8f3efaa1110"
+  },
+  "referencesSHA256": "5e6a04042c870bdc042ce59ba371bb5a9078ddde66487e11bdea87bec2e0062a",
+  "dictionary": {
+    "date": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36",
+    "openJLPTCommit": "0d1d3410bec90bd4098a7c72de820543cb4f707c"
+  },
+  "selectedDictionaryEntries": [
+    {
+      "itemID": "vn3ac001",
+      "entryID": 1484660,
+      "selectedSenses": [
+        1
+      ],
+      "communityLevel": "N1",
+      "communityReferences": [
+        {
+          "id": "58e8f6d00f",
+          "word": "避難",
+          "reading": "ひなん",
+          "romaji": "hinan",
+          "meanings": [
+            "taking refuge",
+            "finding shelter"
+          ],
+          "level": "N1",
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "jmdict_id": 1484660,
+          "examples": [
+            {
+              "ja": "彼は雨を避ける避難場所を捜した。",
+              "en": "He sought shelter from the rain.",
+              "tatoeba_id": 109816
+            },
+            {
+              "ja": "希望は人間の最後の避難場所である。",
+              "furigana": "{希望|きぼう}は{人間|にんげん}の{最後|さいご}の{避難|ひなん}{場所|ばしょ}である。",
+              "en": "Hope is the last thing that man has to flee unto.",
+              "tatoeba_id": 183485
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1484660,
+        "spellings": [
+          {
+            "text": "避難",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひなん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "taking refuge",
+                "type": null
+              },
+              {
+                "text": "finding shelter",
+                "type": null
+              },
+              {
+                "text": "evacuation",
+                "type": null
+              },
+              {
+                "text": "escape",
+                "type": null
+              },
+              {
+                "text": "seeking safe haven",
+                "type": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "itemID": "vn3ac002",
+      "entryID": 1193280,
+      "selectedSenses": [
+        1
+      ],
+      "communityLevel": "unlisted",
+      "communityReferences": [],
+      "dictionaryEntry": {
+        "entryID": 1193280,
+        "spellings": [
+          {
+            "text": "歌詞",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かし",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "song lyrics",
+                "type": null
+              },
+              {
+                "text": "words of a song",
+                "type": null
+              },
+              {
+                "text": "libretto",
+                "type": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "itemID": "vn3ac003",
+      "entryID": 1602120,
+      "selectedSenses": [
+        2
+      ],
+      "communityLevel": "N1 for日々;N2 for日日",
+      "communityReferences": [
+        {
+          "id": "5e7b4e3b6c",
+          "word": "日々",
+          "reading": "ひび",
+          "romaji": "hibi",
+          "meanings": [
+            "every day",
+            "daily",
+            "day after day"
+          ],
+          "level": "N1",
+          "pos": [
+            "adv"
+          ],
+          "jmdict_id": 1602120,
+          "examples": [
+            {
+              "ja": "私たちが一緒に暮らした楽しい日々を覚えている。",
+              "furigana": "{私|わたし}たちが{一緒|いっしょ}に{暮|く}らした{楽|たの}しい{日々|ひび}を{覚|おぼ}えている。",
+              "en": "I remember the happy days we spent together.",
+              "tatoeba_id": 167286
+            },
+            {
+              "ja": "野菜の値段は日々変わる。",
+              "en": "The price of vegetables varies from day to day.",
+              "tatoeba_id": 79598
+            }
+          ]
+        },
+        {
+          "id": "50b6055d9b",
+          "word": "日日",
+          "reading": "ひにち",
+          "romaji": "hinichi",
+          "meanings": [
+            "every day",
+            "daily",
+            "day after day"
+          ],
+          "level": "N2",
+          "pos": [
+            "n"
+          ],
+          "jmdict_id": 1611370,
+          "examples": [
+            {
+              "ja": "会合の日にちと場所が決定された。",
+              "furigana": "{会合|かいごう}の{日|ひ}にちと{場所|ばしょ}が{決定|けってい}された。",
+              "en": "The date and place of the meeting have been fixed.",
+              "tatoeba_id": 185315
+            },
+            {
+              "ja": "日にちはどのくらいかかりますか。",
+              "furigana": "{日|ひ}にちはどのくらいかかりますか。",
+              "en": "How long will it take?",
+              "tatoeba_id": 122926
+            }
+          ]
+        }
+      ],
+      "dictionaryEntry": {
+        "entryID": 1602120,
+        "spellings": [
+          {
+            "text": "日々",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          },
+          {
+            "text": "日日",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひび",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          },
+          {
+            "reading": "にちにち",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "daily",
+                "type": null
+              },
+              {
+                "text": "everyday",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "days (e.g. of one's youth)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "every day",
+                "type": null
+              },
+              {
+                "text": "day after day",
+                "type": null
+              },
+              {
+                "text": "day by day",
+                "type": null
+              },
+              {
+                "text": "from day to day",
+                "type": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "itemID": "vn3ac004",
+      "entryID": 1522970,
+      "selectedSenses": [
+        1
+      ],
+      "communityLevel": "unlisted",
+      "communityReferences": [],
+      "dictionaryEntry": {
+        "entryID": 1522970,
+        "spellings": [
+          {
+            "text": "本題",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41",
+              "spec1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほんだい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41",
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "main topic",
+                "type": null
+              },
+              {
+                "text": "main subject",
+                "type": null
+              },
+              {
+                "text": "main issue",
+                "type": null
+              },
+              {
+                "text": "main question",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "this subject",
+                "type": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "itemID": "vn3ac005",
+      "entryID": 1294180,
+      "selectedSenses": [
+        1
+      ],
+      "communityLevel": "unlisted",
+      "communityReferences": [],
+      "dictionaryEntry": {
+        "entryID": 1294180,
+        "spellings": [
+          {
+            "text": "最大",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さいだい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "biggest",
+                "type": null
+              },
+              {
+                "text": "greatest",
+                "type": null
+              },
+              {
+                "text": "largest",
+                "type": null
+              },
+              {
+                "text": "maximum",
+                "type": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "itemID": "vn3ac006",
+      "entryID": 1584180,
+      "selectedSenses": [
+        1
+      ],
+      "communityLevel": "unlisted",
+      "communityReferences": [],
+      "dictionaryEntry": {
+        "entryID": 1584180,
+        "spellings": [
+          {
+            "text": "北側",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きたがわ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          },
+          {
+            "reading": "ほくそく",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "north side",
+                "type": null
+              },
+              {
+                "text": "north bank",
+                "type": null
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "deferredDictionaryEntries": [
+    {
+      "dictionaryEntry": {
+        "entryID": 1600290,
+        "spellings": [
+          {
+            "text": "伸ばす",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf42"
+            ]
+          },
+          {
+            "text": "延ばす",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "のばす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf42"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "esp. 伸ばす"
+            ],
+            "glosses": [
+              {
+                "text": "to grow long (e.g. hair, nails)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to lengthen",
+                "type": null
+              },
+              {
+                "text": "to extend",
+                "type": null
+              },
+              {
+                "text": "to stretch",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "esp. 伸ばす"
+            ],
+            "glosses": [
+              {
+                "text": "to reach out",
+                "type": null
+              },
+              {
+                "text": "to hold out",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to straighten",
+                "type": null
+              },
+              {
+                "text": "to smooth out",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 5,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to spread evenly (dough, cream, etc.)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 6,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to dilute",
+                "type": null
+              },
+              {
+                "text": "to thin out",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 7,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "esp. 延ばす"
+            ],
+            "glosses": [
+              {
+                "text": "to postpone",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 8,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to prolong",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 9,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to strengthen",
+                "type": null
+              },
+              {
+                "text": "to develop",
+                "type": null
+              },
+              {
+                "text": "to expand",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "communityReferences": [
+        {
+          "id": "f7a5a8fcab",
+          "word": "延ばす",
+          "reading": "のばす",
+          "romaji": "nobasu",
+          "meanings": [
+            "to lengthen",
+            "to stretch",
+            "to reach out",
+            "to grow (beard)"
+          ],
+          "level": "N2",
+          "pos": [
+            "v5s",
+            "vt"
+          ],
+          "jmdict_id": 1600290,
+          "examples": [
+            {
+              "ja": "その仕事を明日まで延ばすな。",
+              "en": "Don't put off the work till tomorrow.",
+              "tatoeba_id": 210311
+            },
+            {
+              "ja": "もう１日滞在を延ばしたいのですが、泊まれますか。",
+              "en": "I'd like to stay one more night. Is that possible?",
+              "tatoeba_id": 194542
+            }
+          ]
+        },
+        {
+          "id": "ad88f57a3e",
+          "word": "伸ばす",
+          "reading": "のばす",
+          "romaji": "nobasu",
+          "meanings": [
+            "to lengthen",
+            "to stretch",
+            "to reach out",
+            "to grow (beard)"
+          ],
+          "level": "N3",
+          "pos": [
+            "v5s",
+            "vt"
+          ],
+          "jmdict_id": 1600290,
+          "examples": [
+            {
+              "ja": "右腕を伸ばせません。",
+              "furigana": "{右腕|みぎうで}を{伸|の}ばせません。",
+              "en": "I can't straighten my right arm.",
+              "tatoeba_id": 189888
+            },
+            {
+              "ja": "父はソファーの上で足を伸ばした。",
+              "furigana": "{父|ちち}はソファーの{上|うえ}で{足|あし}を{伸|の}ばした。",
+              "en": "Dad extended his legs on the sofa.",
+              "tatoeba_id": 84709
+            }
+          ]
+        }
+      ],
+      "reason": "延ばす与旧伸ばす同条目，旧vn4436仅物理伸出伸长。时间延长不能冒用其掌握或再计新根；本草稿语境改用已学増やす。待专门增补义项。"
+    },
+    {
+      "dictionaryEntry": {
+        "entryID": 2715440,
+        "spellings": [
+          {
+            "text": "歌詞",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "歌ことば",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "歌言葉",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うたことば",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "word mainly used in tanka",
+                "type": null
+              },
+              {
+                "text": "poetical word",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "reason": "歌詞うたことば是不同条目的诗歌词语义，不纳入かし的歌曲文字目标。"
+    }
+  ],
+  "annotatedLexicalOccurrences": 474,
+  "unknownAnnotatedOccurrences": 0,
+  "nonlexicalAnnotations": [
+    {
+      "sentenceID": "sgn2j002a",
+      "text": "応",
+      "reading": "こた",
+      "taughtBy": "gn2j002",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j002c",
+      "text": "応",
+      "reading": "こた",
+      "taughtBy": "gn2j002",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j002d",
+      "text": "応",
+      "reading": "おう",
+      "taughtBy": "gn2d002",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j002d",
+      "text": "応",
+      "reading": "こた",
+      "taughtBy": "gn2j002",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j002e",
+      "text": "応",
+      "reading": "こた",
+      "taughtBy": "gn2j002",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j002f",
+      "text": "応",
+      "reading": "こた",
+      "taughtBy": "gn2j002",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j003c",
+      "text": "方",
+      "reading": "かた",
+      "taughtBy": "gn419",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j004b",
+      "text": "下",
+      "reading": "もと",
+      "taughtBy": "gn2j004",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j005a",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j005b",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j005c",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j005d",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j005e",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j005f",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j007b",
+      "text": "関",
+      "reading": "かか",
+      "taughtBy": "gn2j007",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j009b",
+      "text": "中",
+      "reading": "ちゅう",
+      "taughtBy": "gn420",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    },
+    {
+      "sentenceID": "sgn2j009d",
+      "text": "中",
+      "reading": "ちゅう",
+      "taughtBy": "gn420",
+      "reason": "功能表达、接续或构词部分，不授予词汇掌握"
+    }
+  ],
+  "criticalSenseBindings": [
+    {
+      "sentenceID": "sgn2j001a",
+      "text": "避難",
+      "itemID": "vn3ac001"
+    },
+    {
+      "sentenceID": "sgn2j001a",
+      "text": "立",
+      "itemID": "vn4963"
+    },
+    {
+      "sentenceID": "sgn2j001b",
+      "text": "表",
+      "itemID": "vn4o006"
+    },
+    {
+      "sentenceID": "sgn2j001d",
+      "text": "描",
+      "itemID": "vn3p002"
+    },
+    {
+      "sentenceID": "sgn2j001f",
+      "text": "担当者",
+      "itemID": "vn3i123"
+    },
+    {
+      "sentenceID": "sgn2j002a",
+      "text": "市",
+      "itemID": "vn5958"
+    },
+    {
+      "sentenceID": "sgn2j002a",
+      "text": "要望",
+      "itemID": "vn3aa005"
+    },
+    {
+      "sentenceID": "sgn2j002d",
+      "text": "増",
+      "itemID": "vn6149"
+    },
+    {
+      "sentenceID": "sgn2j002e",
+      "text": "答",
+      "itemID": "vn5051"
+    },
+    {
+      "sentenceID": "sgn2j002f",
+      "text": "十分",
+      "itemID": "vn4o008"
+    },
+    {
+      "sentenceID": "sgn2j003a",
+      "text": "込",
+      "itemID": "vn3g049"
+    },
+    {
+      "sentenceID": "sgn2j003b",
+      "text": "描",
+      "itemID": "vn5035"
+    },
+    {
+      "sentenceID": "sgn2j003c",
+      "text": "呼び",
+      "itemID": "v0321"
+    },
+    {
+      "sentenceID": "sgn2j003d",
+      "text": "込",
+      "itemID": "vn3g049"
+    },
+    {
+      "sentenceID": "sgn2j003f",
+      "text": "歌詞",
+      "itemID": "vn3ac002"
+    },
+    {
+      "sentenceID": "sgn2j003f",
+      "text": "日々",
+      "itemID": "vn3ac003"
+    },
+    {
+      "sentenceID": "sgn2j004b",
+      "text": "下",
+      "itemID": "v0055"
+    },
+    {
+      "sentenceID": "sgn2j005a",
+      "text": "本題",
+      "itemID": "vn3ac004"
+    },
+    {
+      "sentenceID": "sgn2j007e",
+      "text": "売上",
+      "itemID": "vn3p007"
+    },
+    {
+      "sentenceID": "sgn2j008a",
+      "text": "最大",
+      "itemID": "vn3ac005"
+    },
+    {
+      "sentenceID": "sgn2j008a",
+      "text": "受け取",
+      "itemID": "vn6157"
+    },
+    {
+      "sentenceID": "sgn2j009b",
+      "text": "北側",
+      "itemID": "vn3ac006"
+    },
+    {
+      "sentenceID": "sgn2j009e",
+      "text": "すでに",
+      "itemID": "vn3f013"
+    }
+  ],
+  "criticalAnswers": [
+    {
+      "exerciseID": "egn2j002d",
+      "answer": "おうじて按年龄适配，こたえて回应呼声"
+    },
+    {
+      "exerciseID": "egn2j005c",
+      "answer": "不可以，否定后项表明不能忽略它"
+    },
+    {
+      "exerciseID": "egn2j006f",
+      "answer": "是列举时突出的人，不等于最先发言"
+    },
+    {
+      "exerciseID": "egn2j007b",
+      "answer": "提到生命风险，没有确认死亡已发生"
+    },
+    {
+      "exerciseID": "egn2j008a",
+      "answer": "四张，尚不表示已经领取"
+    },
+    {
+      "exerciseID": "egn2j008b",
+      "answer": "每小时对应的费用"
+    },
+    {
+      "exerciseID": "egn2j008c",
+      "answer": "三张"
+    },
+    {
+      "exerciseID": "egn2j008d",
+      "answer": "五日元"
+    },
+    {
+      "exerciseID": "egn2j008e",
+      "answer": "四个"
+    },
+    {
+      "exerciseID": "egn2j008f",
+      "answer": "每人一本是计划，实际尚未发放"
+    },
+    {
+      "exerciseID": "egn2j009c",
+      "answer": "今天下午"
+    },
+    {
+      "exerciseID": "egn2j009e",
+      "answer": "继续入场，不能据此推定全员必须立刻退场"
+    }
+  ],
+  "oldHeldoutReadingsProtected": 87,
+  "fragmentCharacters": 20,
+  "acrossBlockBoundaries": true,
+  "oldContentFilesPreserved": 413,
+  "notes": [
+    "Draft has9 functions and54 bilingual context questions; six prerequisite roots have12 contexts and6 meaning questions.",
+    "No reference coverage or production count is awarded until original practice readings and independent assessments are complete and the chapter is registered.",
+    "Existingとして/を通して targets are not duplicated.",
+    "Context annotation checks cover authored spans, not exhaustive automatic segmentation or learning efficacy."
+  ]
+}
