@@ -1,5 +1,5 @@
 {
-  "status": "Unregistered original grammar and prerequisite draft; readings and language review pending",
+  "status": "Unregistered original grammar, prerequisite and full reading draft; registration and independent Japanese review pending",
   "baselineCommit": "2a837a821f282a18f81dd53252966a4ba1de08e4",
   "baselineResourceSHA256": "1030be9520e7910fb911a27cd9a014380f65cb4b15120ea1c2ddcdb695c20ef6",
   "registered": false,
@@ -10,7 +10,8 @@
   "nativeIOSCompiled": false,
   "manuscriptsSHA256": {
     "n3-basis-response-prerequisites.tsv": "7924b37d7dbea10219fdb18b1dc5213b8453b9a93032dce5dc534f1948c3d716",
-    "n2-basis-response-and-scope.tsv": "d87cba0e9cf53c47cb4895eb90b0b6c6c3b01ea3b621e7487263e8f3efaa1110"
+    "n2-basis-response-and-scope.tsv": "d86f96cb9da6a7a1d46f6eb7de0736f958fc8c2fa2b5b2cffe86ad73e9db702c",
+    "n2-basis-response-readings.tsv": "d2c993ac252a8e32d7dc28471efb762ebbed3f9cbfd3523e1c9bdbfd585508ac"
   },
   "referencesSHA256": "5e6a04042c870bdc042ce59ba371bb5a9078ddde66487e11bdea87bec2e0062a",
   "dictionary": {
@@ -1238,9 +1239,497 @@
   "acrossBlockBoundaries": true,
   "oldContentFilesPreserved": 413,
   "notes": [
-    "Draft has9 functions and54 bilingual context questions; six prerequisite roots have12 contexts and6 meaning questions.",
-    "No reference coverage or production count is awarded until original practice readings and independent assessments are complete and the chapter is registered.",
     "Existingとして/を通して targets are not duplicated.",
-    "Context annotation checks cover authored spans, not exhaustive automatic segmentation or learning efficacy."
-  ]
+    "Context annotation checks cover authored spans, not exhaustive automatic segmentation or learning efficacy.",
+    "Draft has9 functions and54 bilingual context questions;six prerequisite roots have12 contexts and6 meaning questions;ten readings have60 bilingual blocks and20 evidence questions.",
+    "Eight practice readings and two isolated assessments are authored; no production or reference credit before registration and runtime verification.",
+    "All annotated words have learning targets. Actual readiness still requires independent meaning recall, at least95% known occurrences in long texts and paragraph limits; text exposure grants no mastery."
+  ],
+  "readingLexicalOccurrences": 1384,
+  "readingNonlexicalAnnotations": [
+    {
+      "sentenceID": "rn2901sc",
+      "text": "年",
+      "reading": "ねん",
+      "taughtBy": "g030",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2902sa",
+      "text": "応",
+      "reading": "こた",
+      "taughtBy": "gn2j002",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2902sc",
+      "text": "応",
+      "reading": "おう",
+      "taughtBy": "gn2d002",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2902sd",
+      "text": "応",
+      "reading": "こた",
+      "taughtBy": "gn2j002",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2903sa",
+      "text": "直",
+      "reading": "なお",
+      "taughtBy": "gn3b027",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2903sc",
+      "text": "終",
+      "reading": "お",
+      "taughtBy": "gn467",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2904sc",
+      "text": "後",
+      "reading": "ご",
+      "taughtBy": "gn526",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2904sf",
+      "text": "直",
+      "reading": "なお",
+      "taughtBy": "gn3b027",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2905sa",
+      "text": "時",
+      "reading": "とき",
+      "taughtBy": "gn411",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2905sa",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2905sc",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2905sc",
+      "text": "時",
+      "reading": "とき",
+      "taughtBy": "gn411",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2905sd",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2905se",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2906sb",
+      "text": "通",
+      "reading": "とお",
+      "taughtBy": "gn2a004",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2906sf",
+      "text": "始",
+      "reading": "はじ",
+      "taughtBy": "gn467",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2907sc",
+      "text": "関",
+      "reading": "かか",
+      "taughtBy": "gn2j007",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2907sf",
+      "text": "方",
+      "reading": "かた",
+      "taughtBy": "gn419",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2908sb",
+      "text": "中",
+      "reading": "ちゅう",
+      "taughtBy": "gn420",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2909sc",
+      "text": "応",
+      "reading": "こた",
+      "taughtBy": "gn2j002",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2909sd",
+      "text": "限",
+      "reading": "かぎ",
+      "taughtBy": "gn2a006",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2910sa",
+      "text": "抜",
+      "reading": "ぬ",
+      "taughtBy": "gn2j005",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2910sd",
+      "text": "続",
+      "reading": "つづ",
+      "taughtBy": "gn467",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    },
+    {
+      "sentenceID": "rn2910sf",
+      "text": "時",
+      "reading": "とき",
+      "taughtBy": "gn411",
+      "reason": "已教功能表达或数量时间接续；不借用同形词汇义的掌握"
+    }
+  ],
+  "readingSenseBindings": [
+    {
+      "sentenceID": "rn2901sa",
+      "text": "基",
+      "itemID": "vn3b043"
+    },
+    {
+      "sentenceID": "rn2901se",
+      "text": "引",
+      "itemID": "vn5s002"
+    },
+    {
+      "sentenceID": "rn2902sc",
+      "text": "応",
+      "itemID": null
+    },
+    {
+      "sentenceID": "rn2903sa",
+      "text": "録",
+      "itemID": "vn4q003"
+    },
+    {
+      "sentenceID": "rn2903sb",
+      "text": "歌詞",
+      "itemID": "vn3ac002"
+    },
+    {
+      "sentenceID": "rn2903sb",
+      "text": "日々",
+      "itemID": "vn3ac003"
+    },
+    {
+      "sentenceID": "rn2903sc",
+      "text": "込",
+      "itemID": "vn3g049"
+    },
+    {
+      "sentenceID": "rn2904sa",
+      "text": "種",
+      "itemID": "vn3h129"
+    },
+    {
+      "sentenceID": "rn2904sa",
+      "text": "鉢",
+      "itemID": "vn3k064"
+    },
+    {
+      "sentenceID": "rn2904sd",
+      "text": "枯",
+      "itemID": "vn2n029"
+    },
+    {
+      "sentenceID": "rn2904se",
+      "text": "まとめ",
+      "itemID": "vn4r001"
+    },
+    {
+      "sentenceID": "rn2905sb",
+      "text": "役目",
+      "itemID": "vn2r049"
+    },
+    {
+      "sentenceID": "rn2906sc",
+      "text": "開",
+      "itemID": "vn4o001"
+    },
+    {
+      "sentenceID": "rn2906se",
+      "text": "やめ",
+      "itemID": "vn4o005"
+    },
+    {
+      "sentenceID": "rn2906sb",
+      "text": "見方",
+      "itemID": "vn3c048"
+    },
+    {
+      "sentenceID": "rn2907sc",
+      "text": "関",
+      "itemID": null
+    },
+    {
+      "sentenceID": "rn2907sf",
+      "text": "扱",
+      "itemID": "vn3i054"
+    },
+    {
+      "sentenceID": "rn2908sc",
+      "text": "分",
+      "itemID": "vn3u013"
+    },
+    {
+      "sentenceID": "rn2908sf",
+      "text": "最大",
+      "itemID": "vn3ac005"
+    },
+    {
+      "sentenceID": "rn2909sa",
+      "text": "生き物",
+      "itemID": "vn3l017"
+    },
+    {
+      "sentenceID": "rn2910sa",
+      "text": "描",
+      "itemID": "vn5035"
+    },
+    {
+      "sentenceID": "rn2910sd",
+      "text": "込",
+      "itemID": "vn3g049"
+    },
+    {
+      "sentenceID": "rn2910se",
+      "text": "答",
+      "itemID": "vn5051"
+    }
+  ],
+  "readingAnswers": [
+    {
+      "questionID": "rn2901q1",
+      "answer": "所依据的旧地图没有反映后来桥梁停用的变化",
+      "evidenceSentenceIDs": [
+        "rn2901sa",
+        "rn2901sb",
+        "rn2901sc"
+      ]
+    },
+    {
+      "questionID": "rn2901q2",
+      "answer": "保留旧地图的历史线索，另附带日期的当前路线",
+      "evidenceSentenceIDs": [
+        "rn2901sd",
+        "rn2901se",
+        "rn2901sf"
+      ]
+    },
+    {
+      "questionID": "rn2902q1",
+      "answer": "夜间开放和告示改写回应需要，房间按人数作适配",
+      "evidenceSentenceIDs": [
+        "rn2902sa",
+        "rn2902sc",
+        "rn2902sd"
+      ]
+    },
+    {
+      "questionID": "rn2902q2",
+      "answer": "已改写告示，星期六夜间开放尚未决定",
+      "evidenceSentenceIDs": [
+        "rn2902sd",
+        "rn2902se",
+        "rn2902sf"
+      ]
+    },
+    {
+      "questionID": "rn2903q1",
+      "answer": "创作者珍视的安静时光，起初被祖母理解成可能无聊",
+      "evidenceSentenceIDs": [
+        "rn2903sb",
+        "rn2903sc",
+        "rn2903sd"
+      ]
+    },
+    {
+      "questionID": "rn2903q2",
+      "answer": "通话补入祖母记得的花开背景，说明承接了双方记忆",
+      "evidenceSentenceIDs": [
+        "rn2903sd",
+        "rn2903se",
+        "rn2903sf"
+      ]
+    },
+    {
+      "questionID": "rn2904q1",
+      "answer": "后来发现浇水量改变，原先假定的条件并不全相同",
+      "evidenceSentenceIDs": [
+        "rn2904sb",
+        "rn2904sc",
+        "rn2904sd"
+      ]
+    },
+    {
+      "questionID": "rn2904q2",
+      "answer": "老师指导方法，学生实施并说明自己改变的部分",
+      "evidenceSentenceIDs": [
+        "rn2904se",
+        "rn2904sf"
+      ]
+    },
+    {
+      "questionID": "rn2905q1",
+      "answer": "照片未见哥哥不能证明没同行，后来得知他负责拍摄",
+      "evidenceSentenceIDs": [
+        "rn2905sa",
+        "rn2905sb"
+      ]
+    },
+    {
+      "questionID": "rn2905q2",
+      "answer": "拍摄者的经历有助理解记录形成，未来轮换仍只是提议",
+      "evidenceSentenceIDs": [
+        "rn2905se",
+        "rn2905sf"
+      ]
+    },
+    {
+      "questionID": "rn2906q1",
+      "answer": "分别作为书的种类和资料的代表，不等于排除其余或表示制作先后",
+      "evidenceSentenceIDs": [
+        "rn2906sa",
+        "rn2906sb",
+        "rn2906sc"
+      ]
+    },
+    {
+      "questionID": "rn2906q2",
+      "answer": "买了两种书，打算按兴趣与需要来回参照",
+      "evidenceSentenceIDs": [
+        "rn2906sd",
+        "rn2906se",
+        "rn2906sf"
+      ]
+    },
+    {
+      "questionID": "rn2907q1",
+      "answer": "无论物主是谁都妥善对待，而公开方式可能影响店铺信赖",
+      "evidenceSentenceIDs": [
+        "rn2907sb",
+        "rn2907sc"
+      ]
+    },
+    {
+      "questionID": "rn2907q2",
+      "answer": "核对标记后归还，未对外公开内页，坏事发生并未被证实",
+      "evidenceSentenceIDs": [
+        "rn2907sd",
+        "rn2907se",
+        "rn2907sf"
+      ]
+    },
+    {
+      "questionID": "rn2908q1",
+      "answer": "每人两张是限额，点检是上午暂停的理由，下午已询问确认恢复",
+      "evidenceSentenceIDs": [
+        "rn2908sa",
+        "rn2908sb",
+        "rn2908sc"
+      ]
+    },
+    {
+      "questionID": "rn2908q2",
+      "answer": "三张票、一册册子，未把上限自动当领取量",
+      "evidenceSentenceIDs": [
+        "rn2908sc",
+        "rn2908sd",
+        "rn2908sf"
+      ]
+    },
+    {
+      "questionID": "rn2909q1",
+      "answer": "春日早晨短路线所见的例子，须标明时间地点",
+      "evidenceSentenceIDs": [
+        "rn2909sa",
+        "rn2909sb",
+        "rn2909sd"
+      ]
+    },
+    {
+      "questionID": "rn2909q2",
+      "answer": "已回应需求调整路线并放置介绍，体验反馈要等下周活动",
+      "evidenceSentenceIDs": [
+        "rn2909sc",
+        "rn2909se",
+        "rn2909sf"
+      ]
+    },
+    {
+      "questionID": "rn2910q1",
+      "answer": "三张费用三十日元，大机器故障未阻止用小机器打印",
+      "evidenceSentenceIDs": [
+        "rn2910sb",
+        "rn2910sc"
+      ]
+    },
+    {
+      "questionID": "rn2910q2",
+      "answer": "不冲突，想交流旧事不等于禁绝感想，留言表达对坚持的敬意",
+      "evidenceSentenceIDs": [
+        "rn2910sa",
+        "rn2910sd",
+        "rn2910se",
+        "rn2910sf"
+      ]
+    }
+  ],
+  "readingSummary": {
+    "readings": 10,
+    "practice": 8,
+    "assessments": 2,
+    "blocks": 60,
+    "questions": 20,
+    "characters": {
+      "rn2901": 509,
+      "rn2902": 553,
+      "rn2903": 554,
+      "rn2904": 540,
+      "rn2905": 551,
+      "rn2906": 537,
+      "rn2907": 569,
+      "rn2908": 560,
+      "rn2909": 604,
+      "rn2910": 550
+    },
+    "fragmentCharacters": 20,
+    "acrossBlockBoundaries": true
+  }
 }

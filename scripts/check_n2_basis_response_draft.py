@@ -5,6 +5,7 @@ Checks explicit annotations and original-text isolation; it does not perform
 exhaustive tokenization, independent Japanese review or native iOS validation.
 """
 import argparse
+from collections import Counter
 from functools import lru_cache
 import gzip
 import hashlib
@@ -19,6 +20,7 @@ import xml.etree.ElementTree as ET
 from build_content import ROOT, COLLECTIONS
 from compile_grammar import compile_manuscript as grammar, RUBY
 from compile_words import compile_manuscript as words
+from compile_readings import compile_manuscript as reading, markup_sentence
 from word_links import resolve_word, word_lookup
 from check_n2_body import primary_entry
 
@@ -28,6 +30,7 @@ RESOURCE_SHA256 = '1030be9520e7910fb911a27cd9a014380f65cb4b15120ea1c2ddcdb695c20
 FILES = ['n3-basis-response-prerequisites.tsv', 'n2-basis-response-and-scope.tsv']
 REVIEW = 'content/staging/n2-basis-response-review.json'
 REFERENCES = 'content/staging/n2-basis-response-references.json'
+READINGS = 'n2-basis-response-readings.tsv'
 PATTERNS = {
     'ni-motozuite': ['gn2j001'], 'ni-kotaete': ['gn2j002'],
     'o-komete': ['gn2j003'], 'no-moto-de-no-moto-ni': ['gn2j004'],
@@ -47,6 +50,18 @@ SELECTIONS = [
     ('vn3ac005', 1294180, [1], 'さいだい', []),
     ('vn3ac006', 1584180, [1], 'きたがわ', ['ほくそく']),
 ]
+PRACTICE = {f'gn2j{i:03}': f'rn29{min(i, 8):02}' for i in range(1, 10)}
+WITNESSES = {
+    'gn2j001': ['rn2901sa', 'rn2901se'],
+    'gn2j002': ['rn2902sa', 'rn2902sd'],
+    'gn2j003': ['rn2903sc'],
+    'gn2j004': ['rn2904sa', 'rn2904sb', 'rn2904se'],
+    'gn2j005': ['rn2905sa', 'rn2905sc', 'rn2905sd', 'rn2905se'],
+    'gn2j006': ['rn2906sa', 'rn2906sc', 'rn2906sd'],
+    'gn2j007': ['rn2907sb', 'rn2907sc'],
+    'gn2j008': ['rn2908sa', 'rn2908sd'],
+    'gn2j009': ['rn2908sb'],
+}
 
 
 def sha(value):
@@ -86,6 +101,93 @@ def compile_draft():
         pack[key] += wb.get(key, [])
     gb, coverage = grammar(ROOT / 'content/staging' / FILES[1], pack)
     return pack, wb, gb, coverage
+
+
+def compile_reading_draft(pack, gb):
+    index = {key: value + gb.get(key, []) if key in COLLECTIONS else value
+             for key, value in pack.items()}
+    return reading(ROOT / 'content/staging' / READINGS, index)
+
+
+def inspect_readings(pack, wb, gb, rb, review):
+    """Check full texts and semantic answers before manuscript hash approval."""
+    assert [r['id'] for r in rb['readings']] == [f'rn29{i:02}' for i in range(1, 11)]
+    assert Counter(r['purpose'] for r in rb['readings']) == dict(practice=8, assessment=2)
+    assert len(rb['sentences']) == 60
+    readings = {r['id']: r for r in rb['readings']}
+    sentences = {s['id']: s for s in rb['sentences']}
+    items = {i['id']: i for i in pack['items'] + gb['items']}
+    assert len(sentences) == len({plain(s) for s in rb['sentences']}) == 60
+    bodies = {r['id']: ''.join(plain(sentences[s]) for s in r['sentenceIDs']) for r in rb['readings']}
+    assert all(500 <= len(text) <= 650 for text in bodies.values())
+    questions = {}
+    for r in rb['readings']:
+        assert len(r['sentenceIDs']) == 6 and len(r['paragraphs']) == len(r['questions']) == 2
+        assert [p['sentenceIDs'] for p in r['paragraphs']] == [r['sentenceIDs'][:3], r['sentenceIDs'][3:]]
+        assert r['grammarIDs'] and all(items[gid]['kind'] == 'grammar' for gid in r['grammarIDs'])
+        assert r['vocabulary'] == sum((p['vocabulary'] for p in r['paragraphs']), [])
+        assert all(w['itemID'] in items and items[w['itemID']]['kind'] == 'word' for w in r['vocabulary']), (
+            'Missing reading word target')
+        for q in r['questions']:
+            questions[q['id']] = q
+            assert len(q['choices']) == len(set(q['choices'])) == 3 and all(len(c) <= 42 for c in q['choices'])
+            assert q['evidenceSentenceIDs'] and set(q['evidenceSentenceIDs']) <= set(r['sentenceIDs'])
+        for p in r['paragraphs']:
+            assert p['vocabulary'], ('Empty paragraph vocabulary', r['id'])
+    for item, form in zip(gb['items'], FORMS):
+        gid = item['id']
+        r = readings[PRACTICE[gid]]
+        lesson = next(l for l in gb['lessons'] if l['itemIDs'] == [gid])
+        assert lesson['readingID'] == r['id'] and r['purpose'] == 'practice' and gid in r['grammarIDs']
+        assert all(sid in r['sentenceIDs'] and re.search(form, plain(sentences[sid])) for sid in WITNESSES[gid])
+    for fact in review['readingSenseBindings']:
+        assert any(s['text'] == fact['text'] and s['itemID'] == fact['itemID']
+                   for s in sentences[fact['sentenceID']]['segments']), ('Incorrect reading sense binding', fact)
+    for fact in review['readingAnswers']:
+        q = questions[fact['questionID']]
+        assert q['choices'][q['answerIndex']] == fact['answer'], ('Incorrect reading answer', fact)
+        assert q['evidenceSentenceIDs'] == fact['evidenceSentenceIDs'], ('Incorrect answer evidence', fact)
+    for fact in review['readingNonlexicalAnnotations']:
+        r = readings[fact['sentenceID'].split('s')[0]]
+        assert fact['taughtBy'] in r['grammarIDs'], ('Unscaffolded functional annotation', fact)
+        assert any(s['text'] == fact['text'] and s['reading'] == fact['reading'] and s['itemID'] is None
+                   for s in sentences[fact['sentenceID']]['segments'])
+    assert '枯れるのが心配' in plain(sentences['rn2904sd']) and '枯ら' not in plain(sentences['rn2904sd'])
+    assert '先生は帰る前に' in plain(sentences['rn2910sd'])
+    before = json.loads(previous(RESOURCE))
+    old_sentences = {s['id']: s for s in before['sentences']}
+    protected = set().union(*(fragments(''.join(plain(old_sentences[s]) for s in r['sentenceIDs']))
+                              for r in before['readings'] if r.get('purpose') == 'assessment'))
+    assert all(not fragments(t) & protected for t in bodies.values()), 'Old heldout fragment reused in reading'
+    training = set().union(*(fragments(plain(s)) for s in before['sentences'] + wb['sentences'] + gb['sentences']))
+    for r in before['readings']:
+        if r.get('purpose') != 'assessment':
+            training |= fragments(''.join(plain(old_sentences[s]) for s in r['sentenceIDs']))
+    for r in rb['readings']:
+        if r['purpose'] == 'practice':
+            training |= fragments(bodies[r['id']])
+    assert all(not fragments(bodies[r['id']]) & training for r in rb['readings'] if r['purpose'] == 'assessment'), (
+        'New assessment overlaps training')
+    lookup = word_lookup(pack['items'])
+    occurrences, nonlexical = 0, []
+    for line in (ROOT / 'content/staging' / READINGS).read_text().splitlines():
+        row = line.split('\t')
+        if row[0] != 'S':
+            continue
+        segments, words_in_sentence = markup_sentence(row[4], lookup)
+        assert all(w['itemID'] is not None for w in words_in_sentence), ('Untaught reading word', row[1:3])
+        occurrences += len(words_in_sentence)
+        assert segments == sentences[row[1] + 's' + row[2]]['segments'], 'Reading annotation differs from source'
+        for text, ruby, lemma in RUBY.findall(row[4]):
+            if lemma == '-':
+                nonlexical.append(dict(sentenceID=row[1] + 's' + row[2], text=text, reading=ruby))
+    assert nonlexical == [{k: fact[k] for k in ['sentenceID', 'text', 'reading']}
+                         for fact in review['readingNonlexicalAnnotations']]
+    assert occurrences == review['readingLexicalOccurrences'] == 1384
+    return dict(readings=10, practice=8, assessments=2, blocks=60, questions=len(questions),
+                annotatedLexicalOccurrences=occurrences, nonlexicalAnnotations=len(nonlexical),
+                characters={rid: len(body) for rid, body in bodies.items()},
+                oldHeldoutLeaks=0, newAssessmentTrainingLeaks=0)
 
 
 def inspect_batches(pack, wb, gb, review):
@@ -205,7 +307,7 @@ def check_draft():
     assert len(old_content()) == review['oldContentFilesPreserved'] == 413
     for name in ['.github/workflows/build.yml', 'Version.xcconfig']:
         assert (ROOT / name).read_bytes() == previous(name), ('Draft changed release configuration', name)
-    assert review['manuscriptsSHA256'] == {name: sha((ROOT / 'content/staging' / name).read_bytes()) for name in FILES}
+    assert review['manuscriptsSHA256'] == {name: sha((ROOT / 'content/staging' / name).read_bytes()) for name in FILES + [READINGS]}
     assert review['referencesSHA256'] == sha((ROOT / REFERENCES).read_bytes())
     references = json.loads((ROOT / REFERENCES).read_text())
     assert (references['copiedSourceExamples'], references['bundledFullTexts'], references['independentLanguageReviews']) == (
@@ -240,13 +342,14 @@ def check_draft():
     assert occurrences == review['annotatedLexicalOccurrences'] == 474
     assert review['unknownAnnotatedOccurrences'] == 0
     assert not any(i['text'].startswith(('として：', 'を通じて・を通して：')) for i in gb['items'])
+    reading_proof = inspect_readings(pack, wb, gb, compile_reading_draft(pack, gb), review)
     return dict(status='Draft only; no production or reference credit', registered=False, grammarDraftFunctions=9,
                 grammarContexts=54, prerequisiteRoots=6, prerequisiteContexts=12, prerequisiteMeaningQuestions=6,
                 candidatePatterns=len(coverage), referencePatternCredit=0, grammarFunctionCredit=0, newN2WordRootCredit=0,
                 annotatedLexicalOccurrences=occurrences, nonlexicalAnnotations=len(nonlexical), unknownAnnotatedOccurrences=0,
                 oldHeldoutReadingsProtected=87, oldHeldoutLeaks=0, oldContentFilesPreserved=413,
                 checkedSelectedDictionaryEntries=checked, independentLanguageReviews=0, nativeIOSCompiled=False,
-                pending=['practice readings', 'independent assessment readings', 'registration and runtime gates'])
+                readingDraft=reading_proof, pending=['registration and runtime gates', 'native integration and independent language review'])
 
 
 def main():

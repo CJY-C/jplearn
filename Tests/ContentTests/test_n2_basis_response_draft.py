@@ -7,8 +7,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from check_n2_basis_response_draft import (
-    RESOURCE, check_draft, check_selected_dictionary, compile_draft, inspect_batches,
-    plain, previous, read_review,
+    RESOURCE, check_draft, check_selected_dictionary, compile_draft, compile_reading_draft,
+    inspect_batches, inspect_readings, plain, previous, read_review,
 )
 
 
@@ -16,6 +16,7 @@ class BasisResponseDraftTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.pack, cls.words, cls.grammar, _ = compile_draft()
+        cls.readings = compile_reading_draft(cls.pack, cls.grammar)
         cls.review = read_review()
 
     def test_draft_preserves_current_course_and_awards_no_coverage(self):
@@ -26,7 +27,8 @@ class BasisResponseDraftTests(unittest.TestCase):
         self.assertEqual((proof['grammarFunctionCredit'], proof['newN2WordRootCredit'], proof['referencePatternCredit']), (0, 0, 0))
         self.assertEqual(proof['oldContentFilesPreserved'], 413)
         self.assertEqual(proof['oldHeldoutLeaks'], 0)
-        self.assertIn('independent assessment readings', proof['pending'])
+        self.assertIn('registration and runtime gates', proof['pending'])
+        self.assertEqual((proof['readingDraft']['practice'], proof['readingDraft']['assessments']), (8, 2))
 
     def test_semantic_check_rejects_wrong_word_credit_readings_and_quantity_answers(self):
         cases = [
@@ -85,6 +87,55 @@ class BasisResponseDraftTests(unittest.TestCase):
         changed['selectedDictionaryEntries'][0]['dictionaryEntry']['readings'][0]['information'] = ['obsolete']
         with self.assertRaises(AssertionError):
             check_selected_dictionary(changed, self.words, before)
+
+    def test_full_readings_use_context_words_and_scaffolded_functional_parts(self):
+        proof = inspect_readings(self.pack, self.words, self.grammar, self.readings, self.review)
+        self.assertEqual((proof['readings'], proof['blocks'], proof['questions']), (10, 60, 20))
+        self.assertEqual((proof['oldHeldoutLeaks'], proof['newAssessmentTrainingLeaks']), (0, 0))
+        self.assertEqual(proof['annotatedLexicalOccurrences'], 1384)
+        self.assertEqual(proof['nonlexicalAnnotations'], 24)
+        self.assertTrue(all(500 <= n <= 650 for n in proof['characters'].values()))
+
+    def test_readings_reject_wrong_senses_quantity_answers_evidence_and_hidden_unknown_words(self):
+        for mode, message in [
+            ('recordingBorrowsStop', 'Incorrect reading sense binding'),
+            ('paintingBorrowsNarration', 'Incorrect reading sense binding'),
+            ('perSheetConfusedWithPerPerson', 'Incorrect reading answer'),
+            ('answerPointsAtUnrelatedBlock', 'Incorrect answer evidence'),
+            ('unknownRemovedFromReadiness', 'Missing reading word target'),
+        ]:
+            changed = copy.deepcopy(self.readings)
+            sentences = {s['id']: s for s in changed['sentences']}
+            if mode == 'recordingBorrowsStop':
+                next(s for s in sentences['rn2903sa']['segments'] if s['text'] == '録')['itemID'] = 'vn4o005'
+            elif mode == 'paintingBorrowsNarration':
+                next(s for s in sentences['rn2910sa']['segments'] if s['text'] == '描')['itemID'] = 'vn3p002'
+            elif mode == 'perSheetConfusedWithPerPerson':
+                q = next(r for r in changed['readings'] if r['id'] == 'rn2910')['questions'][0]
+                q['answerIndex'] = (q['answerIndex'] + 1) % 3
+            elif mode == 'answerPointsAtUnrelatedBlock':
+                q = next(r for r in changed['readings'] if r['id'] == 'rn2908')['questions'][1]
+                q['evidenceSentenceIDs'] = ['rn2908sa']
+            else:
+                r = changed['readings'][0]
+                r['vocabulary'][0]['itemID'] = None
+                r['paragraphs'][0]['vocabulary'][0]['itemID'] = None
+            with self.subTest(mode=mode), self.assertRaisesRegex(AssertionError, message):
+                inspect_readings(self.pack, self.words, self.grammar, changed, self.review)
+
+    def test_new_assessment_cannot_copy_practice_boundary_or_grammar_example(self):
+        sentences = {s['id']: s for s in self.readings['sentences']}
+        pieces = [
+            plain(sentences['rn2901sa'])[-10:] + plain(sentences['rn2901sb'])[:10],
+            plain(self.grammar['sentences'][0])[:20],
+        ]
+        for leaked in pieces:
+            self.assertEqual(len(leaked), 20)
+            changed = copy.deepcopy(self.readings)
+            target = next(s for s in changed['sentences'] if s['id'] == 'rn2909sa')
+            target['segments'].append(dict(text=leaked, reading=None, itemID=None))
+            with self.subTest(leaked=leaked), self.assertRaisesRegex(AssertionError, 'New assessment overlaps training'):
+                inspect_readings(self.pack, self.words, self.grammar, changed, self.review)
 
 
 if __name__ == '__main__':
