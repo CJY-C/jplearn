@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the unregistered basis/response draft without awarding course credit.
+"""Reconstruct basis, response and scope teaching while preserving the verified course.
 
 Checks explicit annotations and original-text isolation; it does not perform
 exhaustive tokenization, independent Japanese review or native iOS validation.
@@ -17,7 +17,7 @@ import subprocess
 import tarfile
 import xml.etree.ElementTree as ET
 
-from build_content import ROOT, COLLECTIONS
+from build_content import ROOT, COLLECTIONS, validate
 from compile_grammar import compile_manuscript as grammar, RUBY
 from compile_words import compile_manuscript as words
 from compile_readings import compile_manuscript as reading, markup_sentence
@@ -31,6 +31,11 @@ FILES = ['n3-basis-response-prerequisites.tsv', 'n2-basis-response-and-scope.tsv
 REVIEW = 'content/staging/n2-basis-response-review.json'
 REFERENCES = 'content/staging/n2-basis-response-references.json'
 READINGS = 'n2-basis-response-readings.tsv'
+ENTRIES = [dict(kind=kind, source=name, batch=f'{138+i:03}-'+name.removesuffix('.tsv')+'.json')
+           for i, (kind, name) in enumerate(zip(['word', 'grammar', 'reading'], FILES + [READINGS]))]
+SNAPSHOT = dict(throughSource='n2-people-and-social-settings.tsv', wordSourcesThrough='n2-people-and-social-settings.tsv')
+LEDGER = 'content/source-checks/n2-basis-response-chapter.json'
+LEGACY = 'content/staging/n2-context-and-mediation-review.json'
 PATTERNS = {
     'ni-motozuite': ['gn2j001'], 'ni-kotaete': ['gn2j002'],
     'o-komete': ['gn2j003'], 'no-moto-de-no-moto-ni': ['gn2j004'],
@@ -92,21 +97,48 @@ def read_review():
     return json.loads((ROOT / REVIEW).read_text())
 
 
-def compile_draft():
-    pack = json.loads((ROOT / RESOURCE).read_text())
+def source_path(name):
+    paths = [ROOT / 'content' / folder / name for folder in ['staging', 'authoring']]
+    assert sum(p.exists() for p in paths) == 1, ('Keep one manuscript', name)
+    return next(p for p in paths if p.exists())
+
+
+def expected_workflow():
+    workflow = previous('.github/workflows/build.yml')
+    marker = b'          python3 scripts/check_n2_social_settings.py\n'
+    assert workflow.count(marker) == 1
+    return workflow.replace(marker, b'          python3 scripts/check_n2_basis_response.py\n' + marker)
+
+
+def expected_metadata():
+    manifest = json.loads(previous('content/manuscripts.json'))
+    manifest['entries'] += ENTRIES
+    manifest['vocabularySnapshots'].append(SNAPSHOT)
+    catalog = json.loads(previous('content/catalog.json'))
+    catalog['references'] += json.loads((ROOT / REFERENCES).read_text())['references']
+    syllabus = json.loads(previous('content/syllabus.json'))
+    additions = {'N2:' + key: dict(itemIDs=ids, note='依据、回应与范围：实际语境及普通阅读验证；接续变体合组，につき两功能分别回忆。')
+                 for key, ids in PATTERNS.items()}
+    assert not additions.keys() & syllabus['grammarCoverage'].keys()
+    syllabus['grammarCoverage'].update(additions)
+    return {'content/manuscripts.json': manifest, 'content/catalog.json': catalog, 'content/syllabus.json': syllabus}
+
+
+def compile_chapter():
+    pack = json.loads(previous(RESOURCE))
     references = json.loads((ROOT / REFERENCES).read_text())
     pack['references'] += references['references']
-    wb = words(ROOT / 'content/staging' / FILES[0], pack)
+    wb = words(source_path(FILES[0]), pack)
     for key in COLLECTIONS:
         pack[key] += wb.get(key, [])
-    gb, coverage = grammar(ROOT / 'content/staging' / FILES[1], pack)
+    gb, coverage = grammar(source_path(FILES[1]), pack)
     return pack, wb, gb, coverage
 
 
-def compile_reading_draft(pack, gb):
+def compile_reading_chapter(pack, gb):
     index = {key: value + gb.get(key, []) if key in COLLECTIONS else value
              for key, value in pack.items()}
-    return reading(ROOT / 'content/staging' / READINGS, index)
+    return reading(source_path(READINGS), index)
 
 
 def inspect_readings(pack, wb, gb, rb, review):
@@ -168,9 +200,11 @@ def inspect_readings(pack, wb, gb, rb, review):
             training |= fragments(bodies[r['id']])
     assert all(not fragments(bodies[r['id']]) & training for r in rb['readings'] if r['purpose'] == 'assessment'), (
         'New assessment overlaps training')
+    heldout_bodies = [bodies[r['id']] for r in rb['readings'] if r['purpose'] == 'assessment']
+    assert not fragments(heldout_bodies[0]) & fragments(heldout_bodies[1]), 'New assessments overlap each other'
     lookup = word_lookup(pack['items'])
     occurrences, nonlexical = 0, []
-    for line in (ROOT / 'content/staging' / READINGS).read_text().splitlines():
+    for line in (source_path(READINGS)).read_text().splitlines():
         row = line.split('\t')
         if row[0] != 'S':
             continue
@@ -294,20 +328,17 @@ def check_primary(path):
     return dict(selectedEntries=6, deferredEntries=2, rawEntriesChecked=len(found), rootCredit=0)
 
 
-def check_draft():
+@lru_cache(maxsize=1)
+def source_review():
     review = read_review()
     assert (review['baselineCommit'], review['baselineResourceSHA256']) == (BASELINE, RESOURCE_SHA256)
-    assert sha(previous(RESOURCE)) == RESOURCE_SHA256 == sha((ROOT / RESOURCE).read_bytes())
+    assert sha(previous(RESOURCE)) == RESOURCE_SHA256
     assert (review['registered'], review['referencePatternCredit'], review['grammarFunctionCredit'],
             review['newN2WordRootCredit'], review['independentLanguageReviews'], review['nativeIOSCompiled']) == (
-                False, 0, 0, 0, 0, False)
+                True, 8, 9, 0, 0, False)
     assert (review['fragmentCharacters'], review['acrossBlockBoundaries']) == (20, True)
-    for name, content in old_content().items():
-        assert (ROOT / name).read_bytes() == content, ('Production source changed during draft', name)
-    assert len(old_content()) == review['oldContentFilesPreserved'] == 413
-    for name in ['.github/workflows/build.yml', 'Version.xcconfig']:
-        assert (ROOT / name).read_bytes() == previous(name), ('Draft changed release configuration', name)
-    assert review['manuscriptsSHA256'] == {name: sha((ROOT / 'content/staging' / name).read_bytes()) for name in FILES + [READINGS]}
+    assert review['manuscriptsSHA256'] == {name: sha(source_path(name).read_bytes()) for name in FILES + [READINGS]}
+    assert all(source_path(name).parent == ROOT / 'content/authoring' for name in FILES + [READINGS])
     assert review['referencesSHA256'] == sha((ROOT / REFERENCES).read_bytes())
     references = json.loads((ROOT / REFERENCES).read_text())
     assert (references['copiedSourceExamples'], references['bundledFullTexts'], references['independentLanguageReviews']) == (
@@ -316,15 +347,15 @@ def check_draft():
     before = json.loads(previous(RESOURCE))
     assert not {r['id'] for r in references['references']} & {r['id'] for r in before['references']}
     assert all(r['checkedScope'] == r['attribution'] and r['url'].startswith('https://') for r in references['references'])
-    pack, wb, gb, coverage = compile_draft()
+    pack, wb, gb, coverage = compile_chapter()
     assert coverage == PATTERNS
-    sentences = inspect_batches(pack, wb, gb, review)
-    checked = check_selected_dictionary(review, wb, before)
+    inspect_batches(pack, wb, gb, review)
+    check_selected_dictionary(review, wb, before)
     lookup = word_lookup(pack['items'])
     occurrences, nonlexical = 0, []
     teachers = {i['id'] for i in pack['items'] + gb['items']}
     for name in FILES:
-        for line in (ROOT / 'content/staging' / name).read_text().splitlines():
+        for line in source_path(name).read_text().splitlines():
             row = line.split('\t')
             if row[0] not in ['E', 'C']:
                 continue
@@ -342,21 +373,92 @@ def check_draft():
     assert occurrences == review['annotatedLexicalOccurrences'] == 474
     assert review['unknownAnnotatedOccurrences'] == 0
     assert not any(i['text'].startswith(('として：', 'を通じて・を通して：')) for i in gb['items'])
-    reading_proof = inspect_readings(pack, wb, gb, compile_reading_draft(pack, gb), review)
-    return dict(status='Draft only; no production or reference credit', registered=False, grammarDraftFunctions=9,
-                grammarContexts=54, prerequisiteRoots=6, prerequisiteContexts=12, prerequisiteMeaningQuestions=6,
-                candidatePatterns=len(coverage), referencePatternCredit=0, grammarFunctionCredit=0, newN2WordRootCredit=0,
-                annotatedLexicalOccurrences=occurrences, nonlexicalAnnotations=len(nonlexical), unknownAnnotatedOccurrences=0,
-                oldHeldoutReadingsProtected=87, oldHeldoutLeaks=0, oldContentFilesPreserved=413,
-                checkedSelectedDictionaryEntries=checked, independentLanguageReviews=0, nativeIOSCompiled=False,
-                readingDraft=reading_proof, pending=['registration and runtime gates', 'native integration and independent language review'])
+    rb = compile_reading_chapter(pack, gb)
+    reading_proof = inspect_readings(pack, wb, gb, rb, review)
+    combined = {key: wb.get(key, []) + gb.get(key, []) + rb.get(key, []) for key in COLLECTIONS}
+    for key in COLLECTIONS:
+        ids = {x['id'] for x in combined[key]}
+        assert len(ids) == len(combined[key]) and not ids & {x['id'] for x in before[key]}, ('Reused ID', key)
+    index = json.loads(previous(RESOURCE))
+    index['references'] += references['references']
+    for key in COLLECTIONS:
+        index[key] += combined[key]
+    order = {s['id'].upper(): i for i, s in enumerate(index['stages'])}
+    index['lessons'].sort(key=lambda lesson: order[lesson['level']])
+    validate(index)
+    for key in COLLECTIONS:
+        ids = {x['id'] for x in combined[key]}
+        assert [x for x in index[key] if x['id'] not in ids] == before[key], ('Old collection changed', key)
+    summary = dict(registered=True, newGrammar=9, grammarContexts=54, newN3Roots=6, prerequisiteContexts=12,
+                   prerequisiteMeaningQuestions=6, newN2WordRootCredit=0, grammarFunctionCredit=9, referencePatternCredit=8,
+                   newReadings=10, newAssessments=2, newLessons=11, annotatedLexicalOccurrences=1858,
+                   nonlexicalAnnotations=41, unknownAnnotatedOccurrences=0, oldHeldoutReadingsProtected=87,
+                   oldHeldoutLeaks=0, newAssessmentTrainingLeaks=0, oldContentFilesPreserved=413,
+                   oldAuthoringFilesPreserved=136, independentLanguageReviews=0, nativeIOSCompiled=False,
+                   readingProof=reading_proof)
+    return index, [wb, gb, rb], combined, summary
+
+
+@lru_cache(maxsize=1)
+def expected_runtime():
+    return (json.dumps(source_review()[0], ensure_ascii=False, indent=2) + '\n').encode()
+
+
+def expected_ledger():
+    index, batches, combined, summary = source_review()
+    return dict(status='Registered original basis/response/scope chapter; independent language review0',
+                baselineCommit=BASELINE, baselineRuntimeSHA256=RESOURCE_SHA256, runtimeSHA256=sha(expected_runtime()),
+                manuscripts=FILES+[READINGS], manifestAdditions=ENTRIES, vocabularySnapshot=SNAPSHOT,
+                newSourceSHA256={name: sha(source_path(name).read_bytes()) for name in FILES+[READINGS]},
+                reviewSHA256={path: sha((ROOT/path).read_bytes()) for path in [REVIEW, REFERENCES]},
+                newIDs={key: [x['id'] for x in combined[key]] for key in COLLECTIONS},
+                workflowSHA256=sha(expected_workflow()), summary=summary)
+
+
+def check_history():
+    review = read_review()
+    expected = expected_metadata()
+    report = json.loads(previous(LEGACY)); report['runtimeResourceSHA256'] = sha(expected_runtime())
+    expected[LEGACY] = report
+    for path, before in old_content().items():
+        actual = (ROOT/path).read_bytes()
+        assert (json.loads(actual) == expected[path] if path in expected else actual == before), ('Historical content changed', path)
+    assert len(old_content()) == review['oldContentFilesPreserved'] == 413
+    source_hashes = {name: sha(data) for name, data in old_content().items()
+                     if name.startswith('content/authoring/') and name.endswith('.tsv')}
+    assert len(source_hashes) == review['oldAuthoringFilesPreserved'] == 136
+    assert sha(json.dumps(source_hashes, sort_keys=True).encode()) == review['oldAuthoringIndexSHA256']
+    assert review['manuscriptsSHA256'] == {name: sha(source_path(name).read_bytes()) for name in FILES+[READINGS]}
+    for path in ['Version.xcconfig', 'content/manifest.json']:
+        assert (ROOT/path).read_bytes() == previous(path), ('Keep version configuration', path)
+
+
+def check_sources():
+    summary = source_review()[-1]
+    check_history()
+    return summary
+
+
+def check_prior_changes(resource=None, workflow=None):
+    index, batches, combined, summary = source_review()
+    check_history()
+    actual = (ROOT/RESOURCE).read_bytes() if resource is None else resource
+    # Only immutable reconstruction bytes are cached. Every call reads or
+    # receives fresh live input; no current-resource result is cached.
+    assert actual == expected_runtime() or json.loads(actual) == index, 'Basis/response chapter or earlier course differs from reconstruction'
+    actual_workflow = (ROOT/'.github/workflows/build.yml').read_bytes() if workflow is None else workflow
+    assert actual_workflow == expected_workflow(), 'Keep manual workflow and every previous native/content check'
+    assert json.loads((ROOT/LEDGER).read_text()) == expected_ledger()
+    for entry, batch in zip(ENTRIES, batches):
+        assert json.loads((ROOT/'content/batches'/entry['batch']).read_text()) == batch
+    return dict(baselineCommit=BASELINE, allOldCollectionsPreserved=True, versionUnchanged=True, **summary)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--jmdict', type=Path)
     args = parser.parse_args()
-    result = check_draft()
+    result = dict(source=check_sources(), compatibility=check_prior_changes())
     if args.jmdict:
         result['primary'] = check_primary(args.jmdict)
     print(json.dumps(result, ensure_ascii=False, indent=2))

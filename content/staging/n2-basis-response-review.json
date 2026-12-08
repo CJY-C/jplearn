@@ -1,17 +1,17 @@
 {
-  "status": "Unregistered original grammar, prerequisite and full reading draft; registration and independent Japanese review pending",
+  "status": "Registered original basis/response/scope chapter; independent Japanese review pending",
   "baselineCommit": "2a837a821f282a18f81dd53252966a4ba1de08e4",
   "baselineResourceSHA256": "1030be9520e7910fb911a27cd9a014380f65cb4b15120ea1c2ddcdb695c20ef6",
-  "registered": false,
-  "referencePatternCredit": 0,
+  "registered": true,
+  "referencePatternCredit": 8,
   "newN2WordRootCredit": 0,
-  "grammarFunctionCredit": 0,
+  "grammarFunctionCredit": 9,
   "independentLanguageReviews": 0,
   "nativeIOSCompiled": false,
   "manuscriptsSHA256": {
-    "n3-basis-response-prerequisites.tsv": "7924b37d7dbea10219fdb18b1dc5213b8453b9a93032dce5dc534f1948c3d716",
-    "n2-basis-response-and-scope.tsv": "d86f96cb9da6a7a1d46f6eb7de0736f958fc8c2fa2b5b2cffe86ad73e9db702c",
-    "n2-basis-response-readings.tsv": "d2c993ac252a8e32d7dc28471efb762ebbed3f9cbfd3523e1c9bdbfd585508ac"
+    "n3-basis-response-prerequisites.tsv": "a91705b2bdc828d5219a6b2495adb3451d932140b21ed0b7462b5c8bd4d232cd",
+    "n2-basis-response-and-scope.tsv": "780c0312310571141eef119641fe72affcb96a1dae4a087c513960aa63dbb2b4",
+    "n2-basis-response-readings.tsv": "a13ae0922f6e45848b74a1a21fb146bc4d6814cb07ffa3c137e7ccac954f28df"
   },
   "referencesSHA256": "5e6a04042c870bdc042ce59ba371bb5a9078ddde66487e11bdea87bec2e0062a",
   "dictionary": {
@@ -1241,9 +1241,9 @@
   "notes": [
     "Existingとして/を通して targets are not duplicated.",
     "Context annotation checks cover authored spans, not exhaustive automatic segmentation or learning efficacy.",
-    "Draft has9 functions and54 bilingual context questions;six prerequisite roots have12 contexts and6 meaning questions;ten readings have60 bilingual blocks and20 evidence questions.",
-    "Eight practice readings and two isolated assessments are authored; no production or reference credit before registration and runtime verification.",
-    "All annotated words have learning targets. Actual readiness still requires independent meaning recall, at least95% known occurrences in long texts and paragraph limits; text exposure grants no mastery."
+    "All annotated words have learning targets. Actual readiness still requires independent meaning recall, at least95% known occurrences in long texts and paragraph limits; text exposure grants no mastery.",
+    "Registered9 functions,54 grammar contexts,6 N3 prerequisite roots with12 contexts and6 meaning questions,and10 readings with60 blocks and20 evidence questions.",
+    "Eight reference patterns are credited only with actual practice-reading witnesses; N2 root credit remains0. Native integration and independent language review are pending."
   ],
   "readingLexicalOccurrences": 1384,
   "readingNonlexicalAnnotations": [
@@ -1731,5 +1731,7 @@
     },
     "fragmentCharacters": 20,
     "acrossBlockBoundaries": true
-  }
+  },
+  "oldAuthoringFilesPreserved": 136,
+  "oldAuthoringIndexSHA256": "0a03d3586fd52896753e126b6f6c0763dc57932e2ff8127345881e56f2193cf8"
 }

@@ -241,7 +241,7 @@ def check_history(registered):
     assert sha(json.dumps(hashes,sort_keys=True).encode())==review['previousAuthoringIndexSHA256']
     for name,data in archived_content().items():
         if registered and name in ['content/manuscripts.json',LEGACY]:continue
-        assert (ROOT/name).read_bytes()==data, ('Historical content changed',name)
+        assert food_metadata(name)==data, ('Historical content changed',name)
     assert {n:sha(source_path(n).read_bytes()) for n in FILES}==review['manuscriptsSHA256']
     assert all(source_path(n).parent==ROOT/'content'/('authoring' if registered else 'staging') for n in FILES)
     return len(archived_content())

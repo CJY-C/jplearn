@@ -3,32 +3,34 @@ import json
 from pathlib import Path
 import sys
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from check_n2_basis_response_draft import (
-    RESOURCE, check_draft, check_selected_dictionary, compile_draft, compile_reading_draft,
+from check_n2_basis_response import (
+    RESOURCE, check_sources, check_prior_changes, expected_workflow, check_selected_dictionary, compile_chapter, compile_reading_chapter,
     inspect_batches, inspect_readings, plain, previous, read_review,
 )
+from check_n2_social_settings import check_prior_changes as check_social
+from check_runtime_integration import check_prior_changes as check_runtime
 
 
-class BasisResponseDraftTests(unittest.TestCase):
+class BasisResponseChapterTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.pack, cls.words, cls.grammar, _ = compile_draft()
-        cls.readings = compile_reading_draft(cls.pack, cls.grammar)
+        cls.pack, cls.words, cls.grammar, _ = compile_chapter()
+        cls.readings = compile_reading_chapter(cls.pack, cls.grammar)
         cls.review = read_review()
 
-    def test_draft_preserves_current_course_and_awards_no_coverage(self):
-        proof = check_draft()
-        self.assertFalse(proof['registered'])
-        self.assertEqual((proof['grammarDraftFunctions'], proof['grammarContexts']), (9, 54))
-        self.assertEqual((proof['prerequisiteRoots'], proof['prerequisiteContexts']), (6, 12))
-        self.assertEqual((proof['grammarFunctionCredit'], proof['newN2WordRootCredit'], proof['referencePatternCredit']), (0, 0, 0))
+    def test_registered_chapter_preserves_old_course_and_does_not_pad_n2_word_credit(self):
+        proof = check_sources()
+        self.assertTrue(proof['registered'])
+        self.assertEqual((proof['newGrammar'], proof['grammarContexts']), (9, 54))
+        self.assertEqual((proof['newN3Roots'], proof['prerequisiteContexts']), (6, 12))
+        self.assertEqual((proof['grammarFunctionCredit'], proof['newN2WordRootCredit'], proof['referencePatternCredit']), (9, 0, 8))
         self.assertEqual(proof['oldContentFilesPreserved'], 413)
         self.assertEqual(proof['oldHeldoutLeaks'], 0)
-        self.assertIn('registration and runtime gates', proof['pending'])
-        self.assertEqual((proof['readingDraft']['practice'], proof['readingDraft']['assessments']), (8, 2))
+        self.assertEqual((proof['readingProof']['practice'], proof['readingProof']['assessments']), (8, 2))
 
     def test_semantic_check_rejects_wrong_word_credit_readings_and_quantity_answers(self):
         cases = [
@@ -136,6 +138,58 @@ class BasisResponseDraftTests(unittest.TestCase):
             target['segments'].append(dict(text=leaked, reading=None, itemID=None))
             with self.subTest(leaked=leaked), self.assertRaisesRegex(AssertionError, 'New assessment overlaps training'):
                 inspect_readings(self.pack, self.words, self.grammar, changed, self.review)
+        changed = copy.deepcopy(self.readings)
+        target = next(s for s in changed['sentences'] if s['id'] == 'rn2909sa')
+        target['segments'].append(dict(text=plain(sentences['rn2910sa'])[:20], reading=None, itemID=None))
+        with self.assertRaisesRegex(AssertionError, 'New assessments overlap each other'):
+            inspect_readings(self.pack, self.words, self.grammar, changed, self.review)
+
+    def test_old_gates_check_live_reading_and_word_changes_before_using_historical_bytes(self):
+        self.assertTrue(check_prior_changes()['allOldCollectionsPreserved'])
+        self.assertTrue(check_runtime()['courseUnchanged'])
+        actual = json.loads((ROOT / RESOURCE).read_text())
+        for mode in ['borrowedRecording', 'assessmentAnswer', 'hiddenUnknown']:
+            changed = copy.deepcopy(actual)
+            if mode == 'borrowedRecording':
+                s = next(s for s in changed['sentences'] if s['id'] == 'rn2903sa')
+                next(t for t in s['segments'] if t['text'] == '録')['itemID'] = 'vn4o005'
+            elif mode == 'assessmentAnswer':
+                q = next(r for r in changed['readings'] if r['id'] == 'rn2910')['questions'][0]
+                q['answerIndex'] = (q['answerIndex'] + 1) % 3
+            else:
+                r = next(r for r in changed['readings'] if r['id'] == 'rn2909')
+                r['vocabulary'][0]['itemID'] = None
+            encoded = json.dumps(changed, ensure_ascii=False).encode()
+            for gate in [check_prior_changes, check_social, check_runtime]:
+                with self.subTest(mode=mode, gate=gate.__module__), self.assertRaises(AssertionError):
+                    gate(resource=encoded)
+        catalog_path = ROOT / 'content/catalog.json'
+        read_bytes = Path.read_bytes
+        broken = json.loads(read_bytes(catalog_path))
+        broken['references'].pop()
+        encoded = json.dumps(broken, ensure_ascii=False).encode()
+        def altered_catalog(path):
+            return encoded if path == catalog_path else read_bytes(path)
+        with mock.patch.object(Path, 'read_bytes', new=altered_catalog):
+            for gate in [check_prior_changes, check_social, check_runtime]:
+                with self.subTest(catalogGate=gate.__module__), self.assertRaisesRegex(
+                        AssertionError, 'Historical content changed.*content/catalog.json'):
+                    gate()
+
+    def test_manual_workflow_keeps_current_content_and_previous_native_guards(self):
+        workflow = expected_workflow()
+        self.assertIn(b'on:\n  workflow_dispatch:', workflow)
+        for event in ['push', 'pull_request', 'schedule']:
+            self.assertNotIn(('\n  ' + event + ':').encode(), workflow)
+        for command in [
+            b'          python3 scripts/check_n2_basis_response.py\n',
+            b'          python3 scripts/check_n2_social_settings.py\n',
+            b'          python3 scripts/check_n2_food.py\n',
+            b'          python3 scripts/check_ios_test_runs.py preflight build/annotation-smoke.log\n',
+        ]:
+            self.assertEqual(workflow.count(command), 1)
+            with self.subTest(command=command), self.assertRaises(AssertionError):
+                check_runtime(workflow=workflow.replace(command, b''))
 
 
 if __name__ == '__main__':
