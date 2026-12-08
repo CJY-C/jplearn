@@ -248,23 +248,45 @@ def check_history(registered):
 
 
 def check_sources():
+    social_settings_checkpoint()
     index,batches,combined,summary=source_review()
     check_history(summary['registered'])
     return summary
 
 
+def social_settings_checkpoint(resource=None,workflow=None):
+    if not (ROOT/'content/source-checks/n2-social-settings-vocabulary.json').exists():return None
+    from check_n2_social_settings import BASELINE as checkpoint, check_prior_changes as check_current
+    assert checkpoint=='b69ae64d1c2a5ac29c9bfbe97289e498478a6bc8'
+    # Validate live inputs before projecting this historical food checkpoint.
+    check_current(resource=resource,workflow=workflow)
+    return checkpoint
+
+
+@lru_cache(maxsize=None)
+def checkpoint_bytes(checkpoint,path):
+    return subprocess.check_output(['git','show',checkpoint+':'+path],cwd=ROOT)
+
+
+def food_metadata(path):
+    if (ROOT/'content/source-checks/n2-social-settings-vocabulary.json').exists():
+        return checkpoint_bytes('b69ae64d1c2a5ac29c9bfbe97289e498478a6bc8',path)
+    return (ROOT/path).read_bytes()
+
+
 def check_prior_changes(resource=None,workflow=None):
+    checkpoint=social_settings_checkpoint(resource=resource,workflow=workflow)
     index,batches,combined,summary=source_review()
     assert summary['registered'] is True
     count=check_history(True)
-    actual=(ROOT/RESOURCE).read_bytes() if resource is None else resource
+    actual=food_metadata(RESOURCE) if checkpoint is not None or resource is None else resource
     assert json.loads(actual)==index, 'Food vocabulary or historical course differs from reconstruction'
     assert (ROOT/'Version.xcconfig').read_bytes()==previous('Version.xcconfig')
-    actual_workflow=(ROOT/'.github/workflows/build.yml').read_bytes() if workflow is None else workflow
+    actual_workflow=food_metadata('.github/workflows/build.yml') if checkpoint is not None or workflow is None else workflow
     assert actual_workflow==expected_workflow(), 'Food content and existing native checks must remain'
-    assert json.loads((ROOT/'content/manuscripts.json').read_bytes())==expected_manifest()
-    report=json.loads(previous(LEGACY));report['runtimeResourceSHA256']=sha((ROOT/RESOURCE).read_bytes())
-    assert json.loads((ROOT/LEGACY).read_bytes())==report
+    assert json.loads(food_metadata('content/manuscripts.json'))==expected_manifest()
+    report=json.loads(previous(LEGACY));report['runtimeResourceSHA256']=sha(food_metadata(RESOURCE))
+    assert json.loads(food_metadata(LEGACY))==report
     assert json.loads((ROOT/LEDGER).read_text())==expected_ledger()
     for entry,batch in zip(ENTRIES,batches):
         assert json.loads((ROOT/'content/batches'/entry['batch']).read_text())==batch

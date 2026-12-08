@@ -675,6 +675,16 @@
       "kind": "word",
       "source": "n2-food-and-household.tsv",
       "batch": "135-n2-food-and-household.json"
+    },
+    {
+      "kind": "word",
+      "source": "n3-social-settings-prerequisites.tsv",
+      "batch": "136-n3-social-settings-prerequisites.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-people-and-social-settings.tsv",
+      "batch": "137-n2-people-and-social-settings.json"
     }
   ],
   "vocabularySnapshots": [
@@ -697,6 +707,10 @@
     {
       "throughSource": "n2-continuation-readings.tsv",
       "wordSourcesThrough": "n2-body-and-perception.tsv"
+    },
+    {
+      "throughSource": "n2-food-and-household.tsv",
+      "wordSourcesThrough": "n2-food-and-household.tsv"
     }
   ]
 }
