@@ -685,6 +685,21 @@
       "kind": "word",
       "source": "n2-people-and-social-settings.tsv",
       "batch": "137-n2-people-and-social-settings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n3-basis-response-prerequisites.tsv",
+      "batch": "138-n3-basis-response-prerequisites.json"
+    },
+    {
+      "kind": "grammar",
+      "source": "n2-basis-response-and-scope.tsv",
+      "batch": "139-n2-basis-response-and-scope.json"
+    },
+    {
+      "kind": "reading",
+      "source": "n2-basis-response-readings.tsv",
+      "batch": "140-n2-basis-response-readings.json"
     }
   ],
   "vocabularySnapshots": [
@@ -711,6 +726,10 @@
     {
       "throughSource": "n2-food-and-household.tsv",
       "wordSourcesThrough": "n2-food-and-household.tsv"
+    },
+    {
+      "throughSource": "n2-people-and-social-settings.tsv",
+      "wordSourcesThrough": "n2-people-and-social-settings.tsv"
     }
   ]
 }

@@ -57,6 +57,26 @@ def source_path(name):
     return next(p for p in paths if p.exists())
 
 
+def basis_response_checkpoint(resource=None, workflow=None):
+    if not (ROOT/'content/source-checks/n2-basis-response-chapter.json').exists():
+        return None
+    from check_n2_basis_response import BASELINE as checkpoint, check_prior_changes as check_basis
+    assert checkpoint == '2a837a821f282a18f81dd53252966a4ba1de08e4'
+    check_basis(resource=resource, workflow=workflow)
+    return checkpoint
+
+
+@lru_cache(maxsize=None)
+def checkpoint_bytes(checkpoint, path):
+    return subprocess.check_output(['git', 'show', checkpoint+':'+path], cwd=ROOT)
+
+
+def social_metadata(path):
+    if (ROOT/'content/source-checks/n2-basis-response-chapter.json').exists():
+        return checkpoint_bytes('2a837a821f282a18f81dd53252966a4ba1de08e4', path)
+    return (ROOT/path).read_bytes()
+
+
 def expected_manifest():
     manifest=json.loads(previous('content/manuscripts.json'))
     manifest['entries'] += ENTRIES
@@ -239,32 +259,34 @@ def check_history(registered):
     assert sha(json.dumps(hashes,sort_keys=True).encode())==review['previousAuthoringIndexSHA256']
     for name,data in archived_content().items():
         if registered and name in ['content/manuscripts.json',LEGACY]:continue
-        assert (ROOT/name).read_bytes()==data, ('Historical content changed',name)
+        assert social_metadata(name)==data, ('Historical content changed',name)
     assert {n:sha(source_path(n).read_bytes()) for n in FILES}==review['manuscriptsSHA256']
     assert all(source_path(n).parent==ROOT/'content'/('authoring' if registered else 'staging') for n in FILES)
     return len(archived_content())
 
 
 def check_sources():
+    basis_response_checkpoint()
     index,batches,combined,summary=source_review()
     check_history(summary['registered'])
     return summary
 
 
 def check_prior_changes(resource=None,workflow=None):
+    checkpoint=basis_response_checkpoint(resource=resource,workflow=workflow)
     index,batches,combined,summary=source_review()
     assert summary['registered'] is True
     count=check_history(True)
-    actual=(ROOT/RESOURCE).read_bytes() if resource is None else resource
+    actual=social_metadata(RESOURCE) if checkpoint is not None or resource is None else resource
     # Read the live bytes every time. Only the immutable reconstruction is
     # cached; overrides and file mutations still receive the same full check.
     assert actual==expected_runtime() or json.loads(actual)==index, 'Social-setting vocabulary or historical course differs from reconstruction'
     assert (ROOT/'Version.xcconfig').read_bytes()==previous('Version.xcconfig')
-    actual_workflow=(ROOT/'.github/workflows/build.yml').read_bytes() if workflow is None else workflow
+    actual_workflow=social_metadata('.github/workflows/build.yml') if checkpoint is not None or workflow is None else workflow
     assert actual_workflow==expected_workflow(), 'Social-setting content and existing native checks must remain'
-    assert json.loads((ROOT/'content/manuscripts.json').read_bytes())==expected_manifest()
-    report=json.loads(previous(LEGACY));report['runtimeResourceSHA256']=sha((ROOT/RESOURCE).read_bytes())
-    assert json.loads((ROOT/LEGACY).read_bytes())==report
+    assert json.loads(social_metadata('content/manuscripts.json'))==expected_manifest()
+    report=json.loads(previous(LEGACY));report['runtimeResourceSHA256']=sha(social_metadata(RESOURCE))
+    assert json.loads(social_metadata(LEGACY))==report
     assert json.loads((ROOT/LEDGER).read_text())==expected_ledger()
     for entry,batch in zip(ENTRIES,batches):
         assert json.loads((ROOT/'content/batches'/entry['batch']).read_text())==batch

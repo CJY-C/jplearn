@@ -8,7 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_content import make_pack
-from check_n2_basis import check_prior_changes, check_sources
+from check_n2_basis import check_prior_changes, check_sources, source_batches
 
 
 class BasisChapterTests(unittest.TestCase):
@@ -51,8 +51,12 @@ class BasisChapterTests(unittest.TestCase):
         self.assertEqual([i for i in ledger["newIDs"]["items"] if items[i]["kind"] == "word"], ["vn5b001"])
         self.assertEqual(items["vn5b001"]["level"], "N5")
         syllabus = json.loads((ROOT / "content/syllabus.json").read_text())
-        self.assertNotIn("N2:ni-soui-nai", syllabus["grammarCoverage"])
-        self.assertNotIn("N2:ni-motozuite", syllabus["grammarCoverage"])
+        # Audit what this chapter actually teaches. A later dedicated chapter
+        # may teach a formerly absent pattern; the reconstruction test above
+        # separately checks the complete live handover chain.
+        chapter_coverage = source_batches()[2]
+        self.assertNotIn("ni-soui-nai", chapter_coverage)
+        self.assertNotIn("ni-motozuite", chapter_coverage)
         self.assertEqual(syllabus["grammarCoverage"]["N2:kara-suru-to-kara-sureba"]["itemIDs"], ["gn2b004", "gn2b005"])
         self.assertEqual(next(r for r in syllabus["levels"] if r["level"] == "N2")["words"], 2500)
         # This chapter added no bridge material. Later dedicated chapters may;
