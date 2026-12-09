@@ -4,11 +4,11 @@
 
 [GitHub 仓库](https://github.com/CJY-C/jplearn) · [版本与 IPA 下载](https://github.com/CJY-C/jplearn/releases) · [构建记录](https://github.com/CJY-C/jplearn/actions/workflows/build.yml)
 
-最新可下载版本为 **[0.21.2 / build36](https://github.com/CJY-C/jplearn/releases/tag/v0.21.2)**，已通过145项内容、187项核心、24项iOS集成和35项SE3界面检查，共391项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.2/JPLearn-0.21.2-build36.ipa)，最低iOS15.5，旧版文件保留。
+最新可下载版本为 **[0.21.3 / build39](https://github.com/CJY-C/jplearn/releases/tag/v0.21.3)**，已通过145项内容、199项核心、28项iOS集成和37项SE3界面检查，共409项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.3/JPLearn-0.21.3-build39.ipa)，最低iOS15.5，旧版文件保留。
 
-已发布热修复版**0.21.2 / build36**，课程保持0.21.0，修复练习手动开启注音后下一题没有关闭的问题。词卡、句型题和同篇阅读的下一问均默认关闭；本题辅助记录保留，查阅页仍保存自己的选择。详见[覆盖更新说明](docs/UPDATING.md)。本版已完成原生验收并发布，完整N5–N2内容扩充继续在课程分支进行。
+本次修复词卡揭晓前后文字横向拉伸与压缩、备份恢复提示和学习安排、首页路线与待练内容展示。注音仍按题默认关闭，同篇阅读下一问可再次手动开关，辅助状态正确保留。详见[覆盖更新说明](docs/UPDATING.md)。Actions与Release的IPA逐字节一致，包内源为`7c4071c`；完整N5–N2内容扩充继续在课程分支进行。
 
-本版课程包为**0.21.0**，应用为**0.21.2 / build36**：4277个词汇根、另38个义项、372个知识点、6376道词句题、356篇阅读与865个单元。N5、N4、N3达到项目数量与结构门槛；N2与六项原版衔接仍在制作，见[课程实施表](docs/CURRICULUM.md)。材料尚未独立日语审校。0.21.0已通过原生检查并发布IPA；旧系统真机、设备语音及双机同步仍需另行验收。
+本版课程包为**0.21.0**，应用为**0.21.3 / build39**：4277个词汇根、另38个义项、372个知识点、6376道词句题、356篇阅读与865个单元。N5、N4、N3达到项目数量与结构门槛；N2与六项原版衔接的扩充不包含在本修复版内，见[课程实施表](docs/CURRICULUM.md)。材料尚未独立日语审校。旧系统真机、设备语音及双机同步仍需另行验收。
 
 开发课程新增[会话省略与口语缩略衔接](content/source-checks/n2-dialogue-bridge.json)：三篇原创对话、九道证据题，其中两篇练习、一篇未见检测；比较省略对象、说话来源、请求与已经完成的动作。复用已学词句，不增加重复词卡。首项衔接的三篇数量与结构门槛达标，其余五项仍待制作。
 
