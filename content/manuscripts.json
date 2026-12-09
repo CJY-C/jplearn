@@ -700,6 +700,11 @@
       "kind": "reading",
       "source": "n2-basis-response-readings.tsv",
       "batch": "140-n2-basis-response-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-tools-motion-and-description.tsv",
+      "batch": "141-n2-tools-motion-and-description.json"
     }
   ],
   "vocabularySnapshots": [
@@ -730,6 +735,10 @@
     {
       "throughSource": "n2-people-and-social-settings.tsv",
       "wordSourcesThrough": "n2-people-and-social-settings.tsv"
+    },
+    {
+      "throughSource": "n2-basis-response-readings.tsv",
+      "wordSourcesThrough": "n3-basis-response-prerequisites.tsv"
     }
   ]
 }

@@ -415,13 +415,43 @@ def expected_ledger():
                 workflowSHA256=sha(expected_workflow()), summary=summary)
 
 
+def tools_motion_checkpoint(resource=None, workflow=None):
+    if not (ROOT / 'content/source-checks/n2-tools-motion-vocabulary.json').exists():
+        return None
+    from check_n2_tools_motion import BASELINE as checkpoint, check_prior_changes as check_tools
+    assert checkpoint == 'e542d32324293580d9394572a1de45ccb3835f5e'
+    # Always validate live inputs before auditing this chapter's frozen output.
+    check_tools(resource=resource, workflow=workflow)
+    return checkpoint
+
+
+@lru_cache(maxsize=1)
+def handover_content():
+    data = subprocess.check_output(['git', 'archive', 'e542d32324293580d9394572a1de45ccb3835f5e', 'content'], cwd=ROOT)
+    with tarfile.open(fileobj=io.BytesIO(data)) as archive:
+        return {m.name: archive.extractfile(m).read() for m in archive.getmembers() if m.isfile()}
+
+
+@lru_cache(maxsize=None)
+def handover_bytes(path):
+    if path.startswith('content/'):
+        return handover_content()[path]
+    return subprocess.check_output(['git', 'show', 'e542d32324293580d9394572a1de45ccb3835f5e:' + path], cwd=ROOT)
+
+
+def basis_metadata(path):
+    if (ROOT / 'content/source-checks/n2-tools-motion-vocabulary.json').exists():
+        return handover_bytes(path)
+    return (ROOT / path).read_bytes()
+
+
 def check_history():
     review = read_review()
     expected = expected_metadata()
     report = json.loads(previous(LEGACY)); report['runtimeResourceSHA256'] = sha(expected_runtime())
     expected[LEGACY] = report
     for path, before in old_content().items():
-        actual = (ROOT/path).read_bytes()
+        actual = basis_metadata(path)
         assert (json.loads(actual) == expected[path] if path in expected else actual == before), ('Historical content changed', path)
     assert len(old_content()) == review['oldContentFilesPreserved'] == 413
     source_hashes = {name: sha(data) for name, data in old_content().items()
@@ -434,19 +464,21 @@ def check_history():
 
 
 def check_sources():
+    tools_motion_checkpoint()
     summary = source_review()[-1]
     check_history()
     return summary
 
 
 def check_prior_changes(resource=None, workflow=None):
+    checkpoint = tools_motion_checkpoint(resource=resource, workflow=workflow)
     index, batches, combined, summary = source_review()
     check_history()
-    actual = (ROOT/RESOURCE).read_bytes() if resource is None else resource
+    actual = basis_metadata(RESOURCE) if checkpoint is not None or resource is None else resource
     # Only immutable reconstruction bytes are cached. Every call reads or
     # receives fresh live input; no current-resource result is cached.
     assert actual == expected_runtime() or json.loads(actual) == index, 'Basis/response chapter or earlier course differs from reconstruction'
-    actual_workflow = (ROOT/'.github/workflows/build.yml').read_bytes() if workflow is None else workflow
+    actual_workflow = basis_metadata('.github/workflows/build.yml') if checkpoint is not None or workflow is None else workflow
     assert actual_workflow == expected_workflow(), 'Keep manual workflow and every previous native/content check'
     assert json.loads((ROOT/LEDGER).read_text()) == expected_ledger()
     for entry, batch in zip(ENTRIES, batches):
