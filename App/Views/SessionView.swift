@@ -132,6 +132,12 @@ struct SessionView: View {
                 ReadingCard(reading: reading, entryID: entry.id, showAnnotations: annotationBinding(for: entry),
                             previouslyAssisted: assisted,
                             onAssistance: { assist(entry) })
+                    // Recreate the native switch's coordinator for each question.
+                    // A passage keeps its entry ID while its question changes;
+                    // retaining the earlier Binding would reject a new manual tap.
+                    // The checkpoint retains passage-wide assistance across cards.
+                    .id(PracticeQuestionID(entryID: entry.id,
+                                          questionIndex: model.checkpoint?.questionIndex ?? 0))
             } else { missing }
         case .rule(let id):
             if let rule = model.pack.rule(forSet: id), let set = rule.practiceSets.first(where: { $0.id == id }) {
@@ -530,7 +536,6 @@ private struct ReadingCard: View {
         .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
         .onAppear { recordAnnotationHelp(showAnnotations) }
         .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
-        .onChange(of: index) { _ in choice = nil }
         .onDisappear { model.speech.stop() }
     }
     private func recordAnnotationHelp(_ visible: Bool) {
