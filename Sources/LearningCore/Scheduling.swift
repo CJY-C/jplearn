@@ -296,6 +296,14 @@ public struct SessionCheckpoint: Codable {
             }
         }
     }
+    /// Backup restoration may encounter rules absent from this course version.
+    /// Keep recall-only cleanup independent so it cannot reset a current rule.
+    public mutating func removeUnavailableRules(pack: ContentPack) {
+        retainPendingEntries { entry in
+            guard case .rule(let id) = entry.task else { return true }
+            return pack.rule(forSet: id) != nil
+        }
+    }
     public mutating func removeUnavailableReadings(pack: ContentPack, events: [LearningEvent], now: Date = Date()) {
         var seenReadings = Set(entries.prefix(index).compactMap { entry -> String? in
             if case .reading(let id) = entry.task { return id }; return nil

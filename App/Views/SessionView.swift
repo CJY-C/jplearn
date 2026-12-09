@@ -132,6 +132,12 @@ struct SessionView: View {
                 ReadingCard(reading: reading, entryID: entry.id, showAnnotations: annotationBinding(for: entry),
                             previouslyAssisted: assisted,
                             onAssistance: { assist(entry) })
+                    // Recreate the native switch's coordinator for each question.
+                    // A passage keeps its entry ID while its question changes;
+                    // retaining the earlier Binding would reject a new manual tap.
+                    // The checkpoint retains passage-wide assistance across cards.
+                    .id(PracticeQuestionID(entryID: entry.id,
+                                          questionIndex: model.checkpoint?.questionIndex ?? 0))
             } else { missing }
         case .rule(let id):
             if let rule = model.pack.rule(forSet: id), let set = rule.practiceSets.first(where: { $0.id == id }) {
@@ -187,9 +193,7 @@ private struct RecallCard: View {
     @State private var assisted = false
     @State private var typedCorrect: Bool?
     @FocusState private var typing: Bool
-    @ScaledMetric(relativeTo: .largeTitle) private var wordSize: CGFloat = 42
     private var needsAgain: Bool { assisted || previouslyAssisted || typedCorrect == false }
-    private var hasLongExplanation: Bool { revealed && (item.explanation.count > 80 || item.meaning.count > 28) }
     private var senseContext: AnnotatedSentence? {
         guard skill == .meaning, model.pack.hasSenseVariants(item),
               let id = item.exampleSentenceIDs?.first else { return nil }
@@ -208,7 +212,7 @@ private struct RecallCard: View {
     }
 
     var body: some View {
-        StudyCardLayout(scrolling: hasLongExplanation || senseContext != nil || readingContext != nil) { compact in
+        StudyCardLayout(scrolling: true) { compact in
             VStack(alignment: .leading, spacing: compact ? 10 : 16) {
                 HStack {
                     Text(skill.title).font(.caption.weight(.medium)).foregroundColor(.secondary)
@@ -219,14 +223,11 @@ private struct RecallCard: View {
                     }
                     Text(item.level).font(.caption).foregroundColor(.secondary)
                 }
-                if skill == .meaning || revealed || showAnnotations {
-                    RubyText(segments: wordSegments, showReading: showAnnotations || (revealed && skill == .reading),
-                             pointSize: compact ? 34 : 42)
-                        .accessibilityIdentifier("study.wordReadingGuide")
-                } else {
-                    Text(item.text).font(.system(size: compact ? wordSize * 0.81 : wordSize, weight: .medium))
-                        .minimumScaleFactor(0.75).lineLimit(2)
-                }
+                // Keep the same renderer and font when revealing or toggling a hint.
+                // The available height changes with the bottom answer controls.
+                RubyText(segments: wordSegments, showReading: showAnnotations || (revealed && skill == .reading),
+                         pointSize: 42)
+                    .accessibilityIdentifier("study.wordReadingGuide")
                 if skill == .reading && !revealed, let cue = item.readingCue {
                     Text(cue).font(.subheadline).foregroundColor(.secondary)
                 }
@@ -311,11 +312,13 @@ private struct RecallCard: View {
                 }
             }
         }
-        .onAppear { recordAnnotationHelp() }
-        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
+        .onAppear { recordAnnotationHelp(showAnnotations) }
+        .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
     }
-    private func recordAnnotationHelp() {
-        if showAnnotations && hasAnnotations && !revealed {
+    private func recordAnnotationHelp(_ visible: Bool) {
+        // onChange can retain the previous rendered Binding. Use the supplied
+        // value so opening the switch always records help before revealing.
+        if visible && hasAnnotations && !revealed {
             onAssistance(); assisted = true
         }
     }
@@ -412,11 +415,11 @@ private struct StructureCard: View {
             }
         }
         .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
-        .onAppear { recordAnnotationHelp() }
-        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
+        .onAppear { recordAnnotationHelp(showAnnotations) }
+        .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
     }
-    private func recordAnnotationHelp() {
-        if showAnnotations && ReadingAnnotations.hasReadings(in: sentence.segments) && choice == nil {
+    private func recordAnnotationHelp(_ visible: Bool) {
+        if visible && ReadingAnnotations.hasReadings(in: sentence.segments) && choice == nil {
             onAssistance(); assisted = true
         }
     }
@@ -531,15 +534,14 @@ private struct ReadingCard: View {
             }.background(Color(UIColor.systemBackground))
         }
         .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
-        .onAppear { recordAnnotationHelp() }
-        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
-        .onChange(of: index) { _ in choice = nil; recordAnnotationHelp() }
+        .onAppear { recordAnnotationHelp(showAnnotations) }
+        .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
         .onDisappear { model.speech.stop() }
     }
-    private func recordAnnotationHelp() {
+    private func recordAnnotationHelp(_ visible: Bool) {
         // Reading the annotated passage during feedback can help later questions.
         // Preserve that help without rewriting an answer already submitted.
-        if showAnnotations && hasAnnotations { onAssistance(); assisted = true }
+        if visible && hasAnnotations { onAssistance(); assisted = true }
     }
     private func lookup(_ id: String) {
         if choice == nil { onAssistance(); assisted = true }

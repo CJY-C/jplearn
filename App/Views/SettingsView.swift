@@ -89,7 +89,7 @@ struct SettingsView: View {
                 Button("合并备份") { importFile = true }
                 Text("学习记录和设置另有本机恢复副本，覆盖更新后自动核对。卸载会删除本机副本；导出的学习备份可用于之后恢复记录。")
                     .font(.caption).foregroundColor(.secondary)
-                Text("合并会保留本机学习记录，重复记录只计入一次。备份包含笔记与收藏。")
+                Text("备份包含学习记录、笔记、收藏、学习设置及未完成练习。合并保留本机记录和当前练习，重复记录只计一次；空白安装会恢复备份设置。0.21.2 及更早的记录备份也可合并。")
                     .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("关于")) {
@@ -123,18 +123,17 @@ struct SettingsView: View {
             }
         }
         .fileImporter(isPresented: $importFile, allowedContentTypes: [.jplearnBackup, .json]) { result in
-            model.perform { try model.importBackup(result.get()); notice = "备份已合并。" }
+            model.perform { notice = try model.importBackup(result.get()) }
         }
         .fileExporter(isPresented: $exportFile, document: backup, contentType: .jplearnBackup,
                       defaultFilename: "日语拾阶备份") { result in
             model.perform { _ = try result.get(); notice = "备份已导出。" }
         }
-        .alert("操作未完成", isPresented: Binding(get: { model.errorMessage != nil }, set: { if !$0 { model.errorMessage = nil } })) {
-            Button("好", role: .cancel) { model.errorMessage = nil }
-        } message: { Text(model.errorMessage ?? "") }
-        .alert("已完成", isPresented: Binding(get: { notice != nil }, set: { if !$0 { notice = nil } })) {
-            Button("好", role: .cancel) { notice = nil }
-        } message: { Text(notice ?? "") }
+        .alert(model.errorMessage == nil ? "操作结果" : "操作未完成", isPresented: Binding(
+            get: { model.errorMessage != nil || notice != nil },
+            set: { if !$0 { model.errorMessage = nil; notice = nil } })) {
+            Button("好", role: .cancel) { model.errorMessage = nil; notice = nil }
+        } message: { Text(model.errorMessage ?? notice ?? "") }
     }
     private func voiceLabel(_ voice: SpeechVoiceOption) -> String {
         let quality: String

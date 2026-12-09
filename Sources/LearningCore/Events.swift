@@ -118,13 +118,17 @@ public struct ExchangeArchive: Codable {
     public let contentVersion: String
     public let createdAt: Date
     public let events: [LearningEvent]
+    public let backupState: BackupState?
 
-    public init(events: [LearningEvent], contentVersion: String, createdAt: Date = Date()) {
+    public init(events: [LearningEvent], contentVersion: String, createdAt: Date = Date(),
+                backupState: BackupState? = nil) {
         format = "dev.jplearn.events"; schemaVersion = 3; self.contentVersion = contentVersion
         self.createdAt = createdAt; self.events = events
+        self.backupState = backupState
     }
     public func encoded() throws -> Data {
         _ = try EventMerge.merge([], events)
+        try backupState?.validate()
         return try ExchangeCoding.encoder().encode(self)
     }
     public static func decode(_ data: Data) throws -> ExchangeArchive {
@@ -134,6 +138,7 @@ public struct ExchangeArchive: Codable {
             throw LearningError.invalid("备份或同步文件版本不受支持，请先更新应用。")
         }
         _ = try EventMerge.merge([], archive.events)
+        try archive.backupState?.validate()
         return archive
     }
 }

@@ -72,7 +72,9 @@ struct MainView: View {
                 .tabItem { Label("资料", systemImage: "books.vertical") }
         }
         .sheet(isPresented: $settings) { NavigationView { SettingsView() }.navigationViewStyle(.stack) }
-        .alert("操作未完成", isPresented: Binding(get: { model.errorMessage != nil }, set: { if !$0 { model.errorMessage = nil } })) {
+        .alert("操作未完成", isPresented: Binding(
+            get: { !settings && model.errorMessage != nil },
+            set: { if !$0 && !settings { model.errorMessage = nil } })) {
             Button("好", role: .cancel) { model.errorMessage = nil }
         } message: { Text(model.errorMessage ?? "") }
     }
