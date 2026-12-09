@@ -306,11 +306,13 @@ private struct RecallCard: View {
                 }
             }
         }
-        .onAppear { recordAnnotationHelp() }
-        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
+        .onAppear { recordAnnotationHelp(showAnnotations) }
+        .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
     }
-    private func recordAnnotationHelp() {
-        if showAnnotations && hasAnnotations && !revealed {
+    private func recordAnnotationHelp(_ visible: Bool) {
+        // onChange can retain the previous rendered Binding. Use the supplied
+        // value so opening the switch always records help before revealing.
+        if visible && hasAnnotations && !revealed {
             onAssistance(); assisted = true
         }
     }
@@ -407,11 +409,11 @@ private struct StructureCard: View {
             }
         }
         .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
-        .onAppear { recordAnnotationHelp() }
-        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
+        .onAppear { recordAnnotationHelp(showAnnotations) }
+        .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
     }
-    private func recordAnnotationHelp() {
-        if showAnnotations && ReadingAnnotations.hasReadings(in: sentence.segments) && choice == nil {
+    private func recordAnnotationHelp(_ visible: Bool) {
+        if visible && ReadingAnnotations.hasReadings(in: sentence.segments) && choice == nil {
             onAssistance(); assisted = true
         }
     }
@@ -526,15 +528,15 @@ private struct ReadingCard: View {
             }.background(Color(UIColor.systemBackground))
         }
         .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
-        .onAppear { recordAnnotationHelp() }
-        .onChange(of: showAnnotations) { _ in recordAnnotationHelp() }
-        .onChange(of: index) { _ in choice = nil; recordAnnotationHelp() }
+        .onAppear { recordAnnotationHelp(showAnnotations) }
+        .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
+        .onChange(of: index) { _ in choice = nil }
         .onDisappear { model.speech.stop() }
     }
-    private func recordAnnotationHelp() {
+    private func recordAnnotationHelp(_ visible: Bool) {
         // Reading the annotated passage during feedback can help later questions.
         // Preserve that help without rewriting an answer already submitted.
-        if showAnnotations && hasAnnotations { onAssistance(); assisted = true }
+        if visible && hasAnnotations { onAssistance(); assisted = true }
     }
     private func lookup(_ id: String) {
         if choice == nil { onAssistance(); assisted = true }

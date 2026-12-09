@@ -238,9 +238,10 @@ final class SmallScreenTests: XCTestCase {
 
     @MainActor func testTodayShowsLearningRouteAndPendingContentsBeforeStarting() {
         launch()
-        visible(app.staticTexts["today.route"])
-        visible(app.staticTexts["today.plan"])
-        XCTAssertTrue(app.staticTexts["today.plan"].label.contains("新词"))
+        let route = app.buttons["today.routeCard"]
+        visible(route)
+        XCTAssertTrue(route.label.contains("学习路线"))
+        XCTAssertTrue(route.label.contains("新词"))
         screenshot("SE3-Today-Route-And-Plan")
     }
 
@@ -294,14 +295,20 @@ final class SmallScreenTests: XCTestCase {
         visible(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
         changeAnnotations(toggle, to: "1")
+        visible(app.staticTexts["辅助学习"])
         app.buttons["study.reveal"].tap()
+        visible(app.buttons["study.continue"])
+        XCTAssertFalse(app.buttons["study.grade.3"].exists)
         app.buttons["study.continue"].tap()
         XCTAssertTrue(app.buttons["study.reveal"].waitForExistence(timeout: 5))
         annotationValue(toggle, equals: "0")
         XCTAssertFalse(app.staticTexts["辅助学习"].exists)
         annotationValue(app.staticTexts["study.wordReadingGuide"], equals: "注音已关闭")
         changeAnnotations(toggle, to: "1")
+        visible(app.staticTexts["辅助学习"])
         app.buttons["study.reveal"].tap()
+        visible(app.buttons["study.continue"])
+        XCTAssertFalse(app.buttons["study.grade.3"].exists)
         app.buttons["study.continue"].tap()
         XCTAssertTrue(app.staticTexts["study.sentence"].waitForExistence(timeout: 5))
         annotationValue(toggle, equals: "0")

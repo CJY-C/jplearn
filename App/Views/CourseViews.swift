@@ -90,7 +90,7 @@ struct TodayView: View {
                         Image(systemName: "chevron.right").font(.caption).foregroundColor(.secondary)
                     }.padding(16).background(Color(UIColor.secondarySystemGroupedBackground))
                         .clipShape(RoundedRectangle(cornerRadius: 15, style: .continuous))
-                }.buttonStyle(.plain)
+                }.buttonStyle(.plain).accessibilityIdentifier("today.routeCard")
             } else {
                 Text(overview.planDescription).font(.subheadline).foregroundColor(.secondary)
                     .accessibilityIdentifier("today.plan")
