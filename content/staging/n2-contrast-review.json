@@ -1,27 +1,29 @@
 {
-  "status": "Draft compilation and scope checks passed; unregistered",
-  "baselineCommit": "a80d0168b0a1bbd8ce08afce3dafd67e00915954",
+  "baselineCommit": "6e7f6645c6897d75371adddeba403731662c8dbb",
   "baselineResourceSHA256": "1ad72adfe816450f1f5060183af43f8378e66d63fb4f55725204115879b23c94",
-  "registered": false,
-  "grammarFunctionCredit": 0,
-  "referencePatternCredit": 0,
+  "runtimeResourceSHA256": "39a1072fe5ecd9fbe365c263b61ac8b598d1b13351f97d09bc2324b30ed271be",
+  "registered": true,
+  "grammarFunctionCredit": 8,
+  "referencePatternCredit": 8,
   "newWordRootCredit": 0,
-  "readingCredit": 0,
-  "draftGrammarFunctions": 8,
-  "draftGrammarQuestions": 48,
-  "draftOrdinaryReadings": 4,
-  "draftReadingQuestions": 8,
-  "ordinaryReadingGoal": 8,
-  "assessmentReadingGoal": 2,
-  "draftAssessmentReadings": 0,
+  "grammarQuestions": 48,
+  "ordinaryReadings": 8,
+  "assessmentReadings": 2,
+  "readingQuestions": 20,
   "resolvedGrammarWordOccurrences": 379,
-  "resolvedReadingWordOccurrences": 519,
+  "resolvedReadingWordOccurrences": 1475,
   "unresolvedAnnotatedLexicalOccurrences": 0,
   "readingLengths": {
     "rn2k001": 515,
     "rn2k002": 516,
     "rn2k003": 525,
-    "rn2k004": 544
+    "rn2k004": 546,
+    "rn2k005": 580,
+    "rn2k006": 579,
+    "rn2k007": 613,
+    "rn2k008": 579,
+    "rn2k009": 619,
+    "rn2k010": 619
   },
   "criticalSenseBindings": [
     {
@@ -178,6 +180,91 @@
       "sentenceID": "rn2k004sf",
       "text": "靴",
       "itemID": "v0209"
+    },
+    {
+      "sentenceID": "sgn2k005c",
+      "text": "休み",
+      "itemID": "v0080"
+    },
+    {
+      "sentenceID": "sgn2k006e",
+      "text": "合",
+      "itemID": "vn4801"
+    },
+    {
+      "sentenceID": "rn2k005sa",
+      "text": "電話に出",
+      "itemID": "vn4438"
+    },
+    {
+      "sentenceID": "rn2k005sc",
+      "text": "抜",
+      "itemID": "vn4869"
+    },
+    {
+      "sentenceID": "rn2k006sa",
+      "text": "描",
+      "itemID": "vn5035"
+    },
+    {
+      "sentenceID": "rn2k006sa",
+      "text": "引",
+      "itemID": "vn5s002"
+    },
+    {
+      "sentenceID": "rn2k006sc",
+      "text": "重",
+      "itemID": "vn3f089"
+    },
+    {
+      "sentenceID": "rn2k007sd",
+      "text": "方",
+      "itemID": "vn3x003"
+    },
+    {
+      "sentenceID": "rn2k008sa",
+      "text": "方",
+      "itemID": "vn5710"
+    },
+    {
+      "sentenceID": "rn2k008sb",
+      "text": "止める",
+      "itemID": "v0320"
+    },
+    {
+      "sentenceID": "rn2k008sd",
+      "text": "受け取",
+      "itemID": "vn6157"
+    },
+    {
+      "sentenceID": "rn2k009sa",
+      "text": "開",
+      "itemID": "v0106"
+    },
+    {
+      "sentenceID": "rn2k009sd",
+      "text": "開",
+      "itemID": "v0304"
+    },
+    {
+      "sentenceID": "rn2k009se",
+      "text": "重",
+      "itemID": "vn3f088"
+    },
+    {
+      "sentenceID": "rn2k010sa",
+      "text": "行",
+      "itemID": "vn3i162"
+    },
+    {
+      "sentenceID": "rn2k010se",
+      "text": "まとめ",
+      "itemID": "vn4r001"
+    },
+    {
+      "sentenceID": "rn2k010sf",
+      "text": "開",
+      "itemID": "vn4o001"
     }
   ],
   "nonlexicalAnnotations": [
@@ -246,59 +333,70 @@
       "key": "e",
       "text": "方",
       "reading": "かた"
+    },
+    {
+      "targetID": "rn2k005",
+      "key": "b",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k006",
+      "key": "f",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k008",
+      "key": "d",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k009",
+      "key": "b",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k009",
+      "key": "c",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k009",
+      "key": "e",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k009",
+      "key": "f",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k010",
+      "key": "b",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k010",
+      "key": "e",
+      "text": "方",
+      "reading": "ほう"
     }
   ],
   "protectedEarlierAssessments": 89,
   "heldoutFragmentLength": 20,
   "protectedAcrossBlockBoundaries": true,
   "sourceSHA256": {
-    "n2-contrast-and-negative-expectation.tsv": "49fd007f2b96da49e0714f2dc421e6edea050d25727e2c2796aace4cdaec685e",
-    "n2-contrast-readings.tsv": "a6c6da129a266399f11a632752cf4bab96e54ecfde82e4fea097c76dceaf21af",
-    "n2-contrast-references.json": "c82f5596be3812eff5214adb701483ce0dd05dfa2f3778191594a76d74d4ff08"
+    "n2-contrast-and-negative-expectation.tsv": "b789cfbdd504fd3d1b0eaa8b4996fb280bf17184adcb4efed311a08ee34690d6",
+    "n2-contrast-readings.tsv": "92f0f05c9c776d6ac66070c07839655ec151144759fa60758284e3c7b9918cb8",
+    "n2-contrast-references.json": "beaaa2c59207f6a12150bea4b0705ad2fba92544b7a726a3624f82d6308f98b2"
   },
   "independentLanguageReviews": 0,
-  "nativeIOSExecuted": false,
-  "actionsDispatched": false,
-  "ipaBuilt": false,
-  "remaining": [
-    "four ordinary readings",
-    "two unexposed assessments",
-    "complete registration and history guard",
-    "native course integration",
-    "independent language review"
-  ],
-  "nonlexicalSources": {
-    "方／ほう": "g029 comparison; gn483 advice",
-    "方／かた": "gn419 verb-stem nominalization for method",
-    "時／とき": "gn411 time reference",
-    "十五／じゅうご": "rulenum integer composition; cm boundary checked in the registered tools-motion chapter"
-  },
-  "plannedFunctionIDs": [
-    "gn2k001",
-    "gn2k002",
-    "gn2k003",
-    "gn2k004",
-    "gn2k005",
-    "gn2k006",
-    "gn2k007",
-    "gn2k008"
-  ],
-  "reservedPracticeReadingIDs": [
-    "rn2k001",
-    "rn2k002",
-    "rn2k003",
-    "rn2k004",
-    "rn2k005",
-    "rn2k006",
-    "rn2k007",
-    "rn2k008"
-  ],
-  "reservedAssessmentReadingIDs": [
-    "rn2k009",
-    "rn2k010"
-  ],
-  "studentMasteryInferred": false,
-  "validationScope": "Original compiler and draft scope checks only; no registration or independent language validation",
-  "validationCommand": "python3 scripts/check_n2_contrast_draft.py",
-  "validationScriptSHA256": "e7a5287b0ea956565ace63a76bf03e6d61c0d4518daaeecd48e57e25473eb206"
+  "nativeIOSExecuted": false
 }
