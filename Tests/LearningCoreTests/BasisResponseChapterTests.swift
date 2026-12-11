@@ -47,11 +47,43 @@ final class BasisResponseChapterTests: XCTestCase {
         }
     }
 
+    func testStanceTransferCannotBorrowMasteryFromAnEarlierRelatedConstruction() throws {
+        let pack = try ContentPack.bundled()
+        let related = ["gn443", "gn3a010", "gn313", "gn308", "gn2a013", "gn524", "gn419"]
+        for (offset, earlier) in related.enumerated() {
+            let target = String(format: "gn2l%03d", offset + 1)
+            let id = [0, 1, 3, 4].contains(offset) ? "rn2l008" : "rn2l009"
+            let passage = try XCTUnwrap(pack.readings.first { $0.id == id })
+            let familiar = LearningEvent(deviceID: UUID(), timestamp: now, kind: .review,
+                targetID: earlier, skill: .grammar, rating: 3)
+            let known = history(passage, excluding: [target]) + [familiar]
+            let result = ReadingReadiness.assess(passage, pack: pack, events: known)
+            XCTAssertEqual(result.percentage, 100)
+            XCTAssertEqual(result.missingGrammarIDs, [target])
+            XCTAssertFalse(result.isEligible)
+        }
+    }
+
+    func testStanceAnnotationsShowTheContextualReadingOnlyWhenRequested() throws {
+        let pack = try ContentPack.bundled()
+        for (sid, text, expected) in [("sgn2l005c", "上", ["うえ", "じょう"]),
+                                      ("rn2l002sd", "来", ["こ", "き"]),
+                                      ("rn2l007se", "来", ["こ"]),
+                                      ("rn2l008sa", "開", ["ひら"])] {
+            let sentence = try XCTUnwrap(pack.sentence(sid))
+            let parts = sentence.segments.filter { $0.text == text }
+            XCTAssertEqual(parts.compactMap(\.reading), expected)
+            XCTAssertFalse(parts.contains { ReadingAnnotations.isVisible($0) })
+            XCTAssertTrue(parts.allSatisfy { ReadingAnnotations.isVisible($0, showAnnotations: true) })
+        }
+    }
+
     func testRecordingAndBookOpeningKeepTheirOwnMeaningEvidence() throws {
         let pack = try ContentPack.bundled()
         for (id, missing, other) in [("rn2903", "vn4q003", "vn4o005"), ("rn2906", "vn4o001", "v0106"),
                                      ("rn2k007", "vn3x003", "vn5710"), ("rn2k008", "vn5710", "vn3x003"),
-                                     ("rn2k009", "v0106", "vn4o001"), ("rn2k010", "vn4o001", "v0106")] {
+                                     ("rn2k009", "v0106", "vn4o001"), ("rn2k010", "vn4o001", "v0106"),
+                                     ("rn2l003", "vn2b020", "vn4i171"), ("rn2l009", "vn4962", "vn6125")] {
             let passage = try XCTUnwrap(pack.readings.first { $0.id == id })
             let unrelated = LearningEvent(deviceID: UUID(), timestamp: now, kind: .review,
                 targetID: other, skill: .meaning, rating: 3)
@@ -83,7 +115,8 @@ final class BasisResponseChapterTests: XCTestCase {
         let pack = try ContentPack.bundled()
         let basis = (1...10).map { String(format: "rn29%02d", $0) }
         let contrast = (1...10).map { String(format: "rn2k%03d", $0) }
-        for id in basis + contrast {
+        let stance = (1...9).map { String(format: "rn2l%03d", $0) }
+        for id in basis + contrast + stance {
             let passage = try XCTUnwrap(pack.readings.first { $0.id == id })
             let known = history(passage)
             if passage.purpose == "assessment" {

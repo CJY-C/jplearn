@@ -1,0 +1,66 @@
+{
+  "baselineCommit": "9bacaf567eb48082b6f8c6598bcee31c28dbead5",
+  "baselineResourceSHA256": "39a1072fe5ecd9fbe365c263b61ac8b598d1b13351f97d09bc2324b30ed271be",
+  "runtimeResourceSHA256": "d78453bce3b1f033f89908c4fad467a50cb32b971a6b250d36f47ca34b771000",
+  "registered": true,
+  "grammarFunctions": 7,
+  "patterns": {
+    "tatoe-te-mo": [
+      "gn2l001"
+    ],
+    "ni-shiro-ni-seyo": [
+      "gn2l002"
+    ],
+    "ni-soui-nai": [
+      "gn2l003"
+    ],
+    "o-to-shite": [
+      "gn2l004"
+    ],
+    "jou": [
+      "gn2l005"
+    ],
+    "yara-yara": [
+      "gn2l006"
+    ],
+    "you-ni-yotte-wa": [
+      "gn2l007"
+    ]
+  },
+  "newWordRoots": 0,
+  "grammarQuestions": 42,
+  "ordinaryReadings": 7,
+  "assessmentReadings": 2,
+  "readingQuestions": 18,
+  "readingLengths": {
+    "rn2l001": 565,
+    "rn2l002": 568,
+    "rn2l003": 563,
+    "rn2l004": 568,
+    "rn2l005": 564,
+    "rn2l006": 550,
+    "rn2l007": 554,
+    "rn2l008": 560,
+    "rn2l009": 559
+  },
+  "grammarWordOccurrences": 286,
+  "readingWordOccurrences": 1359,
+  "nonlexicalByGrammar": {
+    "gn411": 2,
+    "gn2l003": 9,
+    "gn2l005": 9,
+    "gn2a011": 2,
+    "g029": 1,
+    "gn3b027": 2
+  },
+  "senseAndReadingChecks": 32,
+  "protectedEarlierAssessments": 91,
+  "heldoutFragmentLength": 20,
+  "sourceSHA256": {
+    "n2-stance-and-interpretation.tsv": "ebe07f5e10478cdeb895afd722e6f22f2d1dc1cd15a9d592cc051cfdc707705d",
+    "n2-stance-readings.tsv": "6284399c34479c19a04f9bf1705be62a88c3e26b0cb0141e3e74dcd078d4af05",
+    "n2-stance-references.json": "99902776f5a1e93f353e4558aa20d8aed345b5e511d7f1b0d531420b033f18dd"
+  },
+  "independentLanguageReviews": 0,
+  "nativeIOSExecuted": false
+}
