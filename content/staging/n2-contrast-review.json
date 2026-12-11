@@ -1,0 +1,402 @@
+{
+  "baselineCommit": "6e7f6645c6897d75371adddeba403731662c8dbb",
+  "baselineResourceSHA256": "1ad72adfe816450f1f5060183af43f8378e66d63fb4f55725204115879b23c94",
+  "runtimeResourceSHA256": "39a1072fe5ecd9fbe365c263b61ac8b598d1b13351f97d09bc2324b30ed271be",
+  "registered": true,
+  "grammarFunctionCredit": 8,
+  "referencePatternCredit": 8,
+  "newWordRootCredit": 0,
+  "grammarQuestions": 48,
+  "ordinaryReadings": 8,
+  "assessmentReadings": 2,
+  "readingQuestions": 20,
+  "resolvedGrammarWordOccurrences": 379,
+  "resolvedReadingWordOccurrences": 1475,
+  "unresolvedAnnotatedLexicalOccurrences": 0,
+  "readingLengths": {
+    "rn2k001": 515,
+    "rn2k002": 516,
+    "rn2k003": 525,
+    "rn2k004": 546,
+    "rn2k005": 580,
+    "rn2k006": 579,
+    "rn2k007": 613,
+    "rn2k008": 579,
+    "rn2k009": 619,
+    "rn2k010": 619
+  },
+  "criticalSenseBindings": [
+    {
+      "sentenceID": "sgn2k001b",
+      "text": "話し合",
+      "itemID": "vn3g023"
+    },
+    {
+      "sentenceID": "sgn2k001c",
+      "text": "モデル",
+      "itemID": "vn2s001"
+    },
+    {
+      "sentenceID": "sgn2k001e",
+      "text": "触",
+      "itemID": "vn4j001"
+    },
+    {
+      "sentenceID": "sgn2k001e",
+      "text": "レンズ",
+      "itemID": "vn2s004"
+    },
+    {
+      "sentenceID": "sgn2k001e",
+      "text": "カバー",
+      "itemID": "vn2s012"
+    },
+    {
+      "sentenceID": "sgn2k002a",
+      "text": "溜",
+      "itemID": "vn2s046"
+    },
+    {
+      "sentenceID": "sgn2k002e",
+      "text": "遠ざ",
+      "itemID": "vn3f147"
+    },
+    {
+      "sentenceID": "sgn2k003b",
+      "text": "受け取",
+      "itemID": "vn6157"
+    },
+    {
+      "sentenceID": "sgn2k003c",
+      "text": "カラー",
+      "itemID": "vn2s006"
+    },
+    {
+      "sentenceID": "sgn2k003c",
+      "text": "プリント",
+      "itemID": "vn2s019"
+    },
+    {
+      "sentenceID": "sgn2k004a",
+      "text": "痛み",
+      "itemID": "vn3l041"
+    },
+    {
+      "sentenceID": "sgn2k005e",
+      "text": "開",
+      "itemID": "vn4o001"
+    },
+    {
+      "sentenceID": "sgn2k006b",
+      "text": "プログラム",
+      "itemID": "vn2s003"
+    },
+    {
+      "sentenceID": "sgn2k006f",
+      "text": "持ち帰",
+      "itemID": "vn3m049"
+    },
+    {
+      "sentenceID": "sgn2k007b",
+      "text": "灰色",
+      "itemID": "vn2s008"
+    },
+    {
+      "sentenceID": "sgn2k007b",
+      "text": "校舎",
+      "itemID": "vn2k015"
+    },
+    {
+      "sentenceID": "sgn2k007e",
+      "text": "言",
+      "itemID": "v0168"
+    },
+    {
+      "sentenceID": "sgn2k008c",
+      "text": "構",
+      "itemID": "vn4i102"
+    },
+    {
+      "sentenceID": "rn2k001sa",
+      "text": "バンド",
+      "itemID": "vn2s016"
+    },
+    {
+      "sentenceID": "rn2k001sb",
+      "text": "近づ",
+      "itemID": "vn6206"
+    },
+    {
+      "sentenceID": "rn2k001sd",
+      "text": "ステージ",
+      "itemID": "vn2s017"
+    },
+    {
+      "sentenceID": "rn2k001sd",
+      "text": "ロビー",
+      "itemID": "vn2s021"
+    },
+    {
+      "sentenceID": "rn2k001sf",
+      "text": "知ら",
+      "itemID": "vn6168"
+    },
+    {
+      "sentenceID": "rn2k002sf",
+      "text": "シリーズ",
+      "itemID": "vn2s018"
+    },
+    {
+      "sentenceID": "rn2k003sa",
+      "text": "高",
+      "itemID": "v0041"
+    },
+    {
+      "sentenceID": "rn2k003sc",
+      "text": "重量",
+      "itemID": "vn2s035"
+    },
+    {
+      "sentenceID": "rn2k004sa",
+      "text": "交換",
+      "itemID": "vn3i070"
+    },
+    {
+      "sentenceID": "rn2k004sa",
+      "text": "開",
+      "itemID": "vn4o002"
+    },
+    {
+      "sentenceID": "rn2k004sc",
+      "text": "パンツ",
+      "itemID": "vn2s076"
+    },
+    {
+      "sentenceID": "rn2k004sd",
+      "text": "パンツ",
+      "itemID": "vn2s076"
+    },
+    {
+      "sentenceID": "rn2k004sf",
+      "text": "靴",
+      "itemID": "v0209"
+    },
+    {
+      "sentenceID": "sgn2k005c",
+      "text": "休み",
+      "itemID": "v0080"
+    },
+    {
+      "sentenceID": "sgn2k006e",
+      "text": "合",
+      "itemID": "vn4801"
+    },
+    {
+      "sentenceID": "rn2k005sa",
+      "text": "電話に出",
+      "itemID": "vn4438"
+    },
+    {
+      "sentenceID": "rn2k005sc",
+      "text": "抜",
+      "itemID": "vn4869"
+    },
+    {
+      "sentenceID": "rn2k006sa",
+      "text": "描",
+      "itemID": "vn5035"
+    },
+    {
+      "sentenceID": "rn2k006sa",
+      "text": "引",
+      "itemID": "vn5s002"
+    },
+    {
+      "sentenceID": "rn2k006sc",
+      "text": "重",
+      "itemID": "vn3f089"
+    },
+    {
+      "sentenceID": "rn2k007sd",
+      "text": "方",
+      "itemID": "vn3x003"
+    },
+    {
+      "sentenceID": "rn2k008sa",
+      "text": "方",
+      "itemID": "vn5710"
+    },
+    {
+      "sentenceID": "rn2k008sb",
+      "text": "止める",
+      "itemID": "v0320"
+    },
+    {
+      "sentenceID": "rn2k008sd",
+      "text": "受け取",
+      "itemID": "vn6157"
+    },
+    {
+      "sentenceID": "rn2k009sa",
+      "text": "開",
+      "itemID": "v0106"
+    },
+    {
+      "sentenceID": "rn2k009sd",
+      "text": "開",
+      "itemID": "v0304"
+    },
+    {
+      "sentenceID": "rn2k009se",
+      "text": "重",
+      "itemID": "vn3f088"
+    },
+    {
+      "sentenceID": "rn2k010sa",
+      "text": "行",
+      "itemID": "vn3i162"
+    },
+    {
+      "sentenceID": "rn2k010se",
+      "text": "まとめ",
+      "itemID": "vn4r001"
+    },
+    {
+      "sentenceID": "rn2k010sf",
+      "text": "開",
+      "itemID": "vn4o001"
+    }
+  ],
+  "nonlexicalAnnotations": [
+    {
+      "targetID": "gn2k003",
+      "key": "f",
+      "text": "方",
+      "reading": "ほう"
+    },
+    {
+      "targetID": "gn2k004",
+      "key": "e",
+      "text": "十五",
+      "reading": "じゅうご"
+    },
+    {
+      "targetID": "rn2k001",
+      "key": "e",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k002",
+      "key": "b",
+      "text": "方",
+      "reading": "かた"
+    },
+    {
+      "targetID": "rn2k003",
+      "key": "a",
+      "text": "方",
+      "reading": "ほう"
+    },
+    {
+      "targetID": "rn2k003",
+      "key": "b",
+      "text": "方",
+      "reading": "かた"
+    },
+    {
+      "targetID": "rn2k003",
+      "key": "b",
+      "text": "方",
+      "reading": "ほう"
+    },
+    {
+      "targetID": "rn2k003",
+      "key": "c",
+      "text": "方",
+      "reading": "ほう"
+    },
+    {
+      "targetID": "rn2k003",
+      "key": "f",
+      "text": "時",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k004",
+      "key": "d",
+      "text": "時",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k004",
+      "key": "e",
+      "text": "方",
+      "reading": "かた"
+    },
+    {
+      "targetID": "rn2k005",
+      "key": "b",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k006",
+      "key": "f",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k008",
+      "key": "d",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k009",
+      "key": "b",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k009",
+      "key": "c",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k009",
+      "key": "e",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k009",
+      "key": "f",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k010",
+      "key": "b",
+      "text": "とき",
+      "reading": "とき"
+    },
+    {
+      "targetID": "rn2k010",
+      "key": "e",
+      "text": "方",
+      "reading": "ほう"
+    }
+  ],
+  "protectedEarlierAssessments": 89,
+  "heldoutFragmentLength": 20,
+  "protectedAcrossBlockBoundaries": true,
+  "sourceSHA256": {
+    "n2-contrast-and-negative-expectation.tsv": "b789cfbdd504fd3d1b0eaa8b4996fb280bf17184adcb4efed311a08ee34690d6",
+    "n2-contrast-readings.tsv": "92f0f05c9c776d6ac66070c07839655ec151144759fa60758284e3c7b9918cb8",
+    "n2-contrast-references.json": "beaaa2c59207f6a12150bea4b0705ad2fba92544b7a726a3624f82d6308f98b2"
+  },
+  "independentLanguageReviews": 0,
+  "nativeIOSExecuted": false
+}

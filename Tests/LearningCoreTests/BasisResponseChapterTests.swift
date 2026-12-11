@@ -29,9 +29,29 @@ final class BasisResponseChapterTests: XCTestCase {
         XCTAssertTrue(ReadingReadiness.assess(passage, pack: pack, events: history(passage)).isEligible)
     }
 
+    func testContrastAssessmentsRequireAllFourDistinctGrammarFunctions() throws {
+        let pack = try ContentPack.bundled()
+        for id in ["rn2k009", "rn2k010"] {
+            let passage = try XCTUnwrap(pack.readings.first { $0.id == id })
+            let targets = try XCTUnwrap(passage.grammarIDs).filter { $0.hasPrefix("gn2k") }
+            XCTAssertEqual(Set(targets).count, 4)
+            for missing in targets {
+                let assisted = LearningEvent(deviceID: UUID(), timestamp: now, kind: .review,
+                    targetID: missing, skill: .grammar, rating: 3, assisted: true)
+                let events = history(passage, excluding: [missing]) + [assisted]
+                let result = ReadingReadiness.assess(passage, pack: pack, events: events)
+                XCTAssertEqual(result.percentage, 100)
+                XCTAssertEqual(result.missingGrammarIDs, [missing])
+                XCTAssertFalse(result.isEligible)
+            }
+        }
+    }
+
     func testRecordingAndBookOpeningKeepTheirOwnMeaningEvidence() throws {
         let pack = try ContentPack.bundled()
-        for (id, missing, other) in [("rn2903", "vn4q003", "vn4o005"), ("rn2906", "vn4o001", "v0106")] {
+        for (id, missing, other) in [("rn2903", "vn4q003", "vn4o005"), ("rn2906", "vn4o001", "v0106"),
+                                     ("rn2k007", "vn3x003", "vn5710"), ("rn2k008", "vn5710", "vn3x003"),
+                                     ("rn2k009", "v0106", "vn4o001"), ("rn2k010", "vn4o001", "v0106")] {
             let passage = try XCTUnwrap(pack.readings.first { $0.id == id })
             let unrelated = LearningEvent(deviceID: UUID(), timestamp: now, kind: .review,
                 targetID: other, skill: .meaning, rating: 3)
@@ -61,7 +81,9 @@ final class BasisResponseChapterTests: XCTestCase {
 
     func testNewReadingsKeepCooldownHeldoutIsolationAndJapaneseSpeechOrder() throws {
         let pack = try ContentPack.bundled()
-        for id in (1...10).map({ String(format: "rn29%02d", $0) }) {
+        let basis = (1...10).map { String(format: "rn29%02d", $0) }
+        let contrast = (1...10).map { String(format: "rn2k%03d", $0) }
+        for id in basis + contrast {
             let passage = try XCTUnwrap(pack.readings.first { $0.id == id })
             let known = history(passage)
             if passage.purpose == "assessment" {

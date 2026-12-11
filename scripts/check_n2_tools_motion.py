@@ -19,6 +19,7 @@ import xml.etree.ElementTree as ET
 
 from build_content import ROOT, COLLECTIONS, validate
 from check_n2_body import primary_entry
+import check_n2_contrast as contrast
 from compile_grammar import RUBY
 from compile_readings import markup_sentence
 from compile_words import compile_manuscript
@@ -280,7 +281,12 @@ def check_history():
     assert source_path().parent == ROOT / 'content' / ('authoring' if review['registered'] else 'staging')
     expected = expected_metadata() if review['registered'] else {}
     for path, data in old_content().items():
-        actual = (ROOT / path).read_bytes()
+        # The next chapter validates the live declarations before we check
+        # the four amended files at the point this vocabulary was registered.
+        if path in expected or path == 'content/syllabus.json':
+            actual = contrast.old_content()[path]
+        else:
+            actual = (ROOT / path).read_bytes()
         assert (json.loads(actual) == expected[path] if path in expected else actual == data), ('Historical content changed', path)
     assert len(old_content()) == review['oldContentFilesPreserved']
     sources = {n: sha(data) for n, data in old_content().items() if n.startswith('content/authoring/') and n.endswith('.tsv')}
@@ -295,15 +301,17 @@ def check_history():
 
 
 def check_sources():
+    contrast.check_prior_changes()
     summary = source_review()[-1]
     check_history()
     return summary
 
 
 def check_prior_changes(resource=None, workflow=None):
+    contrast.check_prior_changes(resource=resource, workflow=workflow)
     index, batch, summary = source_review()
     count = check_history()
-    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    actual = contrast.previous(RESOURCE)
     assert actual == expected_runtime() or json.loads(actual) == index, 'Tools/motion content differs from reconstruction'
     actual_workflow = (ROOT / '.github/workflows/build.yml').read_bytes() if workflow is None else workflow
     assert actual_workflow == expected_workflow(), 'Keep the manual workflow and all previous checks'
