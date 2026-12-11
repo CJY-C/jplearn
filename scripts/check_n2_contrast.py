@@ -12,6 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 from build_content import COLLECTIONS, validate
+from reading_isolation import check_isolation, text
+import check_n2_stance as stance
 from compile_grammar import RUBY, compile_manuscript as grammar
 from compile_readings import compile_manuscript as readings
 
@@ -53,46 +55,6 @@ def sha(data):
 
 def encoded(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode()
-
-
-def text(sentence):
-    return ''.join(s['text'] for s in sentence['segments'])
-
-
-def fragments(body):
-    body = re.sub(r'\s+', '', body)
-    return (body[i:i+20] for i in range(len(body)-19))
-
-
-def check_isolation(original_sentences, original_readings, g, r):
-    # Include joins between text blocks even at paragraph boundaries.
-    def passages(sentences, articles):
-        for article in articles:
-            yield ''.join(text(sentences[sid]) for sid in article['sentenceIDs'])
-
-    protected = [a for a in original_readings if a.get('purpose') == 'assessment']
-    assert len(protected) == 89
-    sentences = {s['id']: s for s in r['sentences']}
-    bodies = list(passages(sentences, r['readings']))
-    heldout = set()
-    for body in passages(original_sentences, protected):
-        heldout.update(fragments(body))
-    for body in [text(s) for s in g['sentences']] + bodies:
-        assert heldout.isdisjoint(fragments(body)), 'Old assessment fragment reused'
-    # Index the two small new assessments, then stream all older material.
-    unseen = set()
-    for article, body in zip(r['readings'], bodies):
-        if article['purpose'] == 'assessment':
-            assert unseen.isdisjoint(fragments(body)), 'Assessment pair overlaps'
-            unseen.update(fragments(body))
-    for sentence in [*original_sentences.values(), *g['sentences']]:
-        assert unseen.isdisjoint(fragments(text(sentence))), 'Assessment leaked into a sentence'
-    for body in passages(original_sentences, original_readings):
-        assert unseen.isdisjoint(fragments(body)), 'Assessment leaked into a previous passage'
-    for article, body in zip(r['readings'], bodies):
-        if article['purpose'] == 'practice':
-            assert unseen.isdisjoint(fragments(body)), 'Assessment leaked into practice'
-    return len(protected)
 
 
 def check_links(g, r, sentences):
@@ -255,13 +217,16 @@ def sources():
 
 
 def check_prior_changes(resource=None, workflow=None):
+    # Validate full live data before narrowing earlier comparisons to the
+    # resource and four declarations superseded by the next chapter.
+    stance.check_prior_changes(resource=resource, workflow=workflow)
     runtime, metadata, batches, report = reconstruct(sources())
-    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    actual = stance.previous(RESOURCE)
     assert actual == runtime, 'Contrast chapter or prior course differs from reconstruction'
     assert (workflow if workflow is not None else (ROOT / WORKFLOW).read_bytes()) == previous(WORKFLOW)
     assert json.loads(REVIEW.read_bytes()) == report
     for path, before in old_content().items():
-        data = (ROOT / path).read_bytes()
+        data = stance.previous(path) if path in metadata else (ROOT / path).read_bytes()
         assert (json.loads(data) == metadata[path] if path in metadata else data == before), ('Historical content changed', path)
     for path, expected in batches.items():
         assert (ROOT / path).read_bytes() == expected, path

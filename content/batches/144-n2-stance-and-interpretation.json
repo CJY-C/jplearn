@@ -1,0 +1,5947 @@
+{
+  "items": [
+    {
+      "id": "gn2l001",
+      "kind": "grammar",
+      "level": "N2",
+      "text": "たとえ〜ても：极端假设下仍成立的结论",
+      "reading": "たとえ〜ても",
+      "romaji": "tatoe temo",
+      "meaning": "辨别尚未发生的条件、保留的判断和否定范围",
+      "explanation": "用已学たとえ和ても组合。动词用ても或でも，い形容词用くても，名词和な形容词用でも，否定可用なくても。たとえ突出即使设想这种情况，后面的决定、评价等仍成立。读到前项时先保留假设，不急着当作消息或预报。与もし引出一般条件比较，后项里的否定、意向和限制仍须分别读出。",
+      "sourceIDs": [
+        "openjlpt",
+        "projectopen",
+        "bunproevenhypothesis"
+      ],
+      "status": "trial",
+      "prerequisiteIDs": [
+        "gn443",
+        "vn3j030",
+        "gn324",
+        "g014"
+      ],
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "sgn2l001a",
+        "sgn2l001b",
+        "sgn2l001c",
+        "sgn2l001d",
+        "sgn2l001e",
+        "sgn2l001f"
+      ],
+      "tags": [
+        "structure",
+        "n2-completion"
+      ],
+      "order": 1000
+    },
+    {
+      "id": "gn2l002",
+      "kind": "grammar",
+      "level": "N2",
+      "text": "にしろ・にせよ：让步与并列选择",
+      "reading": "にしろ、にせよ",
+      "romaji": "ni shiro, ni seyo",
+      "meaning": "辨认姑且承认的前提或多种选择下共同的要求",
+      "explanation": "沿用にしても的读法。动词和い形容词用普通形，名词可直接接，也可接である再接にせよ等。单用时姑且承认前项，再读主要判断。重复时把两种情况并列，从后面找共同要求，无须两项同时发生。にせよ较常见于书面，にしろ也见于会话。另辨实际命令中的しろ，不能看到字形就判为让步。",
+      "sourceIDs": [
+        "openjlpt",
+        "projectopen",
+        "bunprograntedpremise",
+        "bunprosharedoutcome"
+      ],
+      "status": "trial",
+      "prerequisiteIDs": [
+        "gn3a009",
+        "gn3a010",
+        "gn436",
+        "gn2l001",
+        "gn411"
+      ],
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "sgn2l002a",
+        "sgn2l002b",
+        "sgn2l002c",
+        "sgn2l002d",
+        "sgn2l002e",
+        "sgn2l002f"
+      ],
+      "tags": [
+        "structure",
+        "n2-completion"
+      ],
+      "order": 1001
+    },
+    {
+      "id": "gn2l003",
+      "kind": "grammar",
+      "level": "N2",
+      "text": "に相違ない：书面叙述中的确信",
+      "reading": "にそういない",
+      "romaji": "ni sōi nai",
+      "meaning": "找出作判断的人及其凭据，保留前项的否定和时态",
+      "explanation": "动词和い形容词用普通形，名词和な形容词的非过去肯定一般直接接に相違ない。与に違いない相近，常见于较正式的书面判断。把前项整体放进“某人确信……”中，ない不是对前项再作一次否定。判断可以正确，也可能随后被修正。与名词相違表示两者有差异的用法分开。",
+      "sourceIDs": [
+        "openjlpt",
+        "projectopen",
+        "nonbirisouinai"
+      ],
+      "status": "trial",
+      "prerequisiteIDs": [
+        "gn313",
+        "vn2d010",
+        "gn430"
+      ],
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "sgn2l003a",
+        "sgn2l003b",
+        "sgn2l003c",
+        "sgn2l003d",
+        "sgn2l003e",
+        "sgn2l003f"
+      ],
+      "tags": [
+        "structure",
+        "n2-completion"
+      ],
+      "order": 1002
+    },
+    {
+      "id": "gn2l004",
+      "kind": "grammar",
+      "level": "N2",
+      "text": "AをBとして：对象与指定角色",
+      "reading": "を〜として",
+      "romaji": "o … to shite",
+      "meaning": "还原被指定的对象、赋予的作用和实际行动者",
+      "explanation": "先找を前的对象A，再找として前的角色、用途或标准B，读成把A当作B来做某事。修饰名词时常见AをBとする、AをBとした。复用作为身份的として，进一步辨认角色归谁。遇到长修饰语先找到被修饰的名词。写成目的或计划时，不能推断目的已经达到。",
+      "sourceIDs": [
+        "openjlpt",
+        "projectopen",
+        "tanosukeassignedrole"
+      ],
+      "status": "trial",
+      "prerequisiteIDs": [
+        "gn308",
+        "gn2d008"
+      ],
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "sgn2l004a",
+        "sgn2l004b",
+        "sgn2l004c",
+        "sgn2l004d",
+        "sgn2l004e",
+        "sgn2l004f"
+      ],
+      "tags": [
+        "structure",
+        "n2-completion"
+      ],
+      "order": 1003
+    },
+    {
+      "id": "gn2l005",
+      "kind": "grammar",
+      "level": "N2",
+      "text": "名词加上：限定判断的领域",
+      "reading": "じょう",
+      "romaji": "jō",
+      "meaning": "根据前接形式读准じょう，找出评价成立的方面",
+      "explanation": "仕事上、健康上等固定搭配中的上读じょう，表示从该方面看。后面可见は、の等，如仕事上の関係。先找限定的领域，再读判断是否还能推广到其他方面。对照机の上的位置、検討した上で的先后和資料の上では的依据，这些例子中上读うえ。不要把所有名词后的上都读じょう。",
+      "sourceIDs": [
+        "openjlpt",
+        "projectopen",
+        "bunprodomainsuffix"
+      ],
+      "status": "trial",
+      "prerequisiteIDs": [
+        "gn2a011",
+        "gn2a012",
+        "gn2a013",
+        "v0054"
+      ],
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "sgn2l005a",
+        "sgn2l005b",
+        "sgn2l005c",
+        "sgn2l005d",
+        "sgn2l005e",
+        "sgn2l005f"
+      ],
+      "tags": [
+        "structure",
+        "n2-completion"
+      ],
+      "order": 1004
+    },
+    {
+      "id": "gn2l006",
+      "kind": "grammar",
+      "level": "N2",
+      "text": "やら〜やら：纷杂的列举",
+      "reading": "やら〜やら",
+      "romaji": "yara … yara",
+      "meaning": "辨认同一处境下的多个例子或并存心情",
+      "explanation": "把名词、辞书形动词或い形容词等同类成分用やら…やら并列。常从繁多的事情、交织的感受中举例，可能带有忙乱或难以一一说清的语气。前后通常都与处境有关，不要求只选其一，也不保证列完全部。与たり、や、など等普通列举对照。读到两个形容词时，注意同一个人也可能兼有两种心情。",
+      "sourceIDs": [
+        "openjlpt",
+        "projectopen",
+        "tanosukemixedlist"
+      ],
+      "status": "trial",
+      "prerequisiteIDs": [
+        "gn524",
+        "gn484",
+        "gn3a017"
+      ],
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "sgn2l006a",
+        "sgn2l006b",
+        "sgn2l006c",
+        "sgn2l006d",
+        "sgn2l006e",
+        "sgn2l006f"
+      ],
+      "tags": [
+        "structure",
+        "n2-completion"
+      ],
+      "order": 1005
+    },
+    {
+      "id": "gn2l007",
+      "kind": "grammar",
+      "level": "N2",
+      "text": "ようによっては：随做法而变的可能",
+      "reading": "ようによっては",
+      "romaji": "yō ni yotte wa",
+      "meaning": "辨认做法、理解角度与可能结果，区别意向形",
+      "explanation": "从読み方等表示方法的表达迁移。动词ます形去ます后接ようによっては，よう表示做法，后文提出换一种方式时可能出现的结果。常见使いよう、考えよう、読みよう等。考えよう的字形与意向形相同，须连后文一起看。区分人によって因人而异、読もうとする打算读，以及ようでは表示某种状态下的评价。",
+      "sourceIDs": [
+        "openjlpt",
+        "projectopen",
+        "nonbirimethodvariation"
+      ],
+      "status": "trial",
+      "prerequisiteIDs": [
+        "gn419",
+        "gn357",
+        "gn336",
+        "gn2i006"
+      ],
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ],
+      "exampleSentenceIDs": [
+        "sgn2l007a",
+        "sgn2l007b",
+        "sgn2l007c",
+        "sgn2l007d",
+        "sgn2l007e",
+        "sgn2l007f"
+      ],
+      "tags": [
+        "structure",
+        "n2-completion"
+      ],
+      "order": 1006
+    }
+  ],
+  "sentences": [
+    {
+      "id": "sgn2l001a",
+      "segments": [
+        {
+          "text": "たとえ",
+          "reading": "たとえ",
+          "itemID": "vn3j030"
+        },
+        {
+          "text": "明日",
+          "reading": "あした",
+          "itemID": "v0003"
+        },
+        {
+          "text": "雪",
+          "reading": "ゆき",
+          "itemID": "vn5377"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "降っ",
+          "reading": "ふっ",
+          "itemID": "v0171"
+        },
+        {
+          "text": "ても、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "いつも",
+          "reading": "いつも",
+          "itemID": "vn5326"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "時間",
+          "reading": "じかん",
+          "itemID": "v0079"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "開",
+          "reading": "あ",
+          "itemID": "v0304"
+        },
+        {
+          "text": "けます。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "哪怕明天下雪，也会照常开店。",
+      "explanation": "降っても提出条件，いつもの時間に開けます才是店方给出的安排。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l001b",
+      "segments": [
+        {
+          "text": "たとえ",
+          "reading": "たとえ",
+          "itemID": "vn3j030"
+        },
+        {
+          "text": "値段",
+          "reading": "ねだん",
+          "itemID": "vn5742"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "安",
+          "reading": "やす",
+          "itemID": "v0042"
+        },
+        {
+          "text": "くても、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "使",
+          "reading": "つか",
+          "itemID": "v0067"
+        },
+        {
+          "text": "わない",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "物",
+          "reading": "もの",
+          "itemID": "vn5388"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "買",
+          "reading": "か",
+          "itemID": "v0061"
+        },
+        {
+          "text": "わないことにしている。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "即便价格便宜，我也定了规矩，不买用不上的东西。",
+      "explanation": "使わない限定物，买不买还要看用途，价格不能单独决定。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l001c",
+      "segments": [
+        {
+          "text": "たとえ",
+          "reading": "たとえ",
+          "itemID": "vn3j030"
+        },
+        {
+          "text": "一人",
+          "reading": "ひとり",
+          "itemID": "vn5524"
+        },
+        {
+          "text": "でも、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "最後",
+          "reading": "さいご",
+          "itemID": "v0177"
+        },
+        {
+          "text": "まで",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "話",
+          "reading": "はなし",
+          "itemID": "v0071"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "itemID": "v0027"
+        },
+        {
+          "text": "いてくれる",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "人",
+          "reading": "ひと",
+          "itemID": "v0020"
+        },
+        {
+          "text": "がいたら、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "続",
+          "reading": "つづ",
+          "itemID": "vn5774"
+        },
+        {
+          "text": "けたい。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "哪怕只有一个人愿意听到最后，我也想继续下去。",
+      "explanation": "一人でも与いたら共同设定条件，続けたい是愿望，人数尚未得到确认。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l001d",
+      "segments": [
+        {
+          "text": "たとえ",
+          "reading": "たとえ",
+          "itemID": "vn3j030"
+        },
+        {
+          "text": "静か",
+          "reading": "しずか",
+          "itemID": "v0047"
+        },
+        {
+          "text": "でも、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "この",
+          "reading": "この",
+          "itemID": "vn5304"
+        },
+        {
+          "text": "部屋",
+          "reading": "へや",
+          "itemID": "v0051"
+        },
+        {
+          "text": "では",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "録音",
+          "reading": "ろくおん",
+          "itemID": "vn4957"
+        },
+        {
+          "text": "できない。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "電気",
+          "reading": "でんき",
+          "itemID": "vn5141"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "使",
+          "reading": "つか",
+          "itemID": "v0067"
+        },
+        {
+          "text": "えないからだ。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "即使很安静，这间屋也没法录音，因为不能用电。",
+      "explanation": "静かでも让出安静这一条件，下一句明说实际限制来自用电。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l001e",
+      "segments": [
+        {
+          "text": "たとえ",
+          "reading": "たとえ",
+          "itemID": "vn3j030"
+        },
+        {
+          "text": "手紙",
+          "reading": "てがみ",
+          "itemID": "v0073"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "届",
+          "reading": "とど",
+          "itemID": "vn5772"
+        },
+        {
+          "text": "かなくても、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "返事",
+          "reading": "へんじ",
+          "itemID": "vn4018"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "待つ",
+          "reading": "まつ",
+          "itemID": "v0065"
+        },
+        {
+          "text": "のは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "今月",
+          "reading": "こんげつ",
+          "itemID": "vn5191"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "終わり",
+          "reading": "おわり",
+          "itemID": "vn4p002"
+        },
+        {
+          "text": "までだ。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "即使信没有送到，我也只等回信到月底。",
+      "explanation": "届かなくても假设未送达，まで限制的是等待，不保证何时送到。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l001f",
+      "segments": [
+        {
+          "text": "もし",
+          "reading": "もし",
+          "itemID": "vn4p001"
+        },
+        {
+          "text": "雨",
+          "reading": "あめ",
+          "itemID": "v0083"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "降っ",
+          "reading": "ふっ",
+          "itemID": "v0171"
+        },
+        {
+          "text": "たら、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "庭",
+          "reading": "にわ",
+          "itemID": "v0292"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "椅子",
+          "reading": "いす",
+          "itemID": "v0053"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "中",
+          "reading": "なか",
+          "itemID": "v0059"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "入",
+          "reading": "い",
+          "itemID": "vn5022"
+        },
+        {
+          "text": "れる。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "たとえ",
+          "reading": "たとえ",
+          "itemID": "vn3j030"
+        },
+        {
+          "text": "雨",
+          "reading": "あめ",
+          "itemID": "v0083"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "降っ",
+          "reading": "ふっ",
+          "itemID": "v0171"
+        },
+        {
+          "text": "ても、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "会",
+          "reading": "かい",
+          "itemID": "vn4i177"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "中止",
+          "reading": "ちゅうし",
+          "itemID": "vn4035"
+        },
+        {
+          "text": "しない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "如果下雨，就把院里的椅子搬进来。即使下雨，活动也不取消。",
+      "explanation": "第一句给出应对措施，第二句只排除取消活动，不能把两项混为一谈。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l002a",
+      "segments": [
+        {
+          "text": "忙しい",
+          "reading": "いそがしい",
+          "itemID": "v0285"
+        },
+        {
+          "text": "にしろ、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "短い",
+          "reading": "みじかい",
+          "itemID": "v0044"
+        },
+        {
+          "text": "返事",
+          "reading": "へんじ",
+          "itemID": "vn4018"
+        },
+        {
+          "text": "ぐらいはできたはずだ。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "就算忙，也该能简短回复一下。",
+      "explanation": "にしろ引出的理由不足以改变后面的判断，はずだ也没有断言实际回复过。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l002b",
+      "segments": [
+        {
+          "text": "失敗",
+          "reading": "しっぱい",
+          "itemID": "vn6176"
+        },
+        {
+          "text": "だったにせよ、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "あの",
+          "reading": "あの",
+          "itemID": "vn5306"
+        },
+        {
+          "text": "時",
+          "reading": "とき",
+          "itemID": null
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "記録",
+          "reading": "きろく",
+          "itemID": "vn4i174"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "消す",
+          "reading": "けす",
+          "itemID": "vn5244"
+        },
+        {
+          "text": "理由",
+          "reading": "りゆう",
+          "itemID": "v0126"
+        },
+        {
+          "text": "にはならない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "即使那次算是失败，也不能因此删去当时的记录。",
+      "explanation": "だった把讨论放在过去，にせよ保留评价，否定落在删除的理由上。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l002c",
+      "segments": [
+        {
+          "text": "行く",
+          "reading": "いく",
+          "itemID": "v0030"
+        },
+        {
+          "text": "にしろ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "行",
+          "reading": "い",
+          "itemID": "v0030"
+        },
+        {
+          "text": "かないにしろ、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "金曜日",
+          "reading": "きんようび",
+          "itemID": "v0273"
+        },
+        {
+          "text": "までに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "知ら",
+          "reading": "しら",
+          "itemID": "vn6168"
+        },
+        {
+          "text": "せてほしい。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "去也好，不去也好，希望你周五之前告诉我。",
+      "explanation": "两种选择共用知らせてほしい，までに给出期限。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l002d",
+      "segments": [
+        {
+          "text": "紙",
+          "reading": "かみ",
+          "itemID": "v0213"
+        },
+        {
+          "text": "にせよ",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "画面",
+          "reading": "がめん",
+          "itemID": "vn5919"
+        },
+        {
+          "text": "にせよ、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "小さい",
+          "reading": "ちいさい",
+          "itemID": "v0040"
+        },
+        {
+          "text": "字",
+          "reading": "じ",
+          "itemID": "vn5550"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "祖父",
+          "reading": "そふ",
+          "itemID": "v0200"
+        },
+        {
+          "text": "には",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "読み",
+          "reading": "よみ",
+          "itemID": "v0025"
+        },
+        {
+          "text": "にくい。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "无论是纸上还是屏幕上，字小了祖父都看着费劲。",
+      "explanation": "共同判断限定为祖父与小字，不能比较两种媒介的字号或推广到所有人。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l002e",
+      "segments": [
+        {
+          "text": "無料",
+          "reading": "むりょう",
+          "itemID": "vn5046"
+        },
+        {
+          "text": "であるにせよ、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "予約",
+          "reading": "よやく",
+          "itemID": "vn5993"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "必要",
+          "reading": "ひつよう",
+          "itemID": "v0129"
+        },
+        {
+          "text": "だと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "案内",
+          "reading": "あんない",
+          "itemID": "vn5999"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "いてある。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "说明里写着，即便免费也需要预约。",
+      "explanation": "である连接名词与にせよ，费用和手续是两件事。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l002f",
+      "segments": [
+        {
+          "text": "「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "部屋",
+          "reading": "へや",
+          "itemID": "v0051"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "静か",
+          "reading": "しずか",
+          "itemID": "v0047"
+        },
+        {
+          "text": "にしろ」と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "われた。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "急",
+          "reading": "いそ",
+          "itemID": "vn5751"
+        },
+        {
+          "text": "いでいるにしろ、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "もう",
+          "reading": "もう",
+          "itemID": "v0145"
+        },
+        {
+          "text": "少し",
+          "reading": "すこし",
+          "itemID": "vn5032"
+        },
+        {
+          "text": "優",
+          "reading": "やさ",
+          "itemID": "vn5777"
+        },
+        {
+          "text": "しく",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言っ",
+          "reading": "いっ",
+          "itemID": "v0168"
+        },
+        {
+          "text": "てほしい。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "有人对我说“让屋里安静点”。就算赶时间，我也希望他说得再温和些。",
+      "explanation": "静かにする变成命令形，急いでいる后接にしろ才是姑且承认对方的情况。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l003a",
+      "segments": [
+        {
+          "text": "この",
+          "reading": "この",
+          "itemID": "vn5304"
+        },
+        {
+          "text": "字",
+          "reading": "じ",
+          "itemID": "vn5550"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "父",
+          "reading": "ちち",
+          "itemID": "v0194"
+        },
+        {
+          "text": "のものに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "相違",
+          "reading": "そうい",
+          "itemID": null
+        },
+        {
+          "text": "ない、と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "姉",
+          "reading": "あね",
+          "itemID": "v0197"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日記",
+          "reading": "にっき",
+          "itemID": "vn6174"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "書",
+          "reading": "か",
+          "itemID": "v0026"
+        },
+        {
+          "text": "いた。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "姐姐在日记里写道，这字一定是父亲的。",
+      "explanation": "と把判断引回姉，父是被判断写下这些字的人。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l003b",
+      "segments": [
+        {
+          "text": "窓",
+          "reading": "まど",
+          "itemID": "v0293"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "開",
+          "reading": "あ",
+          "itemID": "v0106"
+        },
+        {
+          "text": "いている。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "母",
+          "reading": "はは",
+          "itemID": "v0195"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "もう",
+          "reading": "もう",
+          "itemID": "v0145"
+        },
+        {
+          "text": "帰",
+          "reading": "かえ",
+          "itemID": "v0032"
+        },
+        {
+          "text": "ったに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "相違",
+          "reading": "そうい",
+          "itemID": null
+        },
+        {
+          "text": "ない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "窗开着，母亲肯定已经回来了。",
+      "explanation": "观察到的是窗开着，帰った是推断内容，句中并未交代是谁开窗。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l003c",
+      "segments": [
+        {
+          "text": "この",
+          "reading": "この",
+          "itemID": "vn5304"
+        },
+        {
+          "text": "道",
+          "reading": "みち",
+          "itemID": "v0082"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "知ら",
+          "reading": "しら",
+          "itemID": "v0069"
+        },
+        {
+          "text": "なかったに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "相違",
+          "reading": "そうい",
+          "itemID": null
+        },
+        {
+          "text": "ない。そうでなければ、あんなに",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "遠",
+          "reading": "とお",
+          "itemID": "v0152"
+        },
+        {
+          "text": "くまで",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "行く",
+          "reading": "いく",
+          "itemID": "v0030"
+        },
+        {
+          "text": "はずがない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "他肯定原先不知道这条路。否则，不该走到那么远。",
+      "explanation": "なかった保留过去否定，に相違ない加强整个判断，不能把两处否定互相抵消。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l003d",
+      "segments": [
+        {
+          "text": "小説",
+          "reading": "しょうせつ",
+          "itemID": "vn5566"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "中",
+          "reading": "なか",
+          "itemID": "v0059"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "町",
+          "reading": "まち",
+          "itemID": "vn5047"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "静か",
+          "reading": "しずか",
+          "itemID": "v0047"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "相違",
+          "reading": "そうい",
+          "itemID": null
+        },
+        {
+          "text": "ない、と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "っていた。ところが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "次",
+          "reading": "つぎ",
+          "itemID": "vn5039"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "ページ",
+          "reading": "ぺーじ",
+          "itemID": "vn5004"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "祭り",
+          "reading": "まつり",
+          "itemID": "vn4j113"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "始まる",
+          "reading": "はじまる",
+          "itemID": "v0104"
+        },
+        {
+          "text": "。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "我原以为小说里的小镇一定很安静，没想到下一页就开始过节了。",
+      "explanation": "静か直接接に相違ない，と思っていた标出先前的阅读印象。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l003e",
+      "segments": [
+        {
+          "text": "この",
+          "reading": "この",
+          "itemID": "vn5304"
+        },
+        {
+          "text": "二つ",
+          "reading": "ふたつ",
+          "itemID": "vn5516"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "には",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "色",
+          "reading": "いろ",
+          "itemID": "vn5382"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "相違",
+          "reading": "そうい",
+          "itemID": "vn2d010"
+        },
+        {
+          "text": "があるが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "描",
+          "reading": "か",
+          "itemID": "vn5035"
+        },
+        {
+          "text": "いたのは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "同じ",
+          "reading": "おなじ",
+          "itemID": "v0131"
+        },
+        {
+          "text": "人",
+          "reading": "ひと",
+          "itemID": "v0020"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "相違",
+          "reading": "そうい",
+          "itemID": null
+        },
+        {
+          "text": "ない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "这两幅画颜色有差异，但作者肯定是同一个人。",
+      "explanation": "相違がある陈述差别，に相違ない表达对前面同じ人这一判断的确信。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l003f",
+      "segments": [
+        {
+          "text": "雨",
+          "reading": "あめ",
+          "itemID": "v0083"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "音",
+          "reading": "おと",
+          "itemID": "vn5794"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "相違",
+          "reading": "そうい",
+          "itemID": null
+        },
+        {
+          "text": "ないと",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "思",
+          "reading": "おも",
+          "itemID": "v0070"
+        },
+        {
+          "text": "ったが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "台所",
+          "reading": "だいどころ",
+          "itemID": "v0291"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "父",
+          "reading": "ちち",
+          "itemID": "v0194"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "野菜",
+          "reading": "やさい",
+          "itemID": "v0231"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "洗",
+          "reading": "あら",
+          "itemID": "v0310"
+        },
+        {
+          "text": "っていたのだった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "我认定是雨声，原来是父亲在厨房洗菜。",
+      "explanation": "に相違ない表现当时确信的程度，が之后交代实际声源。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l004a",
+      "segments": [
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "たちは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "古い",
+          "reading": "ふるい",
+          "itemID": "v0038"
+        },
+        {
+          "text": "駅",
+          "reading": "えき",
+          "itemID": "v0012"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "舞台",
+          "reading": "ぶたい",
+          "itemID": "vn3c020"
+        },
+        {
+          "text": "として、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "短い",
+          "reading": "みじかい",
+          "itemID": "v0044"
+        },
+        {
+          "text": "映画",
+          "reading": "えいが",
+          "itemID": "v0276"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "作",
+          "reading": "つく",
+          "itemID": "v0068"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "我们以旧车站为背景拍了一部短片。",
+      "explanation": "駅是を前的对象，舞台是电影中赋予它的作用，作った的主语是私たち。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l004b",
+      "segments": [
+        {
+          "text": "妹",
+          "reading": "いもうと",
+          "itemID": "v0199"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "代表",
+          "reading": "だいひょう",
+          "itemID": "vn3i134"
+        },
+        {
+          "text": "として、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "子供",
+          "reading": "こども",
+          "itemID": "v0021"
+        },
+        {
+          "text": "たちは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "校長",
+          "reading": "こうちょう",
+          "itemID": "vn4i036"
+        },
+        {
+          "text": "先生",
+          "reading": "せんせい",
+          "itemID": "v0018"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "手紙",
+          "reading": "てがみ",
+          "itemID": "v0073"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "渡",
+          "reading": "わた",
+          "itemID": "vn5044"
+        },
+        {
+          "text": "した。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "孩子们推我妹妹为代表，把信交给了校长。",
+      "explanation": "代表前面看妹を，渡した的接收方则看校長先生に。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l004c",
+      "segments": [
+        {
+          "text": "子供",
+          "reading": "こども",
+          "itemID": "v0021"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "読書",
+          "reading": "どくしょ",
+          "itemID": "vn3h081"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "目的",
+          "reading": "もくてき",
+          "itemID": "vn4444"
+        },
+        {
+          "text": "とする",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "活動",
+          "reading": "かつどう",
+          "itemID": "vn3i026"
+        },
+        {
+          "text": "に、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "近く",
+          "reading": "ちかく",
+          "itemID": "vn5189"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "協力",
+          "reading": "きょうりょく",
+          "itemID": "vn4i153"
+        },
+        {
+          "text": "している。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "附近的商店也在协助一项旨在让孩子读书的活动。",
+      "explanation": "を目的とする修饰活動，目标不等于实际成果。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l004d",
+      "segments": [
+        {
+          "text": "海",
+          "reading": "うみ",
+          "itemID": "vn5042"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "テーマ",
+          "reading": "てーま",
+          "itemID": "vn2l001"
+        },
+        {
+          "text": "とした",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "作品",
+          "reading": "さくひん",
+          "itemID": "vn3a065"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "集",
+          "reading": "あつ",
+          "itemID": "vn6147"
+        },
+        {
+          "text": "めたが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "海",
+          "reading": "うみ",
+          "itemID": "vn5042"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "写真",
+          "reading": "しゃしん",
+          "itemID": "v0097"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "一",
+          "reading": "いち",
+          "itemID": "vn5501"
+        },
+        {
+          "text": "枚",
+          "reading": "まい",
+          "itemID": "vn5543"
+        },
+        {
+          "text": "もなかった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "收集了以海为主题的作品，却一张海的照片都没有。",
+      "explanation": "海をテーマとした说明作品的主题，形式还可能是画或文字。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l004e",
+      "segments": [
+        {
+          "text": "私",
+          "reading": "わたし",
+          "itemID": "v0013"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "教師",
+          "reading": "きょうし",
+          "itemID": "vn3i089"
+        },
+        {
+          "text": "として、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "新聞",
+          "reading": "しんぶん",
+          "itemID": "v0036"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "記事",
+          "reading": "きじ",
+          "itemID": "vn3a092"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "材料",
+          "reading": "ざいりょう",
+          "itemID": "vn4624"
+        },
+        {
+          "text": "として",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "使っ",
+          "reading": "つかっ",
+          "itemID": "v0067"
+        },
+        {
+          "text": "た。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "我以教师的身份，把报纸上的报道当作素材使用。",
+      "explanation": "前一处接在教師后说明我的身份，后一处与記事を相连说明如何使用报道。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l004f",
+      "segments": [
+        {
+          "text": "この",
+          "reading": "この",
+          "itemID": "vn5304"
+        },
+        {
+          "text": "日",
+          "reading": "ひ",
+          "itemID": "vn5037"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "出発",
+          "reading": "しゅっぱつ",
+          "itemID": "vn6105"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "日",
+          "reading": "ひ",
+          "itemID": "vn5037"
+        },
+        {
+          "text": "とする",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "案",
+          "reading": "あん",
+          "itemID": "vn3g026"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "出",
+          "reading": "で",
+          "itemID": "v0303"
+        },
+        {
+          "text": "たが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "まだ",
+          "reading": "まだ",
+          "itemID": "v0144"
+        },
+        {
+          "text": "決",
+          "reading": "き",
+          "itemID": "vn6155"
+        },
+        {
+          "text": "まっていない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "有人提议把这天定为出发日，但还没定下来。",
+      "explanation": "とする后面还有案，所提方案与已经敲定的安排要分开。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l005a",
+      "segments": [
+        {
+          "text": "仕事",
+          "reading": "しごと",
+          "itemID": "v0078"
+        },
+        {
+          "text": "上",
+          "reading": "じょう",
+          "itemID": null
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "関係",
+          "reading": "かんけい",
+          "itemID": "v0164"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "何度",
+          "reading": "なんど",
+          "itemID": "vn5020"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "会",
+          "reading": "あ",
+          "itemID": "v0064"
+        },
+        {
+          "text": "ったが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "二人",
+          "reading": "ふたり",
+          "itemID": "vn5525"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "旅行",
+          "reading": "りょこう",
+          "itemID": "v0110"
+        },
+        {
+          "text": "したことはない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "我们因工作关系见过多次，却没有两人一起旅行过。",
+      "explanation": "仕事上の修饰関係，见过多次不能推出有一起出游的经历。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l005b",
+      "segments": [
+        {
+          "text": "健康",
+          "reading": "けんこう",
+          "itemID": "vn3i147"
+        },
+        {
+          "text": "上",
+          "reading": "じょう",
+          "itemID": null
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "理由",
+          "reading": "りゆう",
+          "itemID": "v0126"
+        },
+        {
+          "text": "で、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "今月",
+          "reading": "こんげつ",
+          "itemID": "vn5191"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "夜",
+          "reading": "よる",
+          "itemID": "v0007"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "仕事",
+          "reading": "しごと",
+          "itemID": "v0078"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "休ん",
+          "reading": "やすん",
+          "itemID": "v0314"
+        },
+        {
+          "text": "でいる。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "出于健康原因，这个月暂停了夜间工作。",
+      "explanation": "健康上の说明原因所属方面，今月和夜の仕事分别限制时间与对象。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l005c",
+      "segments": [
+        {
+          "text": "予定表",
+          "reading": "よていひょう",
+          "itemID": "vn4045"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "上",
+          "reading": "うえ",
+          "itemID": "v0054"
+        },
+        {
+          "text": "に、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "仕事",
+          "reading": "しごと",
+          "itemID": "v0078"
+        },
+        {
+          "text": "上",
+          "reading": "じょう",
+          "itemID": null
+        },
+        {
+          "text": "必要",
+          "reading": "ひつよう",
+          "itemID": "v0129"
+        },
+        {
+          "text": "な",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "本",
+          "reading": "ほん",
+          "itemID": "v0035"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "置",
+          "reading": "お",
+          "itemID": "vn5053"
+        },
+        {
+          "text": "いてあった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "日程表上放着工作需要用的书。",
+      "explanation": "予定表の上表示物理位置，仕事上表示就工作而言。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l005d",
+      "segments": [
+        {
+          "text": "安全",
+          "reading": "あんぜん",
+          "itemID": "vn6178"
+        },
+        {
+          "text": "上",
+          "reading": "じょう",
+          "itemID": null
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "問題",
+          "reading": "もんだい",
+          "itemID": "v0128"
+        },
+        {
+          "text": "はないが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "費用",
+          "reading": "ひよう",
+          "itemID": "vn3c004"
+        },
+        {
+          "text": "については",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "もう",
+          "reading": "もう",
+          "itemID": "v0145"
+        },
+        {
+          "text": "一度",
+          "reading": "いちど",
+          "itemID": "v0162"
+        },
+        {
+          "text": "相談",
+          "reading": "そうだん",
+          "itemID": "vn6171"
+        },
+        {
+          "text": "したい。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "安全方面没有问题，但费用还想再商量一次。",
+      "explanation": "上の限定問題的方面，ない只是否定安全方面的问题。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l005e",
+      "segments": [
+        {
+          "text": "記録",
+          "reading": "きろく",
+          "itemID": "vn4i174"
+        },
+        {
+          "text": "上",
+          "reading": "じょう",
+          "itemID": null
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "同じ",
+          "reading": "おなじ",
+          "itemID": "v0131"
+        },
+        {
+          "text": "日",
+          "reading": "ひ",
+          "itemID": "vn5037"
+        },
+        {
+          "text": "だが、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "写真",
+          "reading": "しゃしん",
+          "itemID": "v0097"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "撮",
+          "reading": "と",
+          "itemID": "vn5036"
+        },
+        {
+          "text": "った",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "時間",
+          "reading": "じかん",
+          "itemID": "v0079"
+        },
+        {
+          "text": "までは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "分",
+          "reading": "わ",
+          "itemID": "v0101"
+        },
+        {
+          "text": "からない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "按记录看是同一天，但不能确定拍照的具体时间。",
+      "explanation": "記録上は限制判断的依据，日期相同不能推出时刻或摄影者也相同。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l005f",
+      "segments": [
+        {
+          "text": "計画",
+          "reading": "けいかく",
+          "itemID": "vn4302"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "検討",
+          "reading": "けんとう",
+          "itemID": "vn3f138"
+        },
+        {
+          "text": "した",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "上",
+          "reading": "うえ",
+          "itemID": null
+        },
+        {
+          "text": "で、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "技術",
+          "reading": "ぎじゅつ",
+          "itemID": "vn4329"
+        },
+        {
+          "text": "上",
+          "reading": "じょう",
+          "itemID": null
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "問題",
+          "reading": "もんだい",
+          "itemID": "v0128"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "二つ",
+          "reading": "ふたつ",
+          "itemID": "vn5516"
+        },
+        {
+          "text": "指摘",
+          "reading": "してき",
+          "itemID": "vn2d100"
+        },
+        {
+          "text": "した。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "研究方案后，指出了两个技术方面的问题。",
+      "explanation": "动词た形后的上で读うえで，技術上读ぎじゅつじょう，限定问题的领域。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l006a",
+      "segments": [
+        {
+          "text": "机",
+          "reading": "つくえ",
+          "itemID": "v0052"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "上",
+          "reading": "うえ",
+          "itemID": "v0054"
+        },
+        {
+          "text": "には",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "写真",
+          "reading": "しゃしん",
+          "itemID": "v0097"
+        },
+        {
+          "text": "やら",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "手紙",
+          "reading": "てがみ",
+          "itemID": "v0073"
+        },
+        {
+          "text": "やらが",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "広",
+          "reading": "ひろ",
+          "itemID": "vn3k002"
+        },
+        {
+          "text": "がっていて、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "本",
+          "reading": "ほん",
+          "itemID": "v0035"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "置く",
+          "reading": "おく",
+          "itemID": "vn5053"
+        },
+        {
+          "text": "場所",
+          "reading": "ばしょ",
+          "itemID": "vn5946"
+        },
+        {
+          "text": "もない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "桌上摊满了照片、信件之类的东西，连放书的地方也没有。",
+      "explanation": "やら列出所见的几样东西，后文强调桌面的拥挤。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l006b",
+      "segments": [
+        {
+          "text": "引っ越し",
+          "reading": "ひっこし",
+          "itemID": "vn4007"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "前",
+          "reading": "まえ",
+          "itemID": "v0056"
+        },
+        {
+          "text": "は、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "箱",
+          "reading": "はこ",
+          "itemID": "vn5131"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "探す",
+          "reading": "さがす",
+          "itemID": "v0318"
+        },
+        {
+          "text": "やら",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "服",
+          "reading": "ふく",
+          "itemID": "v0210"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "整理",
+          "reading": "せいり",
+          "itemID": "vn3a105"
+        },
+        {
+          "text": "するやらで、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "昼ご飯",
+          "reading": "ひるごはん",
+          "itemID": "v0239"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "食べ",
+          "reading": "たべ",
+          "itemID": "v0033"
+        },
+        {
+          "text": "られなかった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "搬家前忙着找箱子、整理衣服等，连午饭也没吃成。",
+      "explanation": "两个辞书形动作由やら并列，で连接到忙得吃不上午饭的结果。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l006c",
+      "segments": [
+        {
+          "text": "初めて",
+          "reading": "はじめて",
+          "itemID": "vn5029"
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "絵",
+          "reading": "え",
+          "itemID": "vn5052"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "人",
+          "reading": "ひと",
+          "itemID": "v0020"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "売",
+          "reading": "う",
+          "itemID": "v0317"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "うれしい",
+          "reading": "うれしい",
+          "itemID": "vn5781"
+        },
+        {
+          "text": "やら",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "寂しい",
+          "reading": "さびしい",
+          "itemID": "vn5779"
+        },
+        {
+          "text": "やらで、なかなか",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "出",
+          "reading": "で",
+          "itemID": "v0303"
+        },
+        {
+          "text": "られなかった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "画头一次卖出去了。我又高兴又有些寂寞，迟迟没能离开店里。",
+      "explanation": "两个形容词说的是同一件事引起的复杂感受，未分配给不同的人。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l006d",
+      "segments": [
+        {
+          "text": "子供",
+          "reading": "こども",
+          "itemID": "v0021"
+        },
+        {
+          "text": "たちは",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "歌う",
+          "reading": "うたう",
+          "itemID": "vn5041"
+        },
+        {
+          "text": "やら",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "踊る",
+          "reading": "おどる",
+          "itemID": "vn4108"
+        },
+        {
+          "text": "やらで、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "静か",
+          "reading": "しずか",
+          "itemID": "v0047"
+        },
+        {
+          "text": "だった",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "庭",
+          "reading": "にわ",
+          "itemID": "v0292"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "急に",
+          "reading": "きゅうに",
+          "itemID": "v0147"
+        },
+        {
+          "text": "にぎやか",
+          "reading": "にぎやか",
+          "itemID": "vn5344"
+        },
+        {
+          "text": "になった。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "孩子们又唱又跳，原本安静的院子一下子热闹起来。",
+      "explanation": "这是从热闹场面里举例，没有标明两件事的顺序。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l006e",
+      "segments": [
+        {
+          "text": "駅",
+          "reading": "えき",
+          "itemID": "v0012"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "財布",
+          "reading": "さいふ",
+          "itemID": "v0207"
+        },
+        {
+          "text": "やら",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "切符",
+          "reading": "きっぷ",
+          "itemID": "v0109"
+        },
+        {
+          "text": "やらを",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "探し",
+          "reading": "さがし",
+          "itemID": "v0318"
+        },
+        {
+          "text": "ている",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "間",
+          "reading": "あいだ",
+          "itemID": "vn6202"
+        },
+        {
+          "text": "に、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "友人",
+          "reading": "ゆうじん",
+          "itemID": "vn3g005"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "先",
+          "reading": "さき",
+          "itemID": "vn5021"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "電車",
+          "reading": "でんしゃ",
+          "itemID": "v0108"
+        },
+        {
+          "text": "に",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "乗",
+          "reading": "の",
+          "itemID": "v0306"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "我在车站找钱包、车票等东西时，朋友先上了电车。",
+      "explanation": "两个名词是探す的对象，間に连接另一人物的动作，没说找到了没有。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l006f",
+      "segments": [
+        {
+          "text": "寒い",
+          "reading": "さむい",
+          "itemID": "v0242"
+        },
+        {
+          "text": "やら",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "眠い",
+          "reading": "ねむい",
+          "itemID": "vn5776"
+        },
+        {
+          "text": "やらで、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "何",
+          "reading": "なに",
+          "itemID": "v0024"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "話",
+          "reading": "はな",
+          "itemID": "v0028"
+        },
+        {
+          "text": "したか",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "ほとんど",
+          "reading": "ほとんど",
+          "itemID": "vn4238"
+        },
+        {
+          "text": "覚",
+          "reading": "おぼ",
+          "itemID": "v0102"
+        },
+        {
+          "text": "えていない。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "当时又冷又困，几乎不记得说了什么。",
+      "explanation": "寒い和眠い是并存的状态，何を話したか才是覚えていない的内容。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l007a",
+      "segments": [
+        {
+          "text": "古い",
+          "reading": "ふるい",
+          "itemID": "v0038"
+        },
+        {
+          "text": "箱",
+          "reading": "はこ",
+          "itemID": "vn5131"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "使",
+          "reading": "つか",
+          "itemID": "v0067"
+        },
+        {
+          "text": "いようによっては、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "店",
+          "reading": "みせ",
+          "itemID": "v0081"
+        },
+        {
+          "text": "の",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "立派",
+          "reading": "りっぱ",
+          "itemID": "vn5355"
+        },
+        {
+          "text": "な",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "棚",
+          "reading": "たな",
+          "itemID": "vn5901"
+        },
+        {
+          "text": "になる。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "旧箱子用得巧，也能变成店里像样的架子。",
+      "explanation": "使いよう指出用法，によっては只提出一种可能。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l007b",
+      "segments": [
+        {
+          "text": "この",
+          "reading": "この",
+          "itemID": "vn5304"
+        },
+        {
+          "text": "手紙",
+          "reading": "てがみ",
+          "itemID": "v0073"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "読",
+          "reading": "よ",
+          "itemID": "v0025"
+        },
+        {
+          "text": "みようによっては、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "断",
+          "reading": "ことわ",
+          "itemID": "vn4804"
+        },
+        {
+          "text": "っているようにも",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見える",
+          "reading": "みえる",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "这封信用某种方式理解，看起来也像是在拒绝。",
+      "explanation": "読みよう中的よう表示读法，后面的ようにも見える说明给人的印象。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l007c",
+      "segments": [
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "いようによっては、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "同じ",
+          "reading": "おなじ",
+          "itemID": "v0131"
+        },
+        {
+          "text": "注意",
+          "reading": "ちゅうい",
+          "itemID": "vn4314"
+        },
+        {
+          "text": "でも",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "相手",
+          "reading": "あいて",
+          "itemID": "vn3a046"
+        },
+        {
+          "text": "を",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "傷つける",
+          "reading": "きずつける",
+          "itemID": "vn4j100"
+        },
+        {
+          "text": "ことがある。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "同样的提醒，说法不同，有时会伤到对方。",
+      "explanation": "言いよう关注如何措辞，ことがある不表示每次必然如此。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l007d",
+      "segments": [
+        {
+          "text": "「",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "今度",
+          "reading": "こんど",
+          "itemID": "vn5989"
+        },
+        {
+          "text": "は",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "自分",
+          "reading": "じぶん",
+          "itemID": "v0179"
+        },
+        {
+          "text": "で",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "考",
+          "reading": "かんが",
+          "itemID": "v0165"
+        },
+        {
+          "text": "えよう」と",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと",
+          "itemID": "v0198"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "言",
+          "reading": "い",
+          "itemID": "v0168"
+        },
+        {
+          "text": "った。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "考",
+          "reading": "かんが",
+          "itemID": "v0165"
+        },
+        {
+          "text": "えようによっては、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "これ",
+          "reading": "これ",
+          "itemID": "vn5301"
+        },
+        {
+          "text": "も",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "進歩",
+          "reading": "しんぽ",
+          "itemID": "vn3f054"
+        },
+        {
+          "text": "だ。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "弟弟说“下次我自己想吧”。换个角度看，这也算进步。",
+      "explanation": "引号内是意向，后一句与によっては连读，表示思考方式。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l007e",
+      "segments": [
+        {
+          "text": "同じ",
+          "reading": "おなじ",
+          "itemID": "v0131"
+        },
+        {
+          "text": "写真",
+          "reading": "しゃしん",
+          "itemID": "v0097"
+        },
+        {
+          "text": "でも、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見",
+          "reading": "み",
+          "itemID": "v0091"
+        },
+        {
+          "text": "せようによっては、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "部屋",
+          "reading": "へや",
+          "itemID": "v0051"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "実際",
+          "reading": "じっさい",
+          "itemID": "vn4422"
+        },
+        {
+          "text": "より",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "広",
+          "reading": "ひろ",
+          "itemID": "v0251"
+        },
+        {
+          "text": "く",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "見える",
+          "reading": "みえる",
+          "itemID": "vn6164"
+        },
+        {
+          "text": "。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "同一张照片，展示方法不同，房间也可能显得比实际更宽敞。",
+      "explanation": "見せようによっては指出展示方法，広く見える说的是观感。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "sgn2l007f",
+      "segments": [
+        {
+          "text": "人",
+          "reading": "ひと",
+          "itemID": "v0020"
+        },
+        {
+          "text": "によって",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "答え",
+          "reading": "こたえ",
+          "itemID": "v0096"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "違う",
+          "reading": "ちがう",
+          "itemID": "v0132"
+        },
+        {
+          "text": "。",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "同じ",
+          "reading": "おなじ",
+          "itemID": "v0131"
+        },
+        {
+          "text": "人",
+          "reading": "ひと",
+          "itemID": "v0020"
+        },
+        {
+          "text": "でも、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "聞",
+          "reading": "き",
+          "itemID": "v0027"
+        },
+        {
+          "text": "きようによっては、",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "答え",
+          "reading": "こたえ",
+          "itemID": "v0096"
+        },
+        {
+          "text": "が",
+          "reading": null,
+          "itemID": null
+        },
+        {
+          "text": "変",
+          "reading": "か",
+          "itemID": "vn6191"
+        },
+        {
+          "text": "わることがある。",
+          "reading": null,
+          "itemID": null
+        }
+      ],
+      "translation": "不同的人回答不同。即使同一个人，改变提问方式，回答也有可能变化。",
+      "explanation": "人によって按人区分，聞きようによっては把差别放在问法上。",
+      "speechText": null,
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "egn2l001a",
+      "targetID": "gn2l001",
+      "sentenceID": "sgn2l001a",
+      "prompt": "店方承诺的是什么？",
+      "choices": [
+        "一旦下雪就推迟开店",
+        "下雪也照常开店",
+        "明天必定下雪"
+      ],
+      "answerIndex": 1,
+      "explanation": "降っても提出条件，いつもの時間に開けます才是店方给出的安排。",
+      "hint": "用已学たとえ和ても组合。动词用ても或でも，い形容词用くても，名词和な形容词用でも，否定可用なくても。たとえ突出即使设想这种情况，后面的决定、评价等仍成立。读到前项时先保留假设，不急着当作消息或预报。与もし引出一般条件比较，后项里的否定、意向和限制仍须分别读出。",
+      "transfer": false,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "たとえ明日雪が降っても、店はいつもの時間に開けます。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l001b",
+      "targetID": "gn2l001",
+      "sentenceID": "sgn2l001b",
+      "prompt": "什么情况下仍不买？",
+      "choices": [
+        "只要用得上就一定不买",
+        "物品便宜但用不上",
+        "凡是便宜的东西都不买"
+      ],
+      "answerIndex": 1,
+      "explanation": "使わない限定物，买不买还要看用途，价格不能单独决定。",
+      "hint": "用已学たとえ和ても组合。动词用ても或でも，い形容词用くても，名词和な形容词用でも，否定可用なくても。たとえ突出即使设想这种情况，后面的决定、评价等仍成立。读到前项时先保留假设，不急着当作消息或预报。与もし引出一般条件比较，后项里的否定、意向和限制仍须分别读出。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "たとえ値段が安くても、使わない物は買わないことにしている。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l001c",
+      "targetID": "gn2l001",
+      "sentenceID": "sgn2l001c",
+      "prompt": "说话人是在报告人数吗？",
+      "choices": [
+        "是，已经没人听完",
+        "没有，提出最低限度的设想并表达愿望",
+        "是，听众只剩一人"
+      ],
+      "answerIndex": 1,
+      "explanation": "一人でも与いたら共同设定条件，続けたい是愿望，人数尚未得到确认。",
+      "hint": "用已学たとえ和ても组合。动词用ても或でも，い形容词用くても，名词和な形容词用でも，否定可用なくても。たとえ突出即使设想这种情况，后面的决定、评价等仍成立。读到前项时先保留假设，不急着当作消息或预报。与もし引出一般条件比较，后项里的否定、意向和限制仍须分别读出。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "たとえ一人でも、最後まで話を聞いてくれる人がいたら、私は続けたい。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l001d",
+      "targetID": "gn2l001",
+      "sentenceID": "sgn2l001d",
+      "prompt": "安静能否解决问题？",
+      "choices": [
+        "能，安静是唯一要求",
+        "不能，因为这里已经开始施工",
+        "不能，仍有用电限制"
+      ],
+      "answerIndex": 2,
+      "explanation": "静かでも让出安静这一条件，下一句明说实际限制来自用电。",
+      "hint": "用已学たとえ和ても组合。动词用ても或でも，い形容词用くても，名词和な形容词用でも，否定可用なくても。たとえ突出即使设想这种情况，后面的决定、评价等仍成立。读到前项时先保留假设，不急着当作消息或预报。与もし引出一般条件比较，后项里的否定、意向和限制仍须分别读出。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "たとえ静かでも、この部屋では録音できない。電気が使えないからだ。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l001e",
+      "targetID": "gn2l001",
+      "sentenceID": "sgn2l001e",
+      "prompt": "月底限定的是什么？",
+      "choices": [
+        "信件必定送达的日期",
+        "对方必须写信的时间",
+        "等待回信的期限"
+      ],
+      "answerIndex": 2,
+      "explanation": "届かなくても假设未送达，まで限制的是等待，不保证何时送到。",
+      "hint": "用已学たとえ和ても组合。动词用ても或でも，い形容词用くても，名词和な形容词用でも，否定可用なくても。たとえ突出即使设想这种情况，后面的决定、评价等仍成立。读到前项时先保留假设，不急着当作消息或预报。与もし引出一般条件比较，后项里的否定、意向和限制仍须分别读出。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "たとえ手紙が届かなくても、返事を待つのは今月の終わりまでだ。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l001f",
+      "targetID": "gn2l001",
+      "sentenceID": "sgn2l001f",
+      "prompt": "下雨会改变什么？",
+      "choices": [
+        "椅子的位置会变，活动仍举行",
+        "地点和活动都不变",
+        "活动取消，椅子留在原地"
+      ],
+      "answerIndex": 0,
+      "explanation": "第一句给出应对措施，第二句只排除取消活动，不能把两项混为一谈。",
+      "hint": "用已学たとえ和ても组合。动词用ても或でも，い形容词用くても，名词和な形容词用でも，否定可用なくても。たとえ突出即使设想这种情况，后面的决定、评价等仍成立。读到前项时先保留假设，不急着当作消息或预报。与もし引出一般条件比较，后项里的否定、意向和限制仍须分别读出。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "もし雨が降ったら、庭の椅子を中に入れる。たとえ雨が降っても、会は中止しない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: tatoe-te-mo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l001；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunproevenhypothesis",
+          "locator": "接续 35–40 和说明 59–61，假设与通常预期不同的结果，和もし比较。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l002a",
+      "targetID": "gn2l002",
+      "sentenceID": "sgn2l002a",
+      "prompt": "说话人如何看待“忙”？",
+      "choices": [
+        "已经证明对方并不忙",
+        "认为忙就不必回复",
+        "姑且承认忙，仍认为可以回信"
+      ],
+      "answerIndex": 2,
+      "explanation": "にしろ引出的理由不足以改变后面的判断，はずだ也没有断言实际回复过。",
+      "hint": "沿用にしても的读法。动词和い形容词用普通形，名词可直接接，也可接である再接にせよ等。单用时姑且承认前项，再读主要判断。重复时把两种情况并列，从后面找共同要求，无须两项同时发生。にせよ较常见于书面，にしろ也见于会话。另辨实际命令中的しろ，不能看到字形就判为让步。",
+      "transfer": false,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "忙しいにしろ、短い返事ぐらいはできたはずだ。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l002b",
+      "targetID": "gn2l002",
+      "sentenceID": "sgn2l002b",
+      "prompt": "作者明确反对哪种推论？",
+      "choices": [
+        "失败就有理由删除记录",
+        "保留记录有助于反思",
+        "过去的事可以记录"
+      ],
+      "answerIndex": 0,
+      "explanation": "だった把讨论放在过去，にせよ保留评价，否定落在删除的理由上。",
+      "hint": "沿用にしても的读法。动词和い形容词用普通形，名词可直接接，也可接である再接にせよ等。单用时姑且承认前项，再读主要判断。重复时把两种情况并列，从后面找共同要求，无须两项同时发生。にせよ较常见于书面，にしろ也见于会话。另辨实际命令中的しろ，不能看到字形就判为让步。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "失敗だったにせよ、あの時の記録を消す理由にはならない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l002c",
+      "targetID": "gn2l002",
+      "sentenceID": "sgn2l002c",
+      "prompt": "决定不去还要做什么？",
+      "choices": [
+        "无需再通知",
+        "等周五以后再通知",
+        "仍须在期限内通知"
+      ],
+      "answerIndex": 2,
+      "explanation": "两种选择共用知らせてほしい，までに给出期限。",
+      "hint": "沿用にしても的读法。动词和い形容词用普通形，名词可直接接，也可接である再接にせよ等。单用时姑且承认前项，再读主要判断。重复时把两种情况并列，从后面找共同要求，无须两项同时发生。にせよ较常见于书面，にしろ也见于会话。另辨实际命令中的しろ，不能看到字形就判为让步。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "行くにしろ行かないにしろ、金曜日までに知らせてほしい。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l002d",
+      "targetID": "gn2l002",
+      "sentenceID": "sgn2l002d",
+      "prompt": "哪一判断在两种情况下都成立？",
+      "choices": [
+        "祖父完全看不见屏幕",
+        "纸上的字一定更小",
+        "祖父读小字都费劲"
+      ],
+      "answerIndex": 2,
+      "explanation": "共同判断限定为祖父与小字，不能比较两种媒介的字号或推广到所有人。",
+      "hint": "沿用にしても的读法。动词和い形容词用普通形，名词可直接接，也可接である再接にせよ等。单用时姑且承认前项，再读主要判断。重复时把两种情况并列，从后面找共同要求，无须两项同时发生。にせよ较常见于书面，にしろ也见于会话。另辨实际命令中的しろ，不能看到字形就判为让步。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "紙にせよ画面にせよ、小さい字は祖父には読みにくい。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l002e",
+      "targetID": "gn2l002",
+      "sentenceID": "sgn2l002e",
+      "prompt": "参加者不能凭什么省去预约？",
+      "choices": [
+        "工作人员已经替他预约",
+        "活动已经结束",
+        "不收费这一点"
+      ],
+      "answerIndex": 2,
+      "explanation": "である连接名词与にせよ，费用和手续是两件事。",
+      "hint": "沿用にしても的读法。动词和い形容词用普通形，名词可直接接，也可接である再接にせよ等。单用时姑且承认前项，再读主要判断。重复时把两种情况并列，从后面找共同要求，无须两项同时发生。にせよ较常见于书面，にしろ也见于会话。另辨实际命令中的しろ，不能看到字形就判为让步。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "無料であるにせよ、予約が必要だと案内に書いてある。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l002f",
+      "targetID": "gn2l002",
+      "sentenceID": "sgn2l002f",
+      "prompt": "两处しろ分别有什么作用？",
+      "choices": [
+        "先是命令，后是让步",
+        "两处都命令对方安静",
+        "两处都表示说话人很忙"
+      ],
+      "answerIndex": 0,
+      "explanation": "静かにする变成命令形，急いでいる后接にしろ才是姑且承认对方的情况。",
+      "hint": "沿用にしても的读法。动词和い形容词用普通形，名词可直接接，也可接である再接にせよ等。单用时姑且承认前项，再读主要判断。重复时把两种情况并列，从后面找共同要求，无须两项同时发生。にせよ较常见于书面，にしろ也见于会话。另辨实际命令中的しろ，不能看到字形就判为让步。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "「部屋を静かにしろ」と言われた。急いでいるにしろ、もう少し優しく言ってほしい。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-shiro-ni-seyo",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l002；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprograntedpremise",
+          "locator": "接续 32–38 和说明 53–55，单项让步、文体倾向与后项重点。",
+          "status": "reference"
+        },
+        {
+          "sourceID": "bunprosharedoutcome",
+          "locator": "接续 32–38 和说明 54、63，列举选择及对立条件下共同成立的后项。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l003a",
+      "targetID": "gn2l003",
+      "sentenceID": "sgn2l003a",
+      "prompt": "谁断定了笔迹的主人？",
+      "choices": [
+        "日记的读者一致同意",
+        "姐姐在日记中作出判断",
+        "父亲自己已签字证明"
+      ],
+      "answerIndex": 1,
+      "explanation": "と把判断引回姉，父是被判断写下这些字的人。",
+      "hint": "动词和い形容词用普通形，名词和な形容词的非过去肯定一般直接接に相違ない。与に違いない相近，常见于较正式的书面判断。把前项整体放进“某人确信……”中，ない不是对前项再作一次否定。判断可以正确，也可能随后被修正。与名词相違表示两者有差异的用法分开。",
+      "transfer": false,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "この字は父のものに相違ない、と姉は日記に書いた。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l003b",
+      "targetID": "gn2l003",
+      "sentenceID": "sgn2l003b",
+      "prompt": "哪一项是由眼前现象推出来的？",
+      "choices": [
+        "窗户开着",
+        "母亲主动打开了窗户",
+        "母亲已经回来"
+      ],
+      "answerIndex": 2,
+      "explanation": "观察到的是窗开着，帰った是推断内容，句中并未交代是谁开窗。",
+      "hint": "动词和い形容词用普通形，名词和な形容词的非过去肯定一般直接接に相違ない。与に違いない相近，常见于较正式的书面判断。把前项整体放进“某人确信……”中，ない不是对前项再作一次否定。判断可以正确，也可能随后被修正。与名词相違表示两者有差异的用法分开。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "窓が開いている。母はもう帰ったに相違ない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l003c",
+      "targetID": "gn2l003",
+      "sentenceID": "sgn2l003c",
+      "prompt": "作者确信的内容是什么？",
+      "choices": [
+        "他现在也一定不认识路",
+        "当时不知道这条路",
+        "当时早已熟悉这条路"
+      ],
+      "answerIndex": 1,
+      "explanation": "なかった保留过去否定，に相違ない加强整个判断，不能把两处否定互相抵消。",
+      "hint": "动词和い形容词用普通形，名词和な形容词的非过去肯定一般直接接に相違ない。与に違いない相近，常见于较正式的书面判断。把前项整体放进“某人确信……”中，ない不是对前项再作一次否定。判断可以正确，也可能随后被修正。与名词相違表示两者有差异的用法分开。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "この道を知らなかったに相違ない。そうでなければ、あんなに遠くまで行くはずがない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l003d",
+      "targetID": "gn2l003",
+      "sentenceID": "sgn2l003d",
+      "prompt": "祭典出现前是谁这样想？",
+      "choices": [
+        "小说中全体居民",
+        "读这本小说的我",
+        "办祭典的人"
+      ],
+      "answerIndex": 1,
+      "explanation": "静か直接接に相違ない，と思っていた标出先前的阅读印象。",
+      "hint": "动词和い形容词用普通形，名词和な形容词的非过去肯定一般直接接に相違ない。与に違いない相近，常见于较正式的书面判断。把前项整体放进“某人确信……”中，ない不是对前项再作一次否定。判断可以正确，也可能随后被修正。与名词相違表示两者有差异的用法分开。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "小説の中の町は静かに相違ない、と私は思っていた。ところが、次のページで祭りが始まる。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l003e",
+      "targetID": "gn2l003",
+      "sentenceID": "sgn2l003e",
+      "prompt": "两处相違分别在说什么？",
+      "choices": [
+        "颜色有差别，对同一作者很确信",
+        "颜色完全相同，作者尚未决定",
+        "颜色和作者都不同"
+      ],
+      "answerIndex": 0,
+      "explanation": "相違がある陈述差别，に相違ない表达对前面同じ人这一判断的确信。",
+      "hint": "动词和い形容词用普通形，名词和な形容词的非过去肯定一般直接接に相違ない。与に違いない相近，常见于较正式的书面判断。把前项整体放进“某人确信……”中，ない不是对前项再作一次否定。判断可以正确，也可能随后被修正。与名词相違表示两者有差异的用法分开。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "この二つの絵には色の相違があるが、描いたのは同じ人に相違ない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l003f",
+      "targetID": "gn2l003",
+      "sentenceID": "sgn2l003f",
+      "prompt": "前后两句有什么关系？",
+      "choices": [
+        "先前笃定的判断被后文纠正",
+        "两句都证明外面下雨",
+        "父亲也认为是雨声"
+      ],
+      "answerIndex": 0,
+      "explanation": "に相違ない表现当时确信的程度，が之后交代实际声源。",
+      "hint": "动词和い形容词用普通形，名词和な形容词的非过去肯定一般直接接に相違ない。与に違いない相近，常见于较正式的书面判断。把前项整体放进“某人确信……”中，ない不是对前项再作一次否定。判断可以正确，也可能随后被修正。与名词相違表示两者有差异的用法分开。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "雨の音に相違ないと思ったが、台所で父が野菜を洗っていたのだった。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: ni-soui-nai",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l003；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirisouinai",
+          "locator": "接续 142–147 和说明 154–157，强判断及书面语。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l004a",
+      "targetID": "gn2l004",
+      "sentenceID": "sgn2l004a",
+      "prompt": "哪一项被赋予了什么作用？",
+      "choices": [
+        "旧车站是故事舞台",
+        "电影是车站的设计图",
+        "我们在车站经营电影院"
+      ],
+      "answerIndex": 0,
+      "explanation": "駅是を前的对象，舞台是电影中赋予它的作用，作った的主语是私たち。",
+      "hint": "先找を前的对象A，再找として前的角色、用途或标准B，读成把A当作B来做某事。修饰名词时常见AをBとする、AをBとした。复用作为身份的として，进一步辨认角色归谁。遇到长修饰语先找到被修饰的名词。写成目的或计划时，不能推断目的已经达到。",
+      "transfer": false,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "私たちは古い駅を舞台として、短い映画を作った。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l004b",
+      "targetID": "gn2l004",
+      "sentenceID": "sgn2l004b",
+      "prompt": "代表和收信人分别是谁？",
+      "choices": [
+        "妹妹和校长",
+        "校长和妹妹",
+        "孩子们和妹妹"
+      ],
+      "answerIndex": 0,
+      "explanation": "代表前面看妹を，渡した的接收方则看校長先生に。",
+      "hint": "先找を前的对象A，再找として前的角色、用途或标准B，读成把A当作B来做某事。修饰名词时常见AをBとする、AをBとした。复用作为身份的として，进一步辨认角色归谁。遇到长修饰语先找到被修饰的名词。写成目的或计划时，不能推断目的已经达到。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "妹を代表として、子供たちは校長先生に手紙を渡した。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l004c",
+      "targetID": "gn2l004",
+      "sentenceID": "sgn2l004c",
+      "prompt": "这句话能确认哪一点？",
+      "choices": [
+        "活动有阅读目标，商店在协助",
+        "每个孩子都已读完一本书",
+        "活动只向商店出售图书"
+      ],
+      "answerIndex": 0,
+      "explanation": "を目的とする修饰活動，目标不等于实际成果。",
+      "hint": "先找を前的对象A，再找として前的角色、用途或标准B，读成把A当作B来做某事。修饰名词时常见AをBとする、AをBとした。复用作为身份的として，进一步辨认角色归谁。遇到长修饰语先找到被修饰的名词。写成目的或计划时，不能推断目的已经达到。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "子供の読書を目的とする活動に、近くの店も協力している。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l004d",
+      "targetID": "gn2l004",
+      "sentenceID": "sgn2l004d",
+      "prompt": "为什么前后不矛盾？",
+      "choices": [
+        "集めた表示计划取消",
+        "主题是海，作品的形式未限定为照片",
+        "主题一定是山"
+      ],
+      "answerIndex": 1,
+      "explanation": "海をテーマとした说明作品的主题，形式还可能是画或文字。",
+      "hint": "先找を前的对象A，再找として前的角色、用途或标准B，读成把A当作B来做某事。修饰名词时常见AをBとする、AをBとした。复用作为身份的として，进一步辨认角色归谁。遇到长修饰语先找到被修饰的名词。写成目的或计划时，不能推断目的已经达到。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "海をテーマとした作品を集めたが、海の写真は一枚もなかった。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l004e",
+      "targetID": "gn2l004",
+      "sentenceID": "sgn2l004e",
+      "prompt": "两处として分别对应什么？",
+      "choices": [
+        "我的身份和报道的用途",
+        "报社的身份和教师的住址",
+        "学生的身份和新闻的作者"
+      ],
+      "answerIndex": 0,
+      "explanation": "前一处接在教師后说明我的身份，后一处与記事を相连说明如何使用报道。",
+      "hint": "先找を前的对象A，再找として前的角色、用途或标准B，读成把A当作B来做某事。修饰名词时常见AをBとする、AをBとした。复用作为身份的として，进一步辨认角色归谁。遇到长修饰语先找到被修饰的名词。写成目的或计划时，不能推断目的已经达到。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "私は教師として、新聞の記事を材料として使った。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l004f",
+      "targetID": "gn2l004",
+      "sentenceID": "sgn2l004f",
+      "prompt": "现在哪一步已经发生？",
+      "choices": [
+        "已正式确定日期",
+        "提出了日期方案",
+        "已经启程"
+      ],
+      "answerIndex": 1,
+      "explanation": "とする后面还有案，所提方案与已经敲定的安排要分开。",
+      "hint": "先找を前的对象A，再找として前的角色、用途或标准B，读成把A当作B来做某事。修饰名词时常见AをBとする、AをBとした。复用作为身份的として，进一步辨认角色归谁。遇到长修饰语先找到被修饰的名词。写成目的或计划时，不能推断目的已经达到。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "この日を出発の日とする案が出たが、まだ決まっていない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: o-to-shite",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l004；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukeassignedrole",
+          "locator": "接续 51–60 及说明 64–72，指定对象的角色和名词修饰形式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l005a",
+      "targetID": "gn2l005",
+      "sentenceID": "sgn2l005a",
+      "prompt": "会面的背景是什么？",
+      "choices": [
+        "工作上的往来",
+        "共同旅行",
+        "家庭聚会"
+      ],
+      "answerIndex": 0,
+      "explanation": "仕事上の修饰関係，见过多次不能推出有一起出游的经历。",
+      "hint": "仕事上、健康上等固定搭配中的上读じょう，表示从该方面看。后面可见は、の等，如仕事上の関係。先找限定的领域，再读判断是否还能推广到其他方面。对照机の上的位置、検討した上で的先后和資料の上では的依据，这些例子中上读うえ。不要把所有名词后的上都读じょう。",
+      "transfer": false,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "仕事上の関係で何度も会ったが、二人で旅行したことはない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l005b",
+      "targetID": "gn2l005",
+      "sentenceID": "sgn2l005b",
+      "prompt": "哪些范围是文中明说的？",
+      "choices": [
+        "今后所有工作",
+        "一切夜间外出",
+        "本月的夜间工作"
+      ],
+      "answerIndex": 2,
+      "explanation": "健康上の说明原因所属方面，今月和夜の仕事分别限制时间与对象。",
+      "hint": "仕事上、健康上等固定搭配中的上读じょう，表示从该方面看。后面可见は、の等，如仕事上の関係。先找限定的领域，再读判断是否还能推广到其他方面。对照机の上的位置、検討した上で的先后和資料の上では的依据，这些例子中上读うえ。不要把所有名词后的上都读じょう。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "健康上の理由で、今月は夜の仕事を休んでいる。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l005c",
+      "targetID": "gn2l005",
+      "sentenceID": "sgn2l005c",
+      "prompt": "两处上依次怎么读？",
+      "choices": [
+        "じょう、うえ",
+        "两处都读じょう",
+        "うえ、じょう"
+      ],
+      "answerIndex": 2,
+      "explanation": "予定表の上表示物理位置，仕事上表示就工作而言。",
+      "hint": "仕事上、健康上等固定搭配中的上读じょう，表示从该方面看。后面可见は、の等，如仕事上の関係。先找限定的领域，再读判断是否还能推广到其他方面。对照机の上的位置、検討した上で的先后和資料の上では的依据，这些例子中上读うえ。不要把所有名词后的上都读じょう。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "予定表の上に、仕事上必要な本が置いてあった。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l005d",
+      "targetID": "gn2l005",
+      "sentenceID": "sgn2l005d",
+      "prompt": "可以说所有问题都解决了吗？",
+      "choices": [
+        "不可以，因为安全已确定有问题",
+        "不可以，费用仍待商量",
+        "可以，安全涵盖所有问题"
+      ],
+      "answerIndex": 1,
+      "explanation": "上の限定問題的方面，ない只是否定安全方面的问题。",
+      "hint": "仕事上、健康上等固定搭配中的上读じょう，表示从该方面看。后面可见は、の等，如仕事上の関係。先找限定的领域，再读判断是否还能推广到其他方面。对照机の上的位置、検討した上で的先后和資料の上では的依据，这些例子中上读うえ。不要把所有名词后的上都读じょう。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "安全上の問題はないが、費用についてはもう一度相談したい。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l005e",
+      "targetID": "gn2l005",
+      "sentenceID": "sgn2l005e",
+      "prompt": "记录能支持什么？",
+      "choices": [
+        "同一时刻拍摄",
+        "可以断定同一人拍摄",
+        "日期相同，时刻不明"
+      ],
+      "answerIndex": 2,
+      "explanation": "記録上は限制判断的依据，日期相同不能推出时刻或摄影者也相同。",
+      "hint": "仕事上、健康上等固定搭配中的上读じょう，表示从该方面看。后面可见は、の等，如仕事上の関係。先找限定的领域，再读判断是否还能推广到其他方面。对照机の上的位置、検討した上で的先后和資料の上では的依据，这些例子中上读うえ。不要把所有名词后的上都读じょう。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "記録上は同じ日だが、写真を撮った時間までは分からない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l005f",
+      "targetID": "gn2l005",
+      "sentenceID": "sgn2l005f",
+      "prompt": "哪一处在说明先后顺序？",
+      "choices": [
+        "技術上の",
+        "两处都表示先后",
+        "検討した上で"
+      ],
+      "answerIndex": 2,
+      "explanation": "动词た形后的上で读うえで，技術上读ぎじゅつじょう，限定问题的领域。",
+      "hint": "仕事上、健康上等固定搭配中的上读じょう，表示从该方面看。后面可见は、の等，如仕事上の関係。先找限定的领域，再读判断是否还能推广到其他方面。对照机の上的位置、検討した上で的先后和資料の上では的依据，这些例子中上读うえ。不要把所有名词后的上都读じょう。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "計画を検討した上で、技術上の問題を二つ指摘した。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: jou",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l005；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "bunprodomainsuffix",
+          "locator": "接续 33–35 及说明 50–52，接名词、限定判断的领域，语体较正式。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l006a",
+      "targetID": "gn2l006",
+      "sentenceID": "sgn2l006a",
+      "prompt": "桌面上有哪些物品？",
+      "choices": [
+        "只能在照片和信件中选一种",
+        "确定只有书没有信",
+        "至少有照片和信件"
+      ],
+      "answerIndex": 2,
+      "explanation": "やら列出所见的几样东西，后文强调桌面的拥挤。",
+      "hint": "把名词、辞书形动词或い形容词等同类成分用やら…やら并列。常从繁多的事情、交织的感受中举例，可能带有忙乱或难以一一说清的语气。前后通常都与处境有关，不要求只选其一，也不保证列完全部。与たり、や、など等普通列举对照。读到两个形容词时，注意同一个人也可能兼有两种心情。",
+      "transfer": false,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "机の上には写真やら手紙やらが広がっていて、本を置く場所もない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l006b",
+      "targetID": "gn2l006",
+      "sentenceID": "sgn2l006b",
+      "prompt": "没吃上午饭的背景是什么？",
+      "choices": [
+        "不知道该选哪个箱子",
+        "要忙的事很多",
+        "衣服已经全丢了"
+      ],
+      "answerIndex": 1,
+      "explanation": "两个辞书形动作由やら并列，で连接到忙得吃不上午饭的结果。",
+      "hint": "把名词、辞书形动词或い形容词等同类成分用やら…やら并列。常从繁多的事情、交织的感受中举例，可能带有忙乱或难以一一说清的语气。前后通常都与处境有关，不要求只选其一，也不保证列完全部。与たり、や、など等普通列举对照。读到两个形容词时，注意同一个人也可能兼有两种心情。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "引っ越しの前は、箱を探すやら服を整理するやらで、昼ご飯も食べられなかった。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l006c",
+      "targetID": "gn2l006",
+      "sentenceID": "sgn2l006c",
+      "prompt": "哪种理解最合适？",
+      "choices": [
+        "先后卖了两幅画",
+        "画家同时有两种心情",
+        "店主高兴而画家始终只有难过"
+      ],
+      "answerIndex": 1,
+      "explanation": "两个形容词说的是同一件事引起的复杂感受，未分配给不同的人。",
+      "hint": "把名词、辞书形动词或い形容词等同类成分用やら…やら并列。常从繁多的事情、交织的感受中举例，可能带有忙乱或难以一一说清的语气。前后通常都与处境有关，不要求只选其一，也不保证列完全部。与たり、や、など等普通列举对照。读到两个形容词时，注意同一个人也可能兼有两种心情。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "初めて自分の絵を人に売った。うれしいやら寂しいやらで、なかなか店を出られなかった。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l006d",
+      "targetID": "gn2l006",
+      "sentenceID": "sgn2l006d",
+      "prompt": "能确定唱歌和跳舞的次序吗？",
+      "choices": [
+        "不能，只知道这些活动使庭院热闹起来",
+        "能，一定全唱完才开始跳",
+        "能，先跳完才允许唱"
+      ],
+      "answerIndex": 0,
+      "explanation": "这是从热闹场面里举例，没有标明两件事的顺序。",
+      "hint": "把名词、辞书形动词或い形容词等同类成分用やら…やら并列。常从繁多的事情、交织的感受中举例，可能带有忙乱或难以一一说清的语气。前后通常都与处境有关，不要求只选其一，也不保证列完全部。与たり、や、など等普通列举对照。读到两个形容词时，注意同一个人也可能兼有两种心情。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "子供たちは歌うやら踊るやらで、静かだった庭が急ににぎやかになった。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l006e",
+      "targetID": "gn2l006",
+      "sentenceID": "sgn2l006e",
+      "prompt": "谁做了什么？",
+      "choices": [
+        "我忙着找东西，朋友先上了车",
+        "朋友找到了我的全部东西",
+        "我先上车再回车站找票"
+      ],
+      "answerIndex": 0,
+      "explanation": "两个名词是探す的对象，間に连接另一人物的动作，没说找到了没有。",
+      "hint": "把名词、辞书形动词或い形容词等同类成分用やら…やら并列。常从繁多的事情、交织的感受中举例，可能带有忙乱或难以一一说清的语气。前后通常都与处境有关，不要求只选其一，也不保证列完全部。与たり、や、など等普通列举对照。读到两个形容词时，注意同一个人也可能兼有两种心情。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "駅で財布やら切符やらを探している間に、友人は先に電車に乗った。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l006f",
+      "targetID": "gn2l006",
+      "sentenceID": "sgn2l006f",
+      "prompt": "说话人记不清什么？",
+      "choices": [
+        "自己说过的内容",
+        "当时是冷还是困",
+        "自己是否觉得冷"
+      ],
+      "answerIndex": 0,
+      "explanation": "寒い和眠い是并存的状态，何を話したか才是覚えていない的内容。",
+      "hint": "把名词、辞书形动词或い形容词等同类成分用やら…やら并列。常从繁多的事情、交织的感受中举例，可能带有忙乱或难以一一说清的语气。前后通常都与处境有关，不要求只选其一，也不保证列完全部。与たり、や、など等普通列举对照。读到两个形容词时，注意同一个人也可能兼有两种心情。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "寒いやら眠いやらで、何を話したかほとんど覚えていない。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: yara-yara",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l006；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "tanosukemixedlist",
+          "locator": "接续 52–61 及注意 80–83，列举同组项目，常伴纷杂或复杂感受。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l007a",
+      "targetID": "gn2l007",
+      "sentenceID": "sgn2l007a",
+      "prompt": "箱子是否已经改成了架子？",
+      "choices": [
+        "只说明这样用有可能，未报告已经改好",
+        "已经全部改好",
+        "无论怎么用都不可能"
+      ],
+      "answerIndex": 0,
+      "explanation": "使いよう指出用法，によっては只提出一种可能。",
+      "hint": "从読み方等表示方法的表达迁移。动词ます形去ます后接ようによっては，よう表示做法，后文提出换一种方式时可能出现的结果。常见使いよう、考えよう、読みよう等。考えよう的字形与意向形相同，须连后文一起看。区分人によって因人而异、読もうとする打算读，以及ようでは表示某种状态下的评价。",
+      "transfer": false,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "古い箱も使いようによっては、店の立派な棚になる。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l007b",
+      "targetID": "gn2l007",
+      "sentenceID": "sgn2l007b",
+      "prompt": "对方是否明确拒绝了？",
+      "choices": [
+        "对方保证会来",
+        "拒绝是可能的解读之一",
+        "一定已经明确拒绝"
+      ],
+      "answerIndex": 1,
+      "explanation": "読みよう中的よう表示读法，后面的ようにも見える说明给人的印象。",
+      "hint": "从読み方等表示方法的表达迁移。动词ます形去ます后接ようによっては，よう表示做法，后文提出换一种方式时可能出现的结果。常见使いよう、考えよう、読みよう等。考えよう的字形与意向形相同，须连后文一起看。区分人によって因人而异、読もうとする打算读，以及ようでは表示某种状态下的评价。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "この手紙は読みようによっては、断っているようにも見える。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l007c",
+      "targetID": "gn2l007",
+      "sentenceID": "sgn2l007c",
+      "prompt": "什么因素可能改变提醒的效果？",
+      "choices": [
+        "只取决于听话人的人数",
+        "提醒是否写在纸上",
+        "表达的方式"
+      ],
+      "answerIndex": 2,
+      "explanation": "言いよう关注如何措辞，ことがある不表示每次必然如此。",
+      "hint": "从読み方等表示方法的表达迁移。动词ます形去ます后接ようによっては，よう表示做法，后文提出换一种方式时可能出现的结果。常见使いよう、考えよう、読みよう等。考えよう的字形与意向形相同，须连后文一起看。区分人によって因人而异、読もうとする打算读，以及ようでは表示某种状态下的评价。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "言いようによっては、同じ注意でも相手を傷つけることがある。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l007d",
+      "targetID": "gn2l007",
+      "sentenceID": "sgn2l007d",
+      "prompt": "两处考えよう各指什么？",
+      "choices": [
+        "两次都是弟弟提出疑问",
+        "弟弟的意向和叙述者看问题的角度",
+        "两次都在命令弟弟"
+      ],
+      "answerIndex": 1,
+      "explanation": "引号内是意向，后一句与によっては连读，表示思考方式。",
+      "hint": "从読み方等表示方法的表达迁移。动词ます形去ます后接ようによっては，よう表示做法，后文提出换一种方式时可能出现的结果。常见使いよう、考えよう、読みよう等。考えよう的字形与意向形相同，须连后文一起看。区分人によって因人而异、読もうとする打算读，以及ようでは表示某种状态下的评价。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "「今度は自分で考えよう」と弟が言った。考えようによっては、これも進歩だ。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l007e",
+      "targetID": "gn2l007",
+      "sentenceID": "sgn2l007e",
+      "prompt": "改变的可能是什么？",
+      "choices": [
+        "房间的实际面积",
+        "照片的拍摄日期",
+        "从照片得到的空间印象"
+      ],
+      "answerIndex": 2,
+      "explanation": "見せようによっては指出展示方法，広く見える说的是观感。",
+      "hint": "从読み方等表示方法的表达迁移。动词ます形去ます后接ようによっては，よう表示做法，后文提出换一种方式时可能出现的结果。常见使いよう、考えよう、読みよう等。考えよう的字形与意向形相同，须连后文一起看。区分人によって因人而异、読もうとする打算读，以及ようでは表示某种状态下的评价。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "同じ写真でも、見せようによっては、部屋が実際より広く見える。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "egn2l007f",
+      "targetID": "gn2l007",
+      "sentenceID": "sgn2l007f",
+      "prompt": "哪一部分把差异归于问法？",
+      "choices": [
+        "后一句改变提问方式的情形",
+        "前一句只比较回答者",
+        "两句都说明答案绝不变化"
+      ],
+      "answerIndex": 0,
+      "explanation": "人によって按人区分，聞きようによっては把差别放在问法上。",
+      "hint": "从読み方等表示方法的表达迁移。动词ます形去ます后接ようによっては，よう表示做法，后文提出换一种方式时可能出现的结果。常见使いよう、考えよう、読みよう等。考えよう的字形与意向形相同，须连后文一起看。区分人によって因人而异、読もうとする打算读，以及ようでは表示某种状态下的评价。",
+      "transfer": true,
+      "skill": "grammar",
+      "ability": "structure",
+      "evidence": "人によって答えが違う。同じ人でも、聞きようによっては、答えが変わることがある。",
+      "citations": [
+        {
+          "sourceID": "openjlpt",
+          "locator": "grammar/n2: you-ni-yotte-wa",
+          "status": "reference"
+        },
+        {
+          "sourceID": "projectopen",
+          "locator": "原创中文规则、例句及题目 gn2l007；未独立语言审校",
+          "status": "original"
+        },
+        {
+          "sourceID": "nonbirimethodvariation",
+          "locator": "接续 142–145 及说明 153–156，动词连用形后表示方法及由此带来的结果差异。",
+          "status": "reference"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lgn2l001",
+      "title": "たとえ〜ても：极端假设下仍成立的结论",
+      "subtitle": "辨别尚未发生的条件、保留的判断和否定范围",
+      "level": "N2",
+      "itemIDs": [
+        "gn2l001"
+      ],
+      "sentenceIDs": [
+        "sgn2l001a",
+        "sgn2l001b",
+        "sgn2l001c",
+        "sgn2l001d",
+        "sgn2l001e",
+        "sgn2l001f"
+      ],
+      "exerciseIDs": [
+        "egn2l001a",
+        "egn2l001b",
+        "egn2l001c",
+        "egn2l001d",
+        "egn2l001e",
+        "egn2l001f"
+      ],
+      "readingID": "rn2l001",
+      "prerequisiteIDs": [],
+      "objectives": [
+        "用已学たとえ和ても组合。动词用ても或でも，い形容词用くても，名词和な形容词用でも，否定可用なくても。たとえ突出即使设想这种情况，后面的决定、评价等仍成立。读到前项时先保留假设，不急着当作消息或预报。与もし引出一般条件比较，后项里的否定、意向和限制仍须分别读出。"
+      ]
+    },
+    {
+      "id": "lgn2l002",
+      "title": "にしろ・にせよ：让步与并列选择",
+      "subtitle": "辨认姑且承认的前提或多种选择下共同的要求",
+      "level": "N2",
+      "itemIDs": [
+        "gn2l002"
+      ],
+      "sentenceIDs": [
+        "sgn2l002a",
+        "sgn2l002b",
+        "sgn2l002c",
+        "sgn2l002d",
+        "sgn2l002e",
+        "sgn2l002f"
+      ],
+      "exerciseIDs": [
+        "egn2l002a",
+        "egn2l002b",
+        "egn2l002c",
+        "egn2l002d",
+        "egn2l002e",
+        "egn2l002f"
+      ],
+      "readingID": "rn2l002",
+      "prerequisiteIDs": [],
+      "objectives": [
+        "沿用にしても的读法。动词和い形容词用普通形，名词可直接接，也可接である再接にせよ等。单用时姑且承认前项，再读主要判断。重复时把两种情况并列，从后面找共同要求，无须两项同时发生。にせよ较常见于书面，にしろ也见于会话。另辨实际命令中的しろ，不能看到字形就判为让步。"
+      ]
+    },
+    {
+      "id": "lgn2l003",
+      "title": "に相違ない：书面叙述中的确信",
+      "subtitle": "找出作判断的人及其凭据，保留前项的否定和时态",
+      "level": "N2",
+      "itemIDs": [
+        "gn2l003"
+      ],
+      "sentenceIDs": [
+        "sgn2l003a",
+        "sgn2l003b",
+        "sgn2l003c",
+        "sgn2l003d",
+        "sgn2l003e",
+        "sgn2l003f"
+      ],
+      "exerciseIDs": [
+        "egn2l003a",
+        "egn2l003b",
+        "egn2l003c",
+        "egn2l003d",
+        "egn2l003e",
+        "egn2l003f"
+      ],
+      "readingID": "rn2l003",
+      "prerequisiteIDs": [],
+      "objectives": [
+        "动词和い形容词用普通形，名词和な形容词的非过去肯定一般直接接に相違ない。与に違いない相近，常见于较正式的书面判断。把前项整体放进“某人确信……”中，ない不是对前项再作一次否定。判断可以正确，也可能随后被修正。与名词相違表示两者有差异的用法分开。"
+      ]
+    },
+    {
+      "id": "lgn2l004",
+      "title": "AをBとして：对象与指定角色",
+      "subtitle": "还原被指定的对象、赋予的作用和实际行动者",
+      "level": "N2",
+      "itemIDs": [
+        "gn2l004"
+      ],
+      "sentenceIDs": [
+        "sgn2l004a",
+        "sgn2l004b",
+        "sgn2l004c",
+        "sgn2l004d",
+        "sgn2l004e",
+        "sgn2l004f"
+      ],
+      "exerciseIDs": [
+        "egn2l004a",
+        "egn2l004b",
+        "egn2l004c",
+        "egn2l004d",
+        "egn2l004e",
+        "egn2l004f"
+      ],
+      "readingID": "rn2l004",
+      "prerequisiteIDs": [],
+      "objectives": [
+        "先找を前的对象A，再找として前的角色、用途或标准B，读成把A当作B来做某事。修饰名词时常见AをBとする、AをBとした。复用作为身份的として，进一步辨认角色归谁。遇到长修饰语先找到被修饰的名词。写成目的或计划时，不能推断目的已经达到。"
+      ]
+    },
+    {
+      "id": "lgn2l005",
+      "title": "名词加上：限定判断的领域",
+      "subtitle": "根据前接形式读准じょう，找出评价成立的方面",
+      "level": "N2",
+      "itemIDs": [
+        "gn2l005"
+      ],
+      "sentenceIDs": [
+        "sgn2l005a",
+        "sgn2l005b",
+        "sgn2l005c",
+        "sgn2l005d",
+        "sgn2l005e",
+        "sgn2l005f"
+      ],
+      "exerciseIDs": [
+        "egn2l005a",
+        "egn2l005b",
+        "egn2l005c",
+        "egn2l005d",
+        "egn2l005e",
+        "egn2l005f"
+      ],
+      "readingID": "rn2l005",
+      "prerequisiteIDs": [],
+      "objectives": [
+        "仕事上、健康上等固定搭配中的上读じょう，表示从该方面看。后面可见は、の等，如仕事上の関係。先找限定的领域，再读判断是否还能推广到其他方面。对照机の上的位置、検討した上で的先后和資料の上では的依据，这些例子中上读うえ。不要把所有名词后的上都读じょう。"
+      ]
+    },
+    {
+      "id": "lgn2l006",
+      "title": "やら〜やら：纷杂的列举",
+      "subtitle": "辨认同一处境下的多个例子或并存心情",
+      "level": "N2",
+      "itemIDs": [
+        "gn2l006"
+      ],
+      "sentenceIDs": [
+        "sgn2l006a",
+        "sgn2l006b",
+        "sgn2l006c",
+        "sgn2l006d",
+        "sgn2l006e",
+        "sgn2l006f"
+      ],
+      "exerciseIDs": [
+        "egn2l006a",
+        "egn2l006b",
+        "egn2l006c",
+        "egn2l006d",
+        "egn2l006e",
+        "egn2l006f"
+      ],
+      "readingID": "rn2l006",
+      "prerequisiteIDs": [],
+      "objectives": [
+        "把名词、辞书形动词或い形容词等同类成分用やら…やら并列。常从繁多的事情、交织的感受中举例，可能带有忙乱或难以一一说清的语气。前后通常都与处境有关，不要求只选其一，也不保证列完全部。与たり、や、など等普通列举对照。读到两个形容词时，注意同一个人也可能兼有两种心情。"
+      ]
+    },
+    {
+      "id": "lgn2l007",
+      "title": "ようによっては：随做法而变的可能",
+      "subtitle": "辨认做法、理解角度与可能结果，区别意向形",
+      "level": "N2",
+      "itemIDs": [
+        "gn2l007"
+      ],
+      "sentenceIDs": [
+        "sgn2l007a",
+        "sgn2l007b",
+        "sgn2l007c",
+        "sgn2l007d",
+        "sgn2l007e",
+        "sgn2l007f"
+      ],
+      "exerciseIDs": [
+        "egn2l007a",
+        "egn2l007b",
+        "egn2l007c",
+        "egn2l007d",
+        "egn2l007e",
+        "egn2l007f"
+      ],
+      "readingID": "rn2l007",
+      "prerequisiteIDs": [],
+      "objectives": [
+        "从読み方等表示方法的表达迁移。动词ます形去ます后接ようによっては，よう表示做法，后文提出换一种方式时可能出现的结果。常见使いよう、考えよう、読みよう等。考えよう的字形与意向形相同，须连后文一起看。区分人によって因人而异、読もうとする打算读，以及ようでは表示某种状态下的评价。"
+      ]
+    }
+  ]
+}
