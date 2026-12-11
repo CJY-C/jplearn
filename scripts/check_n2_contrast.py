@@ -262,7 +262,7 @@ def check_prior_changes(resource=None, workflow=None):
     assert json.loads(REVIEW.read_bytes()) == report
     for path, before in old_content().items():
         data = (ROOT / path).read_bytes()
-        assert (json.loads(data) == metadata[path] if path in metadata else data == before), path
+        assert (json.loads(data) == metadata[path] if path in metadata else data == before), ('Historical content changed', path)
     for path, expected in batches.items():
         assert (ROOT / path).read_bytes() == expected, path
     return report
