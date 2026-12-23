@@ -15,6 +15,7 @@ struct RubyText: View {
                           sizeCategory: sizeCategory, pointSize: pointSize,
                           emphasizedItemID: emphasizedItemID, onWord: onWord)
             .frame(height: height)
+            .transaction { $0.animation = nil }
     }
 }
 
@@ -49,6 +50,8 @@ private final class RubyLabel: UIView {
         super.init(frame: frame)
         backgroundColor = .clear
         isOpaque = false
+        // Redraw glyphs when the card changes size instead of stretching its bitmap.
+        contentMode = .redraw
         isAccessibilityElement = true
         accessibilityTraits = .staticText
         accessibilityLanguage = "ja-JP"

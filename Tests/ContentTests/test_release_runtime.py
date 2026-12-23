@@ -1,0 +1,23 @@
+from pathlib import Path
+import sys
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'scripts'))
+import release_runtime as release
+
+
+class ReleaseRuntimeTests(unittest.TestCase):
+    def test_release_includes_stable_backup_layout_and_annotation_sources(self):
+        self.assertGreater(release.check_runtime(), 0)
+        self.assertEqual(release.course_source('Version.xcconfig'),
+                         b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 37\n')
+        self.assertIn(b'CURRENT_PROJECT_VERSION = 40\n', release.VERSION)
+
+    def test_old_build_or_missing_hotfix_cannot_pass_as_course_checkpoint(self):
+        for path in ('Version.xcconfig', 'App/Views/SessionView.swift',
+                     'Sources/LearningCore/QuestionAnnotations.swift'):
+            with self.subTest(path=path), patch.object(
+                    Path, 'read_bytes', return_value=release.original(release.COURSE, path)):
+                with self.assertRaisesRegex(AssertionError, 'Release runtime changed'):
+                    release.course_source(path)

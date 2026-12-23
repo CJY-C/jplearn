@@ -14,6 +14,7 @@ import io
 import json
 from pathlib import Path
 import subprocess
+from release_runtime import course_source
 import tarfile
 import xml.etree.ElementTree as ET
 
@@ -295,7 +296,7 @@ def check_history():
     assert review['manuscriptsSHA256'] == {SOURCE: sha(source_path().read_bytes())}
     assert set(review['oldRuntimeSourcesSHA256']) == production_paths()
     for path, expected_hash in review['oldRuntimeSourcesSHA256'].items():
-        assert sha((ROOT / path).read_bytes()) == expected_hash == sha(previous(path)), ('Runtime source changed', path)
+        assert sha(course_source(path)) == expected_hash == sha(previous(path)), ('Runtime source changed', path)
     assert len(review['oldRuntimeSourcesSHA256']) == 37
     return len(old_content())
 

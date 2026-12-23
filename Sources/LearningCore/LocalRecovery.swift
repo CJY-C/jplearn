@@ -84,7 +84,7 @@ public final class LocalRecovery {
         try data.write(to: url, options: .atomic)
     }
 
-    private static func validate(_ values: [String: Preference]) throws {
+    static func validate(_ values: [String: Preference]) throws {
         guard Set(values.keys).isSubset(of: Set(preferenceKeys)) else {
             throw LearningError.invalid("设置恢复副本含未知字段，未覆盖现有设置。")
         }

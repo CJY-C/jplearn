@@ -9,6 +9,7 @@ import io
 import json
 from pathlib import Path
 import subprocess
+from release_runtime import course_source, check_runtime
 import tarfile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -116,12 +117,13 @@ def check_prior_changes(resource=None, workflow=None):
     actual = historical(checkpoint, RESOURCE) if checkpoint else ((ROOT / RESOURCE).read_bytes() if resource is None else resource)
     assert sha(actual) == RESOURCE_SHA256, 'Runtime integration cannot change the course'
     version = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 37\n'
-    assert (ROOT / 'Version.xcconfig').read_bytes() == version
+    check_runtime()
+    assert course_source('Version.xcconfig') == version
     live_workflow = historical(checkpoint, '.github/workflows/build.yml') if checkpoint else ((ROOT / '.github/workflows/build.yml').read_bytes() if workflow is None else workflow)
     assert (ROOT / 'AGENTS.md').read_bytes() == historical(WORKFLOW_BASE, 'AGENTS.md')
     assert live_workflow == expected_workflow(), 'Content and staged native checks must remain complete'
     for path in COPIED_PATHS:
-        assert (ROOT / path).read_bytes() == historical(HOTFIX, path), ('Hotfix parity changed', path)
+        assert course_source(path) == historical(HOTFIX, path), ('Hotfix parity changed', path)
     for path in MIGRATED_TESTS:
         assert (ROOT / path).read_bytes() == migrated_test(path), ('Annotation assertions changed', path)
     assert json.loads((ROOT / LEDGER).read_text()) == expected_ledger()

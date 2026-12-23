@@ -38,4 +38,42 @@ final class QuestionAnnotationsTests: XCTestCase {
         state.setVisible(true, for: question)
         XCTAssertFalse(QuestionAnnotations().isVisible(for: question))
     }
+
+    func testDelayedEnableFromPreviousReadingQuestionCannotEnableTheNextQuestion() {
+        var state = QuestionAnnotations()
+        let entry = UUID()
+        let first = PracticeQuestionID(entryID: entry)
+        let next = PracticeQuestionID(entryID: entry, questionIndex: 1)
+        state.setVisible(true, for: first, currentQuestion: first)
+        state.setVisible(true, for: first, currentQuestion: next)
+        XCTAssertFalse(state.isVisible(for: next))
+        state.setVisible(true, for: next, currentQuestion: next)
+        XCTAssertTrue(state.isVisible(for: next))
+    }
+
+    func testDelayedDisableCannotClearTheNextQuestionsManualChoice() {
+        var state = QuestionAnnotations()
+        let entry = UUID()
+        let first = PracticeQuestionID(entryID: entry)
+        let next = PracticeQuestionID(entryID: entry, questionIndex: 1)
+        state.setVisible(true, for: next, currentQuestion: next)
+        state.setVisible(false, for: first, currentQuestion: next)
+        XCTAssertTrue(state.isVisible(for: next))
+        state.setVisible(false, for: next, currentQuestion: next)
+        XCTAssertFalse(state.isVisible(for: next))
+    }
+
+    func testStaleEntryAndFinishedSessionCallbacksAreIgnored() {
+        var state = QuestionAnnotations()
+        let first = PracticeQuestionID(entryID: UUID())
+        let next = PracticeQuestionID(entryID: UUID())
+        state.setVisible(true, for: next, currentQuestion: next)
+        state.setVisible(true, for: first, currentQuestion: next)
+        XCTAssertTrue(state.isVisible(for: next))
+        state.setVisible(false, for: next, currentQuestion: nil)
+        XCTAssertTrue(state.isVisible(for: next))
+        state = QuestionAnnotations()
+        state.setVisible(true, for: next, currentQuestion: nil)
+        XCTAssertFalse(state.isVisible(for: next))
+    }
 }

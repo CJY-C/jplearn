@@ -14,6 +14,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+from release_runtime import course_source
 import tarfile
 import xml.etree.ElementTree as ET
 
@@ -460,7 +461,8 @@ def check_history():
     assert sha(json.dumps(source_hashes, sort_keys=True).encode()) == review['oldAuthoringIndexSHA256']
     assert review['manuscriptsSHA256'] == {name: sha(source_path(name).read_bytes()) for name in FILES+[READINGS]}
     for path in ['Version.xcconfig', 'content/manifest.json']:
-        assert (ROOT/path).read_bytes() == previous(path), ('Keep version configuration', path)
+        data = course_source(path) if path == 'Version.xcconfig' else (ROOT/path).read_bytes()
+        assert data == previous(path), ('Keep version configuration', path)
 
 
 def check_sources():

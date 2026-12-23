@@ -124,8 +124,7 @@ final class SmallScreenTests: XCTestCase {
         screenshot("SE3-Today")
         app.buttons["today.start"].tap()
         visible(app.buttons["study.reveal"])
-        XCTAssertFalse(app.scrollViews["study.textScroll"].exists)
-        XCTAssertFalse(app.staticTexts["study.wordReadingGuide"].exists, "Reading recall must not reveal furigana early")
+        annotationValue(app.staticTexts["study.wordReadingGuide"], equals: "注音已关闭")
         app.buttons["study.reveal"].tap()
         XCTAssertTrue(app.staticTexts["study.wordReadingGuide"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["study.readingContext"].exists)
@@ -139,7 +138,7 @@ final class SmallScreenTests: XCTestCase {
         let toggle = app.switches["study.furigana"]
         visible(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
-        XCTAssertFalse(app.staticTexts["study.wordReadingGuide"].exists)
+        annotationValue(app.staticTexts["study.wordReadingGuide"], equals: "注音已关闭")
         toggle.tap()
         XCTAssertEqual(toggle.value as? String, "1")
         XCTAssertTrue(app.staticTexts["study.wordReadingGuide"].waitForExistence(timeout: 5))
@@ -231,10 +230,38 @@ final class SmallScreenTests: XCTestCase {
         let toggle = app.switches["study.furigana"]
         visible(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
-        XCTAssertFalse(app.staticTexts["study.wordReadingGuide"].exists)
+        annotationValue(app.staticTexts["study.wordReadingGuide"], equals: "注音已关闭")
         XCTAssertFalse(app.staticTexts["辅助学习"].exists)
         app.buttons["study.reveal"].tap()
         visible(app.buttons["study.grade.3"])
+    }
+
+    @MainActor func testTodayShowsLearningRouteAndPendingContentsBeforeStarting() {
+        launch()
+        let route = app.buttons["today.routeCard"]
+        visible(route)
+        XCTAssertTrue(route.label.contains("学习路线"))
+        XCTAssertTrue(route.label.contains("新词"))
+        screenshot("SE3-Today-Route-And-Plan")
+    }
+
+    @MainActor func testRecallWordWidthStaysStableThroughRevealAndAnnotationChanges() {
+        launch(wordID: "v0001")
+        app.buttons["today.start"].tap()
+        let word = app.staticTexts["study.wordReadingGuide"]
+        visible(word)
+        annotationValue(word, equals: "注音已关闭")
+        let width = word.frame.width
+        screenshot("SE3-Word-Before-Reveal")
+        changeAnnotations(app.switches["study.furigana"], to: "1")
+        annotationValue(word, equals: "注音已开启")
+        XCTAssertEqual(word.frame.width, width, accuracy: 1)
+        app.buttons["study.reveal"].tap()
+        XCTAssertEqual(word.frame.width, width, accuracy: 1)
+        changeAnnotations(app.switches["study.furigana"], to: "0")
+        XCTAssertEqual(word.frame.width, width, accuracy: 1)
+        visible(app.buttons["study.continue"])
+        screenshot("SE3-Word-After-Reveal")
     }
 
     @MainActor func testPracticeAnnotationsCloseOnRelaunchButRecordedHelpSurvives() {
@@ -268,20 +295,27 @@ final class SmallScreenTests: XCTestCase {
         visible(toggle)
         XCTAssertEqual(toggle.value as? String, "0")
         changeAnnotations(toggle, to: "1")
+        visible(app.staticTexts["辅助学习"])
         app.buttons["study.reveal"].tap()
+        visible(app.buttons["study.continue"])
+        XCTAssertFalse(app.buttons["study.grade.3"].exists)
         app.buttons["study.continue"].tap()
         XCTAssertTrue(app.buttons["study.reveal"].waitForExistence(timeout: 5))
         annotationValue(toggle, equals: "0")
         XCTAssertFalse(app.staticTexts["辅助学习"].exists)
         annotationValue(app.staticTexts["study.wordReadingGuide"], equals: "注音已关闭")
         changeAnnotations(toggle, to: "1")
+        visible(app.staticTexts["辅助学习"])
         app.buttons["study.reveal"].tap()
+        visible(app.buttons["study.continue"])
+        XCTAssertFalse(app.buttons["study.grade.3"].exists)
         app.buttons["study.continue"].tap()
         XCTAssertTrue(app.staticTexts["study.sentence"].waitForExistence(timeout: 5))
         annotationValue(toggle, equals: "0")
         annotationValue(app.staticTexts["study.sentence"], equals: "注音已关闭")
         changeAnnotations(toggle, to: "1")
         app.buttons["study.choice.0"].tap()
+        annotationValue(toggle, equals: "1")
         app.buttons["study.continue"].tap()
         annotationValue(toggle, equals: "0")
         annotationValue(app.staticTexts["study.sentence"], equals: "注音已关闭")
@@ -302,6 +336,10 @@ final class SmallScreenTests: XCTestCase {
         let body = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "study.readingSentence.")).firstMatch
         annotationValue(body, equals: "注音已关闭")
         XCTAssertTrue(app.staticTexts["辅助学习"].exists)
+        changeAnnotations(toggle, to: "1")
+        annotationValue(body, equals: "注音已开启")
+        changeAnnotations(toggle, to: "0")
+        annotationValue(body, equals: "注音已关闭")
         visibleChoices()
         screenshot("SE3-Reading-Annotations-Reset-For-Next-Question")
     }

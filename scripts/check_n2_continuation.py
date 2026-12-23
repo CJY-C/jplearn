@@ -12,6 +12,7 @@ import io
 import json
 import re
 import subprocess
+from release_runtime import course_source
 import tarfile
 
 from build_content import ROOT, COLLECTIONS, validate
@@ -219,7 +220,7 @@ def check_prior_changes(resource=None,workflow=None):
     for name,prior in archived_content().items():
         data=continuation_metadata(name)
         assert (json.loads(data)==expected[name] if name in expected else data==prior),('Old source changed',name)
-    assert (ROOT/'Version.xcconfig').read_bytes()==previous('Version.xcconfig')
+    assert course_source('Version.xcconfig') == previous('Version.xcconfig')
     assert (ROOT/'content/manifest.json').read_bytes()==previous('content/manifest.json')
     actual_workflow=continuation_metadata('.github/workflows/build.yml') if checkpoint is not None or workflow is None else workflow
     assert actual_workflow==expected_workflow(),'Keep manual workflow and all earlier content/native checks'

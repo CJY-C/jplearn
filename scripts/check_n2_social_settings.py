@@ -13,6 +13,7 @@ import hashlib
 import io
 import json
 import subprocess
+from release_runtime import course_source
 import tarfile
 import xml.etree.ElementTree as ET
 
@@ -281,7 +282,7 @@ def check_prior_changes(resource=None,workflow=None):
     # Read the live bytes every time. Only the immutable reconstruction is
     # cached; overrides and file mutations still receive the same full check.
     assert actual==expected_runtime() or json.loads(actual)==index, 'Social-setting vocabulary or historical course differs from reconstruction'
-    assert (ROOT/'Version.xcconfig').read_bytes()==previous('Version.xcconfig')
+    assert course_source('Version.xcconfig') == previous('Version.xcconfig')
     actual_workflow=social_metadata('.github/workflows/build.yml') if checkpoint is not None or workflow is None else workflow
     assert actual_workflow==expected_workflow(), 'Social-setting content and existing native checks must remain'
     assert json.loads(social_metadata('content/manuscripts.json'))==expected_manifest()

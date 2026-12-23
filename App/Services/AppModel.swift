@@ -236,6 +236,16 @@ import LearningCore
         checkpoint != nil || ((try? plannedTasks(minutes: minutes, newWordLimit: newWordLimit).isEmpty) == false)
     }
 
+    func learningOverview(minutes: Int, newWordLimit: Int) -> LearningOverview {
+        let tasks: [SessionTask]
+        if let current = checkpoint, current.current != nil {
+            tasks = current.entries.dropFirst(current.index).map(\.task)
+        } else {
+            tasks = (try? plannedTasks(minutes: minutes, newWordLimit: newWordLimit)) ?? []
+        }
+        return LearningOverview(pack: pack, events: events, tasks: tasks)
+    }
+
     func resumeSession() throws {
         guard var current = checkpoint else { return }
         current.recover(recordedIDs: Set(events.map(\.id)))
@@ -492,7 +502,8 @@ import LearningCore
     }
     func exportBackup() throws -> Data {
         try studyClock.flush()
-        return try ArchiveCodec.encode(ExchangeArchive(events: events, contentVersion: pack.version))
+        let state = BackupState(defaults: defaults, checkpoint: checkpoint)
+        return try ArchiveCodec.encode(ExchangeArchive(events: events, contentVersion: pack.version, backupState: state))
     }
 
     func updateStudyTiming() throws {
@@ -503,7 +514,7 @@ import LearningCore
         try studyClock.bind(sessionID: current.id, recordedSeconds: StudyTime.seconds(events: events, sessionID: current.id))
         try studyClock.setVisible(true)
     }
-    func importBackup(_ url: URL) throws {
+    @discardableResult func importBackup(_ url: URL) throws -> String {
         let accessed = url.startAccessingSecurityScopedResource()
         defer { if accessed { url.stopAccessingSecurityScopedResource() } }
         var result: Result<Data, Error>?
@@ -518,12 +529,40 @@ import LearningCore
         }
         if let error = coordinationError { throw error }
         guard let result = result else { throw LearningError.invalid("无法打开备份。") }
-        try append(ArchiveCodec.decode(result.get()).events)
-        if var current = checkpoint {
-            current.recover(recordedIDs: Set(events.map(\.id)))
-            try saveCheckpoint(current)
+        return try importBackup(data: result.get())
+    }
+
+    @discardableResult func importBackup(data: Data) throws -> String {
+        let archive = try ArchiveCodec.decode(data)
+        let freshInstallation = events.isEmpty && checkpoint == nil
+        let plan = try BackupRestorePlan(archive: archive, pack: pack, existing: events, current: checkpoint)
+        try append(archive.events)
+        var details = ["已读取课程 \(archive.contentVersion) 的备份。",
+                       "新增 \(plan.addedEvents) 条记录，\(plan.duplicateEvents) 条已有记录未重复添加。"]
+        if archive.events.isEmpty { details.append("这份备份没有已完成的学习记录。") }
+        do {
+            try saveCheckpoint(plan.checkpoint)
+            let settings = try archive.backupState?.restorePreferences(to: defaults, overwrite: freshInstallation) ?? 0
+            if plan.restoredSession { details.append("已恢复未完成练习，可在首页继续。") }
+            if settings > 0 { details.append("已恢复 \(settings) 项学习设置。") }
+            if archive.backupState == nil {
+                details.append("旧版备份不含本轮位置和设置；学习进度与复习计划已按记录重建。")
+            }
+        } catch {
+            details.append("学习记录已保存，但本轮位置或设置未能完整恢复：" + error.localizedDescription)
         }
+        do { try flushRecovery() }
+        catch { details.append("本机记录已保存，但恢复副本暂未更新：" + error.localizedDescription) }
+        if plan.unknownReviewEvents > 0 {
+            details.append("另保留 \(plan.unknownReviewEvents) 条当前课程尚未收录项目的复习记录。")
+        }
+        if plan.removedPendingTasks > 0 {
+            details.append("原安排中 \(plan.removedPendingTasks) 项已不可用或无需重复，已重新核对待练内容。")
+        }
+        cachedPlanKey = nil
+        details.append("当前到期复习 \(dueCount) 项；学习路线与本轮安排可在首页查看。")
         syncMessage = "备份已合并，本机记录已保存"
+        return details.joined(separator: "\n")
     }
 
     func chooseFolder(_ url: URL) throws {
