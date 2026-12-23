@@ -725,6 +725,11 @@
       "kind": "reading",
       "source": "n2-stance-readings.tsv",
       "batch": "145-n2-stance-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-house-and-clothing.tsv",
+      "batch": "146-n2-house-and-clothing.json"
     }
   ],
   "vocabularySnapshots": [
@@ -759,6 +764,10 @@
     {
       "throughSource": "n2-basis-response-readings.tsv",
       "wordSourcesThrough": "n3-basis-response-prerequisites.tsv"
+    },
+    {
+      "throughSource": "n2-stance-readings.tsv",
+      "wordSourcesThrough": "n2-tools-motion-and-description.tsv"
     }
   ]
 }

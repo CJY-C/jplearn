@@ -7,6 +7,7 @@ import json
 import re
 import subprocess
 
+import check_n2_house as house
 from build_content import COLLECTIONS, ROOT, validate
 from compile_grammar import compile_manuscript as grammar
 from compile_readings import compile_manuscript as readings
@@ -196,13 +197,15 @@ def reconstruct(source_hashes):
 
 
 def check_prior_changes(resource=None, workflow=None):
+    house.check_prior_changes(resource=resource)
     runtime, metadata, batches, report = reconstruct(sources())
-    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    actual = house.previous(RESOURCE)
     assert actual == runtime, 'Stance chapter or prior course differs from reconstruction'
     assert (workflow if workflow is not None else (ROOT / WORKFLOW).read_bytes()) == previous(WORKFLOW)
     assert json.loads(REVIEW.read_bytes()) == report
     for path, expected in metadata.items():
-        assert json.loads((ROOT / path).read_bytes()) == expected, ('Historical content changed', path)
+        data = house.previous(path) if path in (house.MANIFEST, LEGACY) else (ROOT / path).read_bytes()
+        assert json.loads(data) == expected, ('Historical content changed', path)
     for path, expected in batches.items():
         assert (ROOT / path).read_bytes() == expected, path
     return report
