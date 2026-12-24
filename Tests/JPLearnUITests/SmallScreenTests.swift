@@ -328,12 +328,16 @@ final class SmallScreenTests: XCTestCase {
         launch(readingID: "r025")
         app.buttons["today.start"].tap()
         let toggle = app.switches["study.readingFurigana"]
+        let body = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "study.readingSentence.")).firstMatch
+        annotationValue(body, equals: "注音已关闭")
+        annotationValue(toggle, equals: "0")
         changeAnnotations(toggle, to: "1")
+        annotationValue(body, equals: "注音已开启")
+        XCTAssertTrue(app.staticTexts["辅助学习"].exists)
         app.buttons["study.choice.0"].tap()
         app.buttons["study.continue"].tap()
         XCTAssertTrue(app.staticTexts["理解 2 / 2"].waitForExistence(timeout: 5))
         annotationValue(toggle, equals: "0")
-        let body = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "study.readingSentence.")).firstMatch
         annotationValue(body, equals: "注音已关闭")
         XCTAssertTrue(app.staticTexts["辅助学习"].exists)
         changeAnnotations(toggle, to: "1")

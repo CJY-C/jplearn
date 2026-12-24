@@ -46,7 +46,11 @@ private struct ReadingAnnotationSwitch: UIViewRepresentable {
         context.coordinator.isOn = $isOn
         control.accessibilityIdentifier = identifier
         control.isEnabled = context.environment.isEnabled
-        if control.isOn != isOn { control.setOn(isOn, animated: false) }
+        // A study timer tick may redraw the card between touch-down and valueChanged.
+        // UIKit owns the thumb until the gesture finishes.
+        if !control.isTracking && control.isOn != isOn {
+            control.setOn(isOn, animated: false)
+        }
     }
 
     final class Coordinator: NSObject {

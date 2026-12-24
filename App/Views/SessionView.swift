@@ -129,13 +129,11 @@ struct SessionView: View {
             } else { missing }
         case .reading(let id):
             if let reading = model.pack.readings.first(where: { $0.id == id }) {
-                ReadingCard(reading: reading, entryID: entry.id, showAnnotations: annotationBinding(for: entry),
+                ReadingCard(reading: reading, entryID: entry.id,
                             previouslyAssisted: assisted,
                             onAssistance: { assist(entry) })
-                    // Recreate the native switch's coordinator for each question.
-                    // A passage keeps its entry ID while its question changes;
-                    // retaining the earlier Binding would reject a new manual tap.
-                    // The checkpoint retains passage-wide assistance across cards.
+                    // A fresh card owns a fresh switch even when the passage stays on screen.
+                    // The checkpoint retains passage-wide assistance across questions.
                     .id(PracticeQuestionID(entryID: entry.id,
                                           questionIndex: model.checkpoint?.questionIndex ?? 0))
             } else { missing }
@@ -433,7 +431,7 @@ private struct ReadingCard: View {
     @EnvironmentObject private var model: AppModel
     let reading: ReadingPassage
     let entryID: UUID
-    @Binding var showAnnotations: Bool
+    @State private var showAnnotations = false
     let previouslyAssisted: Bool
     let onAssistance: () -> Void
     @State private var assisted = false
