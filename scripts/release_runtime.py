@@ -6,9 +6,9 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 COURSE = 'de1fb2f10853337dc734f43f0ae4ea30a8658626'
 RUNTIME = '402aed7944cf73146ade54751bf4fea06c840144'
-READING_FIX = '668dd66beec1832c1618e6102fd49b5914cfea17'
+READING_FIX = '032d4685f630dfe6d009ef1903ea9a479798732f'
 UPDATED = {'App/Views/SessionView.swift', 'App/Views/TextControls.swift', 'Tests/JPLearnUITests/SmallScreenTests.swift'}
-VERSION = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 41\n'
+VERSION = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 42\n'
 
 
 @lru_cache(maxsize=None)
