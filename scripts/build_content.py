@@ -56,6 +56,10 @@ def validate(pack):
         if len(groups[key]) != len(records): raise ValueError(f"Duplicate IDs in {key}")
     references = {r["id"]: r for r in pack["references"]}
     validate_lexemes(pack["items"])
+    for lesson in pack["lessons"]:
+        if passage_id := lesson.get("readingID"):
+            passage = groups["readings"].get(passage_id)
+            assert passage and passage.get("purpose") != "assessment", (lesson["id"], "invalid practice reading")
     regular = []
     for rule in pack.get("learningRules", []):
         assert rule["title"] and rule["explanation"] and rule["examples"] and rule["exceptions"] and rule["citations"], rule["id"]

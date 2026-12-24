@@ -730,6 +730,16 @@
       "kind": "word",
       "source": "n2-house-and-clothing.tsv",
       "batch": "146-n2-house-and-clothing.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-journeys-and-directions.tsv",
+      "batch": "147-n2-journeys-and-directions.json"
+    },
+    {
+      "kind": "reading",
+      "source": "n2-journey-readings.tsv",
+      "batch": "148-n2-journey-readings.json"
     }
   ],
   "vocabularySnapshots": [
@@ -768,6 +778,10 @@
     {
       "throughSource": "n2-stance-readings.tsv",
       "wordSourcesThrough": "n2-tools-motion-and-description.tsv"
+    },
+    {
+      "throughSource": "n2-house-and-clothing.tsv",
+      "wordSourcesThrough": "n2-house-and-clothing.tsv"
     }
   ]
 }

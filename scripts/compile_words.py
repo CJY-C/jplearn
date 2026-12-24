@@ -2,6 +2,7 @@
 """Compile explicitly authored vocabulary and two real contexts per target.
 
 H: optional explicit course level (legacy manuscripts default to N5).
+T: lesson id, optional practice passage id (one per linked lesson).
 L: lesson id, title. W: id, spelling, reading, romaji, Chinese sense, POS, lesson,
    two explicitly authored contrasting meanings.
 E: word id, stable context key, ruby sentence, Chinese translation.
@@ -27,6 +28,7 @@ from word_links import kana, validate_lexemes, word_lookup
 
 def compile_manuscript(path, pack):
     lessons, words, examples, alternatives, cues, notes, registers, owners = {}, {}, {}, {}, {}, {}, {}, {}
+    practice = {}
     identities = {}
     checked_sources = {}
     level, has_header = "N5", False
@@ -43,6 +45,10 @@ def compile_manuscript(path, pack):
                 _, lid, title = fields
                 assert lid not in lessons
                 lessons[lid] = title
+            elif fields[0] == "T":
+                _, lid, passage = fields
+                assert lid in lessons and lid not in practice and passage.strip(), "Invalid lesson passage"
+                practice[lid] = passage
             elif fields[0] == "W":
                 _, wid, text, reading, romaji, meaning, pos, lid, wrong1, wrong2 = fields
                 assert wid not in words
@@ -83,7 +89,7 @@ def compile_manuscript(path, pack):
                 sources = checked_sources.setdefault(wid, {})
                 assert source not in sources, 'Duplicate checked source for word'
                 sources[source] = locator
-            else: raise ValueError("expected H, L, W, E, A, D, N, R, G, J or B")
+            else: raise ValueError("expected H, L, T, W, E, A, D, N, R, G, J or B")
         except (ValueError, AssertionError) as error:
             raise ValueError(f"{path}:{number}: {error}") from error
     assert all(wid in words for wid, _ in examples) and (set(alternatives) | set(cues) | set(notes) | set(registers) | set(owners) | set(identities) | set(checked_sources)) <= words.keys()
@@ -162,7 +168,7 @@ def compile_manuscript(path, pack):
         assert ids, lid
         batch["lessons"].append(dict(id=lid, title=title, subtitle="读音、词义和两个实际语境", level=level, itemIDs=ids,
             sentenceIDs=["s" + wid + key for wid, key in examples if wid in ids],
-            exerciseIDs=["e" + wid + "a" for wid in ids], readingID=None, prerequisiteIDs=[],
+            exerciseIDs=["e" + wid + "a" for wid in ids], readingID=practice.get(lid), prerequisiteIDs=[],
             objectives=["辨认本组词在句段中的读音与具体含义。"] ))
     return batch
 

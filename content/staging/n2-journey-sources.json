@@ -1,0 +1,4553 @@
+{
+  "dictionary": {
+    "date": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36"
+  },
+  "referenceArchiveSHA256": "351b3e2f410c6b4e27e76246eae987bf02be01e3a7494cf0d210484246b8118d",
+  "referenceArchiveMember": "evanclan-OpenJLPT-0d1d341/data/json/vocab/n2.json",
+  "entries": [
+    {
+      "id": "vn2u001",
+      "reference": {
+        "id": "4877098dca",
+        "word": "定期券",
+        "reading": "ていきけん",
+        "romaji": "teikiken",
+        "level": "N2",
+        "jmdict_id": 1435510
+      },
+      "dictionaryEntry": {
+        "entryID": 1435510,
+        "spellings": [
+          {
+            "text": "定期券",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ていきけん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "abbreviation"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "commuter pass",
+                "type": null
+              },
+              {
+                "text": "season ticket",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "在规定期限和区间内反复使用的乘车证"
+    },
+    {
+      "id": "vn2u002",
+      "reference": {
+        "id": "c7d511e624",
+        "word": "回数券",
+        "reading": "かいすうけん",
+        "romaji": "kaisuuken",
+        "level": "N2",
+        "jmdict_id": 1199520
+      },
+      "dictionaryEntry": {
+        "entryID": 1199520,
+        "spellings": [
+          {
+            "text": "回数券",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいすうけん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "coupon tickets",
+                "type": null
+              },
+              {
+                "text": "discount tickets",
+                "type": null
+              },
+              {
+                "text": "book of tickets",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "可按次数使用的一组票券"
+    },
+    {
+      "id": "vn2u003",
+      "reference": {
+        "id": "b9a3df8259",
+        "word": "改札",
+        "reading": "かいさつ",
+        "romaji": "kaisatsu",
+        "level": "N2",
+        "jmdict_id": 1200840
+      },
+      "dictionaryEntry": {
+        "entryID": 1200840,
+        "spellings": [
+          {
+            "text": "改札",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいさつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "examination of tickets",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "abbreviation"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ticket gate",
+                "type": null
+              },
+              {
+                "text": "ticket barrier",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "进出站时通过的检票口"
+    },
+    {
+      "id": "vn2u004",
+      "reference": {
+        "id": "a0ae194568",
+        "word": "待合室",
+        "reading": "まちあいしつ",
+        "romaji": "machiaishitsu",
+        "level": "N2",
+        "jmdict_id": 1410630
+      },
+      "dictionaryEntry": {
+        "entryID": 1410630,
+        "spellings": [
+          {
+            "text": "待合室",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "待ち合い室",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "待合い室",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まちあいしつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "waiting room",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "等候乘车或就诊等用的房间"
+    },
+    {
+      "id": "vn2u005",
+      "reference": {
+        "id": "c11357e446",
+        "word": "ロッカー",
+        "reading": "ロッカー",
+        "romaji": "rokkaa",
+        "level": "N2",
+        "jmdict_id": 1147560
+      },
+      "dictionaryEntry": {
+        "entryID": 1147560,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "ロッカー",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1",
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "locker",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "存放个人物品的带锁柜子"
+    },
+    {
+      "id": "vn2u006",
+      "reference": {
+        "id": "8e0346a626",
+        "word": "プラットホーム",
+        "reading": "プラットホーム",
+        "romaji": "purattohoomu",
+        "level": "N2",
+        "jmdict_id": 1115820
+      },
+      "dictionaryEntry": {
+        "entryID": 1115820,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "プラットホーム",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1",
+              "ichi1"
+            ]
+          },
+          {
+            "reading": "プラットフォーム",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "platform",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "乘客上下列车的站台"
+    },
+    {
+      "id": "vn2u007",
+      "reference": {
+        "id": "545014d791",
+        "word": "乗車",
+        "reading": "じょうしゃ",
+        "romaji": "jousha",
+        "level": "N2",
+        "jmdict_id": 1355270
+      },
+      "dictionaryEntry": {
+        "entryID": 1355270,
+        "spellings": [
+          {
+            "text": "乗車",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じょうしゃ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "boarding (a train, bus, etc.)",
+                "type": null
+              },
+              {
+                "text": "getting into (e.g. a taxi)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "乘客上车或乘车"
+    },
+    {
+      "id": "vn2u008",
+      "reference": {
+        "id": "be752e2e1d",
+        "word": "下車",
+        "reading": "げしゃ",
+        "romaji": "gesha",
+        "level": "N2",
+        "jmdict_id": 1185170
+      },
+      "dictionaryEntry": {
+        "entryID": 1185170,
+        "spellings": [
+          {
+            "text": "下車",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "げしゃ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "alighting (from a train, bus, etc.)",
+                "type": null
+              },
+              {
+                "text": "getting off",
+                "type": null
+              },
+              {
+                "text": "getting out (of a car)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "乘客从车上下来"
+    },
+    {
+      "id": "vn2u009",
+      "reference": {
+        "id": "9bb431e820",
+        "word": "停車",
+        "reading": "ていしゃ",
+        "romaji": "teisha",
+        "level": "N2",
+        "jmdict_id": 1434960
+      },
+      "dictionaryEntry": {
+        "entryID": 1434960,
+        "spellings": [
+          {
+            "text": "停車",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ていしゃ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "stopping (of a train, car, etc.)",
+                "type": null
+              },
+              {
+                "text": "stop",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "车辆停下或在车站停靠"
+    },
+    {
+      "id": "vn2u010",
+      "reference": {
+        "id": "602170393a",
+        "word": "車掌",
+        "reading": "しゃしょう",
+        "romaji": "shashou",
+        "level": "N2",
+        "jmdict_id": 1323170
+      },
+      "dictionaryEntry": {
+        "entryID": 1323170,
+        "spellings": [
+          {
+            "text": "車掌",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゃしょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(train) conductor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "在列车上负责乘务工作的人员"
+    },
+    {
+      "id": "vn2u011",
+      "reference": {
+        "id": "018cb37372",
+        "word": "線路",
+        "reading": "せんろ",
+        "romaji": "senro",
+        "level": "N2",
+        "jmdict_id": 1391880
+      },
+      "dictionaryEntry": {
+        "entryID": 1391880,
+        "spellings": [
+          {
+            "text": "線路",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せんろ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "railway track",
+                "type": null
+              },
+              {
+                "text": "railway line",
+                "type": null
+              },
+              {
+                "text": "railroad",
+                "type": null
+              },
+              {
+                "text": "railway",
+                "type": null
+              },
+              {
+                "text": "track",
+                "type": null
+              },
+              {
+                "text": "line",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "供列车行驶的轨道"
+    },
+    {
+      "id": "vn2u012",
+      "reference": {
+        "id": "ba4823a59d",
+        "word": "私鉄",
+        "reading": "してつ",
+        "romaji": "shitetsu",
+        "level": "N2",
+        "jmdict_id": 1311340
+      },
+      "dictionaryEntry": {
+        "entryID": 1311340,
+        "spellings": [
+          {
+            "text": "私鉄",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "してつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "private railway",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "由民营企业经营的铁路"
+    },
+    {
+      "id": "vn2u013",
+      "reference": {
+        "id": "817a8e8089",
+        "word": "新幹線",
+        "reading": "しんかんせん",
+        "romaji": "shinkansen",
+        "level": "N2",
+        "jmdict_id": 1361590
+      },
+      "dictionaryEntry": {
+        "entryID": 1361590,
+        "spellings": [
+          {
+            "text": "新幹線",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しんかんせん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Shinkansen",
+                "type": null
+              },
+              {
+                "text": "bullet train",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "日本的新干线高速铁路或其列车"
+    },
+    {
+      "id": "vn2u014",
+      "reference": {
+        "id": "ac216831fa",
+        "word": "機関車",
+        "reading": "きかんしゃ",
+        "romaji": "kikansha",
+        "level": "N2",
+        "jmdict_id": 1220880
+      },
+      "dictionaryEntry": {
+        "entryID": 1220880,
+        "spellings": [
+          {
+            "text": "機関車",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きかんしゃ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "railway"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "locomotive",
+                "type": null
+              },
+              {
+                "text": "(train) engine",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "牵引车辆的机车或火车头"
+    },
+    {
+      "id": "vn2u015",
+      "reference": {
+        "id": "9cb6ca65c9",
+        "word": "貨物",
+        "reading": "かもつ",
+        "romaji": "kamotsu",
+        "level": "N2",
+        "jmdict_id": 1195890
+      },
+      "dictionaryEntry": {
+        "entryID": 1195890,
+        "spellings": [
+          {
+            "text": "貨物",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かもつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf06"
+            ]
+          },
+          {
+            "reading": "かぶつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "cargo",
+                "type": null
+              },
+              {
+                "text": "freight",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "money or assets",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "由车辆或船舶等运送的货物"
+    },
+    {
+      "id": "vn2u016",
+      "reference": {
+        "id": "1e628d432c",
+        "word": "直通",
+        "reading": "ちょくつう",
+        "romaji": "chokutsuu",
+        "level": "N2",
+        "jmdict_id": 1431440
+      },
+      "dictionaryEntry": {
+        "entryID": 1431440,
+        "spellings": [
+          {
+            "text": "直通",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちょくつう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "direct line",
+                "type": null
+              },
+              {
+                "text": "direct communication",
+                "type": null
+              },
+              {
+                "text": "connecting directly",
+                "type": null
+              },
+              {
+                "text": "through service",
+                "type": null
+              },
+              {
+                "text": "nonstop service",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "无需中途换乘即可到达"
+    },
+    {
+      "id": "vn2u017",
+      "reference": {
+        "id": "c85140bde0",
+        "word": "開通",
+        "reading": "かいつう",
+        "romaji": "kaitsuu",
+        "level": "N2",
+        "jmdict_id": 1202850
+      },
+      "dictionaryEntry": {
+        "entryID": 1202850,
+        "spellings": [
+          {
+            "text": "開通",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいつう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "opening (of a new road, railway, etc.)",
+                "type": null
+              },
+              {
+                "text": "going into operation (e.g. telephone communication)",
+                "type": null
+              },
+              {
+                "text": "beginning services",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "reopening (e.g. of a road to traffic)",
+                "type": null
+              },
+              {
+                "text": "resumption of services",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "新建道路或线路开始通行"
+    },
+    {
+      "id": "vn2u018",
+      "reference": {
+        "id": "52ce5488e0",
+        "word": "不通",
+        "reading": "ふつう",
+        "romaji": "futsuu",
+        "level": "N2",
+        "jmdict_id": 1493860
+      },
+      "dictionaryEntry": {
+        "entryID": 1493860,
+        "spellings": [
+          {
+            "text": "不通",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふつう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "suspension",
+                "type": null
+              },
+              {
+                "text": "interruption",
+                "type": null
+              },
+              {
+                "text": "stoppage",
+                "type": null
+              },
+              {
+                "text": "tie-up",
+                "type": null
+              },
+              {
+                "text": "cessation",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "交通中断而无法通行"
+    },
+    {
+      "id": "vn2u019",
+      "reference": {
+        "id": "76ae08f0ef",
+        "word": "脱線",
+        "reading": "だっせん",
+        "romaji": "dassen",
+        "level": "N2",
+        "jmdict_id": 1416560
+      },
+      "dictionaryEntry": {
+        "entryID": 1416560,
+        "spellings": [
+          {
+            "text": "脱線",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "だっせん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "derailment",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "digression",
+                "type": null
+              },
+              {
+                "text": "deviation",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "列车等脱离轨道"
+    },
+    {
+      "id": "vn2u020",
+      "reference": {
+        "id": "23425c2306",
+        "word": "モノレール",
+        "reading": "モノレール",
+        "romaji": "monoreeru",
+        "level": "N2",
+        "jmdict_id": 1135680
+      },
+      "dictionaryEntry": {
+        "entryID": 1135680,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "モノレール",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "monorail",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "沿单轨运行的交通工具"
+    },
+    {
+      "id": "vn2u021",
+      "reference": {
+        "id": "ea79d21fe4",
+        "word": "交通機関",
+        "reading": "こうつうきかん",
+        "romaji": "koutsuukikan",
+        "level": "N2",
+        "jmdict_id": 1272320
+      },
+      "dictionaryEntry": {
+        "entryID": 1272320,
+        "spellings": [
+          {
+            "text": "交通機関",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こうつうきかん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(means of) transportation",
+                "type": null
+              },
+              {
+                "text": "transport",
+                "type": null
+              },
+              {
+                "text": "transportation facilities",
+                "type": null
+              },
+              {
+                "text": "transportation system",
+                "type": null
+              },
+              {
+                "text": "transit system",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "供人或货物移动的交通运输系统"
+    },
+    {
+      "id": "vn2u022",
+      "reference": {
+        "id": "84946c82e2",
+        "word": "ラッシュアワー",
+        "reading": "ラッシュアワー",
+        "romaji": "rasshuawaa",
+        "level": "N2",
+        "jmdict_id": 1139190
+      },
+      "dictionaryEntry": {
+        "entryID": 1139190,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "ラッシュアワー",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1",
+              "ichi1"
+            ]
+          },
+          {
+            "reading": "ラッシュ・アワー",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "rush hour",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "上下班等人车集中的高峰时段"
+    },
+    {
+      "id": "vn2u023",
+      "reference": {
+        "id": "af99de8ced",
+        "word": "行列",
+        "reading": "ぎょうれつ",
+        "romaji": "gyouretsu",
+        "level": "N2",
+        "jmdict_id": 1282220
+      },
+      "dictionaryEntry": {
+        "entryID": 1282220,
+        "spellings": [
+          {
+            "text": "行列",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぎょうれつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "line",
+                "type": null
+              },
+              {
+                "text": "queue",
+                "type": null
+              },
+              {
+                "text": "procession",
+                "type": null
+              },
+              {
+                "text": "parade",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "mathematics"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "matrix",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "排成一列等候的人群"
+    },
+    {
+      "id": "vn2u024",
+      "reference": {
+        "id": "669b5f080c",
+        "word": "先頭",
+        "reading": "せんとう",
+        "romaji": "sentou",
+        "level": "N2",
+        "jmdict_id": 1596210
+      },
+      "dictionaryEntry": {
+        "entryID": 1596210,
+        "spellings": [
+          {
+            "text": "先頭",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せんとう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "head (of a line, group, etc.)",
+                "type": null
+              },
+              {
+                "text": "front",
+                "type": null
+              },
+              {
+                "text": "lead",
+                "type": null
+              },
+              {
+                "text": "forefront",
+                "type": null
+              },
+              {
+                "text": "vanguard",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "队伍或行进群体的最前端"
+    },
+    {
+      "id": "vn2u025",
+      "reference": {
+        "id": "5e1154d4eb",
+        "word": "合流",
+        "reading": "ごうりゅう",
+        "romaji": "gouryuu",
+        "level": "N2",
+        "jmdict_id": 1285390
+      },
+      "dictionaryEntry": {
+        "entryID": 1285390,
+        "spellings": [
+          {
+            "text": "合流",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27",
+              "spec1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ごうりゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27",
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "confluence (of rivers)",
+                "type": null
+              },
+              {
+                "text": "flowing together",
+                "type": null
+              },
+              {
+                "text": "joining",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "joining (of people, groups, parties, etc.)",
+                "type": null
+              },
+              {
+                "text": "union",
+                "type": null
+              },
+              {
+                "text": "linking up",
+                "type": null
+              },
+              {
+                "text": "merging (e.g. of traffic)",
+                "type": null
+              },
+              {
+                "text": "meeting (up)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "人或队伍会合"
+    },
+    {
+      "id": "vn2u026",
+      "reference": {
+        "id": "664f19910f",
+        "word": "街角",
+        "reading": "まちかど",
+        "romaji": "machikado",
+        "level": "N2",
+        "jmdict_id": 1204580
+      },
+      "dictionaryEntry": {
+        "entryID": 1204580,
+        "spellings": [
+          {
+            "text": "街角",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          },
+          {
+            "text": "町角",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まちかど",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "street corner",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "街道的转角处"
+    },
+    {
+      "id": "vn2u027",
+      "reference": {
+        "id": "f94edce7c7",
+        "word": "四つ角",
+        "reading": "よつかど",
+        "romaji": "yotsukado",
+        "level": "N2",
+        "jmdict_id": 1307060
+      },
+      "dictionaryEntry": {
+        "entryID": 1307060,
+        "spellings": [
+          {
+            "text": "四つ角",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "よつかど",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "four corners",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "crossroads",
+                "type": null
+              },
+              {
+                "text": "intersecting street",
+                "type": null
+              },
+              {
+                "text": "street corner",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "两条街道交叉形成的十字路口"
+    },
+    {
+      "id": "vn2u028",
+      "reference": {
+        "id": "258b38b002",
+        "word": "突き当たり",
+        "reading": "つきあたり",
+        "romaji": "tsukiatari",
+        "level": "N2",
+        "jmdict_id": 1456770
+      },
+      "dictionaryEntry": {
+        "entryID": 1456770,
+        "spellings": [
+          {
+            "text": "突き当たり",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "突き当り",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "突当り",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "突きあたり",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "つき当たり",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "突当たり",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "つきあたり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "end (of a street, hallway, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "道路或走廊走到头的位置"
+    },
+    {
+      "id": "vn2u029",
+      "reference": {
+        "id": "6dd058d65e",
+        "word": "回り道",
+        "reading": "まわりみち",
+        "romaji": "mawarimichi",
+        "level": "N2",
+        "jmdict_id": 1199360
+      },
+      "dictionaryEntry": {
+        "entryID": 1199360,
+        "spellings": [
+          {
+            "text": "回り道",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf35"
+            ]
+          },
+          {
+            "text": "まわり道",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "廻り道",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "回り路",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "廻り路",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まわりみち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf35"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "detour",
+                "type": null
+              },
+              {
+                "text": "circuitous route",
+                "type": null
+              },
+              {
+                "text": "diversion",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "绕开原路走的远路"
+    },
+    {
+      "id": "vn2u030",
+      "reference": {
+        "id": "395598d52e",
+        "word": "大通り",
+        "reading": "おおどおり",
+        "romaji": "oodoori",
+        "level": "N2",
+        "jmdict_id": 1414570
+      },
+      "dictionaryEntry": {
+        "entryID": 1414570,
+        "spellings": [
+          {
+            "text": "大通り",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          },
+          {
+            "text": "大通",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おおどおり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "main street",
+                "type": null
+              },
+              {
+                "text": "avenue",
+                "type": null
+              },
+              {
+                "text": "boulevard",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "城镇里的宽阔大街"
+    },
+    {
+      "id": "vn2u031",
+      "reference": {
+        "id": "d340763501",
+        "word": "標識",
+        "reading": "ひょうしき",
+        "romaji": "hyoushiki",
+        "level": "N2",
+        "jmdict_id": 1488700
+      },
+      "dictionaryEntry": {
+        "entryID": 1488700,
+        "spellings": [
+          {
+            "text": "標識",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひょうしき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sign",
+                "type": null
+              },
+              {
+                "text": "mark",
+                "type": null
+              },
+              {
+                "text": "marker",
+                "type": null
+              },
+              {
+                "text": "beacon",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "linguistics"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "marker",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "指示方向或规则的标志牌"
+    },
+    {
+      "id": "vn2u032",
+      "reference": {
+        "id": "c73ccb263c",
+        "word": "カーブ",
+        "reading": "カーブ",
+        "romaji": "kaabu",
+        "level": "N2",
+        "jmdict_id": 1036560
+      },
+      "dictionaryEntry": {
+        "entryID": 1036560,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "カーブ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1",
+              "ichi1"
+            ]
+          },
+          {
+            "reading": "カーヴ",
+            "restrictions": [],
+            "information": [
+              "search-only kana form"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "curve",
+                "type": null
+              },
+              {
+                "text": "turn",
+                "type": null
+              },
+              {
+                "text": "bend",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "baseball"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "curveball",
+                "type": null
+              },
+              {
+                "text": "curve ball",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "道路等的弯曲部分"
+    },
+    {
+      "id": "vn2u033",
+      "reference": {
+        "id": "539a42f789",
+        "word": "ハンドル",
+        "reading": "ハンドル",
+        "romaji": "handoru",
+        "level": "N2",
+        "jmdict_id": 1096830
+      },
+      "dictionaryEntry": {
+        "entryID": 1096830,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "ハンドル",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1",
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "handle",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "steering wheel",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "handlebar",
+                "type": null
+              },
+              {
+                "text": "handlebars",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "Internet"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "handle",
+                "type": null
+              },
+              {
+                "text": "screen name",
+                "type": null
+              },
+              {
+                "text": "username",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "汽车的方向盘"
+    },
+    {
+      "id": "vn2u034",
+      "reference": {
+        "id": "b3c318ace7",
+        "word": "時速",
+        "reading": "じそく",
+        "romaji": "jisoku",
+        "level": "N2",
+        "jmdict_id": 1316290
+      },
+      "dictionaryEntry": {
+        "entryID": 1316290,
+        "spellings": [
+          {
+            "text": "時速",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じそく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "speed (per hour)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "按每小时计算的速度"
+    },
+    {
+      "id": "vn2u035",
+      "reference": {
+        "id": "2a74ee18f9",
+        "word": "車庫",
+        "reading": "しゃこ",
+        "romaji": "shako",
+        "level": "N2",
+        "jmdict_id": 1323120
+      },
+      "dictionaryEntry": {
+        "entryID": 1323120,
+        "spellings": [
+          {
+            "text": "車庫",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゃこ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "garage",
+                "type": null
+              },
+              {
+                "text": "carport",
+                "type": null
+              },
+              {
+                "text": "depot (for trains, buses, etc.)",
+                "type": null
+              },
+              {
+                "text": "shed",
+                "type": null
+              },
+              {
+                "text": "carbarn",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "停放车辆的车库"
+    },
+    {
+      "id": "vn2u036",
+      "reference": {
+        "id": "3b2353357e",
+        "word": "都心",
+        "reading": "としん",
+        "romaji": "toshin",
+        "level": "N2",
+        "jmdict_id": 1445000
+      },
+      "dictionaryEntry": {
+        "entryID": 1445000,
+        "spellings": [
+          {
+            "text": "都心",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "としん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "city centre (esp. of Tokyo)",
+                "type": null
+              },
+              {
+                "text": "heart of a city",
+                "type": null
+              },
+              {
+                "text": "downtown area",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "大城市的中心地带"
+    },
+    {
+      "id": "vn2u037",
+      "reference": {
+        "id": "b55d2ba080",
+        "word": "下町",
+        "reading": "したまち",
+        "romaji": "shitamachi",
+        "level": "N2",
+        "jmdict_id": 1185940
+      },
+      "dictionaryEntry": {
+        "entryID": 1185940,
+        "spellings": [
+          {
+            "text": "下町",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "したまち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "low-lying part of a city (usu. containing shops, factories, etc.)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Shitamachi (low-lying area of eastern Tokyo near Tokyo Bay, incl. Asakusa, Shitaya, Kanda, Fukugawa, Honjo, Nihonbashi, Kyobashi and surrounds)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "城里地势较低、商铺和作坊集中的街区"
+    },
+    {
+      "id": "vn2u038",
+      "reference": {
+        "id": "9d487f2451",
+        "word": "高層",
+        "reading": "こうそう",
+        "romaji": "kousou",
+        "level": "N2",
+        "jmdict_id": 1283690
+      },
+      "dictionaryEntry": {
+        "entryID": 1283690,
+        "spellings": [
+          {
+            "text": "高層",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こうそう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "high-rise (building)",
+                "type": null
+              },
+              {
+                "text": "multistory",
+                "type": null
+              },
+              {
+                "text": "multistoried",
+                "type": null
+              },
+              {
+                "text": "tall",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "high (altitude)",
+                "type": null
+              },
+              {
+                "text": "upper (atmosphere, air current, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "建筑楼层多、高耸的"
+    },
+    {
+      "id": "vn2u039",
+      "reference": {
+        "id": "441e70ebe8",
+        "word": "噴水",
+        "reading": "ふんすい",
+        "romaji": "funsui",
+        "level": "N2",
+        "jmdict_id": 1504610
+      },
+      "dictionaryEntry": {
+        "entryID": 1504610,
+        "spellings": [
+          {
+            "text": "噴水",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふんすい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "water fountain",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "向上喷水的景观设施"
+    },
+    {
+      "id": "vn2u040",
+      "reference": {
+        "id": "85378e9a51",
+        "word": "電柱",
+        "reading": "でんちゅう",
+        "romaji": "denchuu",
+        "level": "N2",
+        "jmdict_id": 1443630
+      },
+      "dictionaryEntry": {
+        "entryID": 1443630,
+        "spellings": [
+          {
+            "text": "電柱",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "でんちゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "utility pole",
+                "type": null
+              },
+              {
+                "text": "power pole",
+                "type": null
+              },
+              {
+                "text": "telephone pole",
+                "type": null
+              },
+              {
+                "text": "telegraph pole",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "架设电线的杆子"
+    },
+    {
+      "id": "vn2u041",
+      "reference": {
+        "id": "f084812be8",
+        "word": "日帰り",
+        "reading": "ひがえり",
+        "romaji": "higaeri",
+        "level": "N2",
+        "jmdict_id": 1463920
+      },
+      "dictionaryEntry": {
+        "entryID": 1463920,
+        "spellings": [
+          {
+            "text": "日帰り",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひがえり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "day trip",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "当天出发当天返回"
+    },
+    {
+      "id": "vn2u042",
+      "reference": {
+        "id": "58cee80fde",
+        "word": "発つ",
+        "reading": "たつ",
+        "romaji": "tatsu",
+        "level": "N2",
+        "jmdict_id": 2857436
+      },
+      "dictionaryEntry": {
+        "entryID": 2857436,
+        "spellings": [
+          {
+            "text": "発つ",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "たつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'tsu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to depart (on a journey, trip, etc.)",
+                "type": null
+              },
+              {
+                "text": "to leave",
+                "type": null
+              },
+              {
+                "text": "to set off",
+                "type": null
+              },
+              {
+                "text": "to start",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "离开某地踏上旅程"
+    },
+    {
+      "id": "vn2u043",
+      "reference": {
+        "id": "ceee9cc545",
+        "word": "出迎え",
+        "reading": "でむかえ",
+        "romaji": "demukae",
+        "level": "N2",
+        "jmdict_id": 1338710
+      },
+      "dictionaryEntry": {
+        "entryID": 1338710,
+        "spellings": [
+          {
+            "text": "出迎え",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          },
+          {
+            "text": "出むかえ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "でむかえ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(going out and) receiving (someone)",
+                "type": null
+              },
+              {
+                "text": "(heading out and) meeting",
+                "type": null
+              },
+              {
+                "text": "picking up",
+                "type": null
+              },
+              {
+                "text": "welcoming",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "到外面迎接来人"
+    },
+    {
+      "id": "vn2u044",
+      "reference": {
+        "id": "48638e9518",
+        "word": "泊める",
+        "reading": "とめる",
+        "romaji": "tomeru",
+        "level": "N2",
+        "jmdict_id": 1474860
+      },
+      "dictionaryEntry": {
+        "entryID": 1474860,
+        "spellings": [
+          {
+            "text": "泊める",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とめる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to give shelter to",
+                "type": null
+              },
+              {
+                "text": "to lodge",
+                "type": null
+              },
+              {
+                "text": "to put up",
+                "type": null
+              },
+              {
+                "text": "to accommodate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "留别人过夜或让人住宿"
+    },
+    {
+      "id": "vn2u045",
+      "reference": {
+        "id": "2c59eb6f09",
+        "word": "来日",
+        "reading": "らいにち",
+        "romaji": "rainichi",
+        "level": "N2",
+        "jmdict_id": 1548200
+      },
+      "dictionaryEntry": {
+        "entryID": 1548200,
+        "spellings": [
+          {
+            "text": "来日",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "らいにち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "coming to Japan",
+                "type": null
+              },
+              {
+                "text": "visit to Japan",
+                "type": null
+              },
+              {
+                "text": "arrival in Japan",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从别处来到日本"
+    },
+    {
+      "id": "vn2u046",
+      "reference": {
+        "id": "cb55b5d477",
+        "word": "鉄橋",
+        "reading": "てっきょう",
+        "romaji": "tekkyou",
+        "level": "N2",
+        "jmdict_id": 1437820
+      },
+      "dictionaryEntry": {
+        "entryID": 1437820,
+        "spellings": [
+          {
+            "text": "鉄橋",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "てっきょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "railway bridge",
+                "type": null
+              },
+              {
+                "text": "iron bridge",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "跨越河谷等的铁路桥或铁桥"
+    },
+    {
+      "id": "vn2u047",
+      "reference": {
+        "id": "4ab329eb4e",
+        "word": "灯台",
+        "reading": "とうだい",
+        "romaji": "toudai",
+        "level": "N2",
+        "jmdict_id": 1448730
+      },
+      "dictionaryEntry": {
+        "entryID": 1448730,
+        "spellings": [
+          {
+            "text": "灯台",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          },
+          {
+            "text": "燈台",
+            "information": [
+              "word containing out-dated kanji or kanji usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とうだい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "lighthouse",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "old-fashioned interior light fixture comprising a wooden pole with an oil-filled dish and a wick atop it",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "为船只指示位置的灯塔"
+    },
+    {
+      "id": "vn2u048",
+      "reference": {
+        "id": "9a583397de",
+        "word": "水平線",
+        "reading": "すいへいせん",
+        "romaji": "suiheisen",
+        "level": "N2",
+        "jmdict_id": 1372060
+      },
+      "dictionaryEntry": {
+        "entryID": 1372060,
+        "spellings": [
+          {
+            "text": "水平線",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すいへいせん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "horizon (related to bodies of water)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "远处水面与天空相接的线"
+    },
+    {
+      "id": "vn2u049",
+      "reference": {
+        "id": "5e7c577260",
+        "word": "火山",
+        "reading": "かざん",
+        "romaji": "kazan",
+        "level": "N2",
+        "jmdict_id": 1193910
+      },
+      "dictionaryEntry": {
+        "entryID": 1193910,
+        "spellings": [
+          {
+            "text": "火山",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かざん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "volcano",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "会喷出岩浆等物质的山"
+    },
+    {
+      "id": "vn2u050",
+      "reference": {
+        "id": "34b4191f3c",
+        "word": "ダム",
+        "reading": "ダム",
+        "romaji": "damu",
+        "level": "N2",
+        "jmdict_id": 1077140
+      },
+      "dictionaryEntry": {
+        "entryID": 1077140,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "ダム",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1",
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "dam",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "拦截河水的水坝"
+    },
+    {
+      "id": "vn2u051",
+      "reference": {
+        "id": "eb8077f101",
+        "word": "名所",
+        "reading": "めいしょ",
+        "romaji": "meisho",
+        "level": "N2",
+        "jmdict_id": 1531600
+      },
+      "dictionaryEntry": {
+        "entryID": 1531600,
+        "spellings": [
+          {
+            "text": "名所",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "めいしょ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "famous place",
+                "type": null
+              },
+              {
+                "text": "noted place",
+                "type": null
+              },
+              {
+                "text": "place of (scenic or historical) interest",
+                "type": null
+              },
+              {
+                "text": "sights (to see)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "因景色等闻名的地方"
+    },
+    {
+      "id": "vn2u052",
+      "reference": {
+        "id": "7fa68b5b8f",
+        "word": "名物",
+        "reading": "めいぶつ",
+        "romaji": "meibutsu",
+        "level": "N2",
+        "jmdict_id": 1531810
+      },
+      "dictionaryEntry": {
+        "entryID": 1531810,
+        "spellings": [
+          {
+            "text": "名物",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "めいぶつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "famous product",
+                "type": null
+              },
+              {
+                "text": "special product",
+                "type": null
+              },
+              {
+                "text": "speciality",
+                "type": null
+              },
+              {
+                "text": "specialty",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "某地有名的特产或特色事物"
+    },
+    {
+      "id": "vn2u053",
+      "reference": {
+        "id": "c25d2ee2b5",
+        "word": "寺院",
+        "reading": "じいん",
+        "romaji": "jiin",
+        "level": "N2",
+        "jmdict_id": 1315250
+      },
+      "dictionaryEntry": {
+        "entryID": 1315250,
+        "spellings": [
+          {
+            "text": "寺院",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じいん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Buddhist temple",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "religious building",
+                "type": null
+              },
+              {
+                "text": "church",
+                "type": null
+              },
+              {
+                "text": "cathedral",
+                "type": null
+              },
+              {
+                "text": "mosque",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "佛教寺庙"
+    },
+    {
+      "id": "vn2u054",
+      "reference": {
+        "id": "078ffcd02a",
+        "word": "お参り",
+        "reading": "おまいり",
+        "romaji": "omairi",
+        "level": "N2",
+        "jmdict_id": 1001950
+      },
+      "dictionaryEntry": {
+        "entryID": 1001950,
+        "spellings": [
+          {
+            "text": "お参り",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf36"
+            ]
+          },
+          {
+            "text": "御参り",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おまいり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf36"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "visit (to a shrine, grave, etc.)",
+                "type": null
+              },
+              {
+                "text": "worship",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "前往寺社或墓地参拜"
+    },
+    {
+      "id": "vn2u055",
+      "reference": {
+        "id": "0e2efb14b6",
+        "word": "花火",
+        "reading": "はなび",
+        "romaji": "hanabi",
+        "level": "N2",
+        "jmdict_id": 1194580
+      },
+      "dictionaryEntry": {
+        "entryID": 1194580,
+        "spellings": [
+          {
+            "text": "花火",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          },
+          {
+            "text": "煙火",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はなび",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fireworks",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "燃放的烟花或焰火"
+    },
+    {
+      "id": "vn2u056",
+      "reference": {
+        "id": "83987ab2dc",
+        "word": "東西",
+        "reading": "とうざい",
+        "romaji": "touzai",
+        "level": "N2",
+        "jmdict_id": 1447910
+      },
+      "dictionaryEntry": {
+        "entryID": 1447910,
+        "spellings": [
+          {
+            "text": "東西",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とうざい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          },
+          {
+            "reading": "ひがしにし",
+            "restrictions": [],
+            "information": [
+              "out-dated or obsolete kana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "east and west",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Orient and Occident",
+                "type": null
+              },
+              {
+                "text": "East and West",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "interjection (kandoushi)"
+            ],
+            "spellings": [],
+            "readings": [
+              "とうざい"
+            ],
+            "fields": [],
+            "misc": [
+              "abbreviation"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ladies and gentlemen!",
+                "type": null
+              },
+              {
+                "text": "your attention, please!",
+                "type": null
+              },
+              {
+                "text": "roll-up, roll-up",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "东西两方或东西方向"
+    },
+    {
+      "id": "vn2u057",
+      "reference": {
+        "id": "8c876afbf5",
+        "word": "南北",
+        "reading": "なんぼく",
+        "romaji": "nanboku",
+        "level": "N2",
+        "jmdict_id": 1460600
+      },
+      "dictionaryEntry": {
+        "entryID": 1460600,
+        "spellings": [
+          {
+            "text": "南北",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "なんぼく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "north and south",
+                "type": null
+              },
+              {
+                "text": "north to south",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "abbreviation"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "South Korea and North Korea",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "南北两方或南北方向"
+    },
+    {
+      "id": "vn2u058",
+      "reference": {
+        "id": "61e0e71518",
+        "word": "関東",
+        "reading": "かんとう",
+        "romaji": "kantou",
+        "level": "N2",
+        "jmdict_id": 1216010
+      },
+      "dictionaryEntry": {
+        "entryID": 1216010,
+        "spellings": [
+          {
+            "text": "関東",
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かんとう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Kantō (region comprising Tokyo and surrounding prefectures)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "historical term"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Kantō (eastern half of Japan; during the feudal era)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "东京及周边的关东地区"
+    },
+    {
+      "id": "vn2u059",
+      "reference": {
+        "id": "7341f5936d",
+        "word": "関西",
+        "reading": "かんさい",
+        "romaji": "kansai",
+        "level": "N2",
+        "jmdict_id": 1215910
+      },
+      "dictionaryEntry": {
+        "entryID": 1215910,
+        "spellings": [
+          {
+            "text": "関西",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かんさい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          },
+          {
+            "reading": "かんせい",
+            "restrictions": [],
+            "information": [
+              "out-dated or obsolete kana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Kansai (region comprising Kyoto, Osaka, Kobe and surrounding prefectures)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "historical term"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Kansai (western half of Japan; during the feudal era)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "大阪、京都等地所在的关西地区"
+    },
+    {
+      "id": "vn2u060",
+      "reference": {
+        "id": "9953c1ba78",
+        "word": "南米",
+        "reading": "なんべい",
+        "romaji": "nanbei",
+        "level": "N2",
+        "jmdict_id": 1460570
+      },
+      "dictionaryEntry": {
+        "entryID": 1460570,
+        "spellings": [
+          {
+            "text": "南米",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "なんべい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "South America",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "南美洲"
+    }
+  ]
+}
