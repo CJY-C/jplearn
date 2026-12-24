@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import check_n2_journey as journey
 from audit_curriculum import audit
+from build_content import make_pack
 
 
 class JourneyChapterTests(unittest.TestCase):
@@ -39,19 +40,14 @@ class JourneyChapterTests(unittest.TestCase):
                     journey.compile_words(path, {})
 
     def test_missing_passages_and_held_out_passages_are_never_lesson_practice(self):
-        pack = json.loads(journey.expected()[0])
-        lesson = next(u for u in pack['lessons'] if u['id'] == 'lvn2u08')
+        words = copy.deepcopy(self.words)
+        source = ROOT / 'content/batches' / journey.ENTRIES[0]['batch']
+        lesson = next(u for u in words['lessons'] if u['id'] == 'lvn2u08')
         self.assertEqual(lesson['readingID'], 'rn2m001')
         for rid in ['missing', 'rn2m003']:
             lesson['readingID'] = rid
             with self.assertRaisesRegex(AssertionError, 'invalid practice reading'):
-                journey.validate(pack)
-        with self.assertRaisesRegex(AssertionError, 'invalid practice reading'):
-            journey.validate(pack, pending_reading_ids={'rn2m003'})
-        lesson['readingID'] = 'missing'
-        journey.validate(pack, pending_reading_ids={'missing'})
-        with self.assertRaisesRegex(AssertionError, 'invalid practice reading'):
-            journey.validate(pack, pending_reading_ids={'another'})
+                make_pack(overrides={source: words})
 
     def test_reading_practice_cannot_assume_vocabulary_from_later_units(self):
         readings = copy.deepcopy(self.readings)

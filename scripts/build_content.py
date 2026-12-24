@@ -45,10 +45,17 @@ def make_pack(overrides=None, *, include_pronunciation=True, include_rules=True)
     stage_order = {s["id"].upper(): index for index, s in enumerate(pack["stages"])}
     pack["lessons"].sort(key=lambda lesson: stage_order[lesson["level"]])
     validate(pack)
+    # A lesson may precede its passage in a separate manuscript. Check links
+    # here, once all batches are assembled, not in intermediate draft checks.
+    passages = {r["id"]: r for r in pack["readings"]}
+    for lesson in pack["lessons"]:
+        if passage_id := lesson.get("readingID"):
+            passage = passages.get(passage_id)
+            assert passage and passage.get("purpose") != "assessment", (lesson["id"], "invalid practice reading")
     return pack
 
 
-def validate(pack, *, pending_reading_ids=()):
+def validate(pack):
     groups = {}
     for key in COLLECTIONS:
         records = pack[key]
@@ -56,12 +63,6 @@ def validate(pack, *, pending_reading_ids=()):
         if len(groups[key]) != len(records): raise ValueError(f"Duplicate IDs in {key}")
     references = {r["id"]: r for r in pack["references"]}
     validate_lexemes(pack["items"])
-    for lesson in pack["lessons"]:
-        if passage_id := lesson.get("readingID"):
-            passage = groups["readings"].get(passage_id)
-            if passage is None and passage_id in pending_reading_ids:
-                continue
-            assert passage and passage.get("purpose") != "assessment", (lesson["id"], "invalid practice reading")
     regular = []
     for rule in pack.get("learningRules", []):
         assert rule["title"] and rule["explanation"] and rule["examples"] and rule["exceptions"] and rule["citations"], rule["id"]
