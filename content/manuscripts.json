@@ -740,6 +740,11 @@
       "kind": "reading",
       "source": "n2-journey-readings.tsv",
       "batch": "148-n2-journey-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-school-and-arts.tsv",
+      "batch": "149-n2-school-and-arts.json"
     }
   ],
   "vocabularySnapshots": [
@@ -782,6 +787,10 @@
     {
       "throughSource": "n2-house-and-clothing.tsv",
       "wordSourcesThrough": "n2-house-and-clothing.tsv"
+    },
+    {
+      "throughSource": "n2-journey-readings.tsv",
+      "wordSourcesThrough": "n2-journeys-and-directions.tsv"
     }
   ]
 }

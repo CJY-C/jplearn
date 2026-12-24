@@ -6,6 +6,7 @@ import re
 import subprocess
 import sys
 
+import check_n2_school as school
 from build_content import COLLECTIONS, ROOT, validate
 from compile_readings import compile_manuscript as compile_readings
 from compile_words import compile_manuscript as compile_words
@@ -126,10 +127,12 @@ def expected():
 
 def check_prior_changes(resource=None):
     runtime, files = expected()
-    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    school.check_prior_changes(resource=resource)
+    actual = school.previous(RESOURCE)
     assert actual == runtime, 'Journey chapter or prior course differs from reconstruction'
     for path, data in files.items():
-        assert (ROOT / path).read_bytes() == data, ('Historical content changed', path)
+        actual = school.previous(path) if path in (MANIFEST, LEGACY) else (ROOT / path).read_bytes()
+        assert actual == data, ('Historical content changed', path)
     return dict(newRoots=60, contexts=120, lessons=12, practice=2, assessments=1, previousAssessments=93,
                 runtimeSHA256=digest(runtime))
 
