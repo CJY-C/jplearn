@@ -129,9 +129,8 @@ struct SessionView: View {
             } else { missing }
         case .reading(let id):
             if let reading = model.pack.readings.first(where: { $0.id == id }) {
-                ReadingCard(reading: reading, entryID: entry.id,
-                            previouslyAssisted: assisted,
-                            onAssistance: { assist(entry) })
+                ReadingCard(reading: reading, entryID: entry.id, previouslyAssisted: assisted)
+                    .equatable()
                     // A fresh card owns a fresh switch even when the passage stays on screen.
                     // The checkpoint retains passage-wide assistance across questions.
                     .id(PracticeQuestionID(entryID: entry.id,
@@ -427,16 +426,28 @@ private struct StructureCard: View {
     }
 }
 
-private struct ReadingCard: View {
+private struct ReadingCard: View, Equatable {
     @EnvironmentObject private var model: AppModel
     let reading: ReadingPassage
     let entryID: UUID
     @State private var showAnnotations = false
     let previouslyAssisted: Bool
-    let onAssistance: () -> Void
     @State private var assisted = false
     @State private var selected: KnowledgeItem?
     @State private var choice: Int?
+    // The enclosing session observes every timer tick. Only actual changes to
+    // this question should update its controls. Local state and AppModel
+    // observations remain active inside the card.
+    static func == (lhs: ReadingCard, rhs: ReadingCard) -> Bool {
+        lhs.entryID == rhs.entryID && lhs.reading.id == rhs.reading.id &&
+            lhs.previouslyAssisted == rhs.previouslyAssisted
+    }
+
+    private func recordHelp() {
+        model.perform { try model.markAssisted(entryID: entryID) }
+        assisted = true
+    }
+
     private var usedHelp: Bool { assisted || previouslyAssisted }
     private var hasAnnotations: Bool {
         reading.sentenceIDs.compactMap { model.pack.sentence($0) }.contains {
@@ -473,7 +484,7 @@ private struct ReadingCard: View {
                         HStack {
                             SpeechControls(speech: model.speech, title: "朗读全文", sourceID: "reading:" + reading.id,
                                 identifier: "study.readingAudio", onPlay: {
-                                    if choice == nil { onAssistance(); assisted = true }
+                                    if choice == nil { recordHelp() }
                                 }) { try SpeechText.reading(reading, pack: model.pack) }
                             if usedHelp { AssistanceLabel() }
                         }
@@ -539,10 +550,10 @@ private struct ReadingCard: View {
     private func recordAnnotationHelp(_ visible: Bool) {
         // Reading the annotated passage during feedback can help later questions.
         // Preserve that help without rewriting an answer already submitted.
-        if visible && hasAnnotations { onAssistance(); assisted = true }
+        if visible && hasAnnotations { recordHelp() }
     }
     private func lookup(_ id: String) {
-        if choice == nil { onAssistance(); assisted = true }
+        if choice == nil { recordHelp() }
         selected = model.pack.item(id)
     }
 }

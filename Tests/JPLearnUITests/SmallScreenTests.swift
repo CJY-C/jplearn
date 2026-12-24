@@ -161,10 +161,13 @@ final class SmallScreenTests: XCTestCase {
         XCTAssertTrue(app.buttons["study.readingAudio.stop"].exists)
         visibleChoices()
         let fixed = app.buttons["study.choice.0"].frame
-        toggle.tap()
-        XCTAssertEqual(toggle.value as? String, "1")
+        let sentence = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "study.readingSentence.")).firstMatch
+        annotationValue(sentence, equals: "注音已关闭")
+        changeAnnotations(toggle, to: "1")
+        annotationValue(sentence, equals: "注音已开启")
         XCTAssertEqual(fixed, app.buttons["study.choice.0"].frame)
-        toggle.tap()
+        changeAnnotations(toggle, to: "0")
+        annotationValue(sentence, equals: "注音已关闭")
         visibleChoices()
         screenshot("SE3-Reading-Katakana-And-Audio")
     }
@@ -177,12 +180,14 @@ final class SmallScreenTests: XCTestCase {
         XCTAssertEqual(toggle.value as? String, "0")
         visibleChoices()
         let fixed = app.buttons["study.choice.0"].frame
-        toggle.tap()
-        XCTAssertEqual(toggle.value as? String, "1")
+        let sentence = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH %@", "study.readingSentence.")).firstMatch
+        annotationValue(sentence, equals: "注音已关闭")
+        changeAnnotations(toggle, to: "1")
+        annotationValue(sentence, equals: "注音已开启")
         XCTAssertEqual(fixed, app.buttons["study.choice.0"].frame)
         screenshot("SE3-Reading-Furigana-On")
-        toggle.tap()
-        XCTAssertEqual(toggle.value as? String, "0")
+        changeAnnotations(toggle, to: "0")
+        annotationValue(sentence, equals: "注音已关闭")
         visibleChoices()
         app.buttons["study.choice.0"].tap()
         app.buttons["study.continue"].tap()

@@ -44,8 +44,10 @@ private struct ReadingAnnotationSwitch: UIViewRepresentable {
     func updateUIView(_ host: ReadingAnnotationSwitchHost, context: Context) {
         let control = host.control
         context.coordinator.isOn = $isOn
-        control.accessibilityIdentifier = identifier
-        control.isEnabled = context.environment.isEnabled
+        if control.accessibilityIdentifier != identifier { control.accessibilityIdentifier = identifier }
+        if control.isEnabled != context.environment.isEnabled {
+            control.isEnabled = context.environment.isEnabled
+        }
         // A study timer tick may redraw the card between touch-down and valueChanged.
         // UIKit owns the thumb until the gesture finishes.
         if !control.isTracking && control.isOn != isOn {
