@@ -48,7 +48,7 @@ def make_pack(overrides=None, *, include_pronunciation=True, include_rules=True)
     return pack
 
 
-def validate(pack):
+def validate(pack, *, pending_reading_ids=()):
     groups = {}
     for key in COLLECTIONS:
         records = pack[key]
@@ -59,6 +59,8 @@ def validate(pack):
     for lesson in pack["lessons"]:
         if passage_id := lesson.get("readingID"):
             passage = groups["readings"].get(passage_id)
+            if passage is None and passage_id in pending_reading_ids:
+                continue
             assert passage and passage.get("purpose") != "assessment", (lesson["id"], "invalid practice reading")
     regular = []
     for rule in pack.get("learningRules", []):

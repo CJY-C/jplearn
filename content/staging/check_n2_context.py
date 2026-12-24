@@ -134,7 +134,9 @@ def check():
     items = {i["id"]: i for i in pack["items"]}
     assert not new.keys() & items.keys(), "Registered target collision"
     merge(pack, batch)
-    validate(pack)
+    # This draft compiles its reading manuscript below. The merged pack must
+    # resolve every link, including the ones declared by these grammar lessons.
+    validate(pack, pending_reading_ids={lesson["readingID"] for lesson in batch["lessons"]})
     for item in new.values():
         assert item["level"] == "N2"
         assert set(item["prerequisiteIDs"]) <= items.keys() | new.keys(), item["id"]

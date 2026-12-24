@@ -46,6 +46,12 @@ class JourneyChapterTests(unittest.TestCase):
             lesson['readingID'] = rid
             with self.assertRaisesRegex(AssertionError, 'invalid practice reading'):
                 journey.validate(pack)
+        with self.assertRaisesRegex(AssertionError, 'invalid practice reading'):
+            journey.validate(pack, pending_reading_ids={'rn2m003'})
+        lesson['readingID'] = 'missing'
+        journey.validate(pack, pending_reading_ids={'missing'})
+        with self.assertRaisesRegex(AssertionError, 'invalid practice reading'):
+            journey.validate(pack, pending_reading_ids={'another'})
 
     def test_reading_practice_cannot_assume_vocabulary_from_later_units(self):
         readings = copy.deepcopy(self.readings)
