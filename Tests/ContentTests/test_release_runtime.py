@@ -12,7 +12,14 @@ class ReleaseRuntimeTests(unittest.TestCase):
         self.assertGreater(release.check_runtime(), 0)
         self.assertEqual(release.course_source('Version.xcconfig'),
                          b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 37\n')
-        self.assertIn(b'CURRENT_PROJECT_VERSION = 40\n', release.VERSION)
+        self.assertIn(b'CURRENT_PROJECT_VERSION = 41\n', release.VERSION)
+
+    def test_reading_fix_preserves_the_other_runtime_sources(self):
+        for path in release.UPDATED:
+            before = release.original(release.RUNTIME, path)
+            with self.subTest(path=path), patch.object(Path, 'read_bytes', return_value=before):
+                with self.assertRaisesRegex(AssertionError, 'Release runtime changed'):
+                    release.course_source(path)
 
     def test_old_build_or_missing_hotfix_cannot_pass_as_course_checkpoint(self):
         for path in ('Version.xcconfig', 'App/Views/SessionView.swift',

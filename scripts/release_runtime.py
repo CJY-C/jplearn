@@ -6,7 +6,9 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 COURSE = 'de1fb2f10853337dc734f43f0ae4ea30a8658626'
 RUNTIME = '402aed7944cf73146ade54751bf4fea06c840144'
-VERSION = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 40\n'
+READING_FIX = '668dd66beec1832c1618e6102fd49b5914cfea17'
+UPDATED = {'App/Views/SessionView.swift', 'App/Views/TextControls.swift', 'Tests/JPLearnUITests/SmallScreenTests.swift'}
+VERSION = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 41\n'
 
 
 @lru_cache(maxsize=None)
@@ -14,9 +16,15 @@ def original(commit, path):
     return subprocess.check_output(['git', 'show', commit + ':' + path], cwd=ROOT)
 
 
+def release_source(path):
+    if path == 'Version.xcconfig':
+        return VERSION
+    return original(READING_FIX if path in UPDATED else RUNTIME, path)
+
+
 def course_source(path):
     """Verify the live file before returning the historical course checkpoint."""
-    expected = VERSION if path == 'Version.xcconfig' else original(RUNTIME, path)
+    expected = release_source(path)
     assert (ROOT / path).read_bytes() == expected, ('Release runtime changed', path)
     return original(COURSE, path)
 
@@ -33,6 +41,6 @@ def check_runtime():
     for path in swift | {'project.yml', 'Package.swift', 'Tests/LearningCoreTests/BackupRestoreTests.swift',
                          'Tests/LearningCoreTests/LearningOverviewTests.swift',
                          'Tests/LearningCoreTests/QuestionAnnotationsTests.swift'}:
-        assert (ROOT / path).read_bytes() == original(RUNTIME, path), ('Hotfix parity changed', path)
+        assert (ROOT / path).read_bytes() == release_source(path), ('Hotfix parity changed', path)
     course_source('Version.xcconfig')
     return len(swift)
