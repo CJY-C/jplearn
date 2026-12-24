@@ -4,11 +4,13 @@
 
 [GitHub 仓库](https://github.com/CJY-C/jplearn) · [版本与 IPA 下载](https://github.com/CJY-C/jplearn/releases) · [构建记录](https://github.com/CJY-C/jplearn/actions/workflows/build.yml)
 
-最新可下载版本为 **[0.21.3 / build39](https://github.com/CJY-C/jplearn/releases/tag/v0.21.3)**，已通过145项内容、199项核心、28项iOS集成和37项SE3界面检查，共409项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.3/JPLearn-0.21.3-build39.ipa)，最低iOS15.5，旧版文件保留。该修复版课程保持0.21.0，不包含本分支扩充。
+**[0.22.0（42）下载 Actions 压缩包](https://github.com/CJY-C/jplearn/actions/runs/51491133496/artifacts/17733023959)**。登录 GitHub 后下载并解压，使用其中的 `JPLearn-0.22.0-build42.ipa`。此包为 arm64 真机版，最低 iOS 15.5。[构建记录](https://github.com/CJY-C/jplearn/actions/runs/51491133496)对应提交 `e79cca4`，共通过 566 项检查。下载有保留期限，未发布为 Release。
 
-当前开发课程为 **0.22.0**，有 4,720 个词汇根、另 45 个义项、440 个知识点、7,234 道词句题、438 篇阅读和 1,030 个单元。N5、N4、N3 已达到项目数量和结构门槛。N2 的 123 项参考句型均有对应练习，仍缺 1,546 个词汇根、12 个知识点和 12 篇阅读。六项原版阅读衔接各有 3 篇样例，详见[课程实施表](docs/CURRICULUM.md)。开发课程尚未独立日语审校或原生构建，未包含在 0.21.3 下载中。
+最新 Release 为 **[0.21.3 / build39](https://github.com/CJY-C/jplearn/releases/tag/v0.21.3)**，已通过145项内容、199项核心、28项iOS集成和37项SE3界面检查，共409项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.3/JPLearn-0.21.3-build39.ipa)，最低iOS15.5，旧版文件保留。该修复版课程保持0.21.0，不包含本分支扩充。
 
-开发分支增加 8 个居家与衣着单元。从「障子に人の影が映った」判断人影出现在哪里，从「襖の向こう」判断声音从哪侧传来。40 个新词各有两个语境。此批在构建号 40 之后编写。
+当前开发课程为 **0.22.0**，有 4,720 个词汇根、另 45 个义项、440 个知识点、7,234 道词句题、438 篇阅读和 1,030 个单元。N5、N4、N3 已达到项目数量和结构门槛。N2 的 123 项参考句型均有对应练习，仍缺 1,546 个词汇根、12 个知识点和 12 篇阅读。六项原版阅读衔接各有 3 篇样例，详见[课程实施表](docs/CURRICULUM.md)。课程已通过原生构建，尚未独立日语审校。
+
+开发分支增加 8 个居家与衣着单元。从「障子に人の影が映った」判断人影出现在哪里，从「襖の向こう」判断声音从哪侧传来。40 个新词各有两个语境。此批已包含在构建号 42 中。
 
 新增[条件、立场与解读章](content/staging/n2-stance-and-interpretation.md)。7 组表达共 42 道语境题、7 篇普通阅读和 2 篇独立检测，附 18 道原文证据题。练习从资料中区分猜测和事实，从故事中辨认谁在行动、谁在判断，以及不同选择下哪些要求始终不变。
 
