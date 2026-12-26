@@ -795,6 +795,11 @@
       "kind": "word",
       "source": "n2-kin-and-lifetimes.tsv",
       "batch": "159-n2-kin-and-lifetimes.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-wild-landscapes.tsv",
+      "batch": "160-n2-wild-landscapes.json"
     }
   ],
   "vocabularySnapshots": [
@@ -873,6 +878,10 @@
     {
       "throughSource": "n2-modern-media.tsv",
       "wordSourcesThrough": "n2-modern-media.tsv"
+    },
+    {
+      "throughSource": "n2-kin-and-lifetimes.tsv",
+      "wordSourcesThrough": "n2-kin-and-lifetimes.tsv"
     }
   ]
 }

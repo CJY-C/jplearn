@@ -1,0 +1,7766 @@
+{
+  "dictionary": {
+    "date": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36"
+  },
+  "selection": {
+    "source": "NINJAL BCCWJ short-unit frequency list v1.1",
+    "url": "https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html",
+    "archiveSHA256": "06c642e6e4ffdeadd4d76ea7497615992dc913207f8502ee43277a60a64e8183",
+    "registers": [
+      "PB",
+      "LB",
+      "OB"
+    ],
+    "minRegisters": 2,
+    "maxRank": 20000,
+    "levelBasis": "project reading sequence"
+  },
+  "entries": [
+    {
+      "id": "vn2wl001",
+      "word": "未明",
+      "reading": "みめい",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1528050,
+        "spellings": [
+          {
+            "text": "未明",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みめい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "usu. from midnight to 3:00 a.m."
+            ],
+            "glosses": [
+              {
+                "text": "early dawn",
+                "type": null
+              },
+              {
+                "text": "grey of morning",
+                "type": null
+              },
+              {
+                "text": "gray of morning",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "凌晨、天亮以前"
+    },
+    {
+      "id": "vn2wl002",
+      "word": "早朝",
+      "reading": "そうちょう",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1400330,
+        "spellings": [
+          {
+            "text": "早朝",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そうちょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "early morning",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "清晨、一大早"
+    },
+    {
+      "id": "vn2wl003",
+      "word": "朝日",
+      "reading": "あさひ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1428500,
+        "spellings": [
+          {
+            "text": "朝日",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          },
+          {
+            "text": "旭",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あさひ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "morning sun",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "朝阳、晨光"
+    },
+    {
+      "id": "vn2wl004",
+      "word": "夕刻",
+      "reading": "ゆうこく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1542710,
+        "spellings": [
+          {
+            "text": "夕刻",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ゆうこく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "evening",
+                "type": null
+              },
+              {
+                "text": "evening hour",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "傍晚时分"
+    },
+    {
+      "id": "vn2wl005",
+      "word": "日没",
+      "reading": "にちぼつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1464450,
+        "spellings": [
+          {
+            "text": "日没",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にちぼつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sunset",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "日落、太阳落山"
+    },
+    {
+      "id": "vn2wl006",
+      "word": "夜半",
+      "reading": "やはん",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1584840,
+        "spellings": [
+          {
+            "text": "夜半",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やはん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "middle of the night",
+                "type": null
+              },
+              {
+                "text": "dead of night",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "半夜、夜间很晚时"
+    },
+    {
+      "id": "vn2wl007",
+      "word": "夜景",
+      "reading": "やけい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1536680,
+        "spellings": [
+          {
+            "text": "夜景",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やけい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "night view",
+                "type": null
+              },
+              {
+                "text": "night skyline",
+                "type": null
+              },
+              {
+                "text": "nightscape",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "夜景"
+    },
+    {
+      "id": "vn2wl008",
+      "word": "月明かり",
+      "reading": "つきあかり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1597800,
+        "spellings": [
+          {
+            "text": "月明かり",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "月あかり",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "月明り",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "月灯かり",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "つきあかり",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "moonlight",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "月光"
+    },
+    {
+      "id": "vn2wl009",
+      "word": "暗がり",
+      "reading": "くらがり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1154350,
+        "spellings": [
+          {
+            "text": "暗がり",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "くらがり",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "darkness",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "黑暗处、暗处"
+    },
+    {
+      "id": "vn2wl010",
+      "word": "輝き",
+      "reading": "かがやき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1224010,
+        "spellings": [
+          {
+            "text": "輝き",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          },
+          {
+            "text": "赫き",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "耀き",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かがやき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "brightness",
+                "type": null
+              },
+              {
+                "text": "brilliance",
+                "type": null
+              },
+              {
+                "text": "brilliancy",
+                "type": null
+              },
+              {
+                "text": "radiance",
+                "type": null
+              },
+              {
+                "text": "glitter",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "光辉、光彩"
+    },
+    {
+      "id": "vn2wl011",
+      "word": "夜空",
+      "reading": "よぞら",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1536670,
+        "spellings": [
+          {
+            "text": "夜空",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "よぞら",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "night sky",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "夜空"
+    },
+    {
+      "id": "vn2wl012",
+      "word": "星空",
+      "reading": "ほしぞら",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1376340,
+        "spellings": [
+          {
+            "text": "星空",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          },
+          {
+            "text": "星ぞら",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほしぞら",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "starry sky",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "星空、繁星点点的天空"
+    },
+    {
+      "id": "vn2wl013",
+      "word": "星々",
+      "reading": "ほしぼし",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2251100,
+        "spellings": [
+          {
+            "text": "星々",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "星星",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほしぼし",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "stars",
+                "type": null
+              },
+              {
+                "text": "the stars and planets",
+                "type": null
+              },
+              {
+                "text": "celestial bodies",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "群星、一颗颗星星"
+    },
+    {
+      "id": "vn2wl014",
+      "word": "銀河",
+      "reading": "ぎんが",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1243440,
+        "spellings": [
+          {
+            "text": "銀河",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぎんが",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "astronomy"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Milky Way",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "astronomy"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "galaxy",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "银河、天河"
+    },
+    {
+      "id": "vn2wl015",
+      "word": "彗星",
+      "reading": "すいせい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1566680,
+        "spellings": [
+          {
+            "text": "彗星",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26",
+              "spec2"
+            ]
+          },
+          {
+            "text": "すい星",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すいせい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "astronomy"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "comet",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "彗星、扫帚星"
+    },
+    {
+      "id": "vn2wl016",
+      "word": "早春",
+      "reading": "そうしゅん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1610090,
+        "spellings": [
+          {
+            "text": "早春",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そうしゅん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adverb (fukushi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "early spring",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "早春、初春"
+    },
+    {
+      "id": "vn2wl017",
+      "word": "春先",
+      "reading": "はるさき",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1341110,
+        "spellings": [
+          {
+            "text": "春先",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はるさき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "beginning of spring",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "开春时节"
+    },
+    {
+      "id": "vn2wl018",
+      "word": "初夏",
+      "reading": "しょか",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1342580,
+        "spellings": [
+          {
+            "text": "初夏",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          },
+          {
+            "reading": "はつなつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "early summer",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [
+              "しょか"
+            ],
+            "fields": [],
+            "misc": [
+              "obsolete term"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fourth month of the lunar calendar",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "初夏"
+    },
+    {
+      "id": "vn2wl019",
+      "word": "真夏",
+      "reading": "まなつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1363480,
+        "spellings": [
+          {
+            "text": "真夏",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まなつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "middle of summer",
+                "type": null
+              },
+              {
+                "text": "height of summer",
+                "type": null
+              },
+              {
+                "text": "midsummer",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "盛夏、酷暑时节"
+    },
+    {
+      "id": "vn2wl020",
+      "word": "夏場",
+      "reading": "なつば",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1191510,
+        "spellings": [
+          {
+            "text": "夏場",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "なつば",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "summertime",
+                "type": null
+              },
+              {
+                "text": "summer season",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "夏季这段时间"
+    },
+    {
+      "id": "vn2wl021",
+      "word": "晩秋",
+      "reading": "ばんしゅう",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1482190,
+        "spellings": [
+          {
+            "text": "晩秋",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ばんしゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adverb (fukushi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "late autumn (fall)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "adverb (fukushi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "archaic"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ninth month of the lunar calendar",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "深秋、晚秋"
+    },
+    {
+      "id": "vn2wl022",
+      "word": "冬場",
+      "reading": "ふゆば",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1698120,
+        "spellings": [
+          {
+            "text": "冬場",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふゆば",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "wintertime",
+                "type": null
+              },
+              {
+                "text": "winter season",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "冬季这段时间"
+    },
+    {
+      "id": "vn2wl023",
+      "word": "真冬",
+      "reading": "まふゆ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1364210,
+        "spellings": [
+          {
+            "text": "真冬",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まふゆ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "midwinter",
+                "type": null
+              },
+              {
+                "text": "dead of winter",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "隆冬、严冬"
+    },
+    {
+      "id": "vn2wl024",
+      "word": "積雪",
+      "reading": "せきせつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1383060,
+        "spellings": [
+          {
+            "text": "積雪",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せきせつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fallen snow",
+                "type": null
+              },
+              {
+                "text": "snow cover",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "积雪、积雪厚度"
+    },
+    {
+      "id": "vn2wl025",
+      "word": "雪解け",
+      "reading": "ゆきどけ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1386530,
+        "spellings": [
+          {
+            "text": "雪解け",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          },
+          {
+            "text": "雪融け",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "雪どけ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "雪溶け",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ゆきどけ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "thawing of snow",
+                "type": null
+              },
+              {
+                "text": "thaw",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "thaw (in relations)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "融雪、冰雪消融"
+    },
+    {
+      "id": "vn2wl026",
+      "word": "陽光",
+      "reading": "ようこう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1547010,
+        "spellings": [
+          {
+            "text": "陽光",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ようこう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sunshine",
+                "type": null
+              },
+              {
+                "text": "sunlight",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "阳光、日光"
+    },
+    {
+      "id": "vn2wl027",
+      "word": "照り付ける",
+      "reading": "てりつける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1350980,
+        "spellings": [
+          {
+            "text": "照りつける",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "照り付ける",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "照付ける",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "てりつける",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to blaze down on",
+                "type": null
+              },
+              {
+                "text": "to beat down on",
+                "type": null
+              },
+              {
+                "text": "to shine down upon",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "阳光强烈照射"
+    },
+    {
+      "id": "vn2wl028",
+      "word": "冷気",
+      "reading": "れいき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1556860,
+        "spellings": [
+          {
+            "text": "冷気",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "れいき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "cold",
+                "type": null
+              },
+              {
+                "text": "chill",
+                "type": null
+              },
+              {
+                "text": "cold weather",
+                "type": null
+              },
+              {
+                "text": "cold wave",
+                "type": null
+              },
+              {
+                "text": "cold air",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "冷空气、寒气"
+    },
+    {
+      "id": "vn2wl029",
+      "word": "凍結",
+      "reading": "とうけつ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1446300,
+        "spellings": [
+          {
+            "text": "凍結",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とうけつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "freezing (e.g. water)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "freezing (prices, wages, assets, etc.)",
+                "type": null
+              },
+              {
+                "text": "moratorium",
+                "type": null
+              },
+              {
+                "text": "suspension (e.g. investment)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "结冰、冻结"
+    },
+    {
+      "id": "vn2wl030",
+      "word": "凍り付く",
+      "reading": "こおりつく",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1446260,
+        "spellings": [
+          {
+            "text": "凍りつく",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "凍り付く",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "氷つく",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "氷付く",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こおりつく",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ku' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to freeze (to something)",
+                "type": null
+              },
+              {
+                "text": "to be frozen (to)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ku' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to freeze hard",
+                "type": null
+              },
+              {
+                "text": "to freeze completely",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "冻住、冻得粘在一起"
+    },
+    {
+      "id": "vn2wl031",
+      "word": "風向き",
+      "reading": "かざむき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1499850,
+        "spellings": [
+          {
+            "text": "風向き",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かざむき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          },
+          {
+            "reading": "かぜむき",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "wind direction",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "situation",
+                "type": null
+              },
+              {
+                "text": "way things are going",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "mood",
+                "type": null
+              },
+              {
+                "text": "temper",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "风向"
+    },
+    {
+      "id": "vn2wl032",
+      "word": "吹き込む",
+      "reading": "ふきこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1370590,
+        "spellings": [
+          {
+            "text": "吹き込む",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "text": "吹込む",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "吹きこむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふきこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to blow in (of wind, rain, etc.)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to blow (air) into (e.g. a balloon)",
+                "type": null
+              },
+              {
+                "text": "to breathe (new life) into",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to inspire (someone) with",
+                "type": null
+              },
+              {
+                "text": "to put into someone's head",
+                "type": null
+              },
+              {
+                "text": "to instill",
+                "type": null
+              },
+              {
+                "text": "to infuse",
+                "type": null
+              },
+              {
+                "text": "to indoctrinate with",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to record (audio; on tape, vinyl, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "风雨吹进来"
+    },
+    {
+      "id": "vn2wl033",
+      "word": "吹き付ける",
+      "reading": "ふきつける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1602510,
+        "spellings": [
+          {
+            "text": "吹き付ける",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf45"
+            ]
+          },
+          {
+            "text": "吹きつける",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "吹き着ける",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "吹付ける",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "噴きつける",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "噴き付ける",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふきつける",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf45"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to blow against",
+                "type": null
+              },
+              {
+                "text": "to spray (paint, etc.; onto a surface)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "风雨猛吹在物体上"
+    },
+    {
+      "id": "vn2wl034",
+      "word": "吹き荒れる",
+      "reading": "ふきあれる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1370580,
+        "spellings": [
+          {
+            "text": "吹き荒れる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "text": "吹荒れる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふきあれる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to blow violently",
+                "type": null
+              },
+              {
+                "text": "to sweep over",
+                "type": null
+              },
+              {
+                "text": "to devastate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "狂风肆虐、猛烈地刮"
+    },
+    {
+      "id": "vn2wl035",
+      "word": "吹き飛ぶ",
+      "reading": "ふきとぶ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1370700,
+        "spellings": [
+          {
+            "text": "吹き飛ぶ",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35",
+              "spec2"
+            ]
+          },
+          {
+            "text": "吹飛ぶ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "吹きとぶ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふきとぶ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'bu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be blown off",
+                "type": null
+              },
+              {
+                "text": "to blow off",
+                "type": null
+              },
+              {
+                "text": "to blow away",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'bu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to vanish",
+                "type": null
+              },
+              {
+                "text": "to disappear",
+                "type": null
+              },
+              {
+                "text": "to be dispelled",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "被风吹飞"
+    },
+    {
+      "id": "vn2wl036",
+      "word": "豪雨",
+      "reading": "ごうう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1285490,
+        "spellings": [
+          {
+            "text": "豪雨",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ごうう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "torrential rain",
+                "type": null
+              },
+              {
+                "text": "heavy rain",
+                "type": null
+              },
+              {
+                "text": "cloudburst",
+                "type": null
+              },
+              {
+                "text": "downpour",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "暴雨"
+    },
+    {
+      "id": "vn2wl037",
+      "word": "雷鳴",
+      "reading": "らいめい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1548470,
+        "spellings": [
+          {
+            "text": "雷鳴",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "らいめい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "thunder",
+                "type": null
+              },
+              {
+                "text": "thunderclap",
+                "type": null
+              },
+              {
+                "text": "crash of thunder",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "雷声、雷鸣"
+    },
+    {
+      "id": "vn2wl038",
+      "word": "落雷",
+      "reading": "らくらい",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1548860,
+        "spellings": [
+          {
+            "text": "落雷",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "らくらい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "lightning strike",
+                "type": null
+              },
+              {
+                "text": "lightning bolt",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "雷击、落雷"
+    },
+    {
+      "id": "vn2wl039",
+      "word": "降り注ぐ",
+      "reading": "ふりそそぐ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1282780,
+        "spellings": [
+          {
+            "text": "降り注ぐ",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41"
+            ]
+          },
+          {
+            "text": "降りそそぐ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "降注ぐ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふりそそぐ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'gu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to rain incessantly",
+                "type": null
+              },
+              {
+                "text": "to downpour",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从上方大量洒落"
+    },
+    {
+      "id": "vn2wl040",
+      "word": "水溜まり",
+      "reading": "みずたまり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1371280,
+        "spellings": [
+          {
+            "text": "水たまり",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          },
+          {
+            "text": "水溜まり",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "水溜り",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "水溜",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みずたまり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "puddle",
+                "type": null
+              },
+              {
+                "text": "pool of water",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "水洼、积水坑"
+    },
+    {
+      "id": "vn2wl041",
+      "word": "山麓",
+      "reading": "さんろく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1755750,
+        "spellings": [
+          {
+            "text": "山麓",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf38"
+            ]
+          },
+          {
+            "text": "山ろく",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さんろく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf38"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "foot of a mountain",
+                "type": null
+              },
+              {
+                "text": "base of a mountain",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "山脚、山麓"
+    },
+    {
+      "id": "vn2wl042",
+      "word": "林道",
+      "reading": "りんどう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1555500,
+        "spellings": [
+          {
+            "text": "林道",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "りんどう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "path through forest",
+                "type": null
+              },
+              {
+                "text": "woodland path",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "logging road",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "林间道路"
+    },
+    {
+      "id": "vn2wl043",
+      "word": "山荘",
+      "reading": "さんそう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1303010,
+        "spellings": [
+          {
+            "text": "山荘",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さんそう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "mountain villa",
+                "type": null
+              },
+              {
+                "text": "mountain retreat",
+                "type": null
+              },
+              {
+                "text": "mountain cottage",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "山间别墅、山中小屋"
+    },
+    {
+      "id": "vn2wl044",
+      "word": "山頂",
+      "reading": "さんちょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1303060,
+        "spellings": [
+          {
+            "text": "山頂",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さんちょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "summit (of a mountain)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "山顶、山巅"
+    },
+    {
+      "id": "vn2wl045",
+      "word": "下山",
+      "reading": "げざん",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1185050,
+        "spellings": [
+          {
+            "text": "下山",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "げざん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          },
+          {
+            "reading": "げさん",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "descending a mountain",
+                "type": null
+              },
+              {
+                "text": "descent",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "下山"
+    },
+    {
+      "id": "vn2wl046",
+      "word": "山々",
+      "reading": "やまやま",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1605580,
+        "spellings": [
+          {
+            "text": "山々",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          },
+          {
+            "text": "山山",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やまやま",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(many) mountains",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "word usually written using kana alone"
+            ],
+            "dialect": [],
+            "notes": [
+              "as 〜たいのはやまやまだが..., 欲しいのはやまやまだが..., etc."
+            ],
+            "glosses": [
+              {
+                "text": "very much (wanting to do something one cannot)",
+                "type": null
+              },
+              {
+                "text": "greatly",
+                "type": null
+              },
+              {
+                "text": "really",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "word usually written using kana alone"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "so many",
+                "type": null
+              },
+              {
+                "text": "a lot of",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "群山、连绵的山"
+    },
+    {
+      "id": "vn2wl047",
+      "word": "山奥",
+      "reading": "やまおく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1302750,
+        "spellings": [
+          {
+            "text": "山奥",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf29",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やまおく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf29",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "deep in the mountains",
+                "type": null
+              },
+              {
+                "text": "mountain recesses",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "深山、山里深处"
+    },
+    {
+      "id": "vn2wl048",
+      "word": "山村",
+      "reading": "さんそん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1755230,
+        "spellings": [
+          {
+            "text": "山村",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さんそん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "mountain village",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "山村、山里的村落"
+    },
+    {
+      "id": "vn2wl049",
+      "word": "尾根",
+      "reading": "おね",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1485800,
+        "spellings": [
+          {
+            "text": "尾根",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おね",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(mountain) ridge",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "山脊、山岭的高处连线"
+    },
+    {
+      "id": "vn2wl050",
+      "word": "断崖",
+      "reading": "だんがい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1419580,
+        "spellings": [
+          {
+            "text": "断崖",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "だんがい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "precipice",
+                "type": null
+              },
+              {
+                "text": "cliff",
+                "type": null
+              },
+              {
+                "text": "bluff",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "断崖、峭壁"
+    },
+    {
+      "id": "vn2wl051",
+      "word": "平地",
+      "reading": "へいち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1583890,
+        "spellings": [
+          {
+            "text": "平地",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "へいち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          },
+          {
+            "reading": "ひらち",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "level ground",
+                "type": null
+              },
+              {
+                "text": "plain",
+                "type": null
+              },
+              {
+                "text": "flatland",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "平地、平坦的土地"
+    },
+    {
+      "id": "vn2wl052",
+      "word": "低地",
+      "reading": "ていち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1434580,
+        "spellings": [
+          {
+            "text": "低地",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ていち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "depression",
+                "type": null
+              },
+              {
+                "text": "lowlands",
+                "type": null
+              },
+              {
+                "text": "low ground",
+                "type": null
+              },
+              {
+                "text": "bottom land",
+                "type": null
+              },
+              {
+                "text": "plain",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "低洼地带"
+    },
+    {
+      "id": "vn2wl053",
+      "word": "野原",
+      "reading": "のはら",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1537360,
+        "spellings": [
+          {
+            "text": "野原",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "のはら",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "field",
+                "type": null
+              },
+              {
+                "text": "plain",
+                "type": null
+              },
+              {
+                "text": "prairie",
+                "type": null
+              },
+              {
+                "text": "moor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "原野、草地"
+    },
+    {
+      "id": "vn2wl054",
+      "word": "地平",
+      "reading": "ちへい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1421430,
+        "spellings": [
+          {
+            "text": "地平",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちへい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "level ground",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "horizon",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "field of view",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "地平线、天地相接处"
+    },
+    {
+      "id": "vn2wl055",
+      "word": "砂丘",
+      "reading": "さきゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1291520,
+        "spellings": [
+          {
+            "text": "砂丘",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec2"
+            ]
+          },
+          {
+            "text": "沙丘",
+            "information": [
+              "word containing irregular kanji usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さきゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec2"
+            ]
+          },
+          {
+            "reading": "しゃきゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sand dune",
+                "type": null
+              },
+              {
+                "text": "sand hill",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "沙丘"
+    },
+    {
+      "id": "vn2wl056",
+      "word": "源流",
+      "reading": "げんりゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1263390,
+        "spellings": [
+          {
+            "text": "源流",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "げんりゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "source (e.g. of a river)",
+                "type": null
+              },
+              {
+                "text": "headwaters",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "origin of something continuous (language, culture, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "河流的源头"
+    },
+    {
+      "id": "vn2wl057",
+      "word": "本流",
+      "reading": "ほんりゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1523280,
+        "spellings": [
+          {
+            "text": "本流",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほんりゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "main course (of a river)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "mainstream",
+                "type": null
+              },
+              {
+                "text": "main current (e.g. of thought)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "河流的干流"
+    },
+    {
+      "id": "vn2wl058",
+      "word": "支流",
+      "reading": "しりゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1310330,
+        "spellings": [
+          {
+            "text": "支流",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しりゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tributary",
+                "type": null
+              },
+              {
+                "text": "branch",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "支流"
+    },
+    {
+      "id": "vn2wl059",
+      "word": "下流",
+      "reading": "かりゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1186560,
+        "spellings": [
+          {
+            "text": "下流",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かりゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "downstream",
+                "type": null
+              },
+              {
+                "text": "lower reaches of a river",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "lower classes",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "河流的下游"
+    },
+    {
+      "id": "vn2wl060",
+      "word": "大河",
+      "reading": "たいが",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1581490,
+        "spellings": [
+          {
+            "text": "大河",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "たいが",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "large river",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "epic (of a novel, drama, etc.)",
+                "type": null
+              },
+              {
+                "text": "long-form",
+                "type": null
+              },
+              {
+                "text": "large-scale",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "大江、大河"
+    },
+    {
+      "id": "vn2wl061",
+      "word": "右岸",
+      "reading": "うがん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1171080,
+        "spellings": [
+          {
+            "text": "右岸",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うがん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "right bank (of a river)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "面向下游时的右岸"
+    },
+    {
+      "id": "vn2wl062",
+      "word": "左岸",
+      "reading": "さがん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1290850,
+        "spellings": [
+          {
+            "text": "左岸",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さがん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "left bank (of a river)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "面向下游时的左岸"
+    },
+    {
+      "id": "vn2wl063",
+      "word": "川面",
+      "reading": "かわも",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1581050,
+        "spellings": [
+          {
+            "text": "川面",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          },
+          {
+            "text": "河面",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "川づら",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "川つら",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かわも",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          },
+          {
+            "reading": "かわづら",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          },
+          {
+            "reading": "かわつら",
+            "restrictions": [],
+            "information": [
+              "rarely used kana form"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "river surface",
+                "type": null
+              },
+              {
+                "text": "surface of a river",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "河面"
+    },
+    {
+      "id": "vn2wl064",
+      "word": "細波",
+      "reading": "さざなみ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1295700,
+        "spellings": [
+          {
+            "text": "さざ波",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "漣",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "小波",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "細波",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さざなみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          },
+          {
+            "reading": "ささなみ",
+            "restrictions": [
+              "漣",
+              "小波",
+              "細波"
+            ],
+            "information": [
+              "out-dated or obsolete kana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ripple (on water)",
+                "type": null
+              },
+              {
+                "text": "wavelets",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ripple (e.g. of uneasiness)",
+                "type": null
+              },
+              {
+                "text": "unrest",
+                "type": null
+              },
+              {
+                "text": "disturbance",
+                "type": null
+              },
+              {
+                "text": "discord",
+                "type": null
+              },
+              {
+                "text": "friction",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "细小的波浪、微波"
+    },
+    {
+      "id": "vn2wl065",
+      "word": "波紋",
+      "reading": "はもん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1471090,
+        "spellings": [
+          {
+            "text": "波紋",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はもん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ripple",
+                "type": null
+              },
+              {
+                "text": "ring on the water",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "repercussions",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "music"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Japanese slit drum",
+                "type": null
+              },
+              {
+                "text": "instrument made of iron with slits on top; makes a rippling sound",
+                "type": "expl"
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "水面扩散的波纹"
+    },
+    {
+      "id": "vn2wl066",
+      "word": "湖畔",
+      "reading": "こはん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1267320,
+        "spellings": [
+          {
+            "text": "湖畔",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こはん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "lakeside",
+                "type": null
+              },
+              {
+                "text": "lakeshore",
+                "type": null
+              },
+              {
+                "text": "lakefront",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "湖边、湖畔"
+    },
+    {
+      "id": "vn2wl067",
+      "word": "湿地",
+      "reading": "しっち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1320470,
+        "spellings": [
+          {
+            "text": "湿地",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しっち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "damp ground",
+                "type": null
+              },
+              {
+                "text": "wetland",
+                "type": null
+              },
+              {
+                "text": "bog",
+                "type": null
+              },
+              {
+                "text": "marsh",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "湿地、潮湿的低地"
+    },
+    {
+      "id": "vn2wl068",
+      "word": "湿原",
+      "reading": "しつげん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1320430,
+        "spellings": [
+          {
+            "text": "湿原",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しつげん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "marshy grassland",
+                "type": null
+              },
+              {
+                "text": "wetlands",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "湿原、开阔的湿地"
+    },
+    {
+      "id": "vn2wl069",
+      "word": "水中",
+      "reading": "すいちゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1371840,
+        "spellings": [
+          {
+            "text": "水中",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すいちゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "underwater",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "水中、水下"
+    },
+    {
+      "id": "vn2wl070",
+      "word": "水温",
+      "reading": "すいおん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1371330,
+        "spellings": [
+          {
+            "text": "水温",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すいおん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "water temperature",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "水温"
+    },
+    {
+      "id": "vn2wl071",
+      "word": "水路",
+      "reading": "すいろ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1372290,
+        "spellings": [
+          {
+            "text": "水路",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すいろ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "waterway",
+                "type": null
+              },
+              {
+                "text": "canal",
+                "type": null
+              },
+              {
+                "text": "channel",
+                "type": null
+              },
+              {
+                "text": "watercourse",
+                "type": null
+              },
+              {
+                "text": "aqueduct",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "swimming pool lane",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "水道、水渠"
+    },
+    {
+      "id": "vn2wl072",
+      "word": "水量",
+      "reading": "すいりょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1737570,
+        "spellings": [
+          {
+            "text": "水量",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すいりょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "quantity or volume of water",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "水量"
+    },
+    {
+      "id": "vn2wl073",
+      "word": "流れ落ちる",
+      "reading": "ながれおちる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2013560,
+        "spellings": [
+          {
+            "text": "流れ落ちる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "流れおちる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ながれおちる",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to run off (fluid)",
+                "type": null
+              },
+              {
+                "text": "to run down",
+                "type": null
+              },
+              {
+                "text": "to flow down",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "顺势流下、淌下"
+    },
+    {
+      "id": "vn2wl074",
+      "word": "押し流す",
+      "reading": "おしながす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1180450,
+        "spellings": [
+          {
+            "text": "押し流す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          },
+          {
+            "text": "押流す",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "押しながす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "おし流す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おしながす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to wash away",
+                "type": null
+              },
+              {
+                "text": "to sweep away",
+                "type": null
+              },
+              {
+                "text": "to carry away",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "冲走、冲跑"
+    },
+    {
+      "id": "vn2wl075",
+      "word": "浸水",
+      "reading": "しんすい",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1362610,
+        "spellings": [
+          {
+            "text": "浸水",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          },
+          {
+            "text": "侵水",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しんすい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "inundation",
+                "type": null
+              },
+              {
+                "text": "submersion",
+                "type": null
+              },
+              {
+                "text": "flood",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "进水、被水淹"
+    },
+    {
+      "id": "vn2wl076",
+      "word": "海水",
+      "reading": "かいすい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1201490,
+        "spellings": [
+          {
+            "text": "海水",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいすい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "seawater",
+                "type": null
+              },
+              {
+                "text": "saltwater",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "海水"
+    },
+    {
+      "id": "vn2wl077",
+      "word": "海面",
+      "reading": "かいめん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1201780,
+        "spellings": [
+          {
+            "text": "海面",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいめん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sea level",
+                "type": null
+              },
+              {
+                "text": "(surface of) sea",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "海面"
+    },
+    {
+      "id": "vn2wl078",
+      "word": "海域",
+      "reading": "かいいき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1201210,
+        "spellings": [
+          {
+            "text": "海域",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいいき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "area of sea",
+                "type": null
+              },
+              {
+                "text": "waters",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "海域、一定范围的海洋"
+    },
+    {
+      "id": "vn2wl079",
+      "word": "陸地",
+      "reading": "りくち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1644320,
+        "spellings": [
+          {
+            "text": "陸地",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "りくち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "land",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "陆地"
+    },
+    {
+      "id": "vn2wl080",
+      "word": "島々",
+      "reading": "しまじま",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1594540,
+        "spellings": [
+          {
+            "text": "島々",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          },
+          {
+            "text": "島島",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "島じま",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しまじま",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "islands",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "一座座岛屿、群岛"
+    },
+    {
+      "id": "vn2wl081",
+      "word": "港町",
+      "reading": "みなとまち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1280010,
+        "spellings": [
+          {
+            "text": "港町",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "港街",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みなとまち",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "port city",
+                "type": null
+              },
+              {
+                "text": "harbor city",
+                "type": null
+              },
+              {
+                "text": "harbour city",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "港口城镇、港城"
+    },
+    {
+      "id": "vn2wl082",
+      "word": "漁港",
+      "reading": "ぎょこう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1233000,
+        "spellings": [
+          {
+            "text": "漁港",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぎょこう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fishing harbour",
+                "type": null
+              },
+              {
+                "text": "fishing harbor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "渔港"
+    },
+    {
+      "id": "vn2wl083",
+      "word": "島民",
+      "reading": "とうみん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1446950,
+        "spellings": [
+          {
+            "text": "島民",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とうみん",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "islander",
+                "type": null
+              },
+              {
+                "text": "inhabitant of an island",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "岛上的居民"
+    },
+    {
+      "id": "vn2wl084",
+      "word": "近海",
+      "reading": "きんかい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1242200,
+        "spellings": [
+          {
+            "text": "近海",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きんかい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "coastal waters",
+                "type": null
+              },
+              {
+                "text": "adjacent seas",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "近海、沿岸海域"
+    },
+    {
+      "id": "vn2wl085",
+      "word": "入港",
+      "reading": "にゅうこう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1466100,
+        "spellings": [
+          {
+            "text": "入港",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にゅうこう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "entry into port",
+                "type": null
+              },
+              {
+                "text": "arriving in harbor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "船只进港"
+    },
+    {
+      "id": "vn2wl086",
+      "word": "種子",
+      "reading": "しゅし",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1328830,
+        "spellings": [
+          {
+            "text": "種子",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゅし",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "seed",
+                "type": null
+              },
+              {
+                "text": "pit",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "种子"
+    },
+    {
+      "id": "vn2wl087",
+      "word": "根付く",
+      "reading": "ねづく",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1900530,
+        "spellings": [
+          {
+            "text": "根付く",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf40"
+            ]
+          },
+          {
+            "text": "根づく",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ねづく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf40"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ku' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to take root (of a plant)",
+                "type": null
+              },
+              {
+                "text": "to strike root",
+                "type": null
+              },
+              {
+                "text": "to root",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ku' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to become established (e.g. of an idea, a movement)",
+                "type": null
+              },
+              {
+                "text": "to take hold",
+                "type": null
+              },
+              {
+                "text": "to take root",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "扎根、生根"
+    },
+    {
+      "id": "vn2wl088",
+      "word": "開花",
+      "reading": "かいか",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1202550,
+        "spellings": [
+          {
+            "text": "開花",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "flowering",
+                "type": null
+              },
+              {
+                "text": "blooming",
+                "type": null
+              },
+              {
+                "text": "blossoming",
+                "type": null
+              },
+              {
+                "text": "coming into bloom",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "flowering (of a civilization, talent, etc.)",
+                "type": null
+              },
+              {
+                "text": "blossoming",
+                "type": null
+              },
+              {
+                "text": "blooming",
+                "type": null
+              },
+              {
+                "text": "bearing fruit (of efforts)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "开花"
+    },
+    {
+      "id": "vn2wl089",
+      "word": "実り",
+      "reading": "みのり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1320840,
+        "spellings": [
+          {
+            "text": "実り",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          },
+          {
+            "text": "稔り",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みのり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ripening (of a crop)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "crop",
+                "type": null
+              },
+              {
+                "text": "harvest",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "庄稼成熟、结果"
+    },
+    {
+      "id": "vn2wl090",
+      "word": "果樹",
+      "reading": "かじゅ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1192970,
+        "spellings": [
+          {
+            "text": "果樹",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かじゅ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fruit tree",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "果树"
+    },
+    {
+      "id": "vn2wl091",
+      "word": "大樹",
+      "reading": "たいじゅ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1414020,
+        "spellings": [
+          {
+            "text": "大樹",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "たいじゅ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "large tree",
+                "type": null
+              },
+              {
+                "text": "big tree",
+                "type": null
+              },
+              {
+                "text": "huge tree",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "大树、巨木"
+    },
+    {
+      "id": "vn2wl092",
+      "word": "小枝",
+      "reading": "こえだ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1348180,
+        "spellings": [
+          {
+            "text": "小枝",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf29",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こえだ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf29",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "twig",
+                "type": null
+              },
+              {
+                "text": "spray",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "小树枝、细枝"
+    },
+    {
+      "id": "vn2wl093",
+      "word": "木の葉",
+      "reading": "このは",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1534560,
+        "spellings": [
+          {
+            "text": "木の葉",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27",
+              "spec1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "このは",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27",
+              "spec1"
+            ]
+          },
+          {
+            "reading": "きのは",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "expressions (phrases, clauses, etc.)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "leaf (of a tree)",
+                "type": null
+              },
+              {
+                "text": "tree leaves",
+                "type": null
+              },
+              {
+                "text": "foliage",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "树叶"
+    },
+    {
+      "id": "vn2wl094",
+      "word": "枯れ葉",
+      "reading": "かれは",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1590730,
+        "spellings": [
+          {
+            "text": "枯葉",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "枯れ葉",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かれは",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "dead leaf",
+                "type": null
+              },
+              {
+                "text": "dry leaves",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "枯叶"
+    },
+    {
+      "id": "vn2wl095",
+      "word": "根っ子",
+      "reading": "ねっこ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1612490,
+        "spellings": [
+          {
+            "text": "根っこ",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          },
+          {
+            "text": "根っ子",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ねっこ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "root (of a plant)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "stump (of a tree)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "root (of a problem, etc.)",
+                "type": null
+              },
+              {
+                "text": "base",
+                "type": null
+              },
+              {
+                "text": "foundation",
+                "type": null
+              },
+              {
+                "text": "origin",
+                "type": null
+              },
+              {
+                "text": "source",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "根、根须"
+    },
+    {
+      "id": "vn2wl096",
+      "word": "松林",
+      "reading": "まつばやし",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1349970,
+        "spellings": [
+          {
+            "text": "松林",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まつばやし",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "pine forest",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "松树林"
+    },
+    {
+      "id": "vn2wl097",
+      "word": "松葉",
+      "reading": "まつば",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1349950,
+        "spellings": [
+          {
+            "text": "松葉",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まつば",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "pine needle",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "松针、松树叶"
+    },
+    {
+      "id": "vn2wl098",
+      "word": "茂み",
+      "reading": "しげみ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1533730,
+        "spellings": [
+          {
+            "text": "茂み",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf40"
+            ]
+          },
+          {
+            "text": "繁み",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しげみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf40"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "thicket",
+                "type": null
+              },
+              {
+                "text": "bush",
+                "type": null
+              },
+              {
+                "text": "coppice",
+                "type": null
+              },
+              {
+                "text": "brushwood",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "茂密的草丛或灌木丛"
+    },
+    {
+      "id": "vn2wl099",
+      "word": "生い茂る",
+      "reading": "おいしげる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1378460,
+        "spellings": [
+          {
+            "text": "生い茂る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "text": "生茂る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "おい茂る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "生いしげる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "生い繁る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "生繁る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おいしげる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to grow thickly",
+                "type": null
+              },
+              {
+                "text": "to be overgrown",
+                "type": null
+              },
+              {
+                "text": "to thrive",
+                "type": null
+              },
+              {
+                "text": "to grow in abundance",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "枝叶生长茂盛"
+    },
+    {
+      "id": "vn2wl100",
+      "word": "草木",
+      "reading": "くさき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1581300,
+        "spellings": [
+          {
+            "text": "草木",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "くさき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "reading": "そうもく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "plants",
+                "type": null
+              },
+              {
+                "text": "vegetation",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "草木、植物"
+    },
+    {
+      "id": "vn2wl101",
+      "word": "野草",
+      "reading": "やそう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1537550,
+        "spellings": [
+          {
+            "text": "野草",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やそう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          },
+          {
+            "reading": "のぐさ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "wild grasses",
+                "type": null
+              },
+              {
+                "text": "field grass",
+                "type": null
+              },
+              {
+                "text": "wildflowers",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "野草、野生草本植物"
+    },
+    {
+      "id": "vn2wl102",
+      "word": "雑草",
+      "reading": "ざっそう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1299460,
+        "spellings": [
+          {
+            "text": "雑草",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ざっそう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "weed",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "杂草"
+    },
+    {
+      "id": "vn2wl103",
+      "word": "草花",
+      "reading": "くさばな",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1401940,
+        "spellings": [
+          {
+            "text": "草花",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "くさばな",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          },
+          {
+            "reading": "そうか",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "flower",
+                "type": null
+              },
+              {
+                "text": "flowering plant",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "花草、开花的草本植物"
+    },
+    {
+      "id": "vn2wl104",
+      "word": "花々",
+      "reading": "はなばな",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2103560,
+        "spellings": [
+          {
+            "text": "花々",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はなばな",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "flowers",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "adverb taking the 'to' particle"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "beautiful",
+                "type": null
+              },
+              {
+                "text": "spectacular",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "各种花、一朵朵花"
+    },
+    {
+      "id": "vn2wl105",
+      "word": "咲き乱れる",
+      "reading": "さきみだれる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1297200,
+        "spellings": [
+          {
+            "text": "咲き乱れる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf47",
+              "spec2"
+            ]
+          },
+          {
+            "text": "咲乱れる",
+            "information": [
+              "irregular okurigana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さきみだれる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf47",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to bloom in profusion",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "花朵竞相盛开"
+    },
+    {
+      "id": "vn2wl106",
+      "word": "揺らめく",
+      "reading": "ゆらめく",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1855250,
+        "spellings": [
+          {
+            "text": "揺らめく",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ゆらめく",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ku' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to flicker",
+                "type": null
+              },
+              {
+                "text": "to quiver",
+                "type": null
+              },
+              {
+                "text": "to waver",
+                "type": null
+              },
+              {
+                "text": "to sway",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "摇曳、闪动"
+    },
+    {
+      "id": "vn2wl107",
+      "word": "浮き上がる",
+      "reading": "うきあがる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1497390,
+        "spellings": [
+          {
+            "text": "浮き上がる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf38"
+            ]
+          },
+          {
+            "text": "浮きあがる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "浮き上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "浮上がる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "浮上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "うき上がる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うきあがる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf38"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to float",
+                "type": null
+              },
+              {
+                "text": "to rise to the surface",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to stand out",
+                "type": null
+              },
+              {
+                "text": "to be visible",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be alienated",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "从背景中浮现、凸显"
+    },
+    {
+      "id": "vn2wl108",
+      "word": "透ける",
+      "reading": "すける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1450530,
+        "spellings": [
+          {
+            "text": "透ける",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すける",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be transparent",
+                "type": null
+              },
+              {
+                "text": "to show through",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "透光、隐约可见"
+    },
+    {
+      "id": "vn2wl109",
+      "word": "覆い隠す",
+      "reading": "おおいかくす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1861940,
+        "spellings": [
+          {
+            "text": "覆い隠す",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "おおい隠す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "覆いかくす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おおいかくす",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to mask",
+                "type": null
+              },
+              {
+                "text": "to cover",
+                "type": null
+              },
+              {
+                "text": "to cloak",
+                "type": null
+              },
+              {
+                "text": "to hide",
+                "type": null
+              },
+              {
+                "text": "to conceal",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "覆盖遮住、遮得看不见"
+    },
+    {
+      "id": "vn2wl110",
+      "word": "光り輝く",
+      "reading": "ひかりかがやく",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1272800,
+        "spellings": [
+          {
+            "text": "光り輝く",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec2"
+            ]
+          },
+          {
+            "text": "光輝く",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひかりかがやく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ku' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to shine",
+                "type": null
+              },
+              {
+                "text": "to glitter",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "光芒四射、闪闪发亮"
+    }
+  ]
+}

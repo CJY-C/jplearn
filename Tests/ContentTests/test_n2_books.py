@@ -229,3 +229,35 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(example=a), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
                 books.verify_links(books.KIN, batch, self.previous)
             first['itemID'] = owner
+
+    def test_landscape_verb_changes_stay_with_the_same_card(self):
+        batch = json.loads((ROOT / books.LANDSCAPES.batch).read_bytes())
+        # Past forms with ん cannot be checked by prefix alone.
+        forms = {
+            '吹き込む': ('吹き込ん', 'ふきこん'),
+            '吹き飛ぶ': ('吹き飛ん', 'ふきとん'),
+        }
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        observed = set()
+        self.assertEqual(len(batch['items']), 110)
+        for item in batch['items']:
+            full = item['text'], item['reading']
+            for sid in item['exampleSentenceIDs']:
+                targets = [(p['text'], p['reading']) for p in examples[sid] if p['itemID'] == item['id']]
+                self.assertEqual(len(targets), 1)
+                if targets[0] != full:
+                    stem = forms.get(item['text'], (item['text'][:-1], item['reading'][:-1]))
+                    self.assertEqual(targets[0], stem, sid)
+                    observed.add(item['text'])
+        self.assertEqual(len(observed), 17)
+        self.assertTrue(set(forms).issubset(observed))
+
+    def test_landscape_nouns_and_verbs_keep_different_readings_of_light(self):
+        batch = json.loads((ROOT / books.LANDSCAPES.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        noun, verb = (next(p for p in examples['svn2wl' + suffix] if p['text'] == '光')
+                      for suffix in ('106b', '026b'))
+        self.assertEqual((noun['reading'], verb['reading']), ('ひかり', 'ひか'))
+        verb.update(noun)
+        with self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+            books.verify_links(books.LANDSCAPES, batch, self.previous)
