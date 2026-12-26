@@ -15,6 +15,7 @@ struct SessionView: View {
         VStack(spacing: 0) {
             if let checkpoint = model.checkpoint, let entry = checkpoint.current {
                 sessionHeader(checkpoint)
+                    .frame(maxWidth: StudyWindowLayout.spreadWidth)
                 ZStack {
                     taskView(entry).id(entry.id)
                         .opacity(clock.isManuallyPaused ? 0.12 : 1)
@@ -106,7 +107,7 @@ struct SessionView: View {
                 model.perform { try model.finishSession(); dismiss() }
             }.buttonStyle(StudyQuietButtonStyle())
                 .accessibilityIdentifier("study.finish")
-        }.padding(24)
+        }.padding(24).frame(maxWidth: StudyWindowLayout.cardWidth)
     }
 
     @ViewBuilder private func taskView(_ entry: SessionEntry) -> some View {
@@ -457,7 +458,31 @@ private struct ReadingCard: View, Equatable {
     private var index: Int { model.checkpoint?.questionIndex ?? 0 }
     private var question: ReadingQuestion { reading.allQuestions[min(index, reading.allQuestions.count - 1)] }
 
+    @Environment(\.sizeCategory) private var sizeCategory
+
     var body: some View {
+        GeometryReader { geometry in
+            let layout = StudyWindowLayout(size: geometry.size, accessibilityText: sizeCategory.isAccessibilityCategory)
+            HStack(alignment: .top, spacing: 0) {
+                passage(layout)
+                    .safeAreaInset(edge: .bottom, spacing: 0) {
+                        if layout.answerWidth == nil { stackedActions(limit: layout.stackedAnswerLimit) }
+                    }
+                if let width = layout.answerWidth {
+                    Divider()
+                    questionColumn.frame(width: width)
+                }
+            }
+            .frame(maxWidth: layout.answerWidth == nil ? StudyWindowLayout.readingWidth : StudyWindowLayout.spreadWidth)
+            .frame(maxWidth: .infinity)
+        }
+        .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
+        .onAppear { recordAnnotationHelp(showAnnotations) }
+        .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
+        .onDisappear { model.speech.stop() }
+    }
+
+    private func passageHeader(_ readiness: ReadingReadiness) -> some View {
         VStack(spacing: 0) {
             HStack {
                 Text(reading.title).font(.headline)
@@ -468,7 +493,6 @@ private struct ReadingCard: View, Equatable {
                 if hasAnnotations { ReadingAnnotationControl(isOn: $showAnnotations, identifier: "study.readingFurigana") }
                 Spacer()
             }.frame(minHeight: 44).padding(.horizontal, 18).padding(.bottom, 4)
-            let readiness = ReadingReadiness.assess(reading, pack: model.pack, knowledge: model.readingKnowledge)
             Text("实词覆盖 \(readiness.percentage)% · 待学 \(readiness.unfamiliarWords.count) 词")
                 .font(.caption).foregroundColor(.secondary)
                 .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 18).padding(.bottom, 4)
@@ -478,9 +502,17 @@ private struct ReadingCard: View, Equatable {
                     .font(.caption).foregroundColor(.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 18).padding(.bottom, 4)
             }
+        }
+    }
+
+    private func passage(_ layout: StudyWindowLayout) -> some View {
+        let readiness = ReadingReadiness.assess(reading, pack: model.pack, knowledge: model.readingKnowledge)
+        return VStack(spacing: 0) {
+            if !layout.scrollHeader { passageHeader(readiness) }
             ScrollViewReader { proxy in
                 ScrollView {
                     VStack(alignment: .leading, spacing: 12) {
+                        if layout.scrollHeader { passageHeader(readiness) }
                         HStack {
                             SpeechControls(speech: model.speech, title: "朗读全文", sourceID: "reading:" + reading.id,
                                 identifier: "study.readingAudio", onPlay: {
@@ -500,53 +532,84 @@ private struct ReadingCard: View, Equatable {
                                 .background(choice != nil && reading.questions != nil && question.evidenceSentenceIDs.contains(sentence.id)
                                     ? Color.accentColor.opacity(0.08) : Color.clear)
                         }
-                        if let choice = choice {
-                            VStack(alignment: .leading, spacing: 12) {
-                                if reading.allQuestions.count > 1 {
-                                    Text("理解 \(index + 1) / \(reading.allQuestions.count)").font(.caption).foregroundColor(.secondary)
-                                }
-                                Text(question.prompt).font(.headline).fixedSize(horizontal: false, vertical: true)
-                                AnswerFeedback(correct: choice == question.answerIndex,
-                                               answer: question.choices[question.answerIndex], explanation: question.explanation)
-                            }.padding(.top, 8).id("reading.feedback")
+                        if layout.answerWidth == nil, let choice = choice {
+                            feedback(choice).padding(.top, 8).id("reading.feedback")
                         }
                     }
                     .padding(.horizontal, 18).padding(.vertical, 8)
                 }.frame(maxWidth: .infinity, maxHeight: .infinity)
                     .accessibilityIdentifier("study.readingScroll")
-                    .onChange(of: choice) { selection in
-                        if selection != nil { proxy.scrollTo("reading.feedback", anchor: .top) }
+                    .onChange(of: layout.answerWidth == nil && choice != nil) { showFeedback in
+                        if showFeedback { proxy.scrollTo("reading.feedback", anchor: .top) }
                     }
             }
         }
-        .safeAreaInset(edge: .bottom, spacing: 0) {
-            VStack(spacing: 0) {
-                Divider().opacity(0.55)
-                VStack(alignment: .leading, spacing: 12) {
-                    if choice != nil {
-                        Button("继续") { model.perform { try model.advanceReadingQuestion(entryID: entryID, questionID: question.id) } }
-                            .buttonStyle(StudyPrimaryButtonStyle()).accessibilityIdentifier("study.continue")
-                    } else {
-                        if reading.allQuestions.count > 1 {
-                            Text("理解 \(index + 1) / \(reading.allQuestions.count)").font(.caption).foregroundColor(.secondary)
-                        }
-                        Text(question.prompt).font(.headline).fixedSize(horizontal: false, vertical: true)
-                        ChoiceAnswers(choices: question.choices) { selection in
-                            model.perform { try model.recordReadingSelection(entryID: entryID, questionID: question.id, selection: selection, assisted: usedHelp) }
-                            if model.errorMessage == nil { choice = selection }
-                        }
-                    }
-                }.padding(.horizontal, 18).padding(.vertical, 12)
-                    // Give the question and choices their full height before allocating the
-                    // remaining space to the reading scroll view, including at large text sizes.
-                    .fixedSize(horizontal: false, vertical: true)
-            }.background(Color(UIColor.systemBackground))
-        }
-        .sheet(item: $selected) { item in NavigationView { ItemDetailView(item: item) }.navigationViewStyle(.stack) }
-        .onAppear { recordAnnotationHelp(showAnnotations) }
-        .onChange(of: showAnnotations) { recordAnnotationHelp($0) }
-        .onDisappear { model.speech.stop() }
     }
+
+    private var questionColumn: some View {
+        VStack(spacing: 0) {
+            ScrollView {
+                Group {
+                    if let choice = choice { feedback(choice) }
+                    else { answerChoices }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(20)
+            }
+            .accessibilityIdentifier("study.questionScroll")
+            if choice != nil {
+                continueButton.padding(18)
+            }
+        }
+    }
+
+    private var prompt: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            if reading.allQuestions.count > 1 {
+                Text("理解 \(index + 1) / \(reading.allQuestions.count)").font(.caption).foregroundColor(.secondary)
+            }
+            Text(question.prompt).font(.headline).fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    private func feedback(_ selected: Int) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            prompt
+            AnswerFeedback(correct: selected == question.answerIndex,
+                           answer: question.choices[question.answerIndex], explanation: question.explanation)
+        }
+    }
+
+    private var continueButton: some View {
+        Button("继续") { model.perform { try model.advanceReadingQuestion(entryID: entryID, questionID: question.id) } }
+            .buttonStyle(StudyPrimaryButtonStyle()).accessibilityIdentifier("study.continue")
+    }
+
+    private var answerChoices: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            prompt
+            ChoiceAnswers(choices: question.choices) { selection in
+                model.perform { try model.recordReadingSelection(entryID: entryID, questionID: question.id, selection: selection, assisted: usedHelp) }
+                if model.errorMessage == nil { choice = selection }
+            }
+        }.fixedSize(horizontal: false, vertical: true)
+    }
+
+    private func stackedActions(limit: CGFloat?) -> some View {
+        VStack(spacing: 0) {
+            Divider().opacity(0.55)
+            if choice != nil {
+                continueButton.padding(.horizontal, 18).padding(.vertical, 12)
+            } else if let limit = limit {
+                ScrollView { answerChoices.padding(.horizontal, 18).padding(.vertical, 12) }
+                    .frame(height: limit)
+                    .accessibilityIdentifier("study.questionScroll")
+            } else {
+                answerChoices.padding(.horizontal, 18).padding(.vertical, 12)
+            }
+        }.background(Color(UIColor.systemBackground))
+    }
+
     private func recordAnnotationHelp(_ visible: Bool) {
         // Reading the annotated passage during feedback can help later questions.
         // Preserve that help without rewriting an answer already submitted.

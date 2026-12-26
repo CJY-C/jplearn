@@ -51,7 +51,7 @@ struct StudyCardLayout<Content: View, Actions: View>: View {
         GeometryReader { geometry in
             let compact = geometry.size.height < 420
             Group {
-                if scrolling || sizeCategory.isAccessibilityCategory {
+                if scrolling || compact || sizeCategory.isAccessibilityCategory {
                     ScrollView { content(compact).padding(.horizontal, 18).padding(.vertical, 12) }
                         .accessibilityIdentifier("study.textScroll")
                 } else {
@@ -65,5 +65,15 @@ struct StudyCardLayout<Content: View, Actions: View>: View {
                 actions().padding(.horizontal, 18).padding(.top, 12).padding(.bottom, 12)
             }.background(Color(UIColor.systemBackground))
         }
+        .frame(maxWidth: StudyWindowLayout.cardWidth)
+        .frame(maxWidth: .infinity)
+    }
+}
+
+extension View {
+    func studyListWidth() -> some View {
+        frame(maxWidth: StudyWindowLayout.listWidth)
+            .frame(maxWidth: .infinity)
+            .background(Color(UIColor.systemGroupedBackground).ignoresSafeArea())
     }
 }

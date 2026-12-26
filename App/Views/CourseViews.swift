@@ -17,11 +17,10 @@ struct TodayView: View {
     }
     private var todayContent: some View {
         Group {
-            if sizeCategory.isAccessibilityCategory { ScrollView { content } }
+            if sizeCategory.isAccessibilityCategory || UIDevice.current.userInterfaceIdiom == .pad { ScrollView { content } }
             else { content }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-        .background(Color(UIColor.systemGroupedBackground).ignoresSafeArea())
         .safeAreaInset(edge: .bottom, spacing: 0) {
             Button {
                 model.perform { try model.startToday(minutes: minutes); session = model.checkpoint != nil }
@@ -33,6 +32,9 @@ struct TodayView: View {
                 .padding(.horizontal, 18).padding(.vertical, 12)
                 .background(Color(UIColor.systemGroupedBackground))
         }
+        .frame(maxWidth: StudyWindowLayout.cardWidth)
+        .frame(maxWidth: .infinity)
+        .background(Color(UIColor.systemGroupedBackground).ignoresSafeArea())
         .navigationTitle("今天").navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .navigationBarLeading) {
@@ -192,7 +194,7 @@ struct CourseView: View {
                     NavigationLink(stage.title, destination: AssessmentListView(level: stage.id.uppercased()))
                 }
             }
-        }.listStyle(.insetGrouped).navigationTitle("课程")
+        }.listStyle(.insetGrouped).studyListWidth().navigationTitle("课程")
     }
 }
 
@@ -230,7 +232,7 @@ struct LessonDetailView: View {
                 }
             }
         }
-        .navigationTitle(lesson.title).navigationBarTitleDisplayMode(.inline)
+        .studyListWidth().navigationTitle(lesson.title).navigationBarTitleDisplayMode(.inline)
         .onDisappear { model.speech.stop() }
         .fullScreenCover(isPresented: $session) { NavigationView { SessionView() }.navigationViewStyle(.stack) }
     }
@@ -332,7 +334,7 @@ struct PassagePreview: View {
                     }
                 }
             }
-        }.navigationTitle(reading.title).navigationBarTitleDisplayMode(.inline)
+        }.studyListWidth().navigationTitle(reading.title).navigationBarTitleDisplayMode(.inline)
             .onDisappear { model.speech.stop() }
     }
 }

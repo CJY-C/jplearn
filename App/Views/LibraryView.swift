@@ -46,7 +46,7 @@ struct LibraryView: View {
             }
         }
         .searchable(text: $query, prompt: "词、假名、罗马音或中文")
-        .navigationTitle("资料")
+        .studyListWidth().navigationTitle("资料")
     }
 }
 
@@ -136,7 +136,7 @@ struct ItemDetailView: View {
                 Text(item.status == "trial" ? "个人试用内容，可在笔记中记录疑问。" : "已核对内容")
                     .font(.caption).foregroundColor(.secondary)
             }
-        }.navigationTitle(item.kind == "word" ? "词汇" : "表达").navigationBarTitleDisplayMode(.inline)
+        }.studyListWidth().navigationTitle(item.kind == "word" ? "词汇" : "表达").navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Button("完成") { model.perform { try model.saveNote(note, for: item.id); dismiss() } }
@@ -188,6 +188,6 @@ struct SourceDetailView: View {
                 }
             }
             if let url = URL(string: reference.url) { Section { Link("原始来源", destination: url) } }
-        }.navigationTitle("内容来源").navigationBarTitleDisplayMode(.inline)
+        }.studyListWidth().navigationTitle("内容来源").navigationBarTitleDisplayMode(.inline)
     }
 }

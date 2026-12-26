@@ -23,7 +23,7 @@ struct StatisticsView: View {
             }
         }
         .listStyle(.insetGrouped)
-        .navigationTitle("学习统计").navigationBarTitleDisplayMode(.inline)
+        .studyListWidth().navigationTitle("学习统计").navigationBarTitleDisplayMode(.inline)
         .task(id: model.events.count) {
             let pack = model.pack, events = model.events
             let result = await Task.detached(priority: .userInitiated) {
