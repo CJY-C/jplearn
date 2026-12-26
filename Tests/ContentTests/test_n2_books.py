@@ -107,3 +107,30 @@ class ReadingVocabularyTests(unittest.TestCase):
             self.assertNotEqual(cards[left]['meaning'], cards[right]['meaning'])
         self.assertEqual(cards['両国']['reading'], 'りょうこく')
         self.assertNotIn('りょうごく', cards['両国'].get('acceptedReadings', []))
+
+    def test_legend_scene_pairs_cannot_swap_homographs_or_verb_owners(self):
+        batch = json.loads((ROOT / books.LEGENDS.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        self.assertEqual(len(examples), 200)
+        for left, right, form in [
+            ('007b', '009a', '渡'), ('012b', '037b', '流'), ('028a', '029a', '灯'),
+            ('037a', '039a', '建'), ('045b', '076a', '描')
+        ]:
+            a, b = (next(p for p in examples['svn2lg' + suffix] if p['text'] == form)
+                    for suffix in (left, right))
+            self.assertNotEqual(a['itemID'], b['itemID'])
+            a['itemID'], b['itemID'] = b['itemID'], a['itemID']
+            with self.subTest(form=form), self.assertRaises(AssertionError):
+                books.verify_links(books.LEGENDS, batch, self.previous)
+            a['itemID'], b['itemID'] = b['itemID'], a['itemID']
+
+    def test_legend_accepted_readings_are_restricted_to_the_selected_sense(self):
+        batch = json.loads((ROOT / books.LEGENDS.batch).read_bytes())
+        facts = json.loads(books.LEGENDS.facts.read_bytes())['entries']
+        self.assertEqual(len(batch['lessons']), 20)
+        for word, reading in [('旅人', 'たびと'), ('道連れ', 'みちずれ'), ('月夜', 'げつや')]:
+            cards = copy.deepcopy(batch['items'])
+            next(item for item in cards if item['text'] == word)['acceptedReadings'] = [reading]
+            with self.subTest(word=word), self.assertRaisesRegex(AssertionError, 'Unverified reading'):
+                books.verify_dictionary(cards, facts, self.previous['items'],
+                                        prefix='vn2lg', count=100, allowed_misc=set())

@@ -775,6 +775,11 @@
       "kind": "word",
       "source": "n2-evidence-and-trends.tsv",
       "batch": "155-n2-evidence-and-trends.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-tales-and-legends.tsv",
+      "batch": "156-n2-tales-and-legends.json"
     }
   ],
   "vocabularySnapshots": [
@@ -837,6 +842,10 @@
     {
       "throughSource": "n2-voices-and-motives.tsv",
       "wordSourcesThrough": "n2-voices-and-motives.tsv"
+    },
+    {
+      "throughSource": "n2-evidence-and-trends.tsv",
+      "wordSourcesThrough": "n2-evidence-and-trends.tsv"
     }
   ]
 }
