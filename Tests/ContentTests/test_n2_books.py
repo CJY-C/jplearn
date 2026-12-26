@@ -134,3 +134,31 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(word=word), self.assertRaisesRegex(AssertionError, 'Unverified reading'):
                 books.verify_dictionary(cards, facts, self.previous['items'],
                                         prefix='vn2lg', count=100, allowed_misc=set())
+
+    def test_action_pairs_teach_the_direction_or_result_in_a_single_unit(self):
+        batch = json.loads((ROOT / books.COMPOUNDS.batch).read_bytes())
+        items = {c['id']: c for c in batch['items']}
+        groups = [[items[key]['text'] for key in lesson['itemIDs']] for lesson in batch['lessons']]
+        self.assertEqual(groups[0], ['運び込む', '運び出す', '流れ込む', '流れ出す', '逃げ込む'])
+        for group, ending in zip(groups[1:], ['込む', '出す', '出す', '上がる', '上げる', '合う',
+                                              '合う', '回る', '取る', '掛ける', '切る'], strict=True):
+            self.assertTrue(all(word.endswith(ending) for word in group), group)
+        for card, exercise in zip(items.values(), batch['exercises'], strict=True):
+            self.assertEqual(exercise['targetID'], card['id'])
+            self.assertEqual(exercise['sentenceID'], card['exampleSentenceIDs'][1])
+            self.assertEqual(exercise['choices'][exercise['answerIndex']], card['meaning'])
+            self.assertEqual(len(set(exercise['choices'])), 3)
+
+    def test_every_compound_example_marks_the_inflected_verb_not_just_its_first_half(self):
+        batch = json.loads((ROOT / books.COMPOUNDS.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        self.assertEqual(len(examples), 120)
+        for item in batch['items']:
+            word = item['text']
+            # These twelve groups contain only godan verbs and the two ichidan endings below.
+            drop = 2 if word.endswith(('上げる', '掛ける')) else 1
+            forms = {(word, item['reading']), (word[:-drop], item['reading'][:-drop])}
+            for sid in item['exampleSentenceIDs']:
+                links = [(s['text'], s['reading']) for s in examples[sid] if s['itemID'] == item['id']]
+                self.assertEqual(len(links), 1)
+                self.assertIn(links[0], forms, sid)

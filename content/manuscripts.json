@@ -780,6 +780,11 @@
       "kind": "word",
       "source": "n2-tales-and-legends.tsv",
       "batch": "156-n2-tales-and-legends.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-compound-actions.tsv",
+      "batch": "157-n2-compound-actions.json"
     }
   ],
   "vocabularySnapshots": [
@@ -846,6 +851,10 @@
     {
       "throughSource": "n2-evidence-and-trends.tsv",
       "wordSourcesThrough": "n2-evidence-and-trends.tsv"
+    },
+    {
+      "throughSource": "n2-tales-and-legends.tsv",
+      "wordSourcesThrough": "n2-tales-and-legends.tsv"
     }
   ]
 }

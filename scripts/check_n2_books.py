@@ -99,7 +99,21 @@ LEGENDS = BookChapter(
         ('筆跡', ['ふであと']), ('金色', ['こんじき', 'きんしょく']), ('宝物', ['ほうもつ']),
     ),
 )
-CHAPTERS = (VOICES, TRENDS, LEGENDS)
+COMPOUNDS = BookChapter(
+    'n2-compound-actions', 157, 'vn2ca', 60,
+    'aef4bcd844b7fd1555f4abf5a0f67b758fce9edeb87a84ad28acaa1cbce8cabc',
+    'aaf56b49282564a3b53321cd73034c7d0ea87fc0cb183446bcfc98506ad47032',
+    (
+        ('001a', '運び込', 'はこびこ', 'vn2ca001'), ('002a', '運び出', 'はこびだ', 'vn2ca002'),
+        ('003b', '流れ込', 'ながれこ', 'vn2ca003'), ('004a', '流れ出', 'ながれだ', 'vn2ca004'),
+        ('009b', '答', 'こた', 'vn5051'), ('014b', '答え', 'こたえ', 'v0096'),
+        ('015b', '重', 'かさ', 'vn3f089'), ('029a', '書き上', 'かきあ', 'vn2ca029'),
+        ('032b', '思い出', 'おもいで', 'vn3a100'), ('035b', '立', 'た', 'vn4963'),
+        ('045b', '妙', 'みょう', 'vn3j076'), ('055a', '市', 'し', 'vn5958'),
+        ('059a', '踏み切', 'ふみき', 'vn2ca059'), ('060a', '引き受', 'ひきう', 'vn4805'),
+    ),
+)
+CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS)
 
 
 @lru_cache(maxsize=None)

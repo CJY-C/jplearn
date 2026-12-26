@@ -1,0 +1,5606 @@
+{
+  "dictionary": {
+    "date": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36"
+  },
+  "selection": {
+    "source": "NINJAL BCCWJ short-unit frequency list v1.1",
+    "url": "https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html",
+    "archiveSHA256": "06c642e6e4ffdeadd4d76ea7497615992dc913207f8502ee43277a60a64e8183",
+    "registers": [
+      "PB",
+      "LB",
+      "OB"
+    ],
+    "minRegisters": 2,
+    "maxRank": 20000,
+    "levelBasis": "project reading sequence"
+  },
+  "entries": [
+    {
+      "id": "vn2ca001",
+      "word": "運び込む",
+      "reading": "はこびこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1172640,
+        "spellings": [
+          {
+            "text": "運び込む",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "運びこむ",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はこびこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to carry in",
+                "type": null
+              },
+              {
+                "text": "to bring in",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从外面搬入"
+    },
+    {
+      "id": "vn2ca002",
+      "word": "運び出す",
+      "reading": "はこびだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1172650,
+        "spellings": [
+          {
+            "text": "運び出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          },
+          {
+            "text": "運びだす",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はこびだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to carry out (of somewhere)",
+                "type": null
+              },
+              {
+                "text": "to transport",
+                "type": null
+              },
+              {
+                "text": "to take out",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从里面搬出"
+    },
+    {
+      "id": "vn2ca003",
+      "word": "流れ込む",
+      "reading": "ながれこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1552150,
+        "spellings": [
+          {
+            "text": "流れ込む",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ながれこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to flow into",
+                "type": null
+              },
+              {
+                "text": "to pour into",
+                "type": null
+              },
+              {
+                "text": "to stream into",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "流入，涌入"
+    },
+    {
+      "id": "vn2ca004",
+      "word": "流れ出す",
+      "reading": "ながれだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1552170,
+        "spellings": [
+          {
+            "text": "流れ出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ながれだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to flow out",
+                "type": null
+              },
+              {
+                "text": "to stream out",
+                "type": null
+              },
+              {
+                "text": "to pour out",
+                "type": null
+              },
+              {
+                "text": "to gush forth",
+                "type": null
+              },
+              {
+                "text": "to leak",
+                "type": null
+              },
+              {
+                "text": "to ooze out",
+                "type": null
+              },
+              {
+                "text": "to drift away",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从里面流出"
+    },
+    {
+      "id": "vn2ca005",
+      "word": "逃げ込む",
+      "reading": "にげこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1450370,
+        "spellings": [
+          {
+            "text": "逃げ込む",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf37"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にげこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf37"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to take refuge in",
+                "type": null
+              },
+              {
+                "text": "to succeed in running away",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "逃进某处躲避"
+    },
+    {
+      "id": "vn2ca006",
+      "word": "染み込む",
+      "reading": "しみこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1391140,
+        "spellings": [
+          {
+            "text": "染み込む",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41"
+            ]
+          },
+          {
+            "text": "沁み込む",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "浸み込む",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "滲み込む",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "しみ込む",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "染みこむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "沁みこむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "浸みこむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "滲みこむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "染込む",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しみこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to soak into",
+                "type": null
+              },
+              {
+                "text": "to sink into",
+                "type": null
+              },
+              {
+                "text": "to seep into",
+                "type": null
+              },
+              {
+                "text": "to permeate",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to sink into (one's mind)",
+                "type": null
+              },
+              {
+                "text": "to be (deeply) ingrained",
+                "type": null
+              },
+              {
+                "text": "to be instilled",
+                "type": null
+              },
+              {
+                "text": "to be embedded",
+                "type": null
+              },
+              {
+                "text": "to be impressed",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "渗入，浸透"
+    },
+    {
+      "id": "vn2ca007",
+      "word": "潜り込む",
+      "reading": "もぐりこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1391280,
+        "spellings": [
+          {
+            "text": "潜り込む",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf44"
+            ]
+          },
+          {
+            "text": "もぐり込む",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "潜りこむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "もぐりこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf44"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to slip into",
+                "type": null
+              },
+              {
+                "text": "to crawl into (under)",
+                "type": null
+              },
+              {
+                "text": "to conceal oneself (under)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to sneak into",
+                "type": null
+              },
+              {
+                "text": "to infiltrate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "钻入，钻到里面"
+    },
+    {
+      "id": "vn2ca008",
+      "word": "巻き込む",
+      "reading": "まきこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1211150,
+        "spellings": [
+          {
+            "text": "巻き込む",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          },
+          {
+            "text": "捲き込む",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "巻込む",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "巻きこむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "まき込む",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まきこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to roll up",
+                "type": null
+              },
+              {
+                "text": "to enfold",
+                "type": null
+              },
+              {
+                "text": "to swallow up",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to involve",
+                "type": null
+              },
+              {
+                "text": "to drag into",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "把人卷入某事"
+    },
+    {
+      "id": "vn2ca009",
+      "word": "考え込む",
+      "reading": "かんがえこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1281030,
+        "spellings": [
+          {
+            "text": "考え込む",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          },
+          {
+            "text": "考えこむ",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かんがえこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to ponder",
+                "type": null
+              },
+              {
+                "text": "to brood",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "陷入沉思"
+    },
+    {
+      "id": "vn2ca010",
+      "word": "眠り込む",
+      "reading": "ねむりこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1642860,
+        "spellings": [
+          {
+            "text": "眠り込む",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "眠りこむ",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ねむりこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to fall asleep",
+                "type": null
+              },
+              {
+                "text": "to sleep deeply",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "沉沉睡去"
+    },
+    {
+      "id": "vn2ca011",
+      "word": "生み出す",
+      "reading": "うみだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1378720,
+        "spellings": [
+          {
+            "text": "生み出す",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          },
+          {
+            "text": "産み出す",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "生みだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "産みだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "うみ出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "生出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "産出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うみだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to create",
+                "type": null
+              },
+              {
+                "text": "to bring forth",
+                "type": null
+              },
+              {
+                "text": "to produce",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to invent",
+                "type": null
+              },
+              {
+                "text": "to think up and bring into being",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to give birth to",
+                "type": null
+              },
+              {
+                "text": "to bear",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "产生，创造出"
+    },
+    {
+      "id": "vn2ca012",
+      "word": "作り出す",
+      "reading": "つくりだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1297300,
+        "spellings": [
+          {
+            "text": "作り出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36",
+              "spec1"
+            ]
+          },
+          {
+            "text": "創り出す",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "造り出す",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "つくり出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "作りだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "創りだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "造りだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "つくりだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36",
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to manufacture",
+                "type": null
+              },
+              {
+                "text": "to produce",
+                "type": null
+              },
+              {
+                "text": "to raise (crops)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to invent",
+                "type": null
+              },
+              {
+                "text": "to dream up",
+                "type": null
+              },
+              {
+                "text": "to create",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "创造出原来没有的事物"
+    },
+    {
+      "id": "vn2ca013",
+      "word": "考え出す",
+      "reading": "かんがえだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1281050,
+        "spellings": [
+          {
+            "text": "考え出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf38"
+            ]
+          },
+          {
+            "text": "考えだす",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かんがえだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf38"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to think out",
+                "type": null
+              },
+              {
+                "text": "to devise",
+                "type": null
+              },
+              {
+                "text": "to invent",
+                "type": null
+              },
+              {
+                "text": "to begin to think",
+                "type": null
+              },
+              {
+                "text": "to come up with a plan",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "想出办法或点子"
+    },
+    {
+      "id": "vn2ca014",
+      "word": "導き出す",
+      "reading": "みちびきだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1453670,
+        "spellings": [
+          {
+            "text": "導き出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "text": "導きだす",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みちびきだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to draw (conclusion)",
+                "type": null
+              },
+              {
+                "text": "to deduce",
+                "type": null
+              },
+              {
+                "text": "to derive",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "依据线索推导出"
+    },
+    {
+      "id": "vn2ca015",
+      "word": "編み出す",
+      "reading": "あみだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1511910,
+        "spellings": [
+          {
+            "text": "編み出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf42"
+            ]
+          },
+          {
+            "text": "あみ出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "編みだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "編出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "編だす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あみだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf42"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to think up",
+                "type": null
+              },
+              {
+                "text": "to think out",
+                "type": null
+              },
+              {
+                "text": "to work out",
+                "type": null
+              },
+              {
+                "text": "to come up with",
+                "type": null
+              },
+              {
+                "text": "to devise",
+                "type": null
+              },
+              {
+                "text": "to invent",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to knit (a pattern into a sweater, etc.)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to start knitting",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "想方设法创出新方法"
+    },
+    {
+      "id": "vn2ca016",
+      "word": "映し出す",
+      "reading": "うつしだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1607990,
+        "spellings": [
+          {
+            "text": "映し出す",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          },
+          {
+            "text": "写し出す",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "映しだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "写しだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "うつし出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うつしだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "esp. 映し出す"
+            ],
+            "glosses": [
+              {
+                "text": "to project",
+                "type": null
+              },
+              {
+                "text": "to show (on a screen)",
+                "type": null
+              },
+              {
+                "text": "to reflect (of a mirror, lake, etc.)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "esp. 写し出す"
+            ],
+            "glosses": [
+              {
+                "text": "to portray",
+                "type": null
+              },
+              {
+                "text": "to depict",
+                "type": null
+              },
+              {
+                "text": "to describe",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "esp. 映し出す"
+            ],
+            "glosses": [
+              {
+                "text": "to reflect (the times, mood, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "把影像投映出来"
+    },
+    {
+      "id": "vn2ca017",
+      "word": "照らし出す",
+      "reading": "てらしだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2776930,
+        "spellings": [
+          {
+            "text": "照らし出す",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "照らしだす",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "てらしだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to illuminate",
+                "type": null
+              },
+              {
+                "text": "to shine a light on",
+                "type": null
+              },
+              {
+                "text": "to light up",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "照亮，使显现"
+    },
+    {
+      "id": "vn2ca018",
+      "word": "掘り出す",
+      "reading": "ほりだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1246660,
+        "spellings": [
+          {
+            "text": "掘り出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf47"
+            ]
+          },
+          {
+            "text": "掘出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "掘りだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "ほり出す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほりだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf47"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to dig out",
+                "type": null
+              },
+              {
+                "text": "to pick up",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从地下挖出"
+    },
+    {
+      "id": "vn2ca019",
+      "word": "抜き出す",
+      "reading": "ぬきだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1478160,
+        "spellings": [
+          {
+            "text": "抜き出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf42"
+            ]
+          },
+          {
+            "text": "ぬき出す",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぬきだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf42"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to pick out",
+                "type": null
+              },
+              {
+                "text": "to single out",
+                "type": null
+              },
+              {
+                "text": "to select",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to extract",
+                "type": null
+              },
+              {
+                "text": "to draw out",
+                "type": null
+              },
+              {
+                "text": "to pull out",
+                "type": null
+              },
+              {
+                "text": "to distill",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "从整体中抽取，摘出"
+    },
+    {
+      "id": "vn2ca020",
+      "word": "選び出す",
+      "reading": "えらびだす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1392150,
+        "spellings": [
+          {
+            "text": "選び出す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41"
+            ]
+          },
+          {
+            "text": "選びだす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "えらびだす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to select",
+                "type": null
+              },
+              {
+                "text": "to pick out",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从一组当中挑出来"
+    },
+    {
+      "id": "vn2ca021",
+      "word": "飛び上がる",
+      "reading": "とびあがる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1429690,
+        "spellings": [
+          {
+            "text": "飛び上がる",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "跳び上がる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          },
+          {
+            "text": "飛びあがる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "跳びあがる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "飛び上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "とび上がる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "とび上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "飛上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "飛上がる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "跳上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "跳び上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とびあがる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to jump up",
+                "type": null
+              },
+              {
+                "text": "to leap up",
+                "type": null
+              },
+              {
+                "text": "to spring up",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [
+              "飛び上がる"
+            ],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to fly up (into the sky)",
+                "type": null
+              },
+              {
+                "text": "to soar up",
+                "type": null
+              },
+              {
+                "text": "to take off",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [
+              "飛び上がる"
+            ],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to jump ahead",
+                "type": null
+              },
+              {
+                "text": "to skip ahead",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "跳起来"
+    },
+    {
+      "id": "vn2ca022",
+      "word": "舞い上がる",
+      "reading": "まいあがる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1499080,
+        "spellings": [
+          {
+            "text": "舞い上がる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43"
+            ]
+          },
+          {
+            "text": "舞いあがる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "舞上がる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "舞い上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "舞上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まいあがる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to soar",
+                "type": null
+              },
+              {
+                "text": "to fly high",
+                "type": null
+              },
+              {
+                "text": "to be whirled up",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to make merry",
+                "type": null
+              },
+              {
+                "text": "to be ecstatic",
+                "type": null
+              },
+              {
+                "text": "to be in high spirits",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "飘起，飞扬"
+    },
+    {
+      "id": "vn2ca023",
+      "word": "浮かび上がる",
+      "reading": "うかびあがる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1497350,
+        "spellings": [
+          {
+            "text": "浮かび上がる",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          },
+          {
+            "text": "浮かびあがる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "浮び上がる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "浮びあがる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "浮かび上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "浮び上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "うかび上がる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うかびあがる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to rise to the surface",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to come to the front",
+                "type": null
+              },
+              {
+                "text": "to emerge (e.g. from obscurity)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to stand out (e.g. against a dark background)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        3
+      ],
+      "meaning": "浮上来，清楚浮现"
+    },
+    {
+      "id": "vn2ca024",
+      "word": "燃え上がる",
+      "reading": "もえあがる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1469600,
+        "spellings": [
+          {
+            "text": "燃え上がる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf45",
+              "spec2"
+            ]
+          },
+          {
+            "text": "燃えあがる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "もえあがる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf45",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to flare up",
+                "type": null
+              },
+              {
+                "text": "to burst into flames",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "火势腾起，猛烈燃烧"
+    },
+    {
+      "id": "vn2ca025",
+      "word": "膨れ上がる",
+      "reading": "ふくれあがる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1905800,
+        "spellings": [
+          {
+            "text": "膨れ上がる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "脹れ上がる",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "膨れあがる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "脹れあがる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "膨れ上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "脹れ上る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "ふくれ上がる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふくれあがる",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to swell up",
+                "type": null
+              },
+              {
+                "text": "to bulge",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to swell (of a budget, population, etc.)",
+                "type": null
+              },
+              {
+                "text": "to increase significantly",
+                "type": null
+              },
+              {
+                "text": "to balloon",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "鼓胀起来，大幅膨胀"
+    },
+    {
+      "id": "vn2ca026",
+      "word": "抱き上げる",
+      "reading": "だきあげる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1516380,
+        "spellings": [
+          {
+            "text": "抱き上げる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "だきあげる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to hold up in one's arms",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "把人或动物抱起来"
+    },
+    {
+      "id": "vn2ca027",
+      "word": "積み上げる",
+      "reading": "つみあげる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1382940,
+        "spellings": [
+          {
+            "text": "積み上げる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          },
+          {
+            "text": "積上げる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "積みあげる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "つみあげる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to pile up",
+                "type": null
+              },
+              {
+                "text": "to make a heap",
+                "type": null
+              },
+              {
+                "text": "to lay (e.g. bricks)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to acquire (e.g. experience)",
+                "type": null
+              },
+              {
+                "text": "to build (a reputation)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "一层层堆起，逐步积累"
+    },
+    {
+      "id": "vn2ca028",
+      "word": "張り上げる",
+      "reading": "はりあげる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1427860,
+        "spellings": [
+          {
+            "text": "張り上げる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          },
+          {
+            "text": "張りあげる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はりあげる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to raise (one's voice)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "扯开嗓子，提高音量"
+    },
+    {
+      "id": "vn2ca029",
+      "word": "書き上げる",
+      "reading": "かきあげる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1653990,
+        "spellings": [
+          {
+            "text": "書き上げる",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          },
+          {
+            "text": "描き上げる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "書きあげる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かきあげる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to finish writing",
+                "type": null
+              },
+              {
+                "text": "to complete",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to write down (e.g. a list)",
+                "type": null
+              },
+              {
+                "text": "to write out",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "写完，完成稿件"
+    },
+    {
+      "id": "vn2ca030",
+      "word": "築き上げる",
+      "reading": "きずきあげる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1422130,
+        "spellings": [
+          {
+            "text": "築き上げる",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          },
+          {
+            "text": "築きあげる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きずきあげる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to build",
+                "type": null
+              },
+              {
+                "text": "to construct",
+                "type": null
+              },
+              {
+                "text": "to put up",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to build up (a fortune, reputation, enterprise, etc.)",
+                "type": null
+              },
+              {
+                "text": "to establish (a relationship, system, etc.)",
+                "type": null
+              },
+              {
+                "text": "to create",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "逐步建成，建立起来"
+    },
+    {
+      "id": "vn2ca031",
+      "word": "向き合う",
+      "reading": "むきあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1277060,
+        "spellings": [
+          {
+            "text": "向き合う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "text": "向きあう",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "むきあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be opposite",
+                "type": null
+              },
+              {
+                "text": "to face each other",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to confront (an issue)",
+                "type": null
+              },
+              {
+                "text": "to face",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "面对面，正视"
+    },
+    {
+      "id": "vn2ca032",
+      "word": "語り合う",
+      "reading": "かたりあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1270960,
+        "spellings": [
+          {
+            "text": "語り合う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          },
+          {
+            "text": "語りあう",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かたりあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to talk together",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "相互交谈，畅谈"
+    },
+    {
+      "id": "vn2ca033",
+      "word": "助け合う",
+      "reading": "たすけあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1344430,
+        "spellings": [
+          {
+            "text": "助け合う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43",
+              "spec2"
+            ]
+          },
+          {
+            "text": "助けあう",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "たすけ合う",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "たすけあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to help each other",
+                "type": null
+              },
+              {
+                "text": "to cooperate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "互相帮助"
+    },
+    {
+      "id": "vn2ca034",
+      "word": "分け合う",
+      "reading": "わけあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1503020,
+        "spellings": [
+          {
+            "text": "分け合う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf45"
+            ]
+          },
+          {
+            "text": "分けあう",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "わけ合う",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "わけあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf45"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to share",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "分着享用，共同分担"
+    },
+    {
+      "id": "vn2ca035",
+      "word": "出し合う",
+      "reading": "だしあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1338020,
+        "spellings": [
+          {
+            "text": "出し合う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "だしあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to contribute jointly",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "各自拿出，共同凑集"
+    },
+    {
+      "id": "vn2ca036",
+      "word": "抱き合う",
+      "reading": "だきあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1516350,
+        "spellings": [
+          {
+            "text": "抱き合う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf32",
+              "spec2"
+            ]
+          },
+          {
+            "text": "抱きあう",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "だき合う",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "抱合う",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "だきあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf32",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to embrace each other",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "互相拥抱"
+    },
+    {
+      "id": "vn2ca037",
+      "word": "触れ合う",
+      "reading": "ふれあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1358010,
+        "spellings": [
+          {
+            "text": "触れ合う",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf43"
+            ]
+          },
+          {
+            "text": "触れあう",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふれあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to come into contact with",
+                "type": null
+              },
+              {
+                "text": "to touch (each other)",
+                "type": null
+              },
+              {
+                "text": "to have a brush with",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "相互接触，亲近交流"
+    },
+    {
+      "id": "vn2ca038",
+      "word": "絡み合う",
+      "reading": "からみあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1548500,
+        "spellings": [
+          {
+            "text": "絡み合う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39",
+              "spec2"
+            ]
+          },
+          {
+            "text": "絡みあう",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "からみ合う",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "からみあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to intertwine",
+                "type": null
+              },
+              {
+                "text": "to become entangled",
+                "type": null
+              },
+              {
+                "text": "to get tangled (together)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to become intertwined (of matters, interests, etc.)",
+                "type": null
+              },
+              {
+                "text": "to become connected",
+                "type": null
+              },
+              {
+                "text": "to become linked",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "相互缠绕，交织"
+    },
+    {
+      "id": "vn2ca039",
+      "word": "重なり合う",
+      "reading": "かさなりあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1335790,
+        "spellings": [
+          {
+            "text": "重なり合う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          },
+          {
+            "text": "重なりあう",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かさなりあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to lie on top of each other",
+                "type": null
+              },
+              {
+                "text": "to overlap",
+                "type": null
+              },
+              {
+                "text": "to pile up",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "彼此重叠"
+    },
+    {
+      "id": "vn2ca040",
+      "word": "噛み合う",
+      "reading": "かみあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1209150,
+        "spellings": [
+          {
+            "text": "噛み合う",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "かみ合う",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "噛みあう",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "噛合う",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "嚙み合う",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "嚙みあう",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かみあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to mesh (of gears, cogs, etc.)",
+                "type": null
+              },
+              {
+                "text": "to engage with each other",
+                "type": null
+              },
+              {
+                "text": "to meet (of teeth)",
+                "type": null
+              },
+              {
+                "text": "to occlude",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to bite each other",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "usu. in the negative"
+            ],
+            "glosses": [
+              {
+                "text": "to be on the same wavelength",
+                "type": null
+              },
+              {
+                "text": "to mesh",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        3
+      ],
+      "meaning": "互相合拍，对得上"
+    },
+    {
+      "id": "vn2ca041",
+      "word": "歩き回る",
+      "reading": "あるきまわる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1514310,
+        "spellings": [
+          {
+            "text": "歩き回る",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          },
+          {
+            "text": "歩きまわる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "歩き廻る",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あるきまわる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to walk about",
+                "type": null
+              },
+              {
+                "text": "to walk around",
+                "type": null
+              },
+              {
+                "text": "to walk to and fro",
+                "type": null
+              },
+              {
+                "text": "to pace around",
+                "type": null
+              },
+              {
+                "text": "to wander",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "到处走动"
+    },
+    {
+      "id": "vn2ca042",
+      "word": "走り回る",
+      "reading": "はしりまわる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1402430,
+        "spellings": [
+          {
+            "text": "走り回る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33",
+              "spec2"
+            ]
+          },
+          {
+            "text": "走り廻る",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "走りまわる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はしりまわる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to run around",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "跑来跑去"
+    },
+    {
+      "id": "vn2ca043",
+      "word": "飛び回る",
+      "reading": "とびまわる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1485270,
+        "spellings": [
+          {
+            "text": "飛び回る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "text": "跳び回る",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "飛びまわる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "跳びまわる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "飛回る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "跳回る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とびまわる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to fly about",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "esp. 跳び回る"
+            ],
+            "glosses": [
+              {
+                "text": "to jump about",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to bustle about",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "四处飞来飞去"
+    },
+    {
+      "id": "vn2ca044",
+      "word": "逃げ回る",
+      "reading": "にげまわる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1450360,
+        "spellings": [
+          {
+            "text": "逃げ回る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36"
+            ]
+          },
+          {
+            "text": "逃げまわる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "逃回る",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にげまわる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to run around trying to escape",
+                "type": null
+              },
+              {
+                "text": "to run from place to place",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "四处逃窜，东躲西藏"
+    },
+    {
+      "id": "vn2ca045",
+      "word": "出回る",
+      "reading": "でまわる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1338420,
+        "spellings": [
+          {
+            "text": "出回る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf47"
+            ]
+          },
+          {
+            "text": "出廻る",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "出まわる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "でまわる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf47"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to appear on the market",
+                "type": null
+              },
+              {
+                "text": "to be in season (e.g. of fruit)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to circulate widely",
+                "type": null
+              },
+              {
+                "text": "to make the rounds",
+                "type": null
+              },
+              {
+                "text": "to go around",
+                "type": null
+              },
+              {
+                "text": "to float around",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "在市面供应，广为流传"
+    },
+    {
+      "id": "vn2ca046",
+      "word": "切り取る",
+      "reading": "きりとる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1384260,
+        "spellings": [
+          {
+            "text": "切り取る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36"
+            ]
+          },
+          {
+            "text": "切りとる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "切取る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きりとる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to cut off",
+                "type": null
+              },
+              {
+                "text": "to excise",
+                "type": null
+              },
+              {
+                "text": "to tear off",
+                "type": null
+              },
+              {
+                "text": "to cut out",
+                "type": null
+              },
+              {
+                "text": "to whittle down",
+                "type": null
+              },
+              {
+                "text": "to tear out",
+                "type": null
+              },
+              {
+                "text": "to cut down",
+                "type": null
+              },
+              {
+                "text": "to amputate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "剪下，切取"
+    },
+    {
+      "id": "vn2ca047",
+      "word": "拭き取る",
+      "reading": "ふきとる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1357230,
+        "spellings": [
+          {
+            "text": "拭き取る",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "ふき取る",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふきとる",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to wipe off",
+                "type": null
+              },
+              {
+                "text": "to wipe up",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "擦掉，抹去"
+    },
+    {
+      "id": "vn2ca048",
+      "word": "吸い取る",
+      "reading": "すいとる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1228240,
+        "spellings": [
+          {
+            "text": "吸い取る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf44"
+            ]
+          },
+          {
+            "text": "吸取る",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "吸いとる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すいとる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf44"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to suck up",
+                "type": null
+              },
+              {
+                "text": "to absorb",
+                "type": null
+              },
+              {
+                "text": "to squeeze (money)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "吸取，吸干"
+    },
+    {
+      "id": "vn2ca049",
+      "word": "奪い取る",
+      "reading": "うばいとる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1416320,
+        "spellings": [
+          {
+            "text": "奪い取る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf37"
+            ]
+          },
+          {
+            "text": "奪いとる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うばいとる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf37"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to plunder",
+                "type": null
+              },
+              {
+                "text": "to grab",
+                "type": null
+              },
+              {
+                "text": "to snatch",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "强行夺走"
+    },
+    {
+      "id": "vn2ca050",
+      "word": "勝ち取る",
+      "reading": "かちとる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1654530,
+        "spellings": [
+          {
+            "text": "勝ち取る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "text": "勝ちとる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かちとる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to win",
+                "type": null
+              },
+              {
+                "text": "to achieve",
+                "type": null
+              },
+              {
+                "text": "to gain",
+                "type": null
+              },
+              {
+                "text": "to obtain",
+                "type": null
+              },
+              {
+                "text": "to secure",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "努力争取到，赢得"
+    },
+    {
+      "id": "vn2ca051",
+      "word": "語り掛ける",
+      "reading": "かたりかける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2010900,
+        "spellings": [
+          {
+            "text": "語りかける",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "語り掛ける",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かたりかける",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to make a speech",
+                "type": null
+              },
+              {
+                "text": "to address",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "向人诉说，对人说话"
+    },
+    {
+      "id": "vn2ca052",
+      "word": "問い掛ける",
+      "reading": "といかける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1535940,
+        "spellings": [
+          {
+            "text": "問いかける",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "問い掛ける",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          },
+          {
+            "text": "問掛ける",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "といかける",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf33"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to ask a question",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to begin to ask a question",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "向对方发问"
+    },
+    {
+      "id": "vn2ca053",
+      "word": "笑い掛ける",
+      "reading": "わらいかける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2011400,
+        "spellings": [
+          {
+            "text": "笑いかける",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "笑い掛ける",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "わらいかける",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to smile (at)",
+                "type": null
+              },
+              {
+                "text": "to grin (at)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "朝某人微笑"
+    },
+    {
+      "id": "vn2ca054",
+      "word": "持ち掛ける",
+      "reading": "もちかける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1315530,
+        "spellings": [
+          {
+            "text": "持ちかける",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "持ち掛ける",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf29"
+            ]
+          },
+          {
+            "text": "持掛ける",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "もちかける",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf29"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to offer (a suggestion, etc.)",
+                "type": null
+              },
+              {
+                "text": "to propose (an idea, etc.)",
+                "type": null
+              },
+              {
+                "text": "to approach with (a proposal, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "主动提出商量"
+    },
+    {
+      "id": "vn2ca055",
+      "word": "働き掛ける",
+      "reading": "はたらきかける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1451060,
+        "spellings": [
+          {
+            "text": "働きかける",
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          },
+          {
+            "text": "働き掛ける",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はたらきかける",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19",
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to work on (someone)",
+                "type": null
+              },
+              {
+                "text": "to appeal to",
+                "type": null
+              },
+              {
+                "text": "to make approaches to",
+                "type": null
+              },
+              {
+                "text": "to pressure",
+                "type": null
+              },
+              {
+                "text": "to exert influence on",
+                "type": null
+              },
+              {
+                "text": "to seek action from",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to begin to work",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "游说，促使对方行动"
+    },
+    {
+      "id": "vn2ca056",
+      "word": "断ち切る",
+      "reading": "たちきる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1419550,
+        "spellings": [
+          {
+            "text": "断ち切る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          },
+          {
+            "text": "裁ち切る",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "截ち切る",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "断切る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "断ちきる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "絶ち切る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "絶ちきる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "たち切る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "たちきる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to cut (cloth, paper, etc.)",
+                "type": null
+              },
+              {
+                "text": "to cut off",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [
+              "断ち切る"
+            ],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to sever (ties)",
+                "type": null
+              },
+              {
+                "text": "to break off (relations)",
+                "type": null
+              },
+              {
+                "text": "to give up (an attachment, habit, etc.)",
+                "type": null
+              },
+              {
+                "text": "to stop (e.g. a vicious cycle)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [
+              "断ち切る"
+            ],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to cut off (a supply route, enemy's retreat, etc.)",
+                "type": null
+              },
+              {
+                "text": "to block",
+                "type": null
+              },
+              {
+                "text": "to break up (e.g. an intelligence network)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "彻底切断，断绝"
+    },
+    {
+      "id": "vn2ca057",
+      "word": "振り切る",
+      "reading": "ふりきる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1361250,
+        "spellings": [
+          {
+            "text": "振り切る",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          },
+          {
+            "text": "振切る",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "振りきる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "ふり切る",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふりきる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to shake off",
+                "type": null
+              },
+              {
+                "text": "to shake free from",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to swing completely (bat, club, etc.)",
+                "type": null
+              },
+              {
+                "text": "to take a full swing",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to break off from (pursuer)",
+                "type": null
+              },
+              {
+                "text": "to pull away",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to reject (request)",
+                "type": null
+              },
+              {
+                "text": "to ignore",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        3
+      ],
+      "meaning": "用力甩开，摆脱"
+    },
+    {
+      "id": "vn2ca058",
+      "word": "乗り切る",
+      "reading": "のりきる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1354970,
+        "spellings": [
+          {
+            "text": "乗り切る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec1"
+            ]
+          },
+          {
+            "text": "乗りきる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "のりきる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to weather (a storm, rough seas)",
+                "type": null
+              },
+              {
+                "text": "to ride across",
+                "type": null
+              },
+              {
+                "text": "to sail across",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to get through (adversity)",
+                "type": null
+              },
+              {
+                "text": "to weather",
+                "type": null
+              },
+              {
+                "text": "to get over",
+                "type": null
+              },
+              {
+                "text": "to tide over",
+                "type": null
+              },
+              {
+                "text": "to overcome",
+                "type": null
+              },
+              {
+                "text": "to survive",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to load completely (e.g. books on a shelf, people or luggage in a car)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "渡过难关"
+    },
+    {
+      "id": "vn2ca059",
+      "word": "踏み切る",
+      "reading": "ふみきる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1450190,
+        "spellings": [
+          {
+            "text": "踏み切る",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf38"
+            ]
+          },
+          {
+            "text": "踏切る",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふみきる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf38"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to take off",
+                "type": null
+              },
+              {
+                "text": "to jump",
+                "type": null
+              },
+              {
+                "text": "to leap",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to take the plunge",
+                "type": null
+              },
+              {
+                "text": "to decide",
+                "type": null
+              },
+              {
+                "text": "to embark on",
+                "type": null
+              },
+              {
+                "text": "to venture into",
+                "type": null
+              },
+              {
+                "text": "to launch out into",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "sumo"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to step out of the ring",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "下决心采取行动"
+    },
+    {
+      "id": "vn2ca060",
+      "word": "割り切る",
+      "reading": "わりきる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1207820,
+        "spellings": [
+          {
+            "text": "割り切る",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf40"
+            ]
+          },
+          {
+            "text": "割切る",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "わりきる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf40"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to find a clear solution",
+                "type": null
+              },
+              {
+                "text": "to come to a clean decision",
+                "type": null
+              },
+              {
+                "text": "to give a clear explanation",
+                "type": null
+              },
+              {
+                "text": "to reason out",
+                "type": null
+              },
+              {
+                "text": "to conclude",
+                "type": null
+              },
+              {
+                "text": "to be pragmatic",
+                "type": null
+              },
+              {
+                "text": "to be practical",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to divide exactly (without remainder)",
+                "type": null
+              },
+              {
+                "text": "to divide evenly",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "想开，作出明确取舍"
+    }
+  ]
+}
