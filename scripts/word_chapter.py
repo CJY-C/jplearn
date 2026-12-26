@@ -18,22 +18,30 @@ def digest(data):
 
 
 def verify_words(items, facts, old, *, prefix, count, allowed_misc):
+    for word, fact in zip(items, facts):
+        ref = fact['reference']
+        assert word['level'] == ref['level'] == 'N2'
+        assert ref['jmdict_id'] == word['jmdictEntryID']
+        assert word['text'] == ref['word']
+        assert word['reading'] == kana(ref['reading']) and word['romaji'] == ref['romaji']
+    verify_dictionary(items, facts, old, prefix=prefix, count=count, allowed_misc=allowed_misc)
+
+
+def verify_dictionary(items, facts, old, *, prefix, count, allowed_misc):
     assert len(items) == len(facts) == count
     seen = {i.get('jmdictEntryID') for i in old}
     forms = {i['text'] for i in old if i['kind'] == 'word'}
     for i, (word, fact) in enumerate(zip(items, facts), 1):
-        entry, ref = fact['dictionaryEntry'], fact['reference']
+        entry = fact['dictionaryEntry']
         assert word['id'] == fact['id'] == f'{prefix}{i:03}'
-        assert word['level'] == ref['level'] == 'N2'
-        assert word['jmdictEntryID'] == ref['jmdict_id'] == entry['entryID']
+        assert word['jmdictEntryID'] == entry['entryID']
         assert not word.get('lexemeID') and entry['entryID'] not in seen
         seen.add(entry['entryID'])
         spellings = {s['text'] for s in entry['spellings'] if not s['information']}
         written = spellings | {r['reading'] for r in entry['readings']}
-        assert word['text'] == ref['word'] and word['text'] in written
+        assert word['text'] in written
         assert written.isdisjoint(forms)
         forms.update(written)
-        assert word['reading'] == kana(ref['reading']) and word['romaji'] == ref['romaji']
         assert word['meaning'] == fact['meaning']
         senses = [s for s in entry['senses'] if s['ordinal'] in fact['selectedSenses']]
         assert senses and len(senses) == len(fact['selectedSenses'])
@@ -68,22 +76,10 @@ def verify_examples(batch, pack, *, count, lesson_count, suffixes=None):
 
 
 def check_primary(directory, facts_path, batches):
-    from check_n2_body import primary_entry
     facts = json.loads(facts_path.read_bytes())
-    xml = directory / 'JMdict_e-current.gz'
+    verify_primary_dictionary(directory, facts)
     archive = directory / 'openjlpt.tar.gz'
-    assert digest(xml.read_bytes()) == facts['dictionary']['gzipSHA256']
     assert digest(archive.read_bytes()) == facts['referenceArchiveSHA256']
-    entries = {str(f['dictionaryEntry']['entryID']): f['dictionaryEntry'] for f in facts['entries']}
-    with gzip.open(xml, 'rb') as stream:
-        for _, node in ET.iterparse(stream):
-            if node.tag != 'entry':
-                continue
-            seq = node.findtext('ent_seq')
-            if seq in entries:
-                assert primary_entry(node) == entries.pop(seq)
-            node.clear()
-    assert not entries
     with tarfile.open(archive) as tar:
         rows = {r['id']: r for r in json.load(tar.extractfile(facts['referenceArchiveMember']))}
     examples = set()
@@ -97,3 +93,19 @@ def check_primary(directory, facts_path, batches):
         for sentence in batch['sentences']:
             assert text(sentence) not in examples and protected.isdisjoint(fragments(text(sentence))), sentence['id']
     return dict(verifiedFamilies=len(facts['entries']), referenceExamples=len(examples))
+
+
+def verify_primary_dictionary(directory, facts):
+    from check_n2_body import primary_entry
+    xml = directory / 'JMdict_e-current.gz'
+    assert digest(xml.read_bytes()) == facts['dictionary']['gzipSHA256']
+    entries = {str(f['dictionaryEntry']['entryID']): f['dictionaryEntry'] for f in facts['entries']}
+    with gzip.open(xml, 'rb') as stream:
+        for _, node in ET.iterparse(stream):
+            if node.tag != 'entry':
+                continue
+            seq = node.findtext('ent_seq')
+            if seq in entries:
+                assert primary_entry(node) == entries.pop(seq)
+            node.clear()
+    assert not entries

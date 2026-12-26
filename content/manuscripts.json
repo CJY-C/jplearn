@@ -760,6 +760,11 @@
       "kind": "word",
       "source": "n2-commerce-and-work.tsv",
       "batch": "152-n2-commerce-and-work.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-scene-and-motion.tsv",
+      "batch": "153-n2-scene-and-motion.json"
     }
   ],
   "vocabularySnapshots": [
@@ -810,6 +815,10 @@
     {
       "throughSource": "n2-roles-readings.tsv",
       "wordSourcesThrough": "n2-school-and-arts.tsv"
+    },
+    {
+      "throughSource": "n2-commerce-and-work.tsv",
+      "wordSourcesThrough": "n2-commerce-and-work.tsv"
     }
   ]
 }
