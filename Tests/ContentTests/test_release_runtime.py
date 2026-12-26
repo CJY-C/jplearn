@@ -21,6 +21,17 @@ class ReleaseRuntimeTests(unittest.TestCase):
                 with self.assertRaisesRegex(AssertionError, 'Release runtime changed'):
                     release.course_source(path)
 
+    def test_tablet_sources_and_project_are_checked_before_projecting_course_history(self):
+        project = release.release_source('project.yml')
+        self.assertIn(b'UISupportedInterfaceOrientations~ipad:', project)
+        self.assertIn(b'UIInterfaceOrientationPortraitUpsideDown', project)
+        self.assertIn(b'TARGETED_DEVICE_FAMILY: "1,2"', project)
+        for path in ['project.yml', 'App/Views/SessionView.swift', 'App/Views/StudyStyle.swift']:
+            old = release.original(release.READING_FIX, path)
+            with self.subTest(path=path), patch.object(Path, 'read_bytes', return_value=old):
+                with self.assertRaisesRegex(AssertionError, 'Release runtime changed'):
+                    release.course_source(path)
+
     def test_old_build_or_missing_hotfix_cannot_pass_as_course_checkpoint(self):
         for path in ('Version.xcconfig', 'App/Views/SessionView.swift',
                      'Sources/LearningCore/QuestionAnnotations.swift'):

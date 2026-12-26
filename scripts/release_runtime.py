@@ -8,6 +8,13 @@ COURSE = 'de1fb2f10853337dc734f43f0ae4ea30a8658626'
 RUNTIME = '402aed7944cf73146ade54751bf4fea06c840144'
 READING_FIX = '032d4685f630dfe6d009ef1903ea9a479798732f'
 UPDATED = {'App/Views/SessionView.swift', 'App/Views/TextControls.swift', 'Tests/JPLearnUITests/SmallScreenTests.swift'}
+TABLET = 'aa17f135839b7947275d070c6bd90ec9927d614b'
+TABLET_FILES = {
+    'project.yml', 'App/Views/SessionView.swift', 'App/Views/StudyStyle.swift',
+    'App/Views/CourseViews.swift', 'App/Views/StatisticsView.swift', 'App/Views/LibraryView.swift',
+    'App/Views/StudyWindowLayout.swift', 'Tests/JPLearnAppTests/StudyWindowLayoutTests.swift',
+    'Tests/JPLearnUITests/TabletLayoutTests.swift',
+}
 VERSION = b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 42\n'
 
 
@@ -19,6 +26,8 @@ def original(commit, path):
 def release_source(path):
     if path == 'Version.xcconfig':
         return VERSION
+    if path in TABLET_FILES:
+        return original(TABLET, path)
     return original(READING_FIX if path in UPDATED else RUNTIME, path)
 
 
@@ -30,7 +39,7 @@ def course_source(path):
 
 
 def check_runtime():
-    paths = subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', RUNTIME,
+    paths = subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', TABLET,
                                      'App', 'Sources', 'Tests/JPLearnAppTests', 'Tests/JPLearnUITests'],
                                     cwd=ROOT, text=True).splitlines()
     swift = {p for p in paths if p.endswith('.swift')}
