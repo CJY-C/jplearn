@@ -4,6 +4,7 @@ import json
 import re
 import subprocess
 
+import check_n2_commerce as commerce
 from build_content import COLLECTIONS, ROOT, validate
 from compile_grammar import compile_manuscript as compile_grammar
 from compile_readings import compile_manuscript as compile_readings
@@ -137,10 +138,12 @@ def expected():
 
 def check_prior_changes(resource=None):
     runtime, files = expected()
-    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    commerce.check_prior_changes(resource=resource)
+    actual = commerce.previous(RESOURCE)
     assert actual == runtime, 'Roles, School chapter or prior course differs from reconstruction'
     for path, data in files.items():
-        assert (ROOT / path).read_bytes() == data, ('Historical content changed', path)
+        actual = commerce.previous(path) if path in (MANIFEST, LEGACY) else (ROOT / path).read_bytes()
+        assert actual == data, ('Historical content changed', path)
     return dict(knowledgePoints=12, contexts=72, lessons=12, practice=7, assessments=2,
                 previousAssessments=94, runtimeSHA256=digest(runtime))
 

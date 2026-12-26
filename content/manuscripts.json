@@ -755,6 +755,11 @@
       "kind": "reading",
       "source": "n2-roles-readings.tsv",
       "batch": "151-n2-roles-readings.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-commerce-and-work.tsv",
+      "batch": "152-n2-commerce-and-work.json"
     }
   ],
   "vocabularySnapshots": [
@@ -801,6 +806,10 @@
     {
       "throughSource": "n2-journey-readings.tsv",
       "wordSourcesThrough": "n2-journeys-and-directions.tsv"
+    },
+    {
+      "throughSource": "n2-roles-readings.tsv",
+      "wordSourcesThrough": "n2-school-and-arts.tsv"
     }
   ]
 }

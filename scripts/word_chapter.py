@@ -49,12 +49,13 @@ def verify_words(items, facts, old, *, prefix, count, allowed_misc):
                 assert not sense['dialect'] and set(sense['misc']) <= allowed_misc
 
 
-def verify_examples(batch, pack, *, count, lesson_count):
+def verify_examples(batch, pack, *, count, lesson_count, suffixes=None):
     assert [len(batch[k]) for k in ['items', 'sentences', 'exercises', 'lessons']] == [count, 2 * count, count, lesson_count]
     examples = {s['id']: s for s in batch['sentences']}
     old = {s['id']: s for s in pack['sentences']}
     bodies = set(map(text, examples.values()))
     assert len(bodies) == count * 2 and bodies.isdisjoint(map(text, old.values()))
+    unlinked = []
     for item, question in zip(batch['items'], batch['exercises']):
         first, second = item['exampleSentenceIDs']
         assert question['sentenceID'] == second and question['targetID'] == item['id']
@@ -62,7 +63,8 @@ def verify_examples(batch, pack, *, count, lesson_count):
         for sid in (first, second):
             parts = examples[sid]['segments']
             assert sum(p['itemID'] == item['id'] for p in parts) == 1
-            assert all(p['itemID'] for p in parts if p['reading'])
+            unlinked.extend((sid, p['text'], p['reading']) for p in parts if p['reading'] and not p['itemID'])
+    assert unlinked == (suffixes or []), ('Unexpected unlinked annotations', unlinked)
 
 
 def check_primary(directory, facts_path, batches):
