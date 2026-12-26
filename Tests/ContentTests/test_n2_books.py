@@ -162,3 +162,37 @@ class ReadingVocabularyTests(unittest.TestCase):
                 links = [(s['text'], s['reading']) for s in examples[sid] if s['itemID'] == item['id']]
                 self.assertEqual(len(links), 1)
                 self.assertIn(links[0], forms, sid)
+
+    def test_media_readings_match_full_katakana_targets_in_both_examples(self):
+        from word_links import kana
+
+        batch = json.loads((ROOT / books.MEDIA.batch).read_bytes())
+        sentences = {s['id']: s['segments'] for s in batch['sentences']}
+        self.assertEqual(len(batch['items']), 100)
+        for word in batch['items']:
+            self.assertRegex(word['text'], r'^[ァ-ヺー]+$')
+            self.assertEqual(word['reading'], kana(word['text']))
+            for sid in word['exampleSentenceIDs']:
+                katakana = [p for p in sentences[sid] if any('ァ' <= c <= 'ヺ' for c in p['text'])]
+                for part in katakana:
+                    self.assertEqual(part['reading'], kana(part['text']), sid)
+                    self.assertTrue(part['itemID'], sid)
+                targets = [p for p in katakana if p['itemID'] == word['id']]
+                self.assertEqual([(p['text'], p['reading']) for p in targets],
+                                 [(word['text'], word['reading'])], sid)
+        bread = next(p for p in sentences['svn2mm075a'] if p['text'] == 'パン')
+        self.assertEqual((bread['itemID'], bread['reading']), ('v0227', 'ぱん'))
+
+    def test_media_examples_do_not_swap_readings_for_events_or_motion(self):
+        batch = json.loads((ROOT / books.MEDIA.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        for left, right, form in [('016a', '018a', '開'), ('067a', '096b', '降'),
+                                  ('004b', '078a', '描'), ('054a', '093b', '話')]:
+            a, b = (next(p for p in examples['svn2mm' + suffix] if p['text'] == form)
+                    for suffix in (left, right))
+            self.assertNotEqual(a['itemID'], b['itemID'])
+            original = a['reading']
+            a['reading'] = b['reading']
+            with self.subTest(form=form), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.MEDIA, batch, self.previous)
+            a['reading'] = original
