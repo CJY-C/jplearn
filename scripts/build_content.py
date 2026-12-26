@@ -160,15 +160,30 @@ def report(pack):
             "independentlyReviewed": sum(i["status"] == "reviewed" for i in pack["items"])}
 
 
+def encode_resource(pack):
+    """Keep one JSON record per line in the app bundle, without changing the source batches."""
+    def compact(value):
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+
+    fields = []
+    for key, value in pack.items():
+        if isinstance(value, list) and value:
+            body = "[\n" + ",\n".join(compact(record) for record in value) + "\n]"
+        else:
+            body = compact(value)
+        fields.append(compact(key) + ":" + body)
+    return ("{\n" + ",\n".join(fields) + "\n}\n").encode("utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     pack = make_pack()
-    output = json.dumps(pack, ensure_ascii=False, indent=2) + "\n"
+    output = encode_resource(pack)
     if args.check:
-        if not OUTPUT.exists() or OUTPUT.read_text() != output: raise SystemExit("Generated course is stale; run python3 scripts/build_content.py")
-    else: OUTPUT.write_text(output)
+        if not OUTPUT.exists() or OUTPUT.read_bytes() != output: raise SystemExit("Generated course is stale; run python3 scripts/build_content.py")
+    else: OUTPUT.write_bytes(output)
     print(json.dumps(report(pack), ensure_ascii=False))
 
 

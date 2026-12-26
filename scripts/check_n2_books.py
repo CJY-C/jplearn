@@ -10,7 +10,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-from build_content import COLLECTIONS, ROOT, validate
+from build_content import COLLECTIONS, ROOT, encode_resource, validate
 from compile_words import compile_manuscript
 from reading_isolation import check_isolation
 from word_chapter import digest, encoded, verify_dictionary, verify_examples, verify_primary_books
@@ -162,7 +162,7 @@ def reconstruct(fingerprints):
         manifest['vocabularySnapshots'].append(dict(throughSource=prior['source'], wordSourcesThrough=prior['source']))
         manifest['entries'].append(dict(kind='word', source=chapter.source.name, batch=Path(chapter.batch).name))
     validate(pack)
-    runtime = encoded(pack)
+    runtime = encode_resource(pack)
     legacy = json.loads(previous(LEGACY))
     legacy['runtimeResourceSHA256'] = digest(runtime)
     files.update({MANIFEST: encoded(manifest), LEGACY: encoded(legacy)})

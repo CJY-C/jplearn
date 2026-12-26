@@ -263,8 +263,8 @@ def check_prior_changes(current=None):
     actual = current if current is not None else json.loads((ROOT / RESOURCE).read_text())
     if (ROOT / 'content/source-checks/runtime-integration-0.22.json').exists():
         from check_runtime_integration import check_prior_changes as check_runtime
-        encoded = (json.dumps(actual, ensure_ascii=False, indent=2) + '\n').encode()
-        check_runtime(resource=encoded)
+        from build_content import encode_resource
+        check_runtime(resource=encode_resource(actual))
         actual = json.loads(runtime_metadata(RESOURCE))
     expected, batches, combined, summary = source_review()
     assert summary['registered'] is True
