@@ -204,7 +204,7 @@ def check_prior_changes(resource=None, workflow=None):
     assert (workflow if workflow is not None else (ROOT / WORKFLOW).read_bytes()) == previous(WORKFLOW)
     assert json.loads(REVIEW.read_bytes()) == report
     for path, expected in metadata.items():
-        data = house.previous(path) if path in (house.MANIFEST, LEGACY) else (ROOT / path).read_bytes()
+        data = house.previous(path) if path in (house.MANIFEST, LEGACY, 'content/catalog.json') else (ROOT / path).read_bytes()
         assert json.loads(data) == expected, ('Historical content changed', path)
     for path, expected in batches.items():
         assert (ROOT / path).read_bytes() == expected, path

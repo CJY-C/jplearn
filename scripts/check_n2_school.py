@@ -5,6 +5,7 @@ from pathlib import Path
 import subprocess
 import sys
 
+import check_n2_roles as roles
 from build_content import COLLECTIONS, ROOT, validate
 from compile_words import compile_manuscript
 from reading_isolation import check_isolation
@@ -73,10 +74,12 @@ def expected():
 
 def check_prior_changes(resource=None):
     runtime, files = expected()
-    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    roles.check_prior_changes(resource=resource)
+    actual = roles.previous(RESOURCE)
     assert actual == runtime, 'School chapter or prior course differs from reconstruction'
     for path, data in files.items():
-        assert (ROOT / path).read_bytes() == data, ('Historical content changed', path)
+        actual = roles.previous(path) if path in (MANIFEST, LEGACY) else (ROOT / path).read_bytes()
+        assert actual == data, ('Historical content changed', path)
     return dict(newRoots=40, contexts=80, lessons=8, previousAssessments=94, runtimeSHA256=digest(runtime))
 
 

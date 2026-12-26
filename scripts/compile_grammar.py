@@ -3,7 +3,8 @@
 
 H: optional explicit course level (legacy manuscripts default to N5).
 G: id, title, reading, romaji, meaning, rule, prerequisites, reference patterns.
-   An optional final field links a practice passage to the unit.
+   Use "-" for an independently sourced reading skill with a B record and no
+   OpenJLPT mapping. An optional final field links a practice passage to the unit.
 C: target id, stable context key, ruby text, translation, prompt, answer,
    two distractors, explanation. TSV fields never contain literal tabs/newlines.
 B: target id, additional reference source id, precise reference locator.
@@ -41,7 +42,7 @@ def compile_manuscript(path, pack):
                 assert gid not in groups, f"duplicate grammar: {gid}"
                 groups[gid] = dict(id=gid, title=title, reading=reading, romaji=romaji,
                     meaning=meaning, rule=rule, required=required.split(",") if required else [],
-                    patterns=patterns.split(","), passageID=fields[9] if len(fields) == 10 else None)
+                    patterns=[] if patterns == "-" else patterns.split(","), passageID=fields[9] if len(fields) == 10 else None)
             elif fields[0] == "C":
                 _, gid, key, markup, translation, prompt, answer, wrong1, wrong2, note = fields
                 assert (gid, key) not in contexts, f"duplicate context: {gid}/{key}"
@@ -66,8 +67,14 @@ def compile_manuscript(path, pack):
         examples = [(key, value) for (target, key), value in contexts.items() if target == gid]
         assert len(examples) >= 6, gid
         assert len({v["markup"] for _, v in examples}) == len(examples), gid
-        citations = [dict(sourceID="openjlpt", locator=f"grammar/{level.lower()}: " + ", ".join(group["patterns"]), status="reference"),
-            dict(sourceID="projectopen", locator=f"原创中文规则、例句及题目 {gid}；未独立语言审校", status="original")]
+        citations = []
+        if group["patterns"]:
+            assert "-" not in group["patterns"] and all(group["patterns"]), (gid, "invalid pattern")
+            citations.append(dict(sourceID="openjlpt", locator=f"grammar/{level.lower()}: " + ", ".join(group["patterns"]), status="reference"))
+        else:
+            assert any(c["sourceID"] not in {"openjlpt", "projectopen"} and c["locator"].strip()
+                       for c in bibliography.get(gid, [])), (gid, "reading skill needs an independent reference")
+        citations.append(dict(sourceID="projectopen", locator=f"原创中文规则、例句及题目 {gid}；未独立语言审校", status="original"))
         citations.extend(bibliography.get(gid, []))
         sids, eids = [], []
         for key, context in examples:
