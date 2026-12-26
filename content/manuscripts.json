@@ -790,6 +790,11 @@
       "kind": "word",
       "source": "n2-modern-media.tsv",
       "batch": "158-n2-modern-media.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-kin-and-lifetimes.tsv",
+      "batch": "159-n2-kin-and-lifetimes.json"
     }
   ],
   "vocabularySnapshots": [
@@ -864,6 +869,10 @@
     {
       "throughSource": "n2-compound-actions.tsv",
       "wordSourcesThrough": "n2-compound-actions.tsv"
+    },
+    {
+      "throughSource": "n2-modern-media.tsv",
+      "wordSourcesThrough": "n2-modern-media.tsv"
     }
   ]
 }

@@ -196,3 +196,36 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(form=form), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
                 books.verify_links(books.MEDIA, batch, self.previous)
             a['reading'] = original
+
+    def test_kin_examples_preserve_dictionary_forms_and_their_inflected_readings(self):
+        batch = json.loads((ROOT / books.KIN.batch).read_bytes())
+        stems = {
+            '育む': ('育ん', 'はぐくん'), '生まれ育つ': ('生まれ育', 'うまれそだ'),
+            '年老いる': ('年老い', 'としおい'), '愛し合う': ('愛し合', 'あいしあ'),
+            '寄り添う': ('寄り添', 'よりそ'), '迎え入れる': ('迎え入れ', 'むかえいれ'),
+            '移り住む': ('移り住ん', 'うつりすん'),
+        }
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        observed = set()
+        self.assertEqual(len(batch['items']), 80)
+        for word in batch['items']:
+            full = word['text'], word['reading']
+            for sid in word['exampleSentenceIDs']:
+                links = [(p['text'], p['reading']) for p in examples[sid] if p['itemID'] == word['id']]
+                self.assertEqual(len(links), 1)
+                if links[0] != full:
+                    self.assertEqual(links[0], stems[word['text']], sid)
+                    observed.add(word['text'])
+        self.assertEqual(observed, set(stems))
+
+    def test_kin_identical_written_verbs_cannot_trade_lookup_owners(self):
+        batch = json.loads((ROOT / books.KIN.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        for a, b, surface in [('001a', '035b', '行'), ('074a', '070b', '行'), ('004a', '072b', '残')]:
+            first, second = (next(p for p in examples['svn2kl' + suffix] if p['text'] == surface)
+                             for suffix in (a, b))
+            owner = first['itemID']
+            first['itemID'] = second['itemID']
+            with self.subTest(example=a), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.KIN, batch, self.previous)
+            first['itemID'] = owner

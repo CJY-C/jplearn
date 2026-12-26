@@ -1,0 +1,5699 @@
+{
+  "dictionary": {
+    "date": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36"
+  },
+  "selection": {
+    "source": "NINJAL BCCWJ short-unit frequency list v1.1",
+    "url": "https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html",
+    "archiveSHA256": "06c642e6e4ffdeadd4d76ea7497615992dc913207f8502ee43277a60a64e8183",
+    "registers": [
+      "PB",
+      "LB",
+      "OB"
+    ],
+    "minRegisters": 2,
+    "maxRank": 20000,
+    "levelBasis": "project reading sequence"
+  },
+  "entries": [
+    {
+      "id": "vn2kl001",
+      "word": "身内",
+      "reading": "みうち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1365800,
+        "spellings": [
+          {
+            "text": "身内",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          },
+          {
+            "text": "身うち",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みうち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "relatives",
+                "type": null
+              },
+              {
+                "text": "one's family",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "friends",
+                "type": null
+              },
+              {
+                "text": "members of the same organization",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "followers",
+                "type": null
+              },
+              {
+                "text": "henchmen",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one's whole body",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "自家人、亲人"
+    },
+    {
+      "id": "vn2kl002",
+      "word": "親族",
+      "reading": "しんぞく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1365270,
+        "spellings": [
+          {
+            "text": "親族",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しんぞく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "relative",
+                "type": null
+              },
+              {
+                "text": "relation",
+                "type": null
+              },
+              {
+                "text": "kin",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "亲属"
+    },
+    {
+      "id": "vn2kl003",
+      "word": "血縁",
+      "reading": "けつえん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1255170,
+        "spellings": [
+          {
+            "text": "血縁",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "けつえん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          },
+          {
+            "reading": "けちえん",
+            "restrictions": [],
+            "information": [
+              "out-dated or obsolete kana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "blood relationship",
+                "type": null
+              },
+              {
+                "text": "consanguinity",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "blood relative",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "血缘关系"
+    },
+    {
+      "id": "vn2kl004",
+      "word": "一族",
+      "reading": "いちぞく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1164440,
+        "spellings": [
+          {
+            "text": "一族",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いちぞく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "family",
+                "type": null
+              },
+              {
+                "text": "relatives",
+                "type": null
+              },
+              {
+                "text": "dependents",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "household",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "整个家族"
+    },
+    {
+      "id": "vn2kl005",
+      "word": "祖父母",
+      "reading": "そふぼ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1396850,
+        "spellings": [
+          {
+            "text": "祖父母",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そふぼ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "grandparents",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "祖父母、外祖父母"
+    },
+    {
+      "id": "vn2kl006",
+      "word": "母方",
+      "reading": "ははかた",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1515210,
+        "spellings": [
+          {
+            "text": "母方",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ははかた",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "mother's side of family",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "maternal (grandfather, uncle, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "母亲这边的亲属关系"
+    },
+    {
+      "id": "vn2kl007",
+      "word": "一人っ子",
+      "reading": "ひとりっこ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1727720,
+        "spellings": [
+          {
+            "text": "一人っ子",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          },
+          {
+            "text": "ひとりっ子",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "独りっ子",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "一人子",
+            "information": [
+              "irregular okurigana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひとりっこ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(an) only child",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "独生子女"
+    },
+    {
+      "id": "vn2kl008",
+      "word": "一人娘",
+      "reading": "ひとりむすめ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1163870,
+        "spellings": [
+          {
+            "text": "一人娘",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          },
+          {
+            "text": "１人娘",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "ひとり娘",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひとりむすめ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "only daughter",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "唯一的女儿"
+    },
+    {
+      "id": "vn2kl009",
+      "word": "孫娘",
+      "reading": "まごむすめ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1406260,
+        "spellings": [
+          {
+            "text": "孫娘",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26",
+              "spec2"
+            ]
+          },
+          {
+            "text": "孫むすめ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まごむすめ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "granddaughter",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "孙女、外孙女"
+    },
+    {
+      "id": "vn2kl010",
+      "word": "父子",
+      "reading": "ふし",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1497660,
+        "spellings": [
+          {
+            "text": "父子",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふし",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "father and child",
+                "type": null
+              },
+              {
+                "text": "father and son",
+                "type": null
+              },
+              {
+                "text": "father and daughter",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "父亲和孩子"
+    },
+    {
+      "id": "vn2kl011",
+      "word": "妊婦",
+      "reading": "にんぷ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1467370,
+        "spellings": [
+          {
+            "text": "妊婦",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にんぷ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "pregnant woman",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "孕妇"
+    },
+    {
+      "id": "vn2kl012",
+      "word": "生後",
+      "reading": "せいご",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1378950,
+        "spellings": [
+          {
+            "text": "生後",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せいご",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "post-natal",
+                "type": null
+              },
+              {
+                "text": "since birth",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "出生以后"
+    },
+    {
+      "id": "vn2kl013",
+      "word": "乳児",
+      "reading": "にゅうじ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1465150,
+        "spellings": [
+          {
+            "text": "乳児",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にゅうじ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "infant (below 1 year old)",
+                "type": null
+              },
+              {
+                "text": "suckling baby",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "婴儿"
+    },
+    {
+      "id": "vn2kl014",
+      "word": "乳幼児",
+      "reading": "にゅうようじ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1465370,
+        "spellings": [
+          {
+            "text": "乳幼児",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にゅうようじ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "babies and preschool children",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "婴幼儿"
+    },
+    {
+      "id": "vn2kl015",
+      "word": "母乳",
+      "reading": "ぼにゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1515190,
+        "spellings": [
+          {
+            "text": "母乳",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぼにゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "mother's milk",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "母乳"
+    },
+    {
+      "id": "vn2kl016",
+      "word": "子育て",
+      "reading": "こそだて",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1307790,
+        "spellings": [
+          {
+            "text": "子育て",
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こそだて",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "child rearing",
+                "type": null
+              },
+              {
+                "text": "child raising",
+                "type": null
+              },
+              {
+                "text": "raising children",
+                "type": null
+              },
+              {
+                "text": "parenting",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "养育孩子"
+    },
+    {
+      "id": "vn2kl017",
+      "word": "子守り",
+      "reading": "こもり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1307940,
+        "spellings": [
+          {
+            "text": "子守",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41",
+              "spec2"
+            ]
+          },
+          {
+            "text": "子守り",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こもり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "looking after a baby",
+                "type": null
+              },
+              {
+                "text": "taking care of a baby",
+                "type": null
+              },
+              {
+                "text": "babysitting",
+                "type": null
+              },
+              {
+                "text": "babysitter",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "照看小孩"
+    },
+    {
+      "id": "vn2kl018",
+      "word": "養育",
+      "reading": "よういく",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1547100,
+        "spellings": [
+          {
+            "text": "養育",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "よういく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bringing up",
+                "type": null
+              },
+              {
+                "text": "rearing",
+                "type": null
+              },
+              {
+                "text": "upbringing",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "抚养、养育"
+    },
+    {
+      "id": "vn2kl019",
+      "word": "育む",
+      "reading": "はぐくむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1600700,
+        "spellings": [
+          {
+            "text": "育む",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "育くむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はぐくむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to raise",
+                "type": null
+              },
+              {
+                "text": "to bring up",
+                "type": null
+              },
+              {
+                "text": "to rear",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to cultivate",
+                "type": null
+              },
+              {
+                "text": "to foster",
+                "type": null
+              },
+              {
+                "text": "to nurture",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "培育、滋养"
+    },
+    {
+      "id": "vn2kl020",
+      "word": "物心",
+      "reading": "ものごころ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1502610,
+        "spellings": [
+          {
+            "text": "物心",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ものごころ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "awareness of things around one",
+                "type": null
+              },
+              {
+                "text": "ability to understand what is going on around oneself",
+                "type": null
+              },
+              {
+                "text": "judgment",
+                "type": null
+              },
+              {
+                "text": "judgement",
+                "type": null
+              },
+              {
+                "text": "discretion",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "懂事时对周遭的认识"
+    },
+    {
+      "id": "vn2kl021",
+      "word": "生い立ち",
+      "reading": "おいたち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1378470,
+        "spellings": [
+          {
+            "text": "生い立ち",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          },
+          {
+            "text": "生立ち",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "生いたち",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おいたち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "growth",
+                "type": null
+              },
+              {
+                "text": "development",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one's early life",
+                "type": null
+              },
+              {
+                "text": "upbringing",
+                "type": null
+              },
+              {
+                "text": "personal history",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "成长经历、身世"
+    },
+    {
+      "id": "vn2kl022",
+      "word": "生まれ育つ",
+      "reading": "うまれそだつ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2136900,
+        "spellings": [
+          {
+            "text": "生まれ育つ",
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          },
+          {
+            "text": "生れ育つ",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うまれそだつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'tsu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to be born and raised (in)",
+                "type": null
+              },
+              {
+                "text": "to be born and brought up",
+                "type": null
+              },
+              {
+                "text": "to be born and bred",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "出生并长大"
+    },
+    {
+      "id": "vn2kl023",
+      "word": "幼少",
+      "reading": "ようしょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1545220,
+        "spellings": [
+          {
+            "text": "幼少",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ようしょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "infancy",
+                "type": null
+              },
+              {
+                "text": "childhood",
+                "type": null
+              },
+              {
+                "text": "tender age",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "年幼时、幼年"
+    },
+    {
+      "id": "vn2kl024",
+      "word": "幼馴染み",
+      "reading": "おさななじみ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1545120,
+        "spellings": [
+          {
+            "text": "幼なじみ",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          },
+          {
+            "text": "幼馴染",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "幼馴染み",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "幼ななじみ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "幼な馴染み",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おさななじみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          },
+          {
+            "reading": "おさなじみ",
+            "restrictions": [],
+            "information": [
+              "word containing irregular kana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "childhood friend",
+                "type": null
+              },
+              {
+                "text": "friend from infancy",
+                "type": null
+              },
+              {
+                "text": "old playmate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从小一起长大的朋友"
+    },
+    {
+      "id": "vn2kl025",
+      "word": "初恋",
+      "reading": "はつこい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1343080,
+        "spellings": [
+          {
+            "text": "初恋",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          },
+          {
+            "text": "はつ恋",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はつこい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "first love",
+                "type": null
+              },
+              {
+                "text": "puppy love",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "初恋"
+    },
+    {
+      "id": "vn2kl026",
+      "word": "年下",
+      "reading": "としした",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1468230,
+        "spellings": [
+          {
+            "text": "年下",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "としした",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "younger",
+                "type": null
+              },
+              {
+                "text": "junior",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "年龄较小、比某人小"
+    },
+    {
+      "id": "vn2kl027",
+      "word": "年少",
+      "reading": "ねんしょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1468850,
+        "spellings": [
+          {
+            "text": "年少",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ねんしょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'",
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "young",
+                "type": null
+              },
+              {
+                "text": "juvenile",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "child in the first year of kindergarten",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "年纪小、年少"
+    },
+    {
+      "id": "vn2kl028",
+      "word": "中高年",
+      "reading": "ちゅうこうねん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2014020,
+        "spellings": [
+          {
+            "text": "中高年",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちゅうこうねん",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "middle and old age",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "中老年人"
+    },
+    {
+      "id": "vn2kl029",
+      "word": "高齢",
+      "reading": "こうれい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1284030,
+        "spellings": [
+          {
+            "text": "高齢",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こうれい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "advanced age",
+                "type": null
+              },
+              {
+                "text": "old age",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "年事已高"
+    },
+    {
+      "id": "vn2kl030",
+      "word": "年老いる",
+      "reading": "としおいる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1469310,
+        "spellings": [
+          {
+            "text": "年老いる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          },
+          {
+            "text": "歳老いる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "年おいる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "としおいる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to grow old",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "变老、上年纪"
+    },
+    {
+      "id": "vn2kl031",
+      "word": "愛し合う",
+      "reading": "あいしあう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1981950,
+        "spellings": [
+          {
+            "text": "愛し合う",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "愛しあう",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あいしあう",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to love one another",
+                "type": null
+              },
+              {
+                "text": "to be affectionate towards each other",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'u' ending"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to have sex",
+                "type": null
+              },
+              {
+                "text": "to make love",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "彼此相爱"
+    },
+    {
+      "id": "vn2kl032",
+      "word": "寄り添う",
+      "reading": "よりそう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1219640,
+        "spellings": [
+          {
+            "text": "寄り添う",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf44"
+            ]
+          },
+          {
+            "text": "寄りそう",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "寄添う",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "よりそう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf44"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to get close",
+                "type": null
+              },
+              {
+                "text": "to cuddle close together",
+                "type": null
+              },
+              {
+                "text": "to nestle close to",
+                "type": null
+              },
+              {
+                "text": "to snuggle up to",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "依偎、紧挨着"
+    },
+    {
+      "id": "vn2kl033",
+      "word": "親身",
+      "reading": "しんみ",
+      "partOfSpeech": "形状詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1365220,
+        "spellings": [
+          {
+            "text": "親身",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf32"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しんみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf32"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "relation",
+                "type": null
+              },
+              {
+                "text": "relative",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "kind",
+                "type": null
+              },
+              {
+                "text": "cordial",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "真心为对方着想"
+    },
+    {
+      "id": "vn2kl034",
+      "word": "支え",
+      "reading": "ささえ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1310080,
+        "spellings": [
+          {
+            "text": "支え",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ささえ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "support",
+                "type": null
+              },
+              {
+                "text": "stay",
+                "type": null
+              },
+              {
+                "text": "prop",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "支持、依靠"
+    },
+    {
+      "id": "vn2kl035",
+      "word": "最愛",
+      "reading": "さいあい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1293710,
+        "spellings": [
+          {
+            "text": "最愛",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf31",
+              "spec1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さいあい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf31",
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "beloved",
+                "type": null
+              },
+              {
+                "text": "dearest",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "最心爱的"
+    },
+    {
+      "id": "vn2kl036",
+      "word": "婚姻",
+      "reading": "こんいん",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1289650,
+        "spellings": [
+          {
+            "text": "婚姻",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こんいん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "law"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "marriage",
+                "type": null
+              },
+              {
+                "text": "matrimony",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "婚姻、婚配关系"
+    },
+    {
+      "id": "vn2kl037",
+      "word": "婚礼",
+      "reading": "こんれい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1289730,
+        "spellings": [
+          {
+            "text": "婚礼",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こんれい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "marriage ceremony",
+                "type": null
+              },
+              {
+                "text": "wedding",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "婚礼、成婚仪式"
+    },
+    {
+      "id": "vn2kl038",
+      "word": "再婚",
+      "reading": "さいこん",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1292750,
+        "spellings": [
+          {
+            "text": "再婚",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さいこん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "second marriage",
+                "type": null
+              },
+              {
+                "text": "remarriage",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "再婚"
+    },
+    {
+      "id": "vn2kl039",
+      "word": "祝福",
+      "reading": "しゅくふく",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1337520,
+        "spellings": [
+          {
+            "text": "祝福",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゅくふく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "celebration (of a joyous occasion)",
+                "type": null
+              },
+              {
+                "text": "blessing",
+                "type": null
+              },
+              {
+                "text": "giving one's blessing",
+                "type": null
+              },
+              {
+                "text": "wishing (someone) good luck",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "Christianity"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "blessing (from God)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "祝贺、祝福"
+    },
+    {
+      "id": "vn2kl040",
+      "word": "迎え入れる",
+      "reading": "むかえいれる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1253220,
+        "spellings": [
+          {
+            "text": "迎え入れる",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36"
+            ]
+          },
+          {
+            "text": "迎えいれる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "むかえいれる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to show in",
+                "type": null
+              },
+              {
+                "text": "to usher in",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "把来人迎进来"
+    },
+    {
+      "id": "vn2kl041",
+      "word": "本家",
+      "reading": "ほんけ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1522260,
+        "spellings": [
+          {
+            "text": "本家",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほんけ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "head house",
+                "type": null
+              },
+              {
+                "text": "main family",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "founder (of a certain school, style, etc.)",
+                "type": null
+              },
+              {
+                "text": "originator",
+                "type": null
+              },
+              {
+                "text": "birthplace",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "本家、家族的主支"
+    },
+    {
+      "id": "vn2kl042",
+      "word": "分家",
+      "reading": "ぶんけ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1503160,
+        "spellings": [
+          {
+            "text": "分家",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぶんけ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "branch family",
+                "type": null
+              },
+              {
+                "text": "cadet family",
+                "type": null
+              },
+              {
+                "text": "establishing a branch family",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "从本家分出的支系"
+    },
+    {
+      "id": "vn2kl043",
+      "word": "家業",
+      "reading": "かぎょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1191840,
+        "spellings": [
+          {
+            "text": "家業",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かぎょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "family business",
+                "type": null
+              },
+              {
+                "text": "family trade",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one's occupation",
+                "type": null
+              },
+              {
+                "text": "one's trade",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "家族世代经营的事业"
+    },
+    {
+      "id": "vn2kl044",
+      "word": "代々",
+      "reading": "だいだい",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1606090,
+        "spellings": [
+          {
+            "text": "代々",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          },
+          {
+            "text": "代代",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "だいだい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adverb (fukushi)",
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "for generations",
+                "type": null
+              },
+              {
+                "text": "from generation to generation",
+                "type": null
+              },
+              {
+                "text": "generation after generation",
+                "type": null
+              },
+              {
+                "text": "through the ages",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "世世代代"
+    },
+    {
+      "id": "vn2kl045",
+      "word": "継承",
+      "reading": "けいしょう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1251780,
+        "spellings": [
+          {
+            "text": "継承",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "けいしょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "inheritance",
+                "type": null
+              },
+              {
+                "text": "succession",
+                "type": null
+              },
+              {
+                "text": "accession",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "law"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "share-alike",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "computing"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "inheritance",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "继承、传承"
+    },
+    {
+      "id": "vn2kl046",
+      "word": "我が家",
+      "reading": "わがや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1606650,
+        "spellings": [
+          {
+            "text": "我が家",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          },
+          {
+            "text": "わが家",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "我家",
+            "information": [
+              "irregular okurigana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "わがや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          },
+          {
+            "reading": "わがいえ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "expressions (phrases, clauses, etc.)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one's house",
+                "type": null
+              },
+              {
+                "text": "one's home",
+                "type": null
+              },
+              {
+                "text": "one's family",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "自己家、我们家"
+    },
+    {
+      "id": "vn2kl047",
+      "word": "隣家",
+      "reading": "りんか",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1555840,
+        "spellings": [
+          {
+            "text": "隣家",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "りんか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "neighbouring house",
+                "type": null
+              },
+              {
+                "text": "neighboring house",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "隔壁人家、邻宅"
+    },
+    {
+      "id": "vn2kl048",
+      "word": "家々",
+      "reading": "いえいえ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1587050,
+        "spellings": [
+          {
+            "text": "家々",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "家家",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いえいえ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "each house",
+                "type": null
+              },
+              {
+                "text": "every house",
+                "type": null
+              },
+              {
+                "text": "many houses",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "家家户户、一栋栋房屋"
+    },
+    {
+      "id": "vn2kl049",
+      "word": "住人",
+      "reading": "じゅうにん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1334110,
+        "spellings": [
+          {
+            "text": "住人",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じゅうにん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "dweller",
+                "type": null
+              },
+              {
+                "text": "inhabitant",
+                "type": null
+              },
+              {
+                "text": "resident",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "colloquial"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "user (of a website)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "住户、居民"
+    },
+    {
+      "id": "vn2kl050",
+      "word": "居心地",
+      "reading": "いごこち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1630070,
+        "spellings": [
+          {
+            "text": "居心地",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いごこち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "feeling of a house or a room",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "身处某地时的舒适感"
+    },
+    {
+      "id": "vn2kl051",
+      "word": "在住",
+      "reading": "ざいじゅう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1296500,
+        "spellings": [
+          {
+            "text": "在住",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ざいじゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb",
+              "noun, used as a suffix"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "residing",
+                "type": null
+              },
+              {
+                "text": "living",
+                "type": null
+              },
+              {
+                "text": "dwelling",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "现居、居住在某地"
+    },
+    {
+      "id": "vn2kl052",
+      "word": "定住",
+      "reading": "ていじゅう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1435620,
+        "spellings": [
+          {
+            "text": "定住",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ていじゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          },
+          {
+            "reading": "じょうじゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "settlement",
+                "type": null
+              },
+              {
+                "text": "permanent residency",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "在一处安顿下来"
+    },
+    {
+      "id": "vn2kl053",
+      "word": "永住",
+      "reading": "えいじゅう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1174160,
+        "spellings": [
+          {
+            "text": "永住",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "えいじゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "permanent residence",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "永久居住"
+    },
+    {
+      "id": "vn2kl054",
+      "word": "移り住む",
+      "reading": "うつりすむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1985170,
+        "spellings": [
+          {
+            "text": "移り住む",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うつりすむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to move (to another area, country, etc.)",
+                "type": null
+              },
+              {
+                "text": "to migrate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "迁居、搬到别处居住"
+    },
+    {
+      "id": "vn2kl055",
+      "word": "単身",
+      "reading": "たんしん",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1417640,
+        "spellings": [
+          {
+            "text": "単身",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "たんしん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adverb (fukushi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "alone",
+                "type": null
+              },
+              {
+                "text": "by oneself",
+                "type": null
+              },
+              {
+                "text": "unaccompanied",
+                "type": null
+              },
+              {
+                "text": "unaided",
+                "type": null
+              },
+              {
+                "text": "single-handed",
+                "type": null
+              },
+              {
+                "text": "without one's family",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "独自一人"
+    },
+    {
+      "id": "vn2kl056",
+      "word": "老後",
+      "reading": "ろうご",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1561040,
+        "spellings": [
+          {
+            "text": "老後",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ろうご",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "old age",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "晚年生活"
+    },
+    {
+      "id": "vn2kl057",
+      "word": "長寿",
+      "reading": "ちょうじゅ",
+      "partOfSpeech": "名詞-普通名詞-形状詞可能",
+      "dictionaryEntry": {
+        "entryID": 1430020,
+        "spellings": [
+          {
+            "text": "長寿",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちょうじゅ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "long life",
+                "type": null
+              },
+              {
+                "text": "longevity",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun or verb acting prenominally"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "long-lived",
+                "type": null
+              },
+              {
+                "text": "long-running (e.g. TV program)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "长寿"
+    },
+    {
+      "id": "vn2kl058",
+      "word": "長生き",
+      "reading": "ながいき",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1610940,
+        "spellings": [
+          {
+            "text": "長生き",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ながいき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "longevity",
+                "type": null
+              },
+              {
+                "text": "long life",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "活得久、长寿"
+    },
+    {
+      "id": "vn2kl059",
+      "word": "生き甲斐",
+      "reading": "いきがい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1378550,
+        "spellings": [
+          {
+            "text": "生きがい",
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          },
+          {
+            "text": "生き甲斐",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "生甲斐",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いきがい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "reason for living",
+                "type": null
+              },
+              {
+                "text": "something one lives for",
+                "type": null
+              },
+              {
+                "text": "purpose in life",
+                "type": null
+              },
+              {
+                "text": "raison d'être",
+                "type": null
+              },
+              {
+                "text": "ikigai",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "生活的意义、活着的动力"
+    },
+    {
+      "id": "vn2kl060",
+      "word": "愛用",
+      "reading": "あいよう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1151090,
+        "spellings": [
+          {
+            "text": "愛用",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あいよう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "favorite",
+                "type": null
+              },
+              {
+                "text": "favourite",
+                "type": null
+              },
+              {
+                "text": "habitually used",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "喜爱并经常使用"
+    },
+    {
+      "id": "vn2kl061",
+      "word": "持病",
+      "reading": "じびょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1315830,
+        "spellings": [
+          {
+            "text": "持病",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じびょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "chronic disease",
+                "type": null
+              },
+              {
+                "text": "chronic illness",
+                "type": null
+              },
+              {
+                "text": "old complaint",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bad habit",
+                "type": null
+              },
+              {
+                "text": "intractable habit",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "原有的慢性病、老毛病"
+    },
+    {
+      "id": "vn2kl062",
+      "word": "病室",
+      "reading": "びょうしつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1490310,
+        "spellings": [
+          {
+            "text": "病室",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "びょうしつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sickroom",
+                "type": null
+              },
+              {
+                "text": "hospital room",
+                "type": null
+              },
+              {
+                "text": "ward",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "病房"
+    },
+    {
+      "id": "vn2kl063",
+      "word": "病床",
+      "reading": "びょうしょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1490330,
+        "spellings": [
+          {
+            "text": "病床",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          },
+          {
+            "text": "病牀",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "びょうしょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sickbed",
+                "type": null
+              },
+              {
+                "text": "(hospital) bed",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "病床、病榻"
+    },
+    {
+      "id": "vn2kl064",
+      "word": "療養",
+      "reading": "りょうよう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1554480,
+        "spellings": [
+          {
+            "text": "療養",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "りょうよう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "recuperation",
+                "type": null
+              },
+              {
+                "text": "medical treatment",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "休养、养病"
+    },
+    {
+      "id": "vn2kl065",
+      "word": "身の回り",
+      "reading": "みのまわり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1365590,
+        "spellings": [
+          {
+            "text": "身の回り",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          },
+          {
+            "text": "身のまわり",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "身の周り",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "身の廻り",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みのまわり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "expressions (phrases, clauses, etc.)",
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one's personal belongings",
+                "type": null
+              },
+              {
+                "text": "one's vicinity",
+                "type": null
+              },
+              {
+                "text": "one's daily life",
+                "type": null
+              },
+              {
+                "text": "everyday necessities",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "身边的日常物品和琐事"
+    },
+    {
+      "id": "vn2kl066",
+      "word": "生前",
+      "reading": "せいぜん",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1379200,
+        "spellings": [
+          {
+            "text": "生前",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せいぜん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "while alive",
+                "type": null
+              },
+              {
+                "text": "during one's lifetime",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "生前、在世时"
+    },
+    {
+      "id": "vn2kl067",
+      "word": "死去",
+      "reading": "しきょ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1310800,
+        "spellings": [
+          {
+            "text": "死去",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しきょ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "death",
+                "type": null
+              },
+              {
+                "text": "decease",
+                "type": null
+              },
+              {
+                "text": "passing away",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "去世、逝世"
+    },
+    {
+      "id": "vn2kl068",
+      "word": "死後",
+      "reading": "しご",
+      "partOfSpeech": "名詞-普通名詞-副詞可能",
+      "dictionaryEntry": {
+        "entryID": 1310830,
+        "spellings": [
+          {
+            "text": "死後",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しご",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "after death",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "死后、身后"
+    },
+    {
+      "id": "vn2kl069",
+      "word": "遺族",
+      "reading": "いぞく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1159420,
+        "spellings": [
+          {
+            "text": "遺族",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いぞく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bereaved family",
+                "type": null
+              },
+              {
+                "text": "surviving family",
+                "type": null
+              },
+              {
+                "text": "family of the deceased",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "死者的家属、遗属"
+    },
+    {
+      "id": "vn2kl070",
+      "word": "葬儀",
+      "reading": "そうぎ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1402140,
+        "spellings": [
+          {
+            "text": "葬儀",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そうぎ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "funeral",
+                "type": null
+              },
+              {
+                "text": "funeral service",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "葬礼"
+    },
+    {
+      "id": "vn2kl071",
+      "word": "遺品",
+      "reading": "いひん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1159590,
+        "spellings": [
+          {
+            "text": "遺品",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いひん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "things left (to one) by the deceased",
+                "type": null
+              },
+              {
+                "text": "inherited item",
+                "type": null
+              },
+              {
+                "text": "estate",
+                "type": null
+              },
+              {
+                "text": "memento",
+                "type": null
+              },
+              {
+                "text": "keepsake",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "lost item",
+                "type": null
+              },
+              {
+                "text": "lost property",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "遗物、故人留下的物品"
+    },
+    {
+      "id": "vn2kl072",
+      "word": "遺言",
+      "reading": "ゆいごん",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1159130,
+        "spellings": [
+          {
+            "text": "遺言",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ゆいごん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "read いごん in legal contexts"
+            ],
+            "glosses": [
+              {
+                "text": "will",
+                "type": null
+              },
+              {
+                "text": "testament",
+                "type": null
+              },
+              {
+                "text": "one's dying wish",
+                "type": null
+              },
+              {
+                "text": "one's last words",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "遗言、临终嘱托"
+    },
+    {
+      "id": "vn2kl073",
+      "word": "遺産",
+      "reading": "いさん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1159260,
+        "spellings": [
+          {
+            "text": "遺産",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いさん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "inheritance",
+                "type": null
+              },
+              {
+                "text": "bequest",
+                "type": null
+              },
+              {
+                "text": "legacy",
+                "type": null
+              },
+              {
+                "text": "heritage",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "遗产、留下的财产"
+    },
+    {
+      "id": "vn2kl074",
+      "word": "墓参り",
+      "reading": "はかまいり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1584020,
+        "spellings": [
+          {
+            "text": "墓参り",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "墓参",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はかまいり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf16"
+            ]
+          },
+          {
+            "reading": "ぼさん",
+            "restrictions": [
+              "墓参"
+            ],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "visit to a grave",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "扫墓、祭扫"
+    },
+    {
+      "id": "vn2kl075",
+      "word": "供養",
+      "reading": "くよう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1233910,
+        "spellings": [
+          {
+            "text": "供養",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "くよう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "memorial service for the dead",
+                "type": null
+              },
+              {
+                "text": "holding a service",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "祭奠、追念亡者"
+    },
+    {
+      "id": "vn2kl076",
+      "word": "身の上",
+      "reading": "みのうえ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1365600,
+        "spellings": [
+          {
+            "text": "身の上",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みのうえ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "expressions (phrases, clauses, etc.)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one's station in life",
+                "type": null
+              },
+              {
+                "text": "one's personal history",
+                "type": null
+              },
+              {
+                "text": "one's circumstances",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "expressions (phrases, clauses, etc.)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one's lot",
+                "type": null
+              },
+              {
+                "text": "one's destiny",
+                "type": null
+              },
+              {
+                "text": "one's future",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "个人的身世、境遇"
+    },
+    {
+      "id": "vn2kl077",
+      "word": "親愛",
+      "reading": "しんあい",
+      "partOfSpeech": "名詞-普通名詞-形状詞可能",
+      "dictionaryEntry": {
+        "entryID": 1365090,
+        "spellings": [
+          {
+            "text": "親愛",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しんあい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf31"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "deep affection",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "often in the opening of a letter as 親愛なる"
+            ],
+            "glosses": [
+              {
+                "text": "dear",
+                "type": null
+              },
+              {
+                "text": "beloved",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "亲爱的、敬爱的"
+    },
+    {
+      "id": "vn2kl078",
+      "word": "敬愛",
+      "reading": "けいあい",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1250710,
+        "spellings": [
+          {
+            "text": "敬愛",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf37"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "けいあい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf37"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "respect and affection",
+                "type": null
+              },
+              {
+                "text": "love and respect",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "敬爱、尊敬而爱戴"
+    },
+    {
+      "id": "vn2kl079",
+      "word": "悲しみ",
+      "reading": "かなしみ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1590550,
+        "spellings": [
+          {
+            "text": "悲しみ",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          },
+          {
+            "text": "哀しみ",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "愛しみ",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かなしみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sadness",
+                "type": null
+              },
+              {
+                "text": "sorrow",
+                "type": null
+              },
+              {
+                "text": "grief",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [
+              "愛しみ"
+            ],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "archaic"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "affection",
+                "type": null
+              },
+              {
+                "text": "love",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "悲伤、悲痛"
+    },
+    {
+      "id": "vn2kl080",
+      "word": "独りぼっち",
+      "reading": "ひとりぼっち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1602040,
+        "spellings": [
+          {
+            "text": "一人ぼっち",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "独りぼっち",
+            "information": [],
+            "priorities": [
+              "ichi2",
+              "news2",
+              "nf37"
+            ]
+          },
+          {
+            "text": "一人ぽっち",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "独りぽっち",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "独り法師",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひとりぼっち",
+            "restrictions": [
+              "一人ぼっち",
+              "独りぼっち",
+              "独り法師"
+            ],
+            "information": [],
+            "priorities": [
+              "ichi2",
+              "news2",
+              "nf37"
+            ]
+          },
+          {
+            "reading": "ひとりぽっち",
+            "restrictions": [
+              "一人ぽっち",
+              "独りぽっち",
+              "独り法師"
+            ],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "aloneness",
+                "type": null
+              },
+              {
+                "text": "loneliness",
+                "type": null
+              },
+              {
+                "text": "solitude",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "孤零零一个人"
+    }
+  ]
+}
