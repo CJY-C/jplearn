@@ -77,3 +77,33 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(word=word), self.assertRaisesRegex(AssertionError, 'Unverified reading'):
                 books.verify_dictionary(items, self.facts, self.previous['items'],
                                         prefix='vn2y', count=120, allowed_misc=set())
+
+    def test_trends_keep_verb_endings_separate_from_adverbs_and_related_forms(self):
+        batch = json.loads((ROOT / books.TRENDS.batch).read_bytes())
+        segments = {s['id']: s['segments'] for s in batch['sentences']}
+        self.assertEqual(len(segments), 200)
+        invitation = segments['svn2z005b']
+        self.assertEqual(''.join(s['text'] for s in invitation), '見出しだけでなく全文を読もう。')
+        self.assertEqual([s['itemID'] for s in invitation if s['itemID']], ['vn3m004', 'vn2z005', 'v0025'])
+        for suffix, form, other in [
+            ('043b', '集', 'vn6146'), ('056a', '集', 'vn6147'),
+            ('066b', '開', 'v0304'), ('078a', '高い', 'v0041'),
+            ('094b', '話し合', 'vn4036'), ('100b', '話し合い', 'vn3g023')
+        ]:
+            segment = next(p for p in segments['svn2z' + suffix] if p['text'] == form)
+            original = segment['itemID']
+            segment['itemID'] = other
+            with self.subTest(suffix=suffix), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.TRENDS, batch, self.previous)
+            segment['itemID'] = original
+
+    def test_trends_review_contrasts_preserve_both_sides(self):
+        batch = json.loads((ROOT / books.TRENDS.batch).read_bytes())
+        cards = {i['text']: i for i in batch['items']}
+        self.assertEqual(len(cards), 100)
+        for left, right in [('前述', '後述'), ('示唆', '実証'), ('半数', '半減'),
+                            ('倍増', '急増'), ('各国', '両国'), ('前年', '例年')]:
+            self.assertNotEqual(cards[left]['id'], cards[right]['id'])
+            self.assertNotEqual(cards[left]['meaning'], cards[right]['meaning'])
+        self.assertEqual(cards['両国']['reading'], 'りょうこく')
+        self.assertNotIn('りょうごく', cards['両国'].get('acceptedReadings', []))
