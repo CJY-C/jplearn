@@ -1,4 +1,7 @@
 """Source, vocabulary and example checks shared across vocabulary chapters."""
+import csv
+import io
+import zipfile
 import gzip
 import hashlib
 import json
@@ -109,3 +112,23 @@ def verify_primary_dictionary(directory, facts):
                 assert primary_entry(node) == entries.pop(seq)
             node.clear()
     assert not entries
+
+
+def verify_primary_books(directory, facts, count):
+    # Frequency ranks are only an authoring filter. No rank or corpus text is bundled.
+    verify_primary_dictionary(directory, facts)
+    spec = facts['selection']
+    path = directory / 'BCCWJ_frequencylist_suw_ver1_1.zip'
+    assert digest(path.read_bytes()) == spec['archiveSHA256']
+    wanted = {(f['word'], f['reading'], f['partOfSpeech']) for f in facts['entries']}
+    assert len(wanted) == count
+    with zipfile.ZipFile(path) as z, z.open('BCCWJ_frequencylist_suw_ver1_1.tsv') as f:
+        for row in csv.DictReader(io.TextIOWrapper(f, encoding='utf-8'), delimiter='\t'):
+            key = row['lemma'], kana(row['lForm']), row['pos']
+            if key not in wanted:
+                continue
+            ranks = [row[name + '_rank'] for name in spec['registers']]
+            if sum(r.isdigit() and 0 < int(r) <= spec['maxRank'] for r in ranks) >= spec['minRegisters']:
+                wanted.remove(key)
+    assert not wanted, ('Unverified book selection', wanted)
+    return dict(verifiedEntries=count, levelBasis=spec['levelBasis'])

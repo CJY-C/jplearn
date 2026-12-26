@@ -1,0 +1,140 @@
+"""Rebuild the original-reading vocabulary batches on the scene chapter.
+
+One baseline and one final resource are kept in memory as more word batches
+are added. Each manuscript still compiles against its own vocabulary boundary.
+"""
+from dataclasses import dataclass
+from functools import lru_cache
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+from build_content import COLLECTIONS, ROOT, validate
+from compile_words import compile_manuscript
+from reading_isolation import check_isolation
+from word_chapter import digest, encoded, verify_dictionary, verify_examples, verify_primary_books
+
+BASE = '4ac52d003206126e1fd97d2fd1364dbd87234f7c'
+RESOURCE = 'Sources/LearningCore/Resources/foundation.json'
+MANIFEST = 'content/manuscripts.json'
+LEGACY = 'content/staging/n2-context-and-mediation-review.json'
+
+
+@dataclass(frozen=True)
+class BookChapter:
+    name: str
+    number: int
+    prefix: str
+    count: int
+    manuscript_sha: str
+    facts_sha: str
+    bindings: tuple
+    variants: tuple = ()
+
+    @property
+    def source(self):
+        return ROOT / 'content/authoring' / (self.name + '.tsv')
+
+    @property
+    def facts(self):
+        return ROOT / 'content/staging' / (self.name + '-sources.json')
+
+    @property
+    def batch(self):
+        return f'content/batches/{self.number:03}-{self.name}.json'
+
+
+VOICES = BookChapter(
+    'n2-voices-and-motives', 154, 'vn2y', 120,
+    '1c6b212d4cd7f0e4af20c30cd20218142827b306b93a05293890f81a07e6df07',
+    '522b8f905c553dc1329a0e3036375443d68a9c8e51d224d497f8600046b40e78',
+    (
+        ('003a', '覚', 'さ', 'vn6124'), ('004b', '足', 'あし', 'vn5101'),
+        ('007a', '鳴', 'な', 'vn5229'), ('008b', '開', 'ひら', 'vn4o001'),
+        ('014a', '方', 'ほう', 'vn3x003'), ('021b', '熱', 'ねつ', 'vn5962'),
+        ('021b', '下', 'さ', 'vn6103'), ('028b', '隠', 'かく', 'vn6209'),
+        ('029b', '流', 'なが', 'vn3z006'), ('035b', '抱', 'だ', 'vn4854'),
+        ('040a', '聞き入', 'ききい', 'vn2y040'), ('052a', '聞き入れ', 'ききいれ', 'vn2y052'),
+        ('074b', '思い浮', 'おもいう', 'vn2y074'), ('075a', '思い浮かべ', 'おもいうかべ', 'vn2y075'),
+        ('092a', '抱', 'いだ', 'vn3u015'), ('098b', '二', 'に', 'vn5502'),
+        ('117a', '寝返りを打', 'ねがえりをう', 'vn2y117'), ('117b', '寝返りを打', 'ねがえりをう', 'vn2y117'),
+    ),
+    (('微笑み', ['ほおえみ']), ('顔色', ['がんしょく'])),
+)
+CHAPTERS = (VOICES,)
+
+
+@lru_cache(maxsize=None)
+def previous(path):
+    return subprocess.check_output(['git', 'show', f'{BASE}:{path}'], cwd=ROOT)
+
+
+def verify_links(chapter, batch, pack):
+    n = chapter.count
+    verify_examples(batch, pack, count=n, lesson_count=(n + 4) // 5)
+    groups = [lesson['itemIDs'] for lesson in batch['lessons']]
+    assert all(lesson['readingID'] is None for lesson in batch['lessons'])
+    assert groups == [[i['id'] for i in batch['items'][start:start+5]] for start in range(0, n, 5)]
+    examples = {s['id']: s['segments'] for s in batch['sentences']}
+    for suffix, surface, reading, owner in chapter.bindings:
+        sid = 's' + chapter.prefix + suffix
+        seen = [(p['reading'], p['itemID']) for p in examples[sid] if p['text'] == surface]
+        assert seen == [(reading, owner)], ('Unexpected reading or sense', sid, surface, seen)
+    assert {i['text']: i['acceptedReadings'] for i in batch['items'] if i.get('acceptedReadings')} == dict(chapter.variants)
+    check_isolation({s['id']: s for s in pack['sentences']}, pack['readings'], batch,
+                    dict(sentences=[], readings=[]), expected_count=96)
+
+
+@lru_cache(maxsize=1)
+def reconstruct(fingerprints):
+    assert fingerprints == tuple((c.manuscript_sha, c.facts_sha) for c in CHAPTERS)
+    baseline = previous(RESOURCE)
+    assert digest(baseline) == '3e0d3f8fabd99a00bcf62aa7e4f63809866f75b2caccfe4137cf130a26830020'
+    pack = json.loads(baseline)
+    manifest = json.loads(previous(MANIFEST))
+    files = {}
+    for chapter in CHAPTERS:
+        batch = compile_manuscript(chapter.source, pack)
+        facts = json.loads(chapter.facts.read_bytes())['entries']
+        verify_dictionary(batch['items'], facts, pack['items'], prefix=chapter.prefix,
+                          count=chapter.count, allowed_misc=set())
+        for item, fact in zip(batch['items'], facts):
+            assert item['level'] == 'N2' and item['text'] == fact['word'] and item['reading'] == fact['reading']
+            assert set(item['sourceIDs']) == {'projectopen', 'jmdict'}
+        verify_links(chapter, batch, pack)
+        files[chapter.batch] = encoded(batch)
+        for key in COLLECTIONS:
+            pack[key] += batch.get(key, [])
+        prior = manifest['entries'][-1]
+        assert prior['kind'] == 'word'
+        manifest['vocabularySnapshots'].append(dict(throughSource=prior['source'], wordSourcesThrough=prior['source']))
+        manifest['entries'].append(dict(kind='word', source=chapter.source.name, batch=Path(chapter.batch).name))
+    validate(pack)
+    runtime = encoded(pack)
+    legacy = json.loads(previous(LEGACY))
+    legacy['runtimeResourceSHA256'] = digest(runtime)
+    files.update({MANIFEST: encoded(manifest), LEGACY: encoded(legacy)})
+    return runtime, files
+
+
+def expected():
+    return reconstruct(tuple((digest(c.source.read_bytes()), digest(c.facts.read_bytes())) for c in CHAPTERS))
+
+
+def check_prior_changes(resource=None):
+    runtime, files = expected()
+    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    assert actual == runtime, 'Book vocabulary, Scene, Commerce, Roles, School chapter or prior course differs from reconstruction'
+    for path, data in files.items():
+        assert (ROOT / path).read_bytes() == data, ('Historical content changed', path)
+    roots = sum(c.count for c in CHAPTERS)
+    return dict(newRoots=roots, contexts=2 * roots, lessons=sum((c.count + 4) // 5 for c in CHAPTERS),
+                previousAssessments=96, runtimeSHA256=digest(runtime))
+
+
+if __name__ == '__main__':
+    print(check_prior_changes())
+    if len(sys.argv) == 2:
+        for chapter in CHAPTERS:
+            print(chapter.name, verify_primary_books(Path(sys.argv[1]), json.loads(chapter.facts.read_bytes()), chapter.count))

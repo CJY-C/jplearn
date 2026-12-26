@@ -1,7 +1,4 @@
 """Verify spatial narration vocabulary and preserve all earlier reading assessments."""
-import csv
-import io
-import zipfile
 from functools import lru_cache
 import json
 from pathlib import Path
@@ -11,8 +8,8 @@ import sys
 from build_content import COLLECTIONS, ROOT, validate
 from compile_words import compile_manuscript
 from reading_isolation import check_isolation
-from word_links import kana
-from word_chapter import digest, encoded, verify_examples, verify_dictionary, verify_primary_dictionary
+import check_n2_books as books
+from word_chapter import digest, encoded, verify_examples, verify_dictionary, verify_primary_books
 
 BASE = '84a62e8164e73dad889b4168556ce3c6c659baee'
 RESOURCE = 'Sources/LearningCore/Resources/foundation.json'
@@ -50,24 +47,7 @@ def verify_links(batch, pack):
 
 
 def check_primary(directory):
-    # Frequency ranks are only an authoring filter. No rank or corpus text is bundled.
-    facts = json.loads(FACTS.read_bytes())
-    verify_primary_dictionary(directory, facts)
-    spec = facts['selection']
-    path = directory / 'BCCWJ_frequencylist_suw_ver1_1.zip'
-    assert digest(path.read_bytes()) == spec['archiveSHA256']
-    wanted = {(f['word'], f['reading'], f['partOfSpeech']) for f in facts['entries']}
-    assert len(wanted) == 40
-    with zipfile.ZipFile(path) as z, z.open('BCCWJ_frequencylist_suw_ver1_1.tsv') as f:
-        for row in csv.DictReader(io.TextIOWrapper(f, encoding='utf-8'), delimiter='\t'):
-            key = row['lemma'], kana(row['lForm']), row['pos']
-            if key not in wanted:
-                continue
-            ranks = [row[name + '_rank'] for name in spec['registers']]
-            if sum(r.isdigit() and 0 < int(r) <= spec['maxRank'] for r in ranks) >= spec['minRegisters']:
-                wanted.remove(key)
-    assert not wanted, ('Unverified book selection', wanted)
-    return dict(verifiedEntries=40, levelBasis=spec['levelBasis'])
+    return verify_primary_books(directory, json.loads(FACTS.read_bytes()), 40)
 
 
 @lru_cache(maxsize=1)
@@ -102,10 +82,11 @@ def expected():
 
 def check_prior_changes(resource=None):
     runtime, files = expected()
-    actual = (ROOT / RESOURCE).read_bytes() if resource is None else resource
+    books.check_prior_changes(resource=resource)
+    actual = books.previous(RESOURCE)
     assert actual == runtime, 'Scene, Commerce, Roles, School chapter or prior course differs from reconstruction'
     for path, data in files.items():
-        actual = (ROOT / path).read_bytes()
+        actual = books.previous(path) if path in (MANIFEST, LEGACY) else (ROOT / path).read_bytes()
         assert actual == data, ('Historical content changed', path)
     return dict(newRoots=40, contexts=80, lessons=8, previousAssessments=96, runtimeSHA256=digest(runtime))
 

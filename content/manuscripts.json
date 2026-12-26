@@ -765,6 +765,11 @@
       "kind": "word",
       "source": "n2-scene-and-motion.tsv",
       "batch": "153-n2-scene-and-motion.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-voices-and-motives.tsv",
+      "batch": "154-n2-voices-and-motives.json"
     }
   ],
   "vocabularySnapshots": [
@@ -819,6 +824,10 @@
     {
       "throughSource": "n2-commerce-and-work.tsv",
       "wordSourcesThrough": "n2-commerce-and-work.tsv"
+    },
+    {
+      "throughSource": "n2-scene-and-motion.tsv",
+      "wordSourcesThrough": "n2-scene-and-motion.tsv"
     }
   ]
 }

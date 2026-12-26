@@ -1,0 +1,79 @@
+import copy
+import json
+from pathlib import Path
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import check_n2_books as books
+import check_n2_scene as scene
+from audit_curriculum import audit
+
+
+class ReadingVocabularyTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.batch = json.loads((ROOT / books.VOICES.batch).read_bytes())
+        cls.facts = json.loads(books.VOICES.facts.read_bytes())['entries']
+        cls.previous = json.loads(books.previous(books.RESOURCE))
+
+    def test_add_only_new_roots_and_preserve_in_flight_reviews(self):
+        result = books.check_prior_changes()
+        pack = json.loads(books.expected()[0])
+        for key in ['items', 'exercises', 'sentences', 'lessons']:
+            prior = self.previous[key]
+            self.assertEqual(pack[key][:len(prior)], prior)
+        for key in ['readings', 'learningRules', 'introModules', 'references']:
+            self.assertEqual(pack[key], self.previous[key])
+        self.assertEqual(result['previousAssessments'], 96)
+        self.assertEqual(result['contexts'], result['newRoots'] * 2)
+        self.assertEqual(result['newRoots'], len(pack['items']) - len(self.previous['items']))
+        report = audit(pack, json.loads(books.previous('content/syllabus.json')),
+                       json.loads(books.previous('content/reference/openjlpt-grammar.json')))
+        self.assertFalse(report['errors'] or report['wordContextGaps'])
+        n2 = report['stages'][-1]
+        self.assertEqual(n2['actual'], dict(words=1134 + result['newRoots'], lessons=353 + result['lessons'],
+                                           knowledgePoints=140, readings=140, assessments=32))
+        self.assertEqual(n2['grammarPatterns'], dict(covered=123, required=123, missing=[]))
+        self.assertEqual(n2['deficits'].get('words', 0), max(1366 - result['newRoots'], 0))
+        with self.assertRaisesRegex(AssertionError, 'Book vocabulary'):
+            scene.check_prior_changes(books.previous(books.RESOURCE))
+
+    def test_all_voices_cards_have_two_distinct_contexts_and_scored_second_examples(self):
+        self.assertEqual(len(self.batch['lessons']), 24)
+        self.assertEqual(len(self.facts), 120)
+        self.assertEqual(len({f['dictionaryEntry']['entryID'] for f in self.facts}), 120)
+        for card, exercise in zip(self.batch['items'], self.batch['exercises']):
+            self.assertEqual(card['exampleSentenceIDs'], ['s' + card['id'] + suffix for suffix in 'ab'])
+            self.assertEqual(exercise['sentenceID'], card['exampleSentenceIDs'][1])
+            self.assertNotIn('openjlpt', card['sourceIDs'])
+            self.assertEqual(len(set(exercise['choices'])), 3)
+        for field in ['answerIndex', 'sentenceID']:
+            batch = copy.deepcopy(self.batch)
+            q = batch['exercises'][0]
+            q[field] = (q[field] + 1) % 3 if field == 'answerIndex' else 'svn2y001a'
+            with self.subTest(field=field), self.assertRaises(AssertionError):
+                books.verify_links(books.VOICES, batch, self.previous)
+
+    def test_physical_and_abstract_actions_must_keep_their_sense(self):
+        for key, form, field, wrong in [
+            ('003a', '覚', 'reading', 'おぼ'), ('007a', '鳴', 'itemID', 'vn4956'),
+            ('014a', '方', 'reading', 'かた'), ('021b', '熱', 'itemID', 'vn5207'),
+            ('035b', '抱', 'reading', 'いだ'), ('092a', '抱', 'itemID', 'vn4854'),
+            ('052a', '聞き入れ', 'reading', 'ききい'), ('075a', '思い浮かべ', 'reading', 'おもいう'),
+            ('117a', '寝返りを打', 'reading', 'ねがえりをだ')
+        ]:
+            batch = copy.deepcopy(self.batch)
+            s = next(s for s in batch['sentences'] if s['id'] == 'svn2y' + key)
+            next(p for p in s['segments'] if p['text'] == form)[field] = wrong
+            with self.subTest(key=key), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.VOICES, batch, self.previous)
+
+    def test_dictionary_search_keys_are_not_reading_answers(self):
+        for word, alias in [('堅苦しい', 'かたぐるしい'), ('懸念', 'けんねん')]:
+            items = copy.deepcopy(self.batch['items'])
+            next(i for i in items if i['text'] == word)['acceptedReadings'] = [alias]
+            with self.subTest(word=word), self.assertRaisesRegex(AssertionError, 'Unverified reading'):
+                books.verify_dictionary(items, self.facts, self.previous['items'],
+                                        prefix='vn2y', count=120, allowed_misc=set())
