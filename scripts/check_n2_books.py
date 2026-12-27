@@ -165,7 +165,24 @@ LANDSCAPES = BookChapter(
         ('木の葉', ['きのは']), ('草木', ['そうもく']), ('野草', ['のぐさ']), ('草花', ['そうか']),
     ),
 )
-CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES)
+MYSTERY = BookChapter(
+    'n2-mystery-and-testimony', 161, 'vn2mt', 80,
+    '76e6c6d381580e6ef383d560b99929b80c77e88a6092faafad2d9612404c6163',
+    'b0b908a3a310d0ab69af8e5d6a517368fff6aacf42840b4ccb166a313e582539',
+    (
+        ('009b', '進め', 'すすめ', 'vn6116'), ('011a', '怪しん', 'あやしん', 'vn2mt011'),
+        ('011b', '怪し', 'あやし', 'vn2mt011'), ('011b', '話', 'はなし', 'v0071'),
+        ('016a', '確かめ', 'たしかめ', 'vn6162'), ('021b', '続', 'つづ', 'vn5773'),
+        ('022a', '受', 'う', 'vn4o007'), ('032a', '示', 'しめ', 'vn3a073'),
+        ('033b', '閉じ', 'とじ', 'vn3a001'), ('038b', '話し', 'はなし', 'v0028'),
+        ('039a', '受', 'う', 'vn3g011'), ('043b', '答え', 'こたえ', 'vn5051'),
+        ('048a', '感じ', 'かんじ', 'vn3a125'), ('059a', '受', 'う', 'vn3g011'),
+        ('062a', '集', 'あつ', 'vn6146'), ('066a', '進め', 'すすめ', 'vn6116'),
+        ('077b', '立', 'た', 'vn4963'),
+    ),
+    (('見え隠れ', ['みえがくれ']),),
+)
+CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY)
 
 
 @lru_cache(maxsize=None)

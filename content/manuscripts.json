@@ -800,6 +800,11 @@
       "kind": "word",
       "source": "n2-wild-landscapes.tsv",
       "batch": "160-n2-wild-landscapes.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-mystery-and-testimony.tsv",
+      "batch": "161-n2-mystery-and-testimony.json"
     }
   ],
   "vocabularySnapshots": [
@@ -882,6 +887,10 @@
     {
       "throughSource": "n2-kin-and-lifetimes.tsv",
       "wordSourcesThrough": "n2-kin-and-lifetimes.tsv"
+    },
+    {
+      "throughSource": "n2-wild-landscapes.tsv",
+      "wordSourcesThrough": "n2-wild-landscapes.tsv"
     }
   ]
 }

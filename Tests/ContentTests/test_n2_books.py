@@ -261,3 +261,30 @@ class ReadingVocabularyTests(unittest.TestCase):
         verb.update(noun)
         with self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
             books.verify_links(books.LANDSCAPES, batch, self.previous)
+
+    def test_mystery_uses_the_reported_action_and_preserves_its_dictionary_target(self):
+        batch = json.loads((ROOT / books.MYSTERY.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        self.assertEqual(len(batch['items']), 80)
+        for item in batch['items']:
+            full = item['text'], item['reading']
+            forms = {full}
+            if item['text'] == '怪しむ':
+                forms.update({('怪しん', 'あやしん'), ('怪し', 'あやし')})
+            elif '动词' in item['partOfSpeech'] and '名词' not in item['partOfSpeech']:
+                forms.add((item['text'][:-1], item['reading'][:-1]))
+            for sid in item['exampleSentenceIDs']:
+                targets = [(p['text'], p['reading']) for p in examples[sid] if p['itemID'] == item['id']]
+                self.assertEqual(len(targets), 1)
+                self.assertIn(targets[0], forms, sid)
+
+    def test_mystery_rejects_noun_links_for_answering_and_feeling(self):
+        batch = json.loads((ROOT / books.MYSTERY.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        for suffix, surface, noun in [('043b', '答え', 'v0096'), ('048a', '感じ', 'vn3g056')]:
+            part = next(p for p in examples['svn2mt' + suffix] if p['text'] == surface)
+            owner = part['itemID']
+            part['itemID'] = noun
+            with self.subTest(surface=surface), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.MYSTERY, batch, self.previous)
+            part['itemID'] = owner
