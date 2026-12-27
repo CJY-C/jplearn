@@ -805,6 +805,11 @@
       "kind": "word",
       "source": "n2-mystery-and-testimony.tsv",
       "batch": "161-n2-mystery-and-testimony.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-descriptive-voice.tsv",
+      "batch": "162-n2-descriptive-voice.json"
     }
   ],
   "vocabularySnapshots": [
@@ -891,6 +896,10 @@
     {
       "throughSource": "n2-wild-landscapes.tsv",
       "wordSourcesThrough": "n2-wild-landscapes.tsv"
+    },
+    {
+      "throughSource": "n2-mystery-and-testimony.tsv",
+      "wordSourcesThrough": "n2-mystery-and-testimony.tsv"
     }
   ]
 }

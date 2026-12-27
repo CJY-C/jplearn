@@ -182,7 +182,25 @@ MYSTERY = BookChapter(
     ),
     (('見え隠れ', ['みえがくれ']),),
 )
-CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY)
+TONE = BookChapter(
+    'n2-descriptive-voice', 162, 'vn2dv', 100,
+    '49205d07ddfb90d2a3d4a99fc986f4121de58d06feca8c693002fc2f5b6f829b',
+    '559fd53db64f2c08898c3e2f87d3767057b99c8377aa79ef98c80c540f71665b',
+    (
+        ('001a', '鳴', 'な', 'vn5229'), ('004a', '答え', 'こたえ', 'vn5051'),
+        ('006b', '揺', 'ゆ', 'vn3b109'), ('008b', '下', 'さ', 'vn6104'),
+        ('014b', '変え', 'かえ', 'vn6192'), ('025b', '残', 'のこ', 'vn4145'),
+        ('028a', '来', 'こ', 'v0031'), ('034b', '始', 'はじ', 'v0104'),
+        ('040b', '描', 'えが', 'vn3p002'), ('045b', '来', 'き', 'v0031'),
+        ('050b', '答え', 'こたえ', 'v0096'), ('078a', '示', 'しめ', 'vn3a073'),
+        ('091b', '光', 'ひか', 'vn4129'), ('100b', '流れ', 'ながれ', 'vn3ab009'),
+    ),
+    (
+        ('ぎこちない', ['ぎごちない']), ('軽やか', ['かるやか']), ('奥深い', ['おくぶかい']),
+        ('心地良い', ['ここちいい']), ('刻々', ['こくこく']),
+    ),
+)
+CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY, TONE)
 
 
 @lru_cache(maxsize=None)

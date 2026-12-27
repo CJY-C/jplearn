@@ -288,3 +288,28 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(surface=surface), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
                 books.verify_links(books.MYSTERY, batch, self.previous)
             part['itemID'] = owner
+
+    def test_descriptive_words_preserve_all_repeated_sounds_and_kana_only_targets(self):
+        batch = json.loads((ROOT / books.TONE.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        self.assertEqual(len(batch['items']), 100)
+        self.assertEqual(len(examples), 200)
+        readings = {item['text']: item['reading'] for item in batch['items']}
+        for word, reading in [('弱々しい', 'よわよわしい'), ('青々', 'あおあお'),
+                              ('深々', 'ふかぶか'), ('刻々', 'こっこく')]:
+            self.assertEqual(readings[word], reading)
+        for item in batch['items']:
+            for sid in item['exampleSentenceIDs']:
+                parts = [(p['text'], p['reading']) for p in examples[sid] if p['itemID'] == item['id']]
+                self.assertEqual(parts, [(item['text'], item['reading'])], sid)
+
+    def test_kuru_cannot_use_its_past_stem_before_nai(self):
+        batch = json.loads((ROOT / books.TONE.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        negative, past = (next(p for p in examples['svn2dv' + suffix] if p['text'] == '来')
+                          for suffix in ('028a', '045b'))
+        self.assertEqual(negative['itemID'], past['itemID'])
+        self.assertEqual((negative['reading'], past['reading']), ('こ', 'き'))
+        negative['reading'] = past['reading']
+        with self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+            books.verify_links(books.TONE, batch, self.previous)
