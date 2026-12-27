@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts'))
+from build_content import encode_resource
 import check_n2_contrast as chapter
 import check_n2_tools_motion as prior
 
@@ -61,10 +62,16 @@ class ContrastTests(unittest.TestCase):
 
     def test_answer_change_is_not_hidden_by_the_historical_checkpoint(self):
         data = (ROOT / chapter.RESOURCE).read_bytes()
-        q = self.reading['readings'][-1]['questions'][1]
-        start = data.index(q['id'].encode())
-        position = data.index(b'"answerIndex": ', start) + len(b'"answerIndex": ')
-        altered = data[:position] + str((q['answerIndex'] + 1) % 3).encode() + data[position+1:]
+        pack = json.loads(data)
+        self.assertEqual(encode_resource(pack), data)
+        source = self.reading['readings'][-1]
+        reading = next(r for r in pack['readings'] if r['id'] == source['id'])
+        expected = source['questions'][1]
+        question = next(q for q in reading['questions'] if q['id'] == expected['id'])
+        self.assertEqual(question['answerIndex'], expected['answerIndex'])
+        self.assertGreater(len(question['choices']), 1)
+        question['answerIndex'] = (question['answerIndex'] + 1) % len(question['choices'])
+        altered = encode_resource(pack)
         with self.assertRaisesRegex(AssertionError, 'differs from reconstruction'):
             prior.check_prior_changes(resource=altered)
 
