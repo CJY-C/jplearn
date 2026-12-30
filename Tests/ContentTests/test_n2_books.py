@@ -345,3 +345,29 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(example=a), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
                 books.verify_links(books.HOME, batch, self.previous)
             first['itemID'] = owner
+
+    def test_movement_cards_preserve_the_reading_of_each_inflected_stem(self):
+        batch = json.loads((ROOT / books.MOVES.batch).read_bytes())
+        self.assertEqual(len(batch['items']), 105)
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        self.assertEqual(len(examples), 210)
+        past_stem = dict(zip('うるつくぐむぶす', 'っっっいいんんし'))
+        for item in batch['items']:
+            word, reading = item['text'], item['reading']
+            suffix = '' if item['partOfSpeech'].startswith('一段') else past_stem[word[-1]]
+            allowed = [(word, reading), (word[:-1] + suffix, reading[:-1] + suffix)]
+            for sid in item['exampleSentenceIDs']:
+                targets = [(p['text'], p['reading']) for p in examples[sid] if p['itemID'] == item['id']]
+                self.assertEqual(len(targets), 1, sid)
+                self.assertIn(targets[0], allowed, sid)
+
+    def test_movement_context_rejects_isolated_reading_of_counter_and_open_window(self):
+        batch = json.loads((ROOT / books.MOVES.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        for suffix, surface, wrong in [('092a', '何', 'なに'), ('076b', '開い', 'ひらい')]:
+            part = next(p for p in examples['svn2mg' + suffix] if p['text'] == surface)
+            correct = part['reading']
+            part['reading'] = wrong
+            with self.subTest(suffix=suffix), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.MOVES, batch, self.previous)
+            part['reading'] = correct

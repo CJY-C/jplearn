@@ -815,6 +815,11 @@
       "kind": "word",
       "source": "n2-food-and-home.tsv",
       "batch": "163-n2-food-and-home.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-movement-and-gesture.tsv",
+      "batch": "164-n2-movement-and-gesture.json"
     }
   ],
   "vocabularySnapshots": [
@@ -909,6 +914,10 @@
     {
       "throughSource": "n2-descriptive-voice.tsv",
       "wordSourcesThrough": "n2-descriptive-voice.tsv"
+    },
+    {
+      "throughSource": "n2-food-and-home.tsv",
+      "wordSourcesThrough": "n2-food-and-home.tsv"
     }
   ]
 }
