@@ -32,6 +32,12 @@ class ReleaseRuntimeTests(unittest.TestCase):
                 with self.assertRaisesRegex(AssertionError, 'Release runtime changed'):
                     release.course_source(path)
 
+    def test_tablet_layout_without_question_visibility_update_is_rejected(self):
+        path = 'App/Views/SessionView.swift'
+        with patch.object(Path, 'read_bytes', return_value=release.original(release.TABLET, path)):
+            with self.assertRaisesRegex(AssertionError, 'Release runtime changed'):
+                release.course_source(path)
+
     def test_old_build_or_missing_hotfix_cannot_pass_as_course_checkpoint(self):
         for path in ('Version.xcconfig', 'App/Views/SessionView.swift',
                      'Sources/LearningCore/QuestionAnnotations.swift'):
