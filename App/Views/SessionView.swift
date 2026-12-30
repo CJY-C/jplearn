@@ -130,9 +130,10 @@ struct SessionView: View {
             } else { missing }
         case .reading(let id):
             if let reading = model.pack.readings.first(where: { $0.id == id }) {
-                ReadingCard(reading: reading, entryID: entry.id, previouslyAssisted: assisted)
+                ReadingCard(reading: reading, entryID: entry.id, annotations: annotationBinding(for: entry),
+                            previouslyAssisted: assisted)
                     .equatable()
-                    // A fresh card owns a fresh switch even when the passage stays on screen.
+                    // Reset the answer for each question, even when the passage stays on screen.
                     // The checkpoint retains passage-wide assistance across questions.
                     .id(PracticeQuestionID(entryID: entry.id,
                                           questionIndex: model.checkpoint?.questionIndex ?? 0))
@@ -431,7 +432,9 @@ private struct ReadingCard: View, Equatable {
     @EnvironmentObject private var model: AppModel
     let reading: ReadingPassage
     let entryID: UUID
-    @State private var showAnnotations = false
+    // SessionView captures a per-question value and guards writes from old switches.
+    let annotations: Binding<Bool>
+    private var showAnnotations: Bool { annotations.wrappedValue }
     let previouslyAssisted: Bool
     @State private var assisted = false
     @State private var selected: KnowledgeItem?
@@ -441,7 +444,7 @@ private struct ReadingCard: View, Equatable {
     // observations remain active inside the card.
     static func == (lhs: ReadingCard, rhs: ReadingCard) -> Bool {
         lhs.entryID == rhs.entryID && lhs.reading.id == rhs.reading.id &&
-            lhs.previouslyAssisted == rhs.previouslyAssisted
+            lhs.previouslyAssisted == rhs.previouslyAssisted && lhs.showAnnotations == rhs.showAnnotations
     }
 
     private func recordHelp() {
@@ -464,7 +467,7 @@ private struct ReadingCard: View, Equatable {
         GeometryReader { geometry in
             let layout = StudyWindowLayout(size: geometry.size, accessibilityText: sizeCategory.isAccessibilityCategory)
             HStack(alignment: .top, spacing: 0) {
-                passage(layout)
+                passage(layout, showAnnotations: showAnnotations)
                     .safeAreaInset(edge: .bottom, spacing: 0) {
                         if layout.answerWidth == nil { stackedActions(limit: layout.stackedAnswerLimit) }
                     }
@@ -490,7 +493,7 @@ private struct ReadingCard: View, Equatable {
                 LookupMenu(sentenceIDs: reading.sentenceIDs) { lookup($0) }
             }.padding(.horizontal, 18).padding(.bottom, 8)
             HStack {
-                if hasAnnotations { ReadingAnnotationControl(isOn: $showAnnotations, identifier: "study.readingFurigana") }
+                if hasAnnotations { ReadingAnnotationControl(isOn: annotations, identifier: "study.readingFurigana") }
                 Spacer()
             }.frame(minHeight: 44).padding(.horizontal, 18).padding(.bottom, 4)
             Text("实词覆盖 \(readiness.percentage)% · 待学 \(readiness.unfamiliarWords.count) 词")
@@ -505,7 +508,7 @@ private struct ReadingCard: View, Equatable {
         }
     }
 
-    private func passage(_ layout: StudyWindowLayout) -> some View {
+    private func passage(_ layout: StudyWindowLayout, showAnnotations: Bool) -> some View {
         let readiness = ReadingReadiness.assess(reading, pack: model.pack, knowledge: model.readingKnowledge)
         return VStack(spacing: 0) {
             if !layout.scrollHeader { passageHeader(readiness) }
