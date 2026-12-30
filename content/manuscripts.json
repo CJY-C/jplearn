@@ -820,6 +820,11 @@
       "kind": "word",
       "source": "n2-movement-and-gesture.tsv",
       "batch": "164-n2-movement-and-gesture.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-literature-and-arts.tsv",
+      "batch": "165-n2-literature-and-arts.json"
     }
   ],
   "vocabularySnapshots": [
@@ -918,6 +923,10 @@
     {
       "throughSource": "n2-food-and-home.tsv",
       "wordSourcesThrough": "n2-food-and-home.tsv"
+    },
+    {
+      "throughSource": "n2-movement-and-gesture.tsv",
+      "wordSourcesThrough": "n2-movement-and-gesture.tsv"
     }
   ]
 }

@@ -238,7 +238,23 @@ MOVES = BookChapter(
         ('束ねる', ['つかねる']), ('行き交う', ['ゆきかう']),
     ),
 )
-CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY, TONE, HOME, MOVES)
+LITERATURE = BookChapter(
+    'n2-literature-and-arts', 165, 'vn2la', 105,
+    '967517e54a99464f2e1f08e6da9dbe1d8b26fd1621dd44dab5d2ec68b43a9367',
+    'dbdd95650390bb1c9ca73de7dfee658430d0dd61a253f93549af03f6289c192d',
+    (
+        ('006b', '会', 'かい', 'vn4i177'), ('008a', '載っ', 'のっ', 'vn3k011'),
+        ('008b', '広げ', 'ひろげ', 'vn3i013'), ('012b', '開く', 'ひらく', 'vn4o001'),
+        ('013b', '見比べ', 'みくらべ', 'vn2mg054'), ('017b', '載せ', 'のせ', 'vn3g051'),
+        ('023b', '開い', 'ひらい', 'vn4o001'), ('032b', '話', 'はなし', 'v0071'),
+        ('045a', '混じ', 'まじ', 'vn2q024'), ('058a', '答え', 'こたえ', 'vn5051'),
+        ('059a', '強め', 'つよめ', 'vn4j074'), ('063b', '引', 'ひ', 'vn5s002'),
+        ('076a', '重ね', 'かさね', 'vn3f089'), ('080a', '決まっ', 'きまっ', 'vn6155'),
+        ('090a', '着替え', 'きがえ', 'vn4906'), ('095b', '歌っ', 'うたっ', 'vn5041'),
+    ),
+    (('別名', ['べつみょう']), ('同名', ['どうみょう']), ('彩色', ['さいしょく'])),
+)
+CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY, TONE, HOME, MOVES, LITERATURE)
 
 
 @lru_cache(maxsize=None)

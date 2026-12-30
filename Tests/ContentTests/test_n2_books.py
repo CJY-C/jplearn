@@ -371,3 +371,27 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(suffix=suffix), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
                 books.verify_links(books.MOVES, batch, self.previous)
             part['reading'] = correct
+
+    def test_literature_cards_match_the_selected_sense_and_test_the_second_context(self):
+        chapter = books.LITERATURE
+        batch = json.loads((ROOT / chapter.batch).read_bytes())
+        selected = {f['word']: f['selectedSenses'] for f in json.loads(chapter.facts.read_bytes())['entries']}
+        for word, sense in [('手記', 2), ('連作', 3), ('訳注', 2), ('収録', 2), ('洋画', 2)]:
+            self.assertEqual(selected[word], [sense])
+        self.assertEqual(len(batch['items']), 105)
+        self.assertEqual(len(batch['sentences']), 210)
+        for item, exercise in zip(batch['items'], batch['exercises'], strict=True):
+            expected = ['s' + item['id'] + suffix for suffix in 'ab']
+            self.assertEqual(item['exampleSentenceIDs'], expected)
+            self.assertEqual(exercise['sentenceID'], expected[1])
+
+    def test_open_book_cannot_use_the_window_reading_or_its_card(self):
+        batch = json.loads((ROOT / books.LITERATURE.batch).read_bytes())
+        sentence = next(s for s in batch['sentences'] if s['id'] == 'svn2la023b')
+        stem = next(p for p in sentence['segments'] if p['text'] == '開い')
+        for field, wrong in [('reading', 'あい'), ('itemID', 'v0106')]:
+            original = stem[field]
+            stem[field] = wrong
+            with self.subTest(field=field), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.LITERATURE, batch, self.previous)
+            stem[field] = original
