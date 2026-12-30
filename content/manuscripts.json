@@ -825,6 +825,11 @@
       "kind": "word",
       "source": "n2-literature-and-arts.tsv",
       "batch": "165-n2-literature-and-arts.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-public-and-working-life.tsv",
+      "batch": "166-n2-public-and-working-life.json"
     }
   ],
   "vocabularySnapshots": [
@@ -927,6 +932,10 @@
     {
       "throughSource": "n2-movement-and-gesture.tsv",
       "wordSourcesThrough": "n2-movement-and-gesture.tsv"
+    },
+    {
+      "throughSource": "n2-literature-and-arts.tsv",
+      "wordSourcesThrough": "n2-literature-and-arts.tsv"
     }
   ]
 }

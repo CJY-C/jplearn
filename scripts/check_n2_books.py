@@ -254,7 +254,23 @@ LITERATURE = BookChapter(
     ),
     (('別名', ['べつみょう']), ('同名', ['どうみょう']), ('彩色', ['さいしょく'])),
 )
-CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY, TONE, HOME, MOVES, LITERATURE)
+CIVIC = BookChapter(
+    'n2-public-and-working-life', 166, 'vn2pl', 105,
+    '3693efa2b402ffd0ff40fb7f4a6d45a3186b81d8cbc25e6f1808760d062a5e07',
+    'bf702c08773614a82e329e08e72938f78d563721d02cce855fc64cec795bc0e1',
+    (
+        ('003a', '集まっ', 'あつまっ', 'vn6146'), ('008a', '市', 'し', 'vn5958'),
+        ('013a', '開い', 'ひらい', 'vn4o002'), ('016a', '高まっ', 'たかまっ', 'vn3f085'),
+        ('019b', '続い', 'つづい', 'vn5773'), ('025b', '分か', 'わか', 'v0101'),
+        ('032b', '表', 'ひょう', 'vn4o006'), ('036b', '広がっ', 'ひろがっ', 'vn3k002'),
+        ('059a', '集', 'あつ', 'vn6147'), ('059b', '増やし', 'ふやし', 'vn6149'),
+        ('060a', '分か', 'わか', 'vn3m006'), ('061b', '話', 'はなし', 'v0071'),
+        ('074b', '遅れ', 'おくれ', 'vn4005'), ('087a', '下がっ', 'さがっ', 'vn6103'),
+        ('098b', '開い', 'ひらい', 'vn4o002'), ('104a', '上がっ', 'あがっ', 'vn6101'),
+    ),
+    (('通達', ['つうだつ']), ('品目', ['しなめ'])),
+)
+CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY, TONE, HOME, MOVES, LITERATURE, CIVIC)
 
 
 @lru_cache(maxsize=None)

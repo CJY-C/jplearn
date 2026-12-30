@@ -395,3 +395,28 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(field=field), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
                 books.verify_links(books.LITERATURE, batch, self.previous)
             stem[field] = original
+
+    def test_civic_terms_keep_commercial_and_workplace_senses(self):
+        chapter = books.CIVIC
+        batch = json.loads((ROOT / chapter.batch).read_bytes())
+        entries = {f['word']: f for f in json.loads(chapter.facts.read_bytes())['entries']}
+        self.assertEqual(len(entries), 105)
+        for word in ('税率', 'シフト', 'シェア'):
+            self.assertEqual(entries[word]['selectedSenses'], [2])
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        for n in range(96, 106):
+            item = batch['items'][n - 1]
+            for sid in item['exampleSentenceIDs']:
+                parts = [(p['text'], p['reading']) for p in examples[sid] if p['itemID'] == item['id']]
+                self.assertEqual(parts, [(item['text'], item['reading'])], sid)
+
+    def test_civic_city_cannot_be_a_market_and_staff_increase_needs_an_object(self):
+        batch = json.loads((ROOT / books.CIVIC.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        for suffix, surface, wrong in [('008a', '市', 'vn3n041'), ('059b', '増やし', 'vn6148')]:
+            part = next(p for p in examples['svn2pl' + suffix] if p['text'] == surface)
+            correct = part['itemID']
+            part['itemID'] = wrong
+            with self.subTest(suffix=suffix), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.CIVIC, batch, self.previous)
+            part['itemID'] = correct

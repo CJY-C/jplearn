@@ -1,0 +1,7184 @@
+{
+  "dictionary": {
+    "date": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36"
+  },
+  "selection": {
+    "source": "NINJAL BCCWJ short-unit frequency list v1.1",
+    "url": "https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html",
+    "archiveSHA256": "06c642e6e4ffdeadd4d76ea7497615992dc913207f8502ee43277a60a64e8183",
+    "registers": [
+      "PB",
+      "LB",
+      "OB"
+    ],
+    "minRegisters": 2,
+    "maxRank": 20000,
+    "levelBasis": "project reading sequence"
+  },
+  "entries": [
+    {
+      "id": "vn2pl001",
+      "word": "市長",
+      "reading": "しちょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1308610,
+        "spellings": [
+          {
+            "text": "市長",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しちょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "mayor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "市的行政首长、市长"
+    },
+    {
+      "id": "vn2pl002",
+      "word": "町長",
+      "reading": "ちょうちょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1428790,
+        "spellings": [
+          {
+            "text": "町長",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちょうちょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "town mayor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "町的行政首长、町长"
+    },
+    {
+      "id": "vn2pl003",
+      "word": "町民",
+      "reading": "ちょうみん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1428820,
+        "spellings": [
+          {
+            "text": "町民",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちょうみん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "townsman",
+                "type": null
+              },
+              {
+                "text": "townswoman",
+                "type": null
+              },
+              {
+                "text": "resident of a town",
+                "type": null
+              },
+              {
+                "text": "townspeople",
+                "type": null
+              },
+              {
+                "text": "townsfolk",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "町里的居民"
+    },
+    {
+      "id": "vn2pl004",
+      "word": "村民",
+      "reading": "そんみん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1406860,
+        "spellings": [
+          {
+            "text": "村民",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そんみん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "villager",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "村里的居民"
+    },
+    {
+      "id": "vn2pl005",
+      "word": "町内",
+      "reading": "ちょうない",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1428800,
+        "spellings": [
+          {
+            "text": "町内",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちょうない",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "neighborhood",
+                "type": null
+              },
+              {
+                "text": "neighbourhood",
+                "type": null
+              },
+              {
+                "text": "street",
+                "type": null
+              },
+              {
+                "text": "block",
+                "type": null
+              },
+              {
+                "text": "town",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "街区或镇内"
+    },
+    {
+      "id": "vn2pl006",
+      "word": "当局",
+      "reading": "とうきょく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1449030,
+        "spellings": [
+          {
+            "text": "当局",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とうきょく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "authorities",
+                "type": null
+              },
+              {
+                "text": "relevant authorities",
+                "type": null
+              },
+              {
+                "text": "authorities concerned",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "this office",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "主管某事的有关部门"
+    },
+    {
+      "id": "vn2pl007",
+      "word": "公的",
+      "reading": "こうてき",
+      "partOfSpeech": "形状詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1274380,
+        "spellings": [
+          {
+            "text": "公的",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こうてき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "public",
+                "type": null
+              },
+              {
+                "text": "official",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "公共机构的、官方的"
+    },
+    {
+      "id": "vn2pl008",
+      "word": "施策",
+      "reading": "しさく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1310380,
+        "spellings": [
+          {
+            "text": "施策",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しさく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "policy",
+                "type": null
+              },
+              {
+                "text": "measure",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "为实现目标采取的政策措施"
+    },
+    {
+      "id": "vn2pl009",
+      "word": "策定",
+      "reading": "さくてい",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1298280,
+        "spellings": [
+          {
+            "text": "策定",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さくてい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "formulation (of a plan, policy, etc.)",
+                "type": null
+              },
+              {
+                "text": "decision",
+                "type": null
+              },
+              {
+                "text": "settling on",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "制定计划或政策"
+    },
+    {
+      "id": "vn2pl010",
+      "word": "取り組み",
+      "reading": "とりくみ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1599040,
+        "spellings": [
+          {
+            "text": "取り組み",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          },
+          {
+            "text": "取組",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "取組み",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "取り組",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "とり組み",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とりくみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "effort",
+                "type": null
+              },
+              {
+                "text": "initiative",
+                "type": null
+              },
+              {
+                "text": "dealing with",
+                "type": null
+              },
+              {
+                "text": "grappling with",
+                "type": null
+              },
+              {
+                "text": "wrestling with",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "oft. 取組 when in ref. to sumo"
+            ],
+            "glosses": [
+              {
+                "text": "bout (in sports, etc.)",
+                "type": null
+              },
+              {
+                "text": "match",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "为解决问题所做的努力"
+    },
+    {
+      "id": "vn2pl011",
+      "word": "出馬",
+      "reading": "しゅつば",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1339980,
+        "spellings": [
+          {
+            "text": "出馬",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゅつば",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "running (for election)",
+                "type": null
+              },
+              {
+                "text": "coming forward as a candidate",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "historical term"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "going on horseback (to a battle)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "going in person",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "archaic"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "letting out a horse",
+                "type": null
+              },
+              {
+                "text": "taking out a horse",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "参加竞选"
+    },
+    {
+      "id": "vn2pl012",
+      "word": "選出",
+      "reading": "せんしゅつ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1392280,
+        "spellings": [
+          {
+            "text": "選出",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せんしゅつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "election",
+                "type": null
+              },
+              {
+                "text": "selection",
+                "type": null
+              },
+              {
+                "text": "choice",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "选出、推选"
+    },
+    {
+      "id": "vn2pl013",
+      "word": "現職",
+      "reading": "げんしょく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1263780,
+        "spellings": [
+          {
+            "text": "現職",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "げんしょく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "present post",
+                "type": null
+              },
+              {
+                "text": "current office",
+                "type": null
+              },
+              {
+                "text": "(an) incumbent",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "现任者、现任职务"
+    },
+    {
+      "id": "vn2pl014",
+      "word": "議席",
+      "reading": "ぎせき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1226120,
+        "spellings": [
+          {
+            "text": "議席",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぎせき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "parliamentary seat",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "议会中的席位"
+    },
+    {
+      "id": "vn2pl015",
+      "word": "党員",
+      "reading": "とういん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1445990,
+        "spellings": [
+          {
+            "text": "党員",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とういん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "party member",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "政党成员"
+    },
+    {
+      "id": "vn2pl016",
+      "word": "国政",
+      "reading": "こくせい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1286740,
+        "spellings": [
+          {
+            "text": "国政",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こくせい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "national politics",
+                "type": null
+              },
+              {
+                "text": "political situation",
+                "type": null
+              },
+              {
+                "text": "statecraft",
+                "type": null
+              },
+              {
+                "text": "body politic",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "国家层面的政治"
+    },
+    {
+      "id": "vn2pl017",
+      "word": "内政",
+      "reading": "ないせい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1458600,
+        "spellings": [
+          {
+            "text": "内政",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ないせい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "domestic affairs",
+                "type": null
+              },
+              {
+                "text": "internal administration",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "一国的内部事务"
+    },
+    {
+      "id": "vn2pl018",
+      "word": "閣議",
+      "reading": "かくぎ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1206300,
+        "spellings": [
+          {
+            "text": "閣議",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かくぎ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "cabinet meeting",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "内阁会议"
+    },
+    {
+      "id": "vn2pl019",
+      "word": "連立",
+      "reading": "れんりつ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1559960,
+        "spellings": [
+          {
+            "text": "連立",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf01"
+            ]
+          },
+          {
+            "text": "聯立",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "れんりつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "coalition",
+                "type": null
+              },
+              {
+                "text": "alliance",
+                "type": null
+              },
+              {
+                "text": "union",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "standing side-by-side",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "多个政党联合组成政权"
+    },
+    {
+      "id": "vn2pl020",
+      "word": "議事",
+      "reading": "ぎじ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1226080,
+        "spellings": [
+          {
+            "text": "議事",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぎじ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "proceedings (e.g. parliament, congress)",
+                "type": null
+              },
+              {
+                "text": "business (of the day)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "会议讨论的事项和进程"
+    },
+    {
+      "id": "vn2pl021",
+      "word": "条文",
+      "reading": "じょうぶん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1356560,
+        "spellings": [
+          {
+            "text": "条文",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じょうぶん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "text (of a law, treaty, contract, etc.)",
+                "type": null
+              },
+              {
+                "text": "provisions",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "法律或合同中写明的条文"
+    },
+    {
+      "id": "vn2pl022",
+      "word": "条項",
+      "reading": "じょうこう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1356550,
+        "spellings": [
+          {
+            "text": "条項",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じょうこう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "clause",
+                "type": null
+              },
+              {
+                "text": "article",
+                "type": null
+              },
+              {
+                "text": "stipulations",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "合同等的一项条款"
+    },
+    {
+      "id": "vn2pl023",
+      "word": "法的",
+      "reading": "ほうてき",
+      "partOfSpeech": "形状詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1517410,
+        "spellings": [
+          {
+            "text": "法的",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほうてき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "legal",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "法律上的"
+    },
+    {
+      "id": "vn2pl024",
+      "word": "合法",
+      "reading": "ごうほう",
+      "partOfSpeech": "名詞-普通名詞-形状詞可能",
+      "dictionaryEntry": {
+        "entryID": 1285270,
+        "spellings": [
+          {
+            "text": "合法",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ごうほう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "nouns which may take the genitive case particle 'no'",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "legal",
+                "type": null
+              },
+              {
+                "text": "lawful",
+                "type": null
+              },
+              {
+                "text": "legitimate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "符合法律的"
+    },
+    {
+      "id": "vn2pl025",
+      "word": "違法",
+      "reading": "いほう",
+      "partOfSpeech": "名詞-普通名詞-形状詞可能",
+      "dictionaryEntry": {
+        "entryID": 1158960,
+        "spellings": [
+          {
+            "text": "違法",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いほう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "nouns which may take the genitive case particle 'no'",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "illegal",
+                "type": null
+              },
+              {
+                "text": "illicit",
+                "type": null
+              },
+              {
+                "text": "unlawful",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "违反法律的"
+    },
+    {
+      "id": "vn2pl026",
+      "word": "公布",
+      "reading": "こうふ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1274570,
+        "spellings": [
+          {
+            "text": "公布",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こうふ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "official proclamation",
+                "type": null
+              },
+              {
+                "text": "announcement",
+                "type": null
+              },
+              {
+                "text": "promulgation (e.g. of regulations)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "正式公布法令等"
+    },
+    {
+      "id": "vn2pl027",
+      "word": "通達",
+      "reading": "つうたつ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1433460,
+        "spellings": [
+          {
+            "text": "通達",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "つうたつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          },
+          {
+            "reading": "つうだつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "notification",
+                "type": null
+              },
+              {
+                "text": "official notice",
+                "type": null
+              },
+              {
+                "text": "directive (e.g. from higher to lower levels of the administration)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "being well versed (in)",
+                "type": null
+              },
+              {
+                "text": "being proficient (in)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "上级向下级发出的通知或指示"
+    },
+    {
+      "id": "vn2pl028",
+      "word": "通告",
+      "reading": "つうこく",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1433220,
+        "spellings": [
+          {
+            "text": "通告",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "つうこく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "announcement",
+                "type": null
+              },
+              {
+                "text": "notice",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "正式通知对方某事"
+    },
+    {
+      "id": "vn2pl029",
+      "word": "履行",
+      "reading": "りこう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1549790,
+        "spellings": [
+          {
+            "text": "履行",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "りこう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "performance (of a duty)",
+                "type": null
+              },
+              {
+                "text": "fulfillment (of a promise)",
+                "type": null
+              },
+              {
+                "text": "fulfilment",
+                "type": null
+              },
+              {
+                "text": "execution (of a contract)",
+                "type": null
+              },
+              {
+                "text": "discharge",
+                "type": null
+              },
+              {
+                "text": "implementation",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "履行约定或义务"
+    },
+    {
+      "id": "vn2pl030",
+      "word": "締結",
+      "reading": "ていけつ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1436660,
+        "spellings": [
+          {
+            "text": "締結",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ていけつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "conclusion",
+                "type": null
+              },
+              {
+                "text": "execution (of a contract)",
+                "type": null
+              },
+              {
+                "text": "entering (into treaty)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fastening (as in a joint)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "正式缔结协议或合同"
+    },
+    {
+      "id": "vn2pl031",
+      "word": "歳入",
+      "reading": "さいにゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1294970,
+        "spellings": [
+          {
+            "text": "歳入",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さいにゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "annual revenue (government)",
+                "type": null
+              },
+              {
+                "text": "annual income (government)",
+                "type": null
+              },
+              {
+                "text": "budget receipts",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "政府等一个年度的收入"
+    },
+    {
+      "id": "vn2pl032",
+      "word": "歳出",
+      "reading": "さいしゅつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1294960,
+        "spellings": [
+          {
+            "text": "歳出",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さいしゅつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "annual expenditure (of a state, organization, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "一个年度的财政支出"
+    },
+    {
+      "id": "vn2pl033",
+      "word": "税率",
+      "reading": "ぜいりつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1382210,
+        "spellings": [
+          {
+            "text": "税率",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぜいりつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tariff",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tax rate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "计算税额的比率"
+    },
+    {
+      "id": "vn2pl034",
+      "word": "減税",
+      "reading": "げんぜい",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1263260,
+        "spellings": [
+          {
+            "text": "減税",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "げんぜい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tax reduction",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "减轻税收负担"
+    },
+    {
+      "id": "vn2pl035",
+      "word": "税制",
+      "reading": "ぜいせい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1382130,
+        "spellings": [
+          {
+            "text": "税制",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぜいせい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tax system",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "税收制度"
+    },
+    {
+      "id": "vn2pl036",
+      "word": "給付",
+      "reading": "きゅうふ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1230320,
+        "spellings": [
+          {
+            "text": "給付",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きゅうふ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "provision (of money or goods)",
+                "type": null
+              },
+              {
+                "text": "furnishing",
+                "type": null
+              },
+              {
+                "text": "conferral",
+                "type": null
+              },
+              {
+                "text": "payment",
+                "type": null
+              },
+              {
+                "text": "delivery",
+                "type": null
+              },
+              {
+                "text": "benefit",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "发放款项或物资"
+    },
+    {
+      "id": "vn2pl037",
+      "word": "受給",
+      "reading": "じゅきゅう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1659130,
+        "spellings": [
+          {
+            "text": "受給",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じゅきゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "receiving payments (pension, ration)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "领取补助等款项"
+    },
+    {
+      "id": "vn2pl038",
+      "word": "全額",
+      "reading": "ぜんがく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1394970,
+        "spellings": [
+          {
+            "text": "全額",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぜんがく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "total (money)",
+                "type": null
+              },
+              {
+                "text": "full amount",
+                "type": null
+              },
+              {
+                "text": "sum",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "全部金额"
+    },
+    {
+      "id": "vn2pl039",
+      "word": "定額",
+      "reading": "ていがく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1435450,
+        "spellings": [
+          {
+            "text": "定額",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ていがく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fixed amount (of money)",
+                "type": null
+              },
+              {
+                "text": "fixed sum",
+                "type": null
+              },
+              {
+                "text": "flat sum",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "固定金额"
+    },
+    {
+      "id": "vn2pl040",
+      "word": "高額",
+      "reading": "こうがく",
+      "partOfSpeech": "名詞-普通名詞-形状詞可能",
+      "dictionaryEntry": {
+        "entryID": 1283320,
+        "spellings": [
+          {
+            "text": "高額",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こうがく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "large sum (of money)",
+                "type": null
+              },
+              {
+                "text": "large amount",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adjectival nouns or quasi-adjectives (keiyodoshi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "large denomination (banknote, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "金额很大"
+    },
+    {
+      "id": "vn2pl041",
+      "word": "業界",
+      "reading": "ぎょうかい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1239380,
+        "spellings": [
+          {
+            "text": "業界",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぎょうかい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "business world",
+                "type": null
+              },
+              {
+                "text": "business circles",
+                "type": null
+              },
+              {
+                "text": "(the) industry",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "某一行业的整体"
+    },
+    {
+      "id": "vn2pl042",
+      "word": "業種",
+      "reading": "ぎょうしゅ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1239450,
+        "spellings": [
+          {
+            "text": "業種",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぎょうしゅ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "type of industry",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "行业类别"
+    },
+    {
+      "id": "vn2pl043",
+      "word": "同業",
+      "reading": "どうぎょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1452160,
+        "spellings": [
+          {
+            "text": "同業",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "どうぎょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "same trade",
+                "type": null
+              },
+              {
+                "text": "same business",
+                "type": null
+              },
+              {
+                "text": "same profession",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "同行、从事相同行业"
+    },
+    {
+      "id": "vn2pl044",
+      "word": "本業",
+      "reading": "ほんぎょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1522410,
+        "spellings": [
+          {
+            "text": "本業",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほんぎょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "principal occupation",
+                "type": null
+              },
+              {
+                "text": "core business",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "主要从事的职业"
+    },
+    {
+      "id": "vn2pl045",
+      "word": "自営",
+      "reading": "じえい",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1317390,
+        "spellings": [
+          {
+            "text": "自営",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じえい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "running one's own business",
+                "type": null
+              },
+              {
+                "text": "doing business on one's own",
+                "type": null
+              },
+              {
+                "text": "self-employment",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "自己经营生意"
+    },
+    {
+      "id": "vn2pl046",
+      "word": "創業",
+      "reading": "そうぎょう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1398340,
+        "spellings": [
+          {
+            "text": "創業",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そうぎょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "establishment (of a business)",
+                "type": null
+              },
+              {
+                "text": "founding",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "创办企业"
+    },
+    {
+      "id": "vn2pl047",
+      "word": "開業",
+      "reading": "かいぎょう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1202600,
+        "spellings": [
+          {
+            "text": "開業",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいぎょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "opening a business",
+                "type": null
+              },
+              {
+                "text": "opening a practice",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "开业、开始营业"
+    },
+    {
+      "id": "vn2pl048",
+      "word": "店舗",
+      "reading": "てんぽ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1440800,
+        "spellings": [
+          {
+            "text": "店舗",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          },
+          {
+            "text": "店鋪",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "てんぽ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "shop",
+                "type": null
+              },
+              {
+                "text": "store",
+                "type": null
+              },
+              {
+                "text": "establishment",
+                "type": null
+              },
+              {
+                "text": "restaurant",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "经营商品或服务的店铺"
+    },
+    {
+      "id": "vn2pl049",
+      "word": "立地",
+      "reading": "りっち",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1837740,
+        "spellings": [
+          {
+            "text": "立地",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "りっち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "choosing a site (e.g. for industry)",
+                "type": null
+              },
+              {
+                "text": "deciding on a location",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "standpoint",
+                "type": null
+              },
+              {
+                "text": "position",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "选址、确定地点"
+    },
+    {
+      "id": "vn2pl050",
+      "word": "参入",
+      "reading": "さんにゅう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1302560,
+        "spellings": [
+          {
+            "text": "参入",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さんにゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "entering (the marketplace)",
+                "type": null
+              },
+              {
+                "text": "introducing (something) to the market",
+                "type": null
+              },
+              {
+                "text": "access",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [
+              "original meaning"
+            ],
+            "glosses": [
+              {
+                "text": "visiting a high-class or noble individual",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "进入某个业务领域"
+    },
+    {
+      "id": "vn2pl051",
+      "word": "就労",
+      "reading": "しゅうろう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1331830,
+        "spellings": [
+          {
+            "text": "就労",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゅうろう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "working",
+                "type": null
+              },
+              {
+                "text": "being employed",
+                "type": null
+              },
+              {
+                "text": "being hired",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "参加工作、从事劳动"
+    },
+    {
+      "id": "vn2pl052",
+      "word": "在職",
+      "reading": "ざいしょく",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1296520,
+        "spellings": [
+          {
+            "text": "在職",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ざいしょく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "being in office",
+                "type": null
+              },
+              {
+                "text": "holding a position",
+                "type": null
+              },
+              {
+                "text": "employment",
+                "type": null
+              },
+              {
+                "text": "service",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "在职、担任某职期间"
+    },
+    {
+      "id": "vn2pl053",
+      "word": "出向",
+      "reading": "しゅっこう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1338870,
+        "spellings": [
+          {
+            "text": "出向",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゅっこう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "temporary transfer (of an employee)",
+                "type": null
+              },
+              {
+                "text": "secondment",
+                "type": null
+              },
+              {
+                "text": "relocation",
+                "type": null
+              },
+              {
+                "text": "loan",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "proceeding to",
+                "type": null
+              },
+              {
+                "text": "leaving for",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "临时调往其他单位工作"
+    },
+    {
+      "id": "vn2pl054",
+      "word": "解雇",
+      "reading": "かいこ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1198980,
+        "spellings": [
+          {
+            "text": "解雇",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいこ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "dismissal (of an employee)",
+                "type": null
+              },
+              {
+                "text": "discharge",
+                "type": null
+              },
+              {
+                "text": "firing",
+                "type": null
+              },
+              {
+                "text": "layoff",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "解雇员工"
+    },
+    {
+      "id": "vn2pl055",
+      "word": "年収",
+      "reading": "ねんしゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1468830,
+        "spellings": [
+          {
+            "text": "年収",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ねんしゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "annual income",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "个人一年的收入"
+    },
+    {
+      "id": "vn2pl056",
+      "word": "支部",
+      "reading": "しぶ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1310290,
+        "spellings": [
+          {
+            "text": "支部",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しぶ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "branch",
+                "type": null
+              },
+              {
+                "text": "branch office",
+                "type": null
+              },
+              {
+                "text": "subdivision",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "组织下设的分支机构"
+    },
+    {
+      "id": "vn2pl057",
+      "word": "部局",
+      "reading": "ぶきょく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1622120,
+        "spellings": [
+          {
+            "text": "部局",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぶきょく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "department",
+                "type": null
+              },
+              {
+                "text": "bureau",
+                "type": null
+              },
+              {
+                "text": "section",
+                "type": null
+              },
+              {
+                "text": "part",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "机关或组织的部门"
+    },
+    {
+      "id": "vn2pl058",
+      "word": "一員",
+      "reading": "いちいん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1161070,
+        "spellings": [
+          {
+            "text": "一員",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いちいん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one person",
+                "type": null
+              },
+              {
+                "text": "one member",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "团体中的一名成员"
+    },
+    {
+      "id": "vn2pl059",
+      "word": "人員",
+      "reading": "じんいん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1366570,
+        "spellings": [
+          {
+            "text": "人員",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じんいん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "number of persons",
+                "type": null
+              },
+              {
+                "text": "personnel",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "工作等所需的人员或人数"
+    },
+    {
+      "id": "vn2pl060",
+      "word": "部内",
+      "reading": "ぶない",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1499470,
+        "spellings": [
+          {
+            "text": "部内",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぶない",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "the staff",
+                "type": null
+              },
+              {
+                "text": "inside the department",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "部门或社团内部"
+    },
+    {
+      "id": "vn2pl061",
+      "word": "係長",
+      "reading": "かかりちょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1249370,
+        "spellings": [
+          {
+            "text": "係長",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          },
+          {
+            "text": "掛長",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かかりちょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "subsection head",
+                "type": null
+              },
+              {
+                "text": "assistant manager",
+                "type": null
+              },
+              {
+                "text": "chief clerk",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "负责一个小组的主管"
+    },
+    {
+      "id": "vn2pl062",
+      "word": "所長",
+      "reading": "しょちょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1343340,
+        "spellings": [
+          {
+            "text": "所長",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょちょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "head (of an office, laboratory, etc.)",
+                "type": null
+              },
+              {
+                "text": "chief",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "研究所等机构的负责人"
+    },
+    {
+      "id": "vn2pl063",
+      "word": "局長",
+      "reading": "きょくちょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1239650,
+        "spellings": [
+          {
+            "text": "局長",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きょくちょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bureau director",
+                "type": null
+              },
+              {
+                "text": "office chief",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "一个局的负责人"
+    },
+    {
+      "id": "vn2pl064",
+      "word": "経理",
+      "reading": "けいり",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1251680,
+        "spellings": [
+          {
+            "text": "経理",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "けいり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "accounting",
+                "type": null
+              },
+              {
+                "text": "administration (of money)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "处理账目和收支的会计工作"
+    },
+    {
+      "id": "vn2pl065",
+      "word": "財務",
+      "reading": "ざいむ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1297000,
+        "spellings": [
+          {
+            "text": "財務",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ざいむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "financial affairs",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "组织的财务事务"
+    },
+    {
+      "id": "vn2pl066",
+      "word": "物品",
+      "reading": "ぶっぴん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1502720,
+        "spellings": [
+          {
+            "text": "物品",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぶっぴん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "goods",
+                "type": null
+              },
+              {
+                "text": "articles",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "物品、实物用品"
+    },
+    {
+      "id": "vn2pl067",
+      "word": "品目",
+      "reading": "ひんもく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1490700,
+        "spellings": [
+          {
+            "text": "品目",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひんもく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          },
+          {
+            "reading": "しなめ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "item",
+                "type": null
+              },
+              {
+                "text": "commodity",
+                "type": null
+              },
+              {
+                "text": "list of articles",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "物品的种类或项目"
+    },
+    {
+      "id": "vn2pl068",
+      "word": "資材",
+      "reading": "しざい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1312740,
+        "spellings": [
+          {
+            "text": "資材",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しざい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf09"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(raw) material",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "工程或生产所用材料"
+    },
+    {
+      "id": "vn2pl069",
+      "word": "調達",
+      "reading": "ちょうたつ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1429250,
+        "spellings": [
+          {
+            "text": "調達",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちょうたつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf03"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "supply",
+                "type": null
+              },
+              {
+                "text": "provision",
+                "type": null
+              },
+              {
+                "text": "raising",
+                "type": null
+              },
+              {
+                "text": "procurement",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "筹措、采购所需的东西"
+    },
+    {
+      "id": "vn2pl070",
+      "word": "仕入れ",
+      "reading": "しいれ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1305300,
+        "spellings": [
+          {
+            "text": "仕入れ",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          },
+          {
+            "text": "仕入",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しいれ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "buying (of stock, materials, etc.)",
+                "type": null
+              },
+              {
+                "text": "purchasing",
+                "type": null
+              },
+              {
+                "text": "stocking",
+                "type": null
+              },
+              {
+                "text": "laying in",
+                "type": null
+              },
+              {
+                "text": "procurement",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "为经营而进货"
+    },
+    {
+      "id": "vn2pl071",
+      "word": "発注",
+      "reading": "はっちゅう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1477710,
+        "spellings": [
+          {
+            "text": "発注",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          },
+          {
+            "text": "発註",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はっちゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "ordering (materials)",
+                "type": null
+              },
+              {
+                "text": "placing an order",
+                "type": null
+              },
+              {
+                "text": "order",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "向对方下订单"
+    },
+    {
+      "id": "vn2pl072",
+      "word": "受注",
+      "reading": "じゅちゅう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1329970,
+        "spellings": [
+          {
+            "text": "受注",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          },
+          {
+            "text": "受註",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じゅちゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "accepting an order",
+                "type": null
+              },
+              {
+                "text": "receiving an order",
+                "type": null
+              },
+              {
+                "text": "orders received",
+                "type": null
+              },
+              {
+                "text": "closed won",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "接下客户的订单"
+    },
+    {
+      "id": "vn2pl073",
+      "word": "伝票",
+      "reading": "でんぴょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1442410,
+        "spellings": [
+          {
+            "text": "伝票",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "でんぴょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "chit",
+                "type": null
+              },
+              {
+                "text": "slip",
+                "type": null
+              },
+              {
+                "text": "ticket",
+                "type": null
+              },
+              {
+                "text": "voucher",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "记录交易的单据"
+    },
+    {
+      "id": "vn2pl074",
+      "word": "出荷",
+      "reading": "しゅっか",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1338350,
+        "spellings": [
+          {
+            "text": "出荷",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゅっか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "shipping",
+                "type": null
+              },
+              {
+                "text": "shipment",
+                "type": null
+              },
+              {
+                "text": "forwarding",
+                "type": null
+              },
+              {
+                "text": "sending (goods)",
+                "type": null
+              },
+              {
+                "text": "delivery",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "把货物发出"
+    },
+    {
+      "id": "vn2pl075",
+      "word": "稼働",
+      "reading": "かどう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1590520,
+        "spellings": [
+          {
+            "text": "稼働",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          },
+          {
+            "text": "稼動",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かどう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "operation (of a machine)",
+                "type": null
+              },
+              {
+                "text": "running",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "working (and earning money)",
+                "type": null
+              },
+              {
+                "text": "workload",
+                "type": null
+              },
+              {
+                "text": "activity",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "computing"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "deployment (e.g. to a production environment)",
+                "type": null
+              },
+              {
+                "text": "release",
+                "type": null
+              },
+              {
+                "text": "shipping",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "机器或工厂运行"
+    },
+    {
+      "id": "vn2pl076",
+      "word": "売り手",
+      "reading": "うりて",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1588540,
+        "spellings": [
+          {
+            "text": "売り手",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          },
+          {
+            "text": "売手",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うりて",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "seller",
+                "type": null
+              },
+              {
+                "text": "vendor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "交易中的卖方"
+    },
+    {
+      "id": "vn2pl077",
+      "word": "買い手",
+      "reading": "かいて",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1589700,
+        "spellings": [
+          {
+            "text": "買い手",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          },
+          {
+            "text": "買手",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいて",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "buyer",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "交易中的买方"
+    },
+    {
+      "id": "vn2pl078",
+      "word": "売却",
+      "reading": "ばいきゃく",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1473980,
+        "spellings": [
+          {
+            "text": "売却",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ばいきゃく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf04"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "selling off",
+                "type": null
+              },
+              {
+                "text": "disposal by sale",
+                "type": null
+              },
+              {
+                "text": "sale",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "出售手里的资产或物品"
+    },
+    {
+      "id": "vn2pl079",
+      "word": "買い取る",
+      "reading": "かいとる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1473640,
+        "spellings": [
+          {
+            "text": "買い取る",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいとる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'ru' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to buy",
+                "type": null
+              },
+              {
+                "text": "to purchase",
+                "type": null
+              },
+              {
+                "text": "to buy out",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "出钱买下对方的物品"
+    },
+    {
+      "id": "vn2pl080",
+      "word": "売り込む",
+      "reading": "うりこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1473850,
+        "spellings": [
+          {
+            "text": "売り込む",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf40"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うりこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf40"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to build a market for",
+                "type": null
+              },
+              {
+                "text": "to promote (a product)",
+                "type": null
+              },
+              {
+                "text": "to sell",
+                "type": null
+              },
+              {
+                "text": "to become well known",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to promote oneself",
+                "type": null
+              },
+              {
+                "text": "to sell oneself",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to sell heavily",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "主动向客户推销"
+    },
+    {
+      "id": "vn2pl081",
+      "word": "単価",
+      "reading": "たんか",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1417190,
+        "spellings": [
+          {
+            "text": "単価",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "たんか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "unit price",
+                "type": null
+              },
+              {
+                "text": "unit cost",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "每单位的价格"
+    },
+    {
+      "id": "vn2pl082",
+      "word": "原価",
+      "reading": "げんか",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1592820,
+        "spellings": [
+          {
+            "text": "原価",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          },
+          {
+            "text": "元価",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "げんか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "cost price",
+                "type": null
+              },
+              {
+                "text": "purchase price",
+                "type": null
+              },
+              {
+                "text": "cost",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "production cost",
+                "type": null
+              },
+              {
+                "text": "manufacturing cost",
+                "type": null
+              },
+              {
+                "text": "prime cost",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "取得或制作商品的成本"
+    },
+    {
+      "id": "vn2pl083",
+      "word": "安価",
+      "reading": "あんか",
+      "partOfSpeech": "形状詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1153740,
+        "spellings": [
+          {
+            "text": "安価",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あんか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "low-priced",
+                "type": null
+              },
+              {
+                "text": "cheap",
+                "type": null
+              },
+              {
+                "text": "inexpensive",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "shallow (e.g. sympathy)",
+                "type": null
+              },
+              {
+                "text": "superficial",
+                "type": null
+              },
+              {
+                "text": "cheap (e.g. government)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "Internet slang"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "link back to discussion group, bulletin board, etc. posting",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "价格低廉"
+    },
+    {
+      "id": "vn2pl084",
+      "word": "算出",
+      "reading": "さんしゅつ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1303910,
+        "spellings": [
+          {
+            "text": "算出",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さんしゅつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "calculation",
+                "type": null
+              },
+              {
+                "text": "computation",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "通过计算得出数值"
+    },
+    {
+      "id": "vn2pl085",
+      "word": "損益",
+      "reading": "そんえき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1406700,
+        "spellings": [
+          {
+            "text": "損益",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そんえき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "profit and loss",
+                "type": null
+              },
+              {
+                "text": "advantage and disadvantage",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "亏损与盈利"
+    },
+    {
+      "id": "vn2pl086",
+      "word": "金利",
+      "reading": "きんり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1243330,
+        "spellings": [
+          {
+            "text": "金利",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きんり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf01"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "finance"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "interest rate",
+                "type": null
+              },
+              {
+                "text": "interest",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "借贷资金的利率"
+    },
+    {
+      "id": "vn2pl087",
+      "word": "株価",
+      "reading": "かぶか",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1208950,
+        "spellings": [
+          {
+            "text": "株価",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かぶか",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf02"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "stock prices",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "股票价格"
+    },
+    {
+      "id": "vn2pl088",
+      "word": "出資",
+      "reading": "しゅっし",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1339080,
+        "spellings": [
+          {
+            "text": "出資",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゅっし",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "investment",
+                "type": null
+              },
+              {
+                "text": "contribution",
+                "type": null
+              },
+              {
+                "text": "financing",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "为企业或项目投入资金"
+    },
+    {
+      "id": "vn2pl089",
+      "word": "外資",
+      "reading": "がいし",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1203730,
+        "spellings": [
+          {
+            "text": "外資",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "がいし",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf08"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "foreign capital (e.g. in a company)",
+                "type": null
+              },
+              {
+                "text": "foreign investment",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "来自国外的资本"
+    },
+    {
+      "id": "vn2pl090",
+      "word": "買収",
+      "reading": "ばいしゅう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1473780,
+        "spellings": [
+          {
+            "text": "買収",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ばいしゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf05"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "acquisition (esp. corporate)",
+                "type": null
+              },
+              {
+                "text": "buy-out",
+                "type": null
+              },
+              {
+                "text": "takeover",
+                "type": null
+              },
+              {
+                "text": "purchase",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bribery",
+                "type": null
+              },
+              {
+                "text": "buying off",
+                "type": null
+              },
+              {
+                "text": "corruption",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "收购公司等"
+    },
+    {
+      "id": "vn2pl091",
+      "word": "市販",
+      "reading": "しはん",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1308660,
+        "spellings": [
+          {
+            "text": "市販",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しはん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "putting on the market",
+                "type": null
+              },
+              {
+                "text": "putting on sale",
+                "type": null
+              },
+              {
+                "text": "making commercially available",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "commercial",
+                "type": null
+              },
+              {
+                "text": "off-the-shelf",
+                "type": null
+              },
+              {
+                "text": "store-bought",
+                "type": null
+              },
+              {
+                "text": "over-the-counter",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "面向一般消费者上市销售"
+    },
+    {
+      "id": "vn2pl092",
+      "word": "卸売り",
+      "reading": "おろしうり",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1589540,
+        "spellings": [
+          {
+            "text": "卸売",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          },
+          {
+            "text": "卸売り",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "卸し売り",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おろしうり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "wholesale",
+                "type": null
+              },
+              {
+                "text": "wholesaling",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "批发销售"
+    },
+    {
+      "id": "vn2pl093",
+      "word": "買い付け",
+      "reading": "かいつけ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1752890,
+        "spellings": [
+          {
+            "text": "買い付け",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          },
+          {
+            "text": "買付け",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "買付",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "買いつけ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かいつけ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "buying (in large quantities)",
+                "type": null
+              },
+              {
+                "text": "(wholesale) purchase",
+                "type": null
+              },
+              {
+                "text": "buying in",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(one's) usual (store, supplier, etc.)",
+                "type": null
+              },
+              {
+                "text": "regular",
+                "type": null
+              },
+              {
+                "text": "favourite (brand, shop, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "为经营等而批量采购"
+    },
+    {
+      "id": "vn2pl094",
+      "word": "商標",
+      "reading": "しょうひょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1347290,
+        "spellings": [
+          {
+            "text": "商標",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょうひょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "trademark",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "用于区分商品等的商标"
+    },
+    {
+      "id": "vn2pl095",
+      "word": "新品",
+      "reading": "しんぴん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1720370,
+        "spellings": [
+          {
+            "text": "新品",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しんぴん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "brand-new article",
+                "type": null
+              },
+              {
+                "text": "new item",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "未经使用的全新物品"
+    },
+    {
+      "id": "vn2pl096",
+      "word": "クライアント",
+      "reading": "くらいあんと",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1043850,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "クライアント",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          },
+          {
+            "reading": "クライエント",
+            "restrictions": [],
+            "information": [
+              "search-only kana form"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "client",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "委托业务的客户"
+    },
+    {
+      "id": "vn2pl097",
+      "word": "ノウハウ",
+      "reading": "のうはう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1093820,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "ノウハウ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          },
+          {
+            "reading": "ノーハウ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "know-how",
+                "type": null
+              },
+              {
+                "text": "expertise",
+                "type": null
+              },
+              {
+                "text": "the ropes",
+                "type": null
+              },
+              {
+                "text": "the knack",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "实务诀窍、操作经验"
+    },
+    {
+      "id": "vn2pl098",
+      "word": "セミナー",
+      "reading": "せみなー",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1074730,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "セミナー",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          },
+          {
+            "reading": "セミナ",
+            "restrictions": [],
+            "information": [
+              "search-only kana form"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "seminar",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "专题讲习会、研讨会"
+    },
+    {
+      "id": "vn2pl099",
+      "word": "シフト",
+      "reading": "しふと",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1061100,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "シフト",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "shift",
+                "type": null
+              },
+              {
+                "text": "move",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(work) shift",
+                "type": null
+              },
+              {
+                "text": "work schedule",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "gearshift",
+                "type": null
+              },
+              {
+                "text": "changing gears",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "轮班工作的班次"
+    },
+    {
+      "id": "vn2pl100",
+      "word": "フィードバック",
+      "reading": "ふぃーどばっく",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1108840,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "フィードバック",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "feedback (on a product, person's performance, etc.)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "feedback (in an electronic circuit, biological system, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "针对成果给出的反馈意见"
+    },
+    {
+      "id": "vn2pl101",
+      "word": "マーケティング",
+      "reading": "まーけてぃんぐ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1126280,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "マーケティング",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          },
+          {
+            "reading": "マーケッティング",
+            "restrictions": [],
+            "information": [
+              "search-only kana form"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "marketing",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "市场营销活动"
+    },
+    {
+      "id": "vn2pl102",
+      "word": "ターゲット",
+      "reading": "たーげっと",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1075720,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "ターゲット",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "target",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "作为目标的对象"
+    },
+    {
+      "id": "vn2pl103",
+      "word": "キャンペーン",
+      "reading": "きゃんぺーん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1042250,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "キャンペーン",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(sales) promotion",
+                "type": null
+              },
+              {
+                "text": "(sales, advertising) campaign",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "campaign (for an election, social change, etc.)",
+                "type": null
+              },
+              {
+                "text": "movement",
+                "type": null
+              },
+              {
+                "text": "drive (fund-raising, recruitment, etc.)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(military) campaign",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "集中开展的促销活动"
+    },
+    {
+      "id": "vn2pl104",
+      "word": "シェア",
+      "reading": "しぇあ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1059930,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "シェア",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sharing",
+                "type": null
+              },
+              {
+                "text": "share (on social media)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "market share",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "市场占有份额"
+    },
+    {
+      "id": "vn2pl105",
+      "word": "グローバル",
+      "reading": "ぐろーばる",
+      "partOfSpeech": "形状詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1047700,
+        "spellings": [],
+        "readings": [
+          {
+            "reading": "グローバル",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "gai1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adjectival nouns or quasi-adjectives (keiyodoshi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "global",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "全球范围的"
+    }
+  ]
+}
