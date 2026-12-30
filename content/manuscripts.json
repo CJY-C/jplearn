@@ -810,6 +810,11 @@
       "kind": "word",
       "source": "n2-descriptive-voice.tsv",
       "batch": "162-n2-descriptive-voice.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-food-and-home.tsv",
+      "batch": "163-n2-food-and-home.json"
     }
   ],
   "vocabularySnapshots": [
@@ -900,6 +905,10 @@
     {
       "throughSource": "n2-mystery-and-testimony.tsv",
       "wordSourcesThrough": "n2-mystery-and-testimony.tsv"
+    },
+    {
+      "throughSource": "n2-descriptive-voice.tsv",
+      "wordSourcesThrough": "n2-descriptive-voice.tsv"
     }
   ]
 }

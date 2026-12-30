@@ -1,0 +1,7287 @@
+{
+  "dictionary": {
+    "date": "2026-11-16",
+    "gzipSHA256": "96baa24218c052fef29de6d0f6fdb1aa35070ca5215f71580b62e8d03b671d36"
+  },
+  "selection": {
+    "source": "NINJAL BCCWJ short-unit frequency list v1.1",
+    "url": "https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html",
+    "archiveSHA256": "06c642e6e4ffdeadd4d76ea7497615992dc913207f8502ee43277a60a64e8183",
+    "registers": [
+      "PB",
+      "LB",
+      "OB"
+    ],
+    "minRegisters": 2,
+    "maxRank": 20000,
+    "levelBasis": "project reading sequence"
+  },
+  "entries": [
+    {
+      "id": "vn2fh001",
+      "word": "食材",
+      "reading": "しょくざい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1983500,
+        "spellings": [
+          {
+            "text": "食材",
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょくざい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "foodstuff",
+                "type": null
+              },
+              {
+                "text": "ingredient",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "烹调用的食材"
+    },
+    {
+      "id": "vn2fh002",
+      "word": "玄米",
+      "reading": "げんまい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1263470,
+        "spellings": [
+          {
+            "text": "玄米",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "げんまい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "unpolished rice",
+                "type": null
+              },
+              {
+                "text": "unmilled rice",
+                "type": null
+              },
+              {
+                "text": "brown rice",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "糙米"
+    },
+    {
+      "id": "vn2fh003",
+      "word": "小豆",
+      "reading": "あずき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1348560,
+        "spellings": [
+          {
+            "text": "小豆",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あずき",
+            "restrictions": [],
+            "information": [
+              "gikun (meaning as reading) or jukujikun (special kanji reading)"
+            ],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf24"
+            ]
+          },
+          {
+            "reading": "しょうず",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          },
+          {
+            "reading": "アズキ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "adzuki bean (Vigna angularis)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "红豆、赤小豆"
+    },
+    {
+      "id": "vn2fh004",
+      "word": "納豆",
+      "reading": "なっとう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1470070,
+        "spellings": [
+          {
+            "text": "納豆",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "なっとう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "natto (fermented soybeans)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "纳豆、发酵大豆"
+    },
+    {
+      "id": "vn2fh005",
+      "word": "豆腐",
+      "reading": "とうふ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1450070,
+        "spellings": [
+          {
+            "text": "豆腐",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          },
+          {
+            "text": "豆富",
+            "information": [
+              "ateji (phonetic) reading"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "豆冨",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "とうふ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tofu",
+                "type": null
+              },
+              {
+                "text": "bean curd",
+                "type": null
+              },
+              {
+                "text": "beancurd",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "豆腐"
+    },
+    {
+      "id": "vn2fh006",
+      "word": "鰹節",
+      "reading": "かつおぶし",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1208860,
+        "spellings": [
+          {
+            "text": "鰹節",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "かつお節",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "勝男武士",
+            "information": [
+              "ateji (phonetic) reading",
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "カツオ節",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かつおぶし",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          },
+          {
+            "reading": "かつぶし",
+            "restrictions": [
+              "鰹節"
+            ],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "katsuobushi",
+                "type": null
+              },
+              {
+                "text": "pieces of sliced dried bonito",
+                "type": "expl"
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "鲣鱼干、柴鱼干"
+    },
+    {
+      "id": "vn2fh007",
+      "word": "出し汁",
+      "reading": "だしじる",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1338040,
+        "spellings": [
+          {
+            "text": "だし汁",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "出し汁",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "だしじる",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "broth",
+                "type": null
+              },
+              {
+                "text": "stock",
+                "type": null
+              },
+              {
+                "text": "sauce",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "高汤、汤底"
+    },
+    {
+      "id": "vn2fh008",
+      "word": "調味",
+      "reading": "ちょうみ",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1623130,
+        "spellings": [
+          {
+            "text": "調味",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちょうみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf41"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "seasoning",
+                "type": null
+              },
+              {
+                "text": "flavoring",
+                "type": null
+              },
+              {
+                "text": "flavouring",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "调味、调整味道"
+    },
+    {
+      "id": "vn2fh009",
+      "word": "風味",
+      "reading": "ふうみ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1624810,
+        "spellings": [
+          {
+            "text": "風味",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふうみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf17"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "taste",
+                "type": null
+              },
+              {
+                "text": "flavor",
+                "type": null
+              },
+              {
+                "text": "flavour",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "食物的风味、香味"
+    },
+    {
+      "id": "vn2fh010",
+      "word": "片栗粉",
+      "reading": "かたくりこ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1511630,
+        "spellings": [
+          {
+            "text": "片栗粉",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "かたくり粉",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かたくりこ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "potato starch",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "starch of dogtooth violet",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "马铃薯淀粉、太白粉"
+    },
+    {
+      "id": "vn2fh011",
+      "word": "薄切り",
+      "reading": "うすぎり",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1690420,
+        "spellings": [
+          {
+            "text": "薄切り",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "うすぎり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "thin slice",
+                "type": null
+              },
+              {
+                "text": "slicing thin",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "切成薄片、薄片"
+    },
+    {
+      "id": "vn2fh012",
+      "word": "輪切り",
+      "reading": "わぎり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1555770,
+        "spellings": [
+          {
+            "text": "輪切り",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "わぎり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "cutting in round slices",
+                "type": null
+              },
+              {
+                "text": "round slice",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "dividing into groups (e.g. by ability)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "横切成圆片"
+    },
+    {
+      "id": "vn2fh013",
+      "word": "千切り",
+      "reading": "せんぎり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1389000,
+        "spellings": [
+          {
+            "text": "千切り",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          },
+          {
+            "text": "繊切り",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "せんぎり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "finely cut strips (of vegetables)",
+                "type": null
+              },
+              {
+                "text": "shredded vegetables",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "切成细丝、细丝"
+    },
+    {
+      "id": "vn2fh014",
+      "word": "細切り",
+      "reading": "ほそぎり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2826920,
+        "spellings": [
+          {
+            "text": "細切り",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ほそぎり",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "thin strips",
+                "type": null
+              },
+              {
+                "text": "matchstick-like strips",
+                "type": null
+              },
+              {
+                "text": "julienned ingredient",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "切成细条、细条"
+    },
+    {
+      "id": "vn2fh015",
+      "word": "切り分ける",
+      "reading": "きりわける",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1384660,
+        "spellings": [
+          {
+            "text": "切り分ける",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "切りわける",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "切分ける",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きりわける",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to cut and divide",
+                "type": null
+              },
+              {
+                "text": "to cut up",
+                "type": null
+              },
+              {
+                "text": "to cut into pieces",
+                "type": null
+              },
+              {
+                "text": "to carve (up)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to distinguish (e.g. facets of a problem)",
+                "type": null
+              },
+              {
+                "text": "to isolate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "切开分成几份"
+    },
+    {
+      "id": "vn2fh016",
+      "word": "混ぜ合わせる",
+      "reading": "まぜあわせる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1603960,
+        "spellings": [
+          {
+            "text": "混ぜ合わせる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "混ぜ合せる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "交ぜ合わせる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "交ぜ合せる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まぜあわせる",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to mix",
+                "type": null
+              },
+              {
+                "text": "to blend",
+                "type": null
+              },
+              {
+                "text": "to combine",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "混在一起、调和"
+    },
+    {
+      "id": "vn2fh017",
+      "word": "掻き混ぜる",
+      "reading": "かきまぜる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1589980,
+        "spellings": [
+          {
+            "text": "かき混ぜる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "掻き混ぜる",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "掻き雑ぜる",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "掻き交ぜる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "掻きまぜる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "かき交ぜる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "搔き混ぜる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "搔き交ぜる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "搔き雑ぜる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "搔きまぜる",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かきまぜる",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to mix",
+                "type": null
+              },
+              {
+                "text": "to stir",
+                "type": null
+              },
+              {
+                "text": "to scramble",
+                "type": null
+              },
+              {
+                "text": "to churn",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "搅拌、搅动"
+    },
+    {
+      "id": "vn2fh018",
+      "word": "卵黄",
+      "reading": "らんおう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1549170,
+        "spellings": [
+          {
+            "text": "卵黄",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "らんおう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "egg yolk",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "蛋黄"
+    },
+    {
+      "id": "vn2fh019",
+      "word": "卵白",
+      "reading": "らんぱく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1549310,
+        "spellings": [
+          {
+            "text": "卵白",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "らんぱく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "white of an egg",
+                "type": null
+              },
+              {
+                "text": "albumen",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "蛋清、蛋白"
+    },
+    {
+      "id": "vn2fh020",
+      "word": "茹で卵",
+      "reading": "ゆでたまご",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1762410,
+        "spellings": [
+          {
+            "text": "ゆで卵",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "ゆで玉子",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "茹で卵",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "茹で玉子",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ゆでたまご",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "boiled egg",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "水煮蛋"
+    },
+    {
+      "id": "vn2fh021",
+      "word": "弱火",
+      "reading": "よわび",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1662360,
+        "spellings": [
+          {
+            "text": "弱火",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "よわび",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf28"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "low flame (cooking)",
+                "type": null
+              },
+              {
+                "text": "low heat",
+                "type": null
+              },
+              {
+                "text": "simmering",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "小火、文火"
+    },
+    {
+      "id": "vn2fh022",
+      "word": "中火",
+      "reading": "ちゅうび",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1695550,
+        "spellings": [
+          {
+            "text": "中火",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちゅうび",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf36"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "medium flame (cooking)",
+                "type": null
+              },
+              {
+                "text": "medium heat",
+                "type": null
+              },
+              {
+                "text": "medium fire",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "中火"
+    },
+    {
+      "id": "vn2fh023",
+      "word": "強火",
+      "reading": "つよび",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1799650,
+        "spellings": [
+          {
+            "text": "強火",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf37"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "つよび",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf37"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "high flame (cooking)",
+                "type": null
+              },
+              {
+                "text": "high heat",
+                "type": null
+              },
+              {
+                "text": "strong heat",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "大火、旺火"
+    },
+    {
+      "id": "vn2fh024",
+      "word": "煮立つ",
+      "reading": "にたつ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1322640,
+        "spellings": [
+          {
+            "text": "煮立つ",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf46"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にたつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf46"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'tsu' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to boil",
+                "type": null
+              },
+              {
+                "text": "to simmer",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "汤汁煮沸、翻滚"
+    },
+    {
+      "id": "vn2fh025",
+      "word": "煮込む",
+      "reading": "にこむ",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1322580,
+        "spellings": [
+          {
+            "text": "煮込む",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf33"
+            ]
+          },
+          {
+            "text": "煮こむ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にこむ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf33"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to boil well",
+                "type": null
+              },
+              {
+                "text": "to stew",
+                "type": null
+              },
+              {
+                "text": "to simmer (for a long time)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Godan verb with 'mu' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to cook (various ingredients) together",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1,
+        2
+      ],
+      "meaning": "炖煮、煮透"
+    },
+    {
+      "id": "vn2fh026",
+      "word": "煮汁",
+      "reading": "にじる",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1828860,
+        "spellings": [
+          {
+            "text": "煮汁",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にじる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35"
+            ]
+          },
+          {
+            "reading": "にしる",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "broth",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "炖煮食材的汤汁"
+    },
+    {
+      "id": "vn2fh027",
+      "word": "煮詰める",
+      "reading": "につめる",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1322520,
+        "spellings": [
+          {
+            "text": "煮詰める",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf46"
+            ]
+          },
+          {
+            "text": "煮つめる",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "につめる",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf46"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to boil down",
+                "type": null
+              },
+              {
+                "text": "to concentrate (soup, milk, stock, etc.)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "Ichidan verb",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to reach a conclusion",
+                "type": null
+              },
+              {
+                "text": "to conclude a discussion",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "熬浓、收汁"
+    },
+    {
+      "id": "vn2fh028",
+      "word": "煮物",
+      "reading": "にもの",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1322630,
+        "spellings": [
+          {
+            "text": "煮物",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          },
+          {
+            "text": "煮もの",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にもの",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "nimono",
+                "type": null
+              },
+              {
+                "text": "food cooked by boiling or stewing",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "炖煮的菜肴"
+    },
+    {
+      "id": "vn2fh029",
+      "word": "油揚げ",
+      "reading": "あぶらあげ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1538730,
+        "spellings": [
+          {
+            "text": "油揚げ",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "text": "油揚",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あぶらあげ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          },
+          {
+            "reading": "あぶらげ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "abura-age",
+                "type": null
+              },
+              {
+                "text": "thin deep-fried slices of tofu",
+                "type": "expl"
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "deep-frying",
+                "type": null
+              },
+              {
+                "text": "deep-fried food",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "油炸豆腐片"
+    },
+    {
+      "id": "vn2fh030",
+      "word": "漬け物",
+      "reading": "つけもの",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1433700,
+        "spellings": [
+          {
+            "text": "漬物",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf18"
+            ]
+          },
+          {
+            "text": "漬け物",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "漬けもの",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "つけもの",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tsukemono (pickled vegetables)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "腌菜、酱菜"
+    },
+    {
+      "id": "vn2fh031",
+      "word": "魚介",
+      "reading": "ぎょかい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1233110,
+        "spellings": [
+          {
+            "text": "魚介",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf46",
+              "spec2"
+            ]
+          },
+          {
+            "text": "魚貝",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぎょかい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf46",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "marine products",
+                "type": null
+              },
+              {
+                "text": "seafood",
+                "type": null
+              },
+              {
+                "text": "fish and shellfish",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "鱼贝类等水产"
+    },
+    {
+      "id": "vn2fh032",
+      "word": "干物",
+      "reading": "ひもの",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1212090,
+        "spellings": [
+          {
+            "text": "干物",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "乾物",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひもの",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          },
+          {
+            "reading": "からもの",
+            "restrictions": [],
+            "information": [
+              "out-dated or obsolete kana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "dried fish (or shellfish, etc.)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "鱼干等干制食品"
+    },
+    {
+      "id": "vn2fh033",
+      "word": "塩焼き",
+      "reading": "しおやき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1178730,
+        "spellings": [
+          {
+            "text": "塩焼き",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          },
+          {
+            "text": "塩焼",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "塩やき",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しおやき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "grilling (fish) with salt",
+                "type": null
+              },
+              {
+                "text": "broiling with salt",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "boiling seawater to get salt",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "撒盐烤制的食物"
+    },
+    {
+      "id": "vn2fh034",
+      "word": "挽き肉",
+      "reading": "ひきにく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1611330,
+        "spellings": [
+          {
+            "text": "ひき肉",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "挽肉",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "挽き肉",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひきにく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "minced meat",
+                "type": null
+              },
+              {
+                "text": "ground meat",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "肉末、绞肉"
+    },
+    {
+      "id": "vn2fh035",
+      "word": "焼き肉",
+      "reading": "やきにく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1605420,
+        "spellings": [
+          {
+            "text": "焼肉",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "焼き肉",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やきにく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "yakiniku",
+                "type": null
+              },
+              {
+                "text": "Japanese dish of grilled meat similar to Korean barbecue",
+                "type": "expl"
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "roasted meat",
+                "type": null
+              },
+              {
+                "text": "grill",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "烤肉"
+    },
+    {
+      "id": "vn2fh036",
+      "word": "和食",
+      "reading": "わしょく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1562130,
+        "spellings": [
+          {
+            "text": "和食",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "わしょく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Japanese food",
+                "type": null
+              },
+              {
+                "text": "Japanese dish",
+                "type": null
+              },
+              {
+                "text": "Japanese cuisine",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "日式餐食、日本料理"
+    },
+    {
+      "id": "vn2fh037",
+      "word": "雑煮",
+      "reading": "ぞうに",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1299420,
+        "spellings": [
+          {
+            "text": "雑煮",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぞうに",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "soup containing rice cakes and vegetables (New Year's dish)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "日式年糕汤"
+    },
+    {
+      "id": "vn2fh038",
+      "word": "茶漬け",
+      "reading": "ちゃづけ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1597520,
+        "spellings": [
+          {
+            "text": "茶漬け",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35"
+            ]
+          },
+          {
+            "text": "茶漬",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "茶づけ",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちゃづけ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "chazuke",
+                "type": null
+              },
+              {
+                "text": "cooked rice with green tea poured on it",
+                "type": "expl"
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "simple meal",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "茶泡饭"
+    },
+    {
+      "id": "vn2fh039",
+      "word": "すき焼き",
+      "reading": "すきやき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1474440,
+        "spellings": [
+          {
+            "text": "すき焼き",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "すき焼",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "鋤焼き",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "鋤焼",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "寿喜焼",
+            "information": [
+              "ateji (phonetic) reading",
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すきやき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "reading": "スキヤキ",
+            "restrictions": [],
+            "information": [
+              "search-only kana form"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sukiyaki",
+                "type": null
+              },
+              {
+                "text": "thin slices of beef, cooked with various vegetables in a table-top cast-iron pan",
+                "type": "expl"
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "寿喜烧、日式牛肉锅"
+    },
+    {
+      "id": "vn2fh040",
+      "word": "総菜",
+      "reading": "そうざい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1399580,
+        "spellings": [
+          {
+            "text": "惣菜",
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          },
+          {
+            "text": "総菜",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そうざい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25",
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "small dish (served as a part of an ordinary household meal)",
+                "type": null
+              },
+              {
+                "text": "side dish",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "熟食小菜、家常配菜"
+    },
+    {
+      "id": "vn2fh041",
+      "word": "緑茶",
+      "reading": "りょくちゃ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1644870,
+        "spellings": [
+          {
+            "text": "緑茶",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          },
+          {
+            "text": "綠茶",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "りょくちゃ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "green tea",
+                "type": null
+              },
+              {
+                "text": "Japanese tea",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "绿茶"
+    },
+    {
+      "id": "vn2fh042",
+      "word": "抹茶",
+      "reading": "まっちゃ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1525220,
+        "spellings": [
+          {
+            "text": "抹茶",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34",
+              "spec2"
+            ]
+          },
+          {
+            "text": "まっ茶",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "末茶",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まっちゃ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "matcha",
+                "type": null
+              },
+              {
+                "text": "powdered green tea",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "抹茶、磨成粉的绿茶"
+    },
+    {
+      "id": "vn2fh043",
+      "word": "飲料",
+      "reading": "いんりょう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1169990,
+        "spellings": [
+          {
+            "text": "飲料",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いんりょう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf07"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "beverage",
+                "type": null
+              },
+              {
+                "text": "drink",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "饮料、饮品"
+    },
+    {
+      "id": "vn2fh044",
+      "word": "焼酎",
+      "reading": "しょうちゅう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1350670,
+        "spellings": [
+          {
+            "text": "焼酎",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf29"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょうちゅう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf29"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "shōchū",
+                "type": null
+              },
+              {
+                "text": "Japanese spirit distilled from sweet potatoes, rice, etc.",
+                "type": "expl"
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "烧酒、日式蒸馏酒"
+    },
+    {
+      "id": "vn2fh045",
+      "word": "飲み干す",
+      "reading": "のみほす",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1169780,
+        "spellings": [
+          {
+            "text": "飲み干す",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf40"
+            ]
+          },
+          {
+            "text": "飲み乾す",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "飲干す",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "飲みほす",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "のみほす",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf40"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'su' ending",
+              "transitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to drink up",
+                "type": null
+              },
+              {
+                "text": "to drink to the last drop",
+                "type": null
+              },
+              {
+                "text": "to drink (a glass) dry",
+                "type": null
+              },
+              {
+                "text": "to drain (one's glass)",
+                "type": null
+              },
+              {
+                "text": "to empty",
+                "type": null
+              },
+              {
+                "text": "to down (a drink)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "喝干、喝光"
+    },
+    {
+      "id": "vn2fh046",
+      "word": "屋台",
+      "reading": "やたい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1182720,
+        "spellings": [
+          {
+            "text": "屋台",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          },
+          {
+            "text": "屋体",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "家台",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やたい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "cart (esp. a food cart)",
+                "type": null
+              },
+              {
+                "text": "stall",
+                "type": null
+              },
+              {
+                "text": "stand",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "festival float",
+                "type": null
+              },
+              {
+                "text": "portable shrine dedicated to a god and shaped like a house",
+                "type": null
+              },
+              {
+                "text": "dancing platform",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "stage prop fashioned after a large building",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "abbreviation"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "framework (of a building)",
+                "type": null
+              },
+              {
+                "text": "foundation",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 5,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "archaic"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "house (esp. a small and miserable one)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "街头摊位、小吃摊"
+    },
+    {
+      "id": "vn2fh047",
+      "word": "居酒屋",
+      "reading": "いざかや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1231800,
+        "spellings": [
+          {
+            "text": "居酒屋",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf16"
+            ]
+          },
+          {
+            "text": "居酒や",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いざかや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "izakaya",
+                "type": null
+              },
+              {
+                "text": "tavern, bar, etc. that also serves various dishes and snacks",
+                "type": "expl"
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "居酒屋、供应酒菜的小店"
+    },
+    {
+      "id": "vn2fh048",
+      "word": "焼き鳥",
+      "reading": "やきとり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1605410,
+        "spellings": [
+          {
+            "text": "焼き鳥",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          },
+          {
+            "text": "焼鳥",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "焼き鶏",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "焼鶏",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やきとり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "food, cooking"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "yakitori",
+                "type": null
+              },
+              {
+                "text": "chicken pieces (or sometimes beef or pork offal) grilled on a skewer",
+                "type": "expl"
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "obsolete term"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "grilled and skewered bird (esp. sparrow)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "mahjong"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "failing to win a single hand during a half-game",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "烤鸡肉串"
+    },
+    {
+      "id": "vn2fh049",
+      "word": "蕎麦屋",
+      "reading": "そばや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1610140,
+        "spellings": [
+          {
+            "text": "蕎麦屋",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "そば屋",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "そばや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "soba restaurant",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "荞麦面馆"
+    },
+    {
+      "id": "vn2fh050",
+      "word": "寿司屋",
+      "reading": "すしや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1727280,
+        "spellings": [
+          {
+            "text": "寿司屋",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "すし屋",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "鮨屋",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すしや",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sushi shop",
+                "type": null
+              },
+              {
+                "text": "sushi restaurant",
+                "type": null
+              },
+              {
+                "text": "sushi bar",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "寿司店"
+    },
+    {
+      "id": "vn2fh051",
+      "word": "魚屋",
+      "reading": "さかなや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1233100,
+        "spellings": [
+          {
+            "text": "魚屋",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さかなや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fish market",
+                "type": null
+              },
+              {
+                "text": "fish dealer",
+                "type": null
+              },
+              {
+                "text": "fishmonger",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "卖鱼的店、鱼贩"
+    },
+    {
+      "id": "vn2fh052",
+      "word": "花屋",
+      "reading": "はなや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1194560,
+        "spellings": [
+          {
+            "text": "花屋",
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "はなや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "spec1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "florist",
+                "type": null
+              },
+              {
+                "text": "flower shop",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "花店、卖花的人"
+    },
+    {
+      "id": "vn2fh053",
+      "word": "酒屋",
+      "reading": "さかや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1329040,
+        "spellings": [
+          {
+            "text": "酒屋",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さかや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "liquor store",
+                "type": null
+              },
+              {
+                "text": "wine shop",
+                "type": null
+              },
+              {
+                "text": "bottle shop",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sake dealer",
+                "type": null
+              },
+              {
+                "text": "liquor-store owner",
+                "type": null
+              },
+              {
+                "text": "brewer",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "卖酒的商店、酒商"
+    },
+    {
+      "id": "vn2fh054",
+      "word": "店先",
+      "reading": "みせさき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1440720,
+        "spellings": [
+          {
+            "text": "店先",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          },
+          {
+            "text": "店さき",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "みせさき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "storefront",
+                "type": null
+              },
+              {
+                "text": "shopfront",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "店门口、店前"
+    },
+    {
+      "id": "vn2fh055",
+      "word": "閉店",
+      "reading": "へいてん",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1508720,
+        "spellings": [
+          {
+            "text": "閉店",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "へいてん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "closing up shop (for the day)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "stopping business",
+                "type": null
+              },
+              {
+                "text": "going out of business",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "关店、结束当天营业"
+    },
+    {
+      "id": "vn2fh056",
+      "word": "外食",
+      "reading": "がいしょく",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1203830,
+        "spellings": [
+          {
+            "text": "外食",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "がいしょく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf10"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "eating out",
+                "type": null
+              },
+              {
+                "text": "dining out",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "在外用餐、下馆子"
+    },
+    {
+      "id": "vn2fh057",
+      "word": "飲食",
+      "reading": "いんしょく",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1169940,
+        "spellings": [
+          {
+            "text": "飲食",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いんしょく",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf06"
+            ]
+          },
+          {
+            "reading": "おんじき",
+            "restrictions": [],
+            "information": [
+              "out-dated or obsolete kana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "transitive verb",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "food and drink",
+                "type": null
+              },
+              {
+                "text": "eating and drinking",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "吃喝、饮食"
+    },
+    {
+      "id": "vn2fh058",
+      "word": "食後",
+      "reading": "しょくご",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1358450,
+        "spellings": [
+          {
+            "text": "食後",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょくご",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "adverb (fukushi)",
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "after a meal",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "饭后、用餐后"
+    },
+    {
+      "id": "vn2fh059",
+      "word": "一口",
+      "reading": "ひとくち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1162370,
+        "spellings": [
+          {
+            "text": "一口",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          },
+          {
+            "text": "ひと口",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "１口",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひとくち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "mouthful",
+                "type": null
+              },
+              {
+                "text": "morsel",
+                "type": null
+              },
+              {
+                "text": "bite",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "gulp",
+                "type": null
+              },
+              {
+                "text": "sip",
+                "type": null
+              },
+              {
+                "text": "draft",
+                "type": null
+              },
+              {
+                "text": "draught",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one word",
+                "type": null
+              },
+              {
+                "text": "in short",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one share",
+                "type": null
+              },
+              {
+                "text": "one stock",
+                "type": null
+              },
+              {
+                "text": "one contribution",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "一口的量"
+    },
+    {
+      "id": "vn2fh060",
+      "word": "食用",
+      "reading": "しょくよう",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1358650,
+        "spellings": [
+          {
+            "text": "食用",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しょくよう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf11"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "nouns which may take the genitive case particle 'no'",
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "for use as food",
+                "type": null
+              },
+              {
+                "text": "edible",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "供食用、可作食物"
+    },
+    {
+      "id": "vn2fh061",
+      "word": "茶屋",
+      "reading": "ちゃや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1422620,
+        "spellings": [
+          {
+            "text": "茶屋",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちゃや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf20"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "teahouse",
+                "type": null
+              },
+              {
+                "text": "(Edo period) rest stop",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "(geisha) teahouse",
+                "type": null
+              },
+              {
+                "text": "establishment where patrons are entertained by geisha",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tea house (that sells tea)",
+                "type": null
+              },
+              {
+                "text": "tea dealer",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "茶馆、供人歇脚喝茶的店"
+    },
+    {
+      "id": "vn2fh062",
+      "word": "宿屋",
+      "reading": "やどや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1337230,
+        "spellings": [
+          {
+            "text": "宿屋",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf42"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やどや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news2",
+              "nf42"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "inn",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "客栈、旅店"
+    },
+    {
+      "id": "vn2fh063",
+      "word": "宿場",
+      "reading": "しゅくば",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1337260,
+        "spellings": [
+          {
+            "text": "宿場",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しゅくば",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf39"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "relay station (esp. on Edo-period highway)",
+                "type": null
+              },
+              {
+                "text": "post station",
+                "type": null
+              },
+              {
+                "text": "stage",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "驿站、驿站所在的聚落"
+    },
+    {
+      "id": "vn2fh064",
+      "word": "長屋",
+      "reading": "ながや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1797650,
+        "spellings": [
+          {
+            "text": "長屋",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          },
+          {
+            "text": "長家",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ながや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tenement house",
+                "type": null
+              },
+              {
+                "text": "row house",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "联排长屋、连在一起的多户住宅"
+    },
+    {
+      "id": "vn2fh065",
+      "word": "家並み",
+      "reading": "いえなみ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1587060,
+        "spellings": [
+          {
+            "text": "家並み",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf32"
+            ]
+          },
+          {
+            "text": "家並",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "屋並み",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "屋並",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いえなみ",
+            "restrictions": [
+              "家並み",
+              "家並"
+            ],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf32"
+            ]
+          },
+          {
+            "reading": "やなみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "row of houses",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "adverb (fukushi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "each house",
+                "type": null
+              },
+              {
+                "text": "every house",
+                "type": null
+              },
+              {
+                "text": "every door",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "一排排房屋、街边的屋舍"
+    },
+    {
+      "id": "vn2fh066",
+      "word": "母屋",
+      "reading": "おもや",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1589420,
+        "spellings": [
+          {
+            "text": "母屋",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          },
+          {
+            "text": "母家",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "主屋",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "主家",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おもや",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf30"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "main building (of a manor)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "central room (of a house)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "主屋、正房"
+    },
+    {
+      "id": "vn2fh067",
+      "word": "庭先",
+      "reading": "にわさき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1762790,
+        "spellings": [
+          {
+            "text": "庭先",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "にわさき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "part of the garden close to the house",
+                "type": null
+              },
+              {
+                "text": "nearby garden",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "院子里靠近屋前的地方"
+    },
+    {
+      "id": "vn2fh068",
+      "word": "菜園",
+      "reading": "さいえん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1295850,
+        "spellings": [
+          {
+            "text": "菜園",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "さいえん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "vegetable garden",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "菜园"
+    },
+    {
+      "id": "vn2fh069",
+      "word": "戸外",
+      "reading": "こがい",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1266980,
+        "spellings": [
+          {
+            "text": "戸外",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "こがい",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf21"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "open air",
+                "type": null
+              },
+              {
+                "text": "outdoors",
+                "type": null
+              },
+              {
+                "text": "outside",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "户外、露天处"
+    },
+    {
+      "id": "vn2fh070",
+      "word": "屋内",
+      "reading": "おくない",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1182730,
+        "spellings": [
+          {
+            "text": "屋内",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おくない",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf15"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "indoors",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "室内、建筑物内"
+    },
+    {
+      "id": "vn2fh071",
+      "word": "和室",
+      "reading": "わしつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1562110,
+        "spellings": [
+          {
+            "text": "和室",
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "わしつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1",
+              "news1",
+              "nf19"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "Japanese-style room",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "日式房间、和室"
+    },
+    {
+      "id": "vn2fh072",
+      "word": "茶室",
+      "reading": "ちゃしつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1422700,
+        "spellings": [
+          {
+            "text": "茶室",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ちゃしつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf25",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "tearoom",
+                "type": null
+              },
+              {
+                "text": "tea house",
+                "type": null
+              },
+              {
+                "text": "tea-ceremony room",
+                "type": null
+              },
+              {
+                "text": "tea arbour",
+                "type": null
+              },
+              {
+                "text": "tea arbor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "茶道用的房间、茶室"
+    },
+    {
+      "id": "vn2fh073",
+      "word": "自室",
+      "reading": "じしつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1658570,
+        "spellings": [
+          {
+            "text": "自室",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "じしつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf14"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "one's own room",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "自己的房间"
+    },
+    {
+      "id": "vn2fh074",
+      "word": "隣室",
+      "reading": "りんしつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1758000,
+        "spellings": [
+          {
+            "text": "隣室",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "りんしつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf24"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "next or adjoining room",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "隔壁房间"
+    },
+    {
+      "id": "vn2fh075",
+      "word": "別室",
+      "reading": "べっしつ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1509860,
+        "spellings": [
+          {
+            "text": "別室",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "べっしつ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf23"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "separate room",
+                "type": null
+              },
+              {
+                "text": "another room",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "special room",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "archaic"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "concubine (of a noble)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "另一间房间、单独的房间"
+    },
+    {
+      "id": "vn2fh076",
+      "word": "寝具",
+      "reading": "しんぐ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1360080,
+        "spellings": [
+          {
+            "text": "寝具",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しんぐ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf18"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bedding",
+                "type": null
+              },
+              {
+                "text": "bedclothes",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "寝具、床上用品"
+    },
+    {
+      "id": "vn2fh077",
+      "word": "火鉢",
+      "reading": "ひばち",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1194210,
+        "spellings": [
+          {
+            "text": "火鉢",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf46",
+              "spec2"
+            ]
+          },
+          {
+            "text": "火ばち",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひばち",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf46",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "brazier",
+                "type": null
+              },
+              {
+                "text": "hibachi",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "日式火盆"
+    },
+    {
+      "id": "vn2fh078",
+      "word": "暖炉",
+      "reading": "だんろ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1419900,
+        "spellings": [
+          {
+            "text": "暖炉",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf42",
+              "spec2"
+            ]
+          },
+          {
+            "text": "煖炉",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "だんろ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf42",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fireplace",
+                "type": null
+              },
+              {
+                "text": "hearth",
+                "type": null
+              },
+              {
+                "text": "stove",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "壁炉、取暖炉"
+    },
+    {
+      "id": "vn2fh079",
+      "word": "室温",
+      "reading": "しつおん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1320320,
+        "spellings": [
+          {
+            "text": "室温",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しつおん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "nouns which may take the genitive case particle 'no'"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "room temperature",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "室内温度"
+    },
+    {
+      "id": "vn2fh080",
+      "word": "仕切り",
+      "reading": "しきり",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1305170,
+        "spellings": [
+          {
+            "text": "仕切り",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          },
+          {
+            "text": "仕切",
+            "information": [
+              "irregular okurigana usage"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "しきり",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf16"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "partition",
+                "type": null
+              },
+              {
+                "text": "division",
+                "type": null
+              },
+              {
+                "text": "boundary",
+                "type": null
+              },
+              {
+                "text": "compartment",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "settlement of accounts",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "sumo"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "preliminary warm-up ritual",
+                "type": null
+              },
+              {
+                "text": "toeing the mark",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 4,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "directing",
+                "type": null
+              },
+              {
+                "text": "controlling",
+                "type": null
+              },
+              {
+                "text": "managing",
+                "type": null
+              },
+              {
+                "text": "taking responsibility for",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "隔板、隔断"
+    },
+    {
+      "id": "vn2fh081",
+      "word": "引き戸",
+      "reading": "ひきど",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1601760,
+        "spellings": [
+          {
+            "text": "引き戸",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          },
+          {
+            "text": "引戸",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "ひき戸",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ひきど",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf34"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "sliding door",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "推拉门、滑动门"
+    },
+    {
+      "id": "vn2fh082",
+      "word": "窓辺",
+      "reading": "まどべ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1401450,
+        "spellings": [
+          {
+            "text": "窓辺",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "窓べ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まどべ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "by the window",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "窗边、窗前"
+    },
+    {
+      "id": "vn2fh083",
+      "word": "窓枠",
+      "reading": "まどわく",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1401460,
+        "spellings": [
+          {
+            "text": "窓枠",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "まどわく",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "window frame",
+                "type": null
+              },
+              {
+                "text": "sash",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "窗框"
+    },
+    {
+      "id": "vn2fh084",
+      "word": "壁際",
+      "reading": "かべぎわ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 2522780,
+        "spellings": [
+          {
+            "text": "壁際",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "壁ぎわ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かべぎわ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "close to the wall",
+                "type": null
+              },
+              {
+                "text": "alongside the wall",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "靠墙的位置"
+    },
+    {
+      "id": "vn2fh085",
+      "word": "壁紙",
+      "reading": "かべがみ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1509330,
+        "spellings": [
+          {
+            "text": "壁紙",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かべがみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf27",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "wallpaper",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [
+              "computing"
+            ],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "wallpaper",
+                "type": null
+              },
+              {
+                "text": "background image",
+                "type": null
+              },
+              {
+                "text": "desktop image",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "墙纸、壁纸"
+    },
+    {
+      "id": "vn2fh086",
+      "word": "屋根裏",
+      "reading": "やねうら",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1815850,
+        "spellings": [
+          {
+            "text": "屋根裏",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "やねうら",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "attic",
+                "type": null
+              },
+              {
+                "text": "loft",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "屋顶下面的夹层、阁楼"
+    },
+    {
+      "id": "vn2fh087",
+      "word": "踊り場",
+      "reading": "おどりば",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1546910,
+        "spellings": [
+          {
+            "text": "踊り場",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26",
+              "spec2"
+            ]
+          },
+          {
+            "text": "踊場",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "おどりば",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf26",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "place for dancing",
+                "type": null
+              },
+              {
+                "text": "dance floor",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "landing (of a staircase)",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 3,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "leveling off (e.g. in the economy)",
+                "type": null
+              },
+              {
+                "text": "cooling off",
+                "type": null
+              },
+              {
+                "text": "(period of) stagnation",
+                "type": null
+              },
+              {
+                "text": "lull",
+                "type": null
+              },
+              {
+                "text": "plateau",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        2
+      ],
+      "meaning": "楼梯中间的平台"
+    },
+    {
+      "id": "vn2fh088",
+      "word": "風呂場",
+      "reading": "ふろば",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1500140,
+        "spellings": [
+          {
+            "text": "風呂場",
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          },
+          {
+            "text": "ふろ場",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "フロ場",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ふろば",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "ichi1"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bathroom",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "洗澡的房间、浴室"
+    },
+    {
+      "id": "vn2fh089",
+      "word": "湯船",
+      "reading": "ゆぶね",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1448650,
+        "spellings": [
+          {
+            "text": "湯船",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43"
+            ]
+          },
+          {
+            "text": "湯舟",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "湯槽",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "湯ぶね",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ゆぶね",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "bathtub",
+                "type": null
+              }
+            ]
+          },
+          {
+            "ordinal": 2,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [
+              "historical term"
+            ],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "boat with a bathtub rented to customers (Edo period)",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "浴缸、浴池"
+    },
+    {
+      "id": "vn2fh090",
+      "word": "外壁",
+      "reading": "がいへき",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1204100,
+        "spellings": [
+          {
+            "text": "外壁",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "がいへき",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          },
+          {
+            "reading": "そとかべ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "outer wall",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "外墙"
+    },
+    {
+      "id": "vn2fh091",
+      "word": "空き缶",
+      "reading": "あきかん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1245320,
+        "spellings": [
+          {
+            "text": "空き缶",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          },
+          {
+            "text": "空缶",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "あき缶",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "空きカン",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "あきかん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf13"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "empty can",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "空罐头盒、空饮料罐"
+    },
+    {
+      "id": "vn2fh092",
+      "word": "木箱",
+      "reading": "きばこ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1534830,
+        "spellings": [
+          {
+            "text": "木箱",
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きばこ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "wooden box",
+                "type": null
+              },
+              {
+                "text": "wooden crate",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "木箱、木盒"
+    },
+    {
+      "id": "vn2fh093",
+      "word": "紙切れ",
+      "reading": "かみきれ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1636280,
+        "spellings": [
+          {
+            "text": "紙切れ",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf29"
+            ]
+          },
+          {
+            "text": "紙きれ",
+            "information": [
+              "search-only kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "かみきれ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf29"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "piece of paper",
+                "type": null
+              },
+              {
+                "text": "slip of paper",
+                "type": null
+              },
+              {
+                "text": "strip of paper",
+                "type": null
+              },
+              {
+                "text": "scrap of paper",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "小纸片、碎纸"
+    },
+    {
+      "id": "vn2fh094",
+      "word": "和紙",
+      "reading": "わし",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1562100,
+        "spellings": [
+          {
+            "text": "和紙",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "わし",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf12"
+            ]
+          },
+          {
+            "reading": "わがみ",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "washi",
+                "type": null
+              },
+              {
+                "text": "Japanese paper",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "和纸、日本传统纸"
+    },
+    {
+      "id": "vn2fh095",
+      "word": "布地",
+      "reading": "ぬのじ",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1591910,
+        "spellings": [
+          {
+            "text": "布地",
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "ぬのじ",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news1",
+              "nf22"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "fabric",
+                "type": null
+              },
+              {
+                "text": "cloth",
+                "type": null
+              },
+              {
+                "text": "material",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "布料、衣料"
+    },
+    {
+      "id": "vn2fh096",
+      "word": "居候",
+      "reading": "いそうろう",
+      "partOfSpeech": "名詞-普通名詞-サ変可能",
+      "dictionaryEntry": {
+        "entryID": 1231740,
+        "spellings": [
+          {
+            "text": "居候",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35",
+              "spec2"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "いそうろう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)",
+              "noun or participle which takes the aux. verb suru",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "lodger who pays nothing for room and board",
+                "type": null
+              },
+              {
+                "text": "freeloader",
+                "type": null
+              },
+              {
+                "text": "sponger",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "寄住在别人家白吃白住的人"
+    },
+    {
+      "id": "vn2fh097",
+      "word": "客人",
+      "reading": "きゃくじん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1652280,
+        "spellings": [
+          {
+            "text": "客人",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "きゃくじん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf43"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "caller",
+                "type": null
+              },
+              {
+                "text": "visitor",
+                "type": null
+              },
+              {
+                "text": "company",
+                "type": null
+              },
+              {
+                "text": "guest",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "客人、来客"
+    },
+    {
+      "id": "vn2fh098",
+      "word": "余所者",
+      "reading": "よそもの",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1544210,
+        "spellings": [
+          {
+            "text": "よそ者",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "余所者",
+            "information": [],
+            "priorities": []
+          },
+          {
+            "text": "他所者",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "よそもの",
+            "restrictions": [],
+            "information": [],
+            "priorities": []
+          },
+          {
+            "reading": "よそもん",
+            "restrictions": [],
+            "information": [
+              "search-only kana form"
+            ],
+            "priorities": []
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "stranger",
+                "type": null
+              },
+              {
+                "text": "outsider",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "外来人、外乡人"
+    },
+    {
+      "id": "vn2fh099",
+      "word": "門番",
+      "reading": "もんばん",
+      "partOfSpeech": "名詞-普通名詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1536260,
+        "spellings": [
+          {
+            "text": "門番",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf42"
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "reading": "もんばん",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf42"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "noun (common) (futsuumeishi)"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "gatekeeper",
+                "type": null
+              },
+              {
+                "text": "door guard",
+                "type": null
+              },
+              {
+                "text": "doorman",
+                "type": null
+              },
+              {
+                "text": "concierge",
+                "type": null
+              },
+              {
+                "text": "janitor",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "看门人、守门人"
+    },
+    {
+      "id": "vn2fh100",
+      "word": "住まう",
+      "reading": "すまう",
+      "partOfSpeech": "動詞-一般",
+      "dictionaryEntry": {
+        "entryID": 1333930,
+        "spellings": [
+          {
+            "text": "住まう",
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35",
+              "spec2"
+            ]
+          },
+          {
+            "text": "棲まう",
+            "information": [
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          },
+          {
+            "text": "住う",
+            "information": [
+              "irregular okurigana usage",
+              "rarely used kanji form"
+            ],
+            "priorities": []
+          }
+        ],
+        "readings": [
+          {
+            "reading": "すまう",
+            "restrictions": [],
+            "information": [],
+            "priorities": [
+              "news2",
+              "nf35",
+              "spec2"
+            ]
+          }
+        ],
+        "senses": [
+          {
+            "ordinal": 1,
+            "pos": [
+              "Godan verb with 'u' ending",
+              "intransitive verb"
+            ],
+            "spellings": [],
+            "readings": [],
+            "fields": [],
+            "misc": [],
+            "dialect": [],
+            "notes": [],
+            "glosses": [
+              {
+                "text": "to live",
+                "type": null
+              },
+              {
+                "text": "to reside",
+                "type": null
+              },
+              {
+                "text": "to inhabit",
+                "type": null
+              }
+            ]
+          }
+        ]
+      },
+      "selectedSenses": [
+        1
+      ],
+      "meaning": "居住、住在某处"
+    }
+  ]
+}

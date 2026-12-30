@@ -313,3 +313,35 @@ class ReadingVocabularyTests(unittest.TestCase):
         negative['reading'] = past['reading']
         with self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
             books.verify_links(books.TONE, batch, self.previous)
+
+    def test_food_readings_keep_the_full_compound_or_correct_inflection(self):
+        batch = json.loads((ROOT / books.HOME.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        stems = {
+            '切り分ける': ('切り分け', 'きりわけ'), '混ぜ合わせる': ('混ぜ合わせ', 'まぜあわせ'),
+            '掻き混ぜる': ('掻き混ぜ', 'かきまぜ'), '煮立つ': ('煮立', 'にた'),
+            '煮込む': ('煮込ん', 'にこん'), '煮詰める': ('煮詰め', 'につめ'),
+            '飲み干す': ('飲み干', 'のみほ'), '住まう': ('住ま', 'すま'),
+        }
+        observed = set()
+        self.assertEqual(len(batch['items']), 100)
+        for item in batch['items']:
+            for sid in item['exampleSentenceIDs']:
+                targets = [(p['text'], p['reading']) for p in examples[sid] if p['itemID'] == item['id']]
+                self.assertEqual(len(targets), 1)
+                if targets[0] != (item['text'], item['reading']):
+                    self.assertEqual(targets[0], stems[item['text']], sid)
+                    observed.add(item['text'])
+        self.assertEqual(observed, set(stems))
+
+    def test_home_verbs_cannot_exchange_transitive_and_intransitive_owners(self):
+        batch = json.loads((ROOT / books.HOME.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        for a, b, surface in [('081a', '081b', '開'), ('083a', '087a', '止'), ('071b', '091b', '集')]:
+            first, second = (next(p for p in examples['svn2fh' + suffix] if p['text'] == surface)
+                             for suffix in (a, b))
+            owner = first['itemID']
+            first['itemID'] = second['itemID']
+            with self.subTest(example=a), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.HOME, batch, self.previous)
+            first['itemID'] = owner
