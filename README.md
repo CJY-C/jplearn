@@ -4,11 +4,13 @@
 
 [GitHub 仓库](https://github.com/CJY-C/jplearn) · [版本与 IPA 下载](https://github.com/CJY-C/jplearn/releases) · [构建记录](https://github.com/CJY-C/jplearn/actions/workflows/build.yml)
 
-**[0.22.0（42）下载 Actions 压缩包](https://github.com/CJY-C/jplearn/actions/runs/51491133496/artifacts/17733023959)**。登录 GitHub 后下载并解压，使用其中的 `JPLearn-0.22.0-build42.ipa`。此包为 arm64 真机版，最低 iOS 15.5。[构建记录](https://github.com/CJY-C/jplearn/actions/runs/51491133496)对应提交 `e79cca4`，共通过 566 项检查。下载有保留期限，未发布为 Release。
+**[0.23.0（43）完整课程 IPA](https://github.com/CJY-C/jplearn/releases/download/v0.23.0/JPLearn-0.23.0-build43.ipa)** · [发布说明](https://github.com/CJY-C/jplearn/releases/tag/v0.23.0)。支持 iPhone 和 iPad，最低系统 15.5。升级前建议先导出学习备份。
 
-最新 Release 为 **[0.21.3 / build39](https://github.com/CJY-C/jplearn/releases/tag/v0.21.3)**，已通过145项内容、199项核心、28项iOS集成和37项SE3界面检查，共409项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.3/JPLearn-0.21.3-build39.ipa)，最低iOS15.5，旧版文件保留。该修复版课程保持0.21.0，不包含本分支扩充。
+旧版 **[0.22.0（42）下载 Actions 压缩包](https://github.com/CJY-C/jplearn/actions/runs/51491133496/artifacts/17733023959)**。登录 GitHub 后下载并解压，使用其中的 `JPLearn-0.22.0-build42.ipa`。此包为 arm64 真机版，最低 iOS 15.5。[构建记录](https://github.com/CJY-C/jplearn/actions/runs/51491133496)对应提交 `e79cca4`，共通过 566 项检查。下载有保留期限，未发布为 Release。
 
-**当前开发分支已通过 N5–N2 课程覆盖验收**，在构建号 42 之后新增十九个章节和 [iPad 窗口适配](docs/IPAD.md)，尚未打包。宽屏可将正文与问题分栏显示，分屏变窄后恢复上下布局。
+历史版本 **[0.21.3 / build39](https://github.com/CJY-C/jplearn/releases/tag/v0.21.3)**，已通过145项内容、199项核心、28项iOS集成和37项SE3界面检查，共409项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.3/JPLearn-0.21.3-build39.ipa)，最低iOS15.5，旧版文件保留。该修复版课程保持0.21.0，不包含本分支扩充。
+
+**0.23.0 已通过 N5–N2 课程覆盖验收**，在构建号 42 之后新增十九个章节和 [iPad 窗口适配](docs/IPAD.md)。宽屏可将正文与问题分栏显示，分屏变窄后恢复上下布局。
 
 [出行、路线与方向](content/staging/n2-journeys-and-directions.md)的 12 个单元共 60 个词、120 个双语语境、2 篇练习和 1 篇独立检测。学过「普通」后还需单独辨认同音的「不通」。两篇练习分别从会面约定和旧地图中推断人物的位置。
 
@@ -22,31 +24,31 @@
 
 [声音与人物动机](content/staging/n2-voices-and-motives.md)含 24 个单元、120 个词和 240 个原创双语语境。从语气、神态和上下句区分追问、反驳、默认和同意。
 
-[论据与变化趋势](content/staging/n2-evidence-and-trends.md)含 20 个单元、100 个词和 200 个原创双语语境。练习从「示唆」与「実証」判断证据强度，从「予想を下回った」找出比较基准。此批尚未打包。
+[论据与变化趋势](content/staging/n2-evidence-and-trends.md)含 20 个单元、100 个词和 200 个原创双语语境。练习从「示唆」与「実証」判断证据强度，从「予想を下回った」找出比较基准。
 
-[传说与异世界](content/staging/n2-tales-and-legends.md)含 20 个单元、100 个词和 200 个原创双语语境。通过河岸、城堡、信件和归途练习追踪视角与人物关系，区分「明かりが灯る」和「明かりを灯す」。此批尚未打包。
+[传说与异世界](content/staging/n2-tales-and-legends.md)含 20 个单元、100 个词和 200 个原创双语语境。通过河岸、城堡、信件和归途练习追踪视角与人物关系，区分「明かりが灯る」和「明かりを灯す」。
 
-[复合动词的方向与结果](content/staging/n2-compound-actions.md)含 12 个单元、60 个新词和 120 个原创双语语境。从搬入和搬出理解方向，再用「考え込む」和「考え出す」区分思考的状态和想出的结果。此批尚未打包。
+[复合动词的方向与结果](content/staging/n2-compound-actions.md)含 12 个单元、60 个新词和 120 个原创双语语境。从搬入和搬出理解方向，再用「考え込む」和「考え出す」区分思考的状态和想出的结果。
 
-[现代生活与媒体外来语](content/staging/n2-modern-media.md)含 20 个单元、100 个片假名词和 200 个原创双语语境。结合故事、演出和日常生活练习长音、促音与小假名。此批尚未打包。
+[现代生活与媒体外来语](content/staging/n2-modern-media.md)含 20 个单元、100 个片假名词和 200 个原创双语语境。结合故事、演出和日常生活练习长音、促音与小假名。
 
-[亲属与人生阶段](content/staging/n2-kin-and-lifetimes.md)含 16 个单元、80 个词和 160 个原创双语语境。通过「一人娘」与「一人っ子」判断人物关系，通过「生後」「生前」「死後」确定时间顺序。此批尚未打包。
+[亲属与人生阶段](content/staging/n2-kin-and-lifetimes.md)含 16 个单元、80 个词和 160 个原创双语语境。通过「一人娘」与「一人っ子」判断人物关系，通过「生後」「生前」「死後」确定时间顺序。
 
-[自然景观与四季](content/staging/n2-wild-landscapes.md)含 22 个单元、110 个词和 220 个原创双语语境。按风雨、山路和水流追踪场景，比较「星々」「山々」「島々」的读音。此批尚未打包。
+[自然景观与四季](content/staging/n2-wild-landscapes.md)含 22 个单元、110 个词和 220 个原创双语语境。按风雨、山路和水流追踪场景，比较「星々」「山々」「島々」的读音。
 
-[推理与证言](content/staging/n2-mystery-and-testimony.md)含 16 个单元、80 个词和 160 个原创双语语境。从「真偽」与「虚偽」分辨传言和断言，区分「容疑」「無実」和「無罪」。此批尚未打包。
+[推理与证言](content/staging/n2-mystery-and-testimony.md)含 16 个单元、80 个词和 160 个原创双语语境。从「真偽」与「虚偽」分辨传言和断言，区分「容疑」「無実」和「無罪」。
 
-[人物语气与描写](content/staging/n2-descriptive-voice.md)含 20 个单元、100 个词和 200 个原创双语语境。从声音、动作和表情读懂人物态度，练习「来ない」和「来た」的读音变化。此批尚未打包。
+[人物语气与描写](content/staging/n2-descriptive-voice.md)含 20 个单元、100 个词和 200 个原创双语语境。从声音、动作和表情读懂人物态度，练习「来ない」和「来た」的读音变化。
 
-[食卓与居所](content/staging/n2-food-and-home.md)含 20 个单元、100 个词和 200 个原创双语语境。用切法与火候掌握复合词的读法，从门窗、楼梯和街景追踪人物的位置。此批尚未打包。
+[食卓与居所](content/staging/n2-food-and-home.md)含 20 个单元、100 个词和 200 个原创双语语境。用切法与火候掌握复合词的读法，从门窗、楼梯和街景追踪人物的位置。
 
-[动作与姿态](content/staging/n2-movement-and-gesture.md)含 21 个单元、105 个词和 210 个原创双语语境。从复合动词读出方向，用「横たわる／横たえる」辨认动作主体和对象。此批尚未打包。
+[动作与姿态](content/staging/n2-movement-and-gesture.md)含 21 个单元、105 个词和 210 个原创双语语境。从复合动词读出方向，用「横たわる／横たえる」辨认动作主体和对象。
 
-[作品与表达](content/staging/n2-literature-and-arts.md)含 21 个单元、105 个词和 210 个原创双语语境。从藏书、译注到作品评论，分辨「語調／語気」和「収録／放映」。此批尚未打包。
+[作品与表达](content/staging/n2-literature-and-arts.md)含 21 个单元、105 个词和 210 个原创双语语境。从藏书、译注到作品评论，分辨「語調／語気」和「収録／放映」。
 
-[社会与职场](content/staging/n2-public-and-working-life.md)含 21 个单元、105 个词和 210 个原创双语语境。用「発注／受注」「給付／受給」追踪行动方向，读懂新闻、通知和商业报道。此批尚未打包。
+[社会与职场](content/staging/n2-public-and-working-life.md)含 21 个单元、105 个词和 210 个原创双语语境。用「発注／受注」「給付／受給」追踪行动方向，读懂新闻、通知和商业报道。
 
-[关系与心境](content/staging/n2-relationships-and-emotion.md)含 21 个单元、105 个词和 210 个原创双语语境。用「悔いはない／悔いている」分清名词和动词，从神情、语气与行动读出人物关系。此批尚未打包。
+[关系与心境](content/staging/n2-relationships-and-emotion.md)含 21 个单元、105 个词和 210 个原创双语语境。用「悔いはない／悔いている」分清名词和动词，从神情、语气与行动读出人物关系。
 
 开发课程已通过项目约定的 [N5–N2 分级验收](docs/CURRICULUM.md)。全包有 6,270 个词汇根、45 个追加义项、452 个知识点、8,856 道词句题、450 篇阅读和 1,352 个单元。96 篇阅读留给未见检测。六项原版阅读衔接各有 3 篇材料。
 
