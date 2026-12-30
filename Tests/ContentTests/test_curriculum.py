@@ -448,7 +448,39 @@ class CurriculumDeliveryTests(unittest.TestCase):
                          [segment["itemID"] for segment in sentences["rn3024s5"]["segments"]])
         result = audit(self.pack, self.syllabus, self.reference)
         self.assertFalse(result["errors"])
-        self.assertFalse(result["complete"])
+        self.assertTrue(result["stages"][2]["complete"])
+
+    def test_complete_course_meets_each_stage_and_bridge_independently(self):
+        result = audit(self.pack, self.syllabus, self.reference)
+        self.assertTrue(result["complete"], result)
+        self.assertFalse(result["errors"] or result["wordContextGaps"])
+        self.assertGreaterEqual(self.syllabus["minimumWordContexts"], 2)
+        self.assertGreaterEqual(self.syllabus["minimumGrammarContexts"], 6)
+        minimums = {
+            "N5": (1000, 60, 80, 50, 16, 81),
+            "N4": (1000, 80, 100, 50, 20, 98),
+            "N3": (1500, 120, 120, 60, 24, 101),
+            "N2": (2500, 140, 140, 100, 28, 123),
+        }
+        self.assertEqual([s["level"] for s in result["stages"]], list(minimums))
+        for stage in result["stages"]:
+            level = stage["level"]
+            with self.subTest(level=level):
+                self.assertTrue(stage["complete"])
+                self.assertFalse(stage["deficits"])
+                metrics = ["words", "knowledgePoints", "readings", "lessons", "assessments"]
+                for metric, minimum in zip(metrics, minimums[level][:-1], strict=True):
+                    self.assertGreaterEqual(stage["required"][metric], minimum)
+                    self.assertGreaterEqual(stage["actual"][metric], stage["required"][metric])
+                grammar = stage["grammarPatterns"]
+                self.assertGreaterEqual(grammar["required"], minimums[level][-1])
+                self.assertEqual(grammar["covered"], grammar["required"])
+                self.assertFalse(grammar["missing"])
+        bridges = result["readingBridges"]
+        self.assertGreaterEqual(len({b["id"] for b in bridges}), 6)
+        self.assertTrue(all(b["complete"] and b["actual"] >= b["required"] >= 3 for b in bridges))
+        ids = [rid for b in self.syllabus["readingBridges"] for rid in b["readingIDs"]]
+        self.assertEqual(len(set(ids)), len(ids))
 
     def test_n3_norms_chapter_preserves_function_and_reading_boundaries(self):
         items = {item["id"]: item for item in self.pack["items"]}

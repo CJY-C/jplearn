@@ -8,7 +8,7 @@
 
 最新 Release 为 **[0.21.3 / build39](https://github.com/CJY-C/jplearn/releases/tag/v0.21.3)**，已通过145项内容、199项核心、28项iOS集成和37项SE3界面检查，共409项。[直接下载IPA](https://github.com/CJY-C/jplearn/releases/download/v0.21.3/JPLearn-0.21.3-build39.ipa)，最低iOS15.5，旧版文件保留。该修复版课程保持0.21.0，不包含本分支扩充。
 
-**当前开发分支**在构建号 42 之后新增十八个章节和 [iPad 窗口适配](docs/IPAD.md)，尚未打包。宽屏可将正文与问题分栏显示，分屏变窄后恢复上下布局。
+**当前开发分支已通过 N5–N2 课程覆盖验收**，在构建号 42 之后新增十九个章节和 [iPad 窗口适配](docs/IPAD.md)，尚未打包。宽屏可将正文与问题分栏显示，分屏变窄后恢复上下布局。
 
 [出行、路线与方向](content/staging/n2-journeys-and-directions.md)的 12 个单元共 60 个词、120 个双语语境、2 篇练习和 1 篇独立检测。学过「普通」后还需单独辨认同音的「不通」。两篇练习分别从会面约定和旧地图中推断人物的位置。
 
@@ -46,7 +46,11 @@
 
 [社会与职场](content/staging/n2-public-and-working-life.md)含 21 个单元、105 个词和 210 个原创双语语境。用「発注／受注」「給付／受給」追踪行动方向，读懂新闻、通知和商业报道。此批尚未打包。
 
-开发课程累计 6,165 个词汇根、另 45 个义项、452 个知识点、8,751 道词句题、450 篇阅读和 1,331 个单元。N5、N4、N3 已达到项目数量和结构门槛。N2 的 123 项参考句型均有对应练习，知识点和阅读各达到 140 项，仍缺 101 个词汇根。六项原版阅读衔接各有 3 篇样例，详见[课程实施表](docs/CURRICULUM.md)。尚未独立日语审校。
+[关系与心境](content/staging/n2-relationships-and-emotion.md)含 21 个单元、105 个词和 210 个原创双语语境。用「悔いはない／悔いている」分清名词和动词，从神情、语气与行动读出人物关系。此批尚未打包。
+
+开发课程已通过项目约定的 [N5–N2 分级验收](docs/CURRICULUM.md)。全包有 6,270 个词汇根、45 个追加义项、452 个知识点、8,856 道词句题、450 篇阅读和 1,352 个单元。96 篇阅读留给未见检测。六项原版阅读衔接各有 3 篇材料。
+
+分级用于安排阅读学习顺序。可按[阅读难点查找练习](docs/CONTENT.md#能力覆盖与练习入口)。内容处于试用阶段，尚未经过独立日语审校。已有 IPA 的范围见本页顶部的构建记录。
 
 开发分支增加 8 个居家与衣着单元。从「障子に人の影が映った」判断人影出现在哪里，从「襖の向こう」判断声音从哪侧传来。40 个新词各有两个语境。此批已包含在构建号 42 中。
 
@@ -143,7 +147,8 @@ python3 scripts/check_n2_social.py
 python3 scripts/check_n2_basis.py
 python3 scripts/check_rule_transfer.py
 python3 scripts/check_n2_evidence.py
-python3 scripts/audit_curriculum.py
+python3 scripts/check_n2_books.py
+python3 scripts/audit_curriculum.py --require-complete
 python3 -m unittest discover -s Tests/ContentTests -v
 swift test
 xcodegen generate --spec project.yml

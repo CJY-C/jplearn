@@ -420,3 +420,25 @@ class ReadingVocabularyTests(unittest.TestCase):
             with self.subTest(suffix=suffix), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
                 books.verify_links(books.CIVIC, batch, self.previous)
             part['itemID'] = correct
+
+    def test_regret_noun_and_inflected_verb_do_not_share_one_review_target(self):
+        batch = json.loads((ROOT / books.BONDS.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        noun, verb = (next(p for p in examples['svn2re' + suffix] if p['text'] == '悔い')
+                      for suffix in ('091a', '092a'))
+        self.assertEqual(noun['reading'], verb['reading'])
+        self.assertNotEqual(noun['itemID'], verb['itemID'])
+        verb['itemID'] = noun['itemID']
+        with self.assertRaises(AssertionError):
+            books.verify_links(books.BONDS, batch, self.previous)
+
+    def test_emotions_use_figurative_senses_for_portrayal_and_hatred(self):
+        batch = json.loads((ROOT / books.BONDS.batch).read_bytes())
+        examples = {s['id']: s['segments'] for s in batch['sentences']}
+        for suffix, surface, incorrect in [('048a', '描い', 'vn5035'), ('079a', '抱い', 'vn4854')]:
+            part = next(p for p in examples['svn2re' + suffix] if p['text'] == surface)
+            original = part['itemID']
+            part['itemID'] = incorrect
+            with self.subTest(surface=surface), self.assertRaisesRegex(AssertionError, 'Unexpected reading or sense'):
+                books.verify_links(books.BONDS, batch, self.previous)
+            part['itemID'] = original

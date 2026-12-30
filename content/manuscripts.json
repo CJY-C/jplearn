@@ -830,6 +830,11 @@
       "kind": "word",
       "source": "n2-public-and-working-life.tsv",
       "batch": "166-n2-public-and-working-life.json"
+    },
+    {
+      "kind": "word",
+      "source": "n2-relationships-and-emotion.tsv",
+      "batch": "167-n2-relationships-and-emotion.json"
     }
   ],
   "vocabularySnapshots": [
@@ -936,6 +941,10 @@
     {
       "throughSource": "n2-literature-and-arts.tsv",
       "wordSourcesThrough": "n2-literature-and-arts.tsv"
+    },
+    {
+      "throughSource": "n2-public-and-working-life.tsv",
+      "wordSourcesThrough": "n2-public-and-working-life.tsv"
     }
   ]
 }

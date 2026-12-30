@@ -270,7 +270,23 @@ CIVIC = BookChapter(
     ),
     (('通達', ['つうだつ']), ('品目', ['しなめ'])),
 )
-CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY, TONE, HOME, MOVES, LITERATURE, CIVIC)
+BONDS = BookChapter(
+    'n2-relationships-and-emotion', 167, 'vn2re', 105,
+    '0b5cfd6d01bb79ecfc8f22f2e4e0644f909168d2f3b49b1c4588fabde270bb56',
+    'fff7a6986e0e06c0191bc4aa293aeeb2fd03b7eec6b54d26e7adc465fd97febc',
+    (
+        ('007a', '深め', 'ふかめ', 'vn4j073'), ('048a', '描い', 'えがい', 'vn3p002'),
+        ('057b', '上げ', 'あげ', 'vn6102'), ('065b', '当て', 'あて', 'vn3l026'),
+        ('066a', '受け', 'うけ', 'vn3g011'), ('066b', '受け', 'うけ', 'vn3g011'),
+        ('074b', '覚ま', 'さま', 'vn4905'), ('079a', '抱い', 'いだい', 'vn3u015'),
+        ('079b', '生ん', 'うん', 'vn2c019'), ('084b', '伝わっ', 'つたわっ', 'vn6167'),
+        ('091a', '悔い', 'くい', 'vn2re091'), ('092a', '悔い', 'くい', 'vn2re092'),
+        ('102b', '願っ', 'ねがっ', 'vn3k058'), ('104a', '場', 'ば', 'vn3m017'),
+        ('104a', '和ん', 'なごん', 'vn2re104'), ('105a', 'お風呂', 'おふろ', 'vn5146'),
+    ),
+    (('願望', ['がんもう']), ('嫌気', ['いやき'])),
+)
+CHAPTERS = (VOICES, TRENDS, LEGENDS, COMPOUNDS, MEDIA, KIN, LANDSCAPES, MYSTERY, TONE, HOME, MOVES, LITERATURE, CIVIC, BONDS)
 
 
 @lru_cache(maxsize=None)
