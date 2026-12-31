@@ -79,7 +79,7 @@ struct SettingsView: View {
                     }.disabled(model.isSyncing)
                     Button("断开同步", role: .destructive) { model.disconnectFolder() }.disabled(model.isSyncing)
                 }
-                Text("在每台设备选择 iCloud Drive 中的同一个专用文件夹。应用打开时交换记录；云端传输可能需要等待。")
+                Text("在每台设备选择 iCloud Drive 中同一个可写的专用文件夹。没有新记录时，文件夹可以为空。云端传输可能有延迟。")
                     .font(.caption).foregroundColor(.secondary)
             }
             Section(header: Text("备份与恢复")) {
@@ -118,8 +118,7 @@ struct SettingsView: View {
         .toolbar { ToolbarItem(placement: .navigationBarTrailing) { Button("完成") { dismiss() } } }
         .sheet(isPresented: $selectFolder) {
             FolderPicker { url in
-                model.perform { try model.chooseFolder(url) }
-                Task { await model.sync() }
+                Task { await model.sync(selectedFolder: url) }
             }
         }
         .fileImporter(isPresented: $importFile, allowedContentTypes: [.jplearnBackup, .json]) { result in

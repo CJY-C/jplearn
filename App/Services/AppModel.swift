@@ -565,38 +565,47 @@ import LearningCore
         return details.joined(separator: "\n")
     }
 
-    func chooseFolder(_ url: URL) throws {
-        guard url.startAccessingSecurityScopedResource() else { throw LearningError.invalid("无法访问所选文件夹。") }
-        defer { url.stopAccessingSecurityScopedResource() }
-        let bookmark = try url.bookmarkData(options: .minimalBookmark, includingResourceValuesForKeys: nil, relativeTo: nil)
-        defaults.set(bookmark, forKey: "syncBookmark")
-        defaults.set(url.lastPathComponent, forKey: "folderName")
-        folderName = url.lastPathComponent
-        syncMessage = "已连接文件夹，等待交换记录"
-        try flushRecovery()
-    }
     func disconnectFolder() {
         defaults.removeObject(forKey: "syncBookmark")
         defaults.removeObject(forKey: "folderName")
         folderName = ""; syncMessage = "同步已关闭，本机记录已保存"
         perform { try flushRecovery() }
     }
-    func sync() async {
-        guard !isSyncing, let bookmark = defaults.data(forKey: "syncBookmark") else { return }
+    func sync(selectedFolder: URL? = nil) async {
+        guard !isSyncing else {
+            if selectedFolder != nil { errorMessage = "正在同步，请稍后重新选择文件夹。" }
+            return
+        }
+        let source: FolderExchange.Source
+        if let selected = selectedFolder {
+            source = .selected(selected)
+        } else if let bookmark = defaults.data(forKey: "syncBookmark") {
+            source = .saved(bookmark)
+        } else { return }
+
         isSyncing = true
-        syncMessage = "正在交换学习记录…"
+        syncMessage = selectedFolder == nil ? "正在交换学习记录…" : "正在验证文件夹并交换记录…"
         defer { isSyncing = false }
         let local = events, version = pack.version
         do {
             let result = try await Task.detached(priority: .utility) {
-                try FolderExchange.exchange(bookmark: bookmark, events: local, contentVersion: version)
+                try FolderExchange.exchange(source: source, events: local, contentVersion: version)
             }.value
             // New answers may have been saved while the exchange was running.
             try append(result.events)
+            if let connection = result.connection {
+                defaults.set(connection.bookmark, forKey: "syncBookmark")
+                defaults.set(connection.name, forKey: "folderName")
+                folderName = connection.name
+                perform { try flushRecovery() }
+            }
             let time = Date().formatted(date: .omitted, time: .shortened)
-            syncMessage = result.pendingDownloads > 0
-                ? "\(time) 已交换，另有 \(result.pendingDownloads) 个文件等待下载"
-                : "\(time) 已与文件夹交换记录"
-        } catch { syncMessage = "本机已保存；同步未完成：\(error.localizedDescription)" }
+            let summary = result.written > 0 ? "已写入 \(result.written) 条记录" : "没有待写入的新记录"
+            let pending = result.pendingDownloads > 0 ? "，另有 \(result.pendingDownloads) 个文件等待下载" : ""
+            syncMessage = "\(time) 已与文件夹交换，\(summary)\(pending)"
+        } catch {
+            let status = selectedFolder == nil ? "同步未完成" : "未更改同步设置"
+            syncMessage = "\(status)。本机记录保留。\n" + error.localizedDescription
+        }
     }
 }

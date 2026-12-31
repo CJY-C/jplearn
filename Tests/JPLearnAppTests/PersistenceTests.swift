@@ -53,4 +53,64 @@ final class PersistenceTests: XCTestCase {
         XCTAssertThrowsError(try FolderExchange.exchange(directory: folder, events: [event()], contentVersion: "test"))
         XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: folder.path), ["damaged.jplearnsync"])
     }
+
+    func testEmptySelectionChecksWritesWithoutPublishingAnEmptyBatch() throws {
+        let folder = try directory()
+        let result = try FolderExchange.exchange(directory: folder, events: [], contentVersion: "test", verifyWritable: true)
+        XCTAssertEqual(result.written, 0)
+        XCTAssertTrue(try FileManager.default.contentsOfDirectory(atPath: folder.path).isEmpty)
+    }
+
+    func testInterruptedStagingFileIsIgnoredAndNeverReused() throws {
+        let folder = try directory()
+        let partial = folder.appendingPathComponent("existing.jplearntmp")
+        try Data("partial".utf8).write(to: partial)
+        let original = event()
+        let result = try FolderExchange.exchange(directory: folder, events: [original], contentVersion: "test", verifyWritable: true)
+        XCTAssertEqual(result.written, 1)
+        let files = try FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: nil)
+        XCTAssertEqual(files.count, 2)
+        XCTAssertEqual(try Data(contentsOf: partial), Data("partial".utf8))
+        let batch = try XCTUnwrap(files.first { $0.pathExtension == "jplearnsync" })
+        XCTAssertEqual(try ArchiveCodec.decode(Data(contentsOf: batch)).events, [original])
+    }
+
+    func testPublishCollisionPreservesExistingBatchAndCleansOwnTemporaryFile() throws {
+        let folder = try directory(), id = UUID()
+        let existing = folder.appendingPathComponent(id.uuidString + ".jplearnsync")
+        let data = Data("preserve".utf8)
+        try data.write(to: existing)
+        XCTAssertThrowsError(try FolderExchange.publish(Data("new".utf8), in: folder, batchID: id))
+        XCTAssertEqual(try Data(contentsOf: existing), data)
+        XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: folder.path), [existing.lastPathComponent])
+    }
+
+    func testWritePermissionMessageIsDistinctFromStorageFull() {
+        let wrapped = NSError(domain: NSCocoaErrorDomain, code: NSFileWriteUnknownError,
+                              userInfo: [NSUnderlyingErrorKey: NSError(domain: NSPOSIXErrorDomain, code: Int(EACCES))])
+        for error in [wrapped, NSError(domain: NSCocoaErrorDomain, code: NSFileWriteVolumeReadOnlyError),
+                      NSError(domain: NSCocoaErrorDomain, code: NSFileWriteNoPermissionError)] {
+            XCTAssertTrue(FolderExchange.writeFailure(error).contains("无写入权限"))
+        }
+        XCTAssertFalse(FolderExchange.writeFailure(CocoaError(.fileWriteOutOfSpace)).contains("无写入权限"))
+    }
+
+    @MainActor func testFailedFolderSelectionPreservesExistingConnectionAndEvents() async throws {
+        let suite = "dev.jplearn.sync-tests." + UUID().uuidString
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let old = Data("previous".utf8)
+        defaults.set(old, forKey: "syncBookmark")
+        defaults.set("original", forKey: "folderName")
+        let app = try AppModel(storageDirectory: directory(), defaults: defaults)
+        let original = event()
+        try app.append([original])
+        let missing = try directory().appendingPathComponent("missing", isDirectory: true)
+        await app.sync(selectedFolder: missing)
+        XCTAssertEqual(app.events, [original])
+        XCTAssertEqual(defaults.data(forKey: "syncBookmark"), old)
+        XCTAssertEqual(app.folderName, "original")
+        XCTAssertTrue(app.syncMessage.contains("未更改同步设置"))
+        XCTAssertFalse(app.isSyncing)
+    }
 }
