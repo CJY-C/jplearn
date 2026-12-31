@@ -9,7 +9,7 @@ RUNTIME = '402aed7944cf73146ade54751bf4fea06c840144'
 READING_FIX = '032d4685f630dfe6d009ef1903ea9a479798732f'
 UPDATED = {'App/Views/SessionView.swift', 'App/Views/TextControls.swift', 'Tests/JPLearnUITests/SmallScreenTests.swift'}
 TABLET = 'aa17f135839b7947275d070c6bd90ec9927d614b'
-READING_VISIBILITY = 'bd2be4d6e759586d569393bde1596c14801e1cd2'
+READING_FEEDBACK = '2bdd2d82f0bbeb0778f4653254112cc6e7e589d1'
 TABLET_FILES = {
     'project.yml', 'App/Views/SessionView.swift', 'App/Views/StudyStyle.swift',
     'App/Views/CourseViews.swift', 'App/Views/StatisticsView.swift', 'App/Views/LibraryView.swift',
@@ -28,7 +28,7 @@ def release_source(path):
     if path == 'Version.xcconfig':
         return VERSION
     if path == 'App/Views/SessionView.swift':
-        return original(READING_VISIBILITY, path)
+        return original(READING_FEEDBACK, path)
     if path in TABLET_FILES:
         return original(TABLET, path)
     return original(READING_FIX if path in UPDATED else RUNTIME, path)
