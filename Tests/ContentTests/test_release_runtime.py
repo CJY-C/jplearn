@@ -39,6 +39,13 @@ class ReleaseRuntimeTests(unittest.TestCase):
                 with self.assertRaisesRegex(AssertionError, 'Release runtime changed'):
                     release.course_source(path)
 
+    def test_sync_grant_and_publication_changes_are_checked_before_projecting_history(self):
+        for path in release.FOLDER_SYNC_FILES:
+            previous = release.original(release.READING_FEEDBACK, path)
+            with self.subTest(path=path), patch.object(Path, 'read_bytes', return_value=previous):
+                with self.assertRaisesRegex(AssertionError, 'Release runtime changed'):
+                    release.course_source(path)
+
     def test_old_build_or_missing_hotfix_cannot_pass_as_course_checkpoint(self):
         for path in ('Version.xcconfig', 'App/Views/SessionView.swift',
                      'Sources/LearningCore/QuestionAnnotations.swift'):
