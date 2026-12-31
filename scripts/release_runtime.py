@@ -10,7 +10,7 @@ READING_FIX = '032d4685f630dfe6d009ef1903ea9a479798732f'
 UPDATED = {'App/Views/SessionView.swift', 'App/Views/TextControls.swift', 'Tests/JPLearnUITests/SmallScreenTests.swift'}
 TABLET = 'aa17f135839b7947275d070c6bd90ec9927d614b'
 READING_FEEDBACK = '2bdd2d82f0bbeb0778f4653254112cc6e7e589d1'
-FOLDER_SYNC = 'ae0b89a0d90c70f57c350db87b2871977cf072e9'
+FOLDER_SYNC = '0c3f08329fe3511d899576bf4e7e06d0071d43e3'
 FOLDER_SYNC_FILES = {
     'App/Services/AppModel.swift', 'App/Services/FolderExchange.swift',
     'App/Views/SettingsView.swift', 'Tests/JPLearnAppTests/PersistenceTests.swift',
