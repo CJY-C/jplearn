@@ -5,7 +5,12 @@ struct FolderExchangeResult {
     let events: [LearningEvent]
     let pendingDownloads: Int
     let written: Int
-    var connection: (bookmark: Data, name: String)?
+    enum Authorization {
+        case unchanged
+        case saved(Data, name: String)
+        case oneTime
+    }
+    var authorization: Authorization = .unchanged
 }
 
 enum FolderExchange {
@@ -28,34 +33,31 @@ enum FolderExchange {
                 directory = try URL(resolvingBookmarkData: data, options: [.withoutUI],
                                     relativeTo: nil, bookmarkDataIsStale: &renew)
             } catch {
-                throw LearningError.invalid("无法恢复文件夹授权，请在“文件”中确认目录可用，再重新选择。")
+                throw LearningError.invalid("无法恢复上次的文件夹授权。请在“文件”中确认目录可用，再重新选择。")
             }
         }
         guard directory.startAccessingSecurityScopedResource() else {
             throw LearningError.invalid("无法访问同步文件夹。请检查系统“文件与文件夹”权限，再重新选择。")
         }
         defer { directory.stopAccessingSecurityScopedResource() }
-        let bookmark: Data?
-        do {
-            bookmark = renew ? try directory.bookmarkData(options: .minimalBookmark,
-                includingResourceValuesForKeys: nil, relativeTo: nil) : nil
-        } catch {
-            throw LearningError.invalid("无法保存文件夹授权，请重新选择 iCloud Drive 中的专用文件夹。")
-        }
         var result = try exchange(directory: directory, events: events, contentVersion: contentVersion,
                                   verifyWritable: renew)
-        if let bookmark = bookmark { result.connection = (bookmark, directory.lastPathComponent) }
+        if renew {
+            do {
+                let bookmark = try directory.bookmarkData(options: .minimalBookmark,
+                    includingResourceValuesForKeys: nil, relativeTo: nil)
+                result.authorization = .saved(bookmark, name: directory.lastPathComponent)
+            } catch {
+                // The picker grant can work even when saving it across launches fails.
+                result.authorization = .oneTime
+            }
+        }
         return result
     }
 
     static func exchange(directory: URL, events: [LearningEvent], contentVersion: String,
                          verifyWritable: Bool = false) throws -> FolderExchangeResult {
-        let remote: [LearningEvent], pending: Int
-        do {
-            (remote, pending) = try readBatches(in: directory)
-        } catch {
-            throw LearningError.invalid("读取同步目录失败。\n" + error.localizedDescription)
-        }
+        let (remote, pending) = try readBatches(in: directory)
         let merged = try EventMerge.merge(events, remote)
         let remoteIDs = Set(remote.map(\.id))
         let outgoing = events.filter { !remoteIDs.contains($0.id) }
@@ -93,46 +95,65 @@ enum FolderExchange {
         }
     }
 
-    static func writeFailure(_ error: Error) -> String {
+    private static func permissionDenied(_ error: Error) -> Bool {
         let cause = error as NSError
         let underlying = cause.userInfo[NSUnderlyingErrorKey] as? NSError
-        let denied = [cause, underlying].compactMap { $0 }.contains {
-            ($0.domain == NSCocoaErrorDomain && [NSFileWriteNoPermissionError, NSFileWriteVolumeReadOnlyError].contains($0.code)) ||
+        let codes = [NSFileReadNoPermissionError, NSFileWriteNoPermissionError, NSFileWriteVolumeReadOnlyError]
+        return [cause, underlying].compactMap { $0 }.contains {
+            ($0.domain == NSCocoaErrorDomain && codes.contains($0.code)) ||
             ($0.domain == NSPOSIXErrorDomain && [Int(EACCES), Int(EPERM), Int(EROFS)].contains($0.code))
         }
-        if denied {
+    }
+
+    static func writeFailure(_ error: Error) -> String {
+        if permissionDenied(error) {
             return "同步文件夹无写入权限。请在“文件”中确认可以新建文件，检查系统“文件与文件夹”权限，再重新选择专用文件夹。"
         }
         return "无法写入同步文件夹。\n" + error.localizedDescription
     }
 
+    static func readFailure(_ error: Error, file: URL? = nil) -> String {
+        let subject = file.map { "同步文件“\($0.lastPathComponent)”" } ?? "同步文件夹的内容"
+        if permissionDenied(error) {
+            return "没有权限读取\(subject)。请检查系统“文件与文件夹”权限，在应用内重新选择 iCloud Drive 中的专用文件夹。"
+        }
+        return "无法读取\(subject)。\n" + error.localizedDescription
+    }
+
     private static func readBatches(in directory: URL) throws -> ([LearningEvent], Int) {
-        let manager = FileManager.default
-        let directoryKeys: Set<URLResourceKey> = [.ubiquitousItemDownloadingStatusKey, .isUbiquitousItemKey, .isRegularFileKey]
-        let files = try coordinated(directory, writing: false) { folder in
-            try manager.contentsOfDirectory(at: folder, includingPropertiesForKeys: Array(directoryKeys),
-                                            options: [.skipsHiddenFiles])
-                .filter { $0.pathExtension == "jplearnsync" }
+        let files: [URL]
+        do {
+            files = try coordinated(directory, writing: false) { folder in
+                // Enumerate names first. Unrelated files may have different grants.
+                try FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: [],
+                    options: [.skipsHiddenFiles]).filter { $0.pathExtension == "jplearnsync" }
+            }
+        } catch {
+            throw LearningError.invalid(readFailure(error))
         }
         var remote: [LearningEvent] = []
         var pending = 0
         for file in files.sorted(by: { $0.lastPathComponent < $1.lastPathComponent }) {
-            let values = try file.resourceValues(forKeys: directoryKeys)
-            guard values.isRegularFile == true else { continue }
-            if values.isUbiquitousItem == true,
-               values.ubiquitousItemDownloadingStatus != .current,
-               values.ubiquitousItemDownloadingStatus != .downloaded {
-                try manager.startDownloadingUbiquitousItem(at: file)
-                pending += 1
-                continue
+            do {
+                let values = try file.resourceValues(forKeys: [.isRegularFileKey, .isUbiquitousItemKey,
+                                                                .ubiquitousItemDownloadingStatusKey])
+                guard values.isRegularFile == true else { continue }
+                if values.isUbiquitousItem == true,
+                   values.ubiquitousItemDownloadingStatus != .current,
+                   values.ubiquitousItemDownloadingStatus != .downloaded {
+                    try FileManager.default.startDownloadingUbiquitousItem(at: file)
+                    pending += 1
+                    continue
+                }
+                let data: Data = try coordinated(file, writing: false) { url in
+                    let size = try url.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0
+                    guard size <= 70_000_000 else { throw LearningError.invalid("同步文件过大。") }
+                    return try Data(contentsOf: url)
+                }
+                remote += try ArchiveCodec.decode(data).events
+            } catch {
+                throw LearningError.invalid(readFailure(error, file: file))
             }
-            let data: Data = try coordinated(file, writing: false) { url in
-                let size = try url.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0
-                guard size <= 70_000_000 else { throw LearningError.invalid("同步文件过大：\(url.lastPathComponent)") }
-                return try Data(contentsOf: url)
-            }
-            do { remote += try ArchiveCodec.decode(data).events }
-            catch { throw LearningError.invalid("无法读取同步文件 \(file.lastPathComponent)：\(error.localizedDescription)") }
         }
         return (remote, pending)
     }

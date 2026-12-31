@@ -85,6 +85,17 @@ final class PersistenceTests: XCTestCase {
         XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: folder.path), [existing.lastPathComponent])
     }
 
+    func testReadDenialDistinguishesDirectoryFromBatchWithoutExposingPaths() {
+        let error = NSError(domain: NSCocoaErrorDomain, code: NSFileReadNoPermissionError)
+        let directory = FolderExchange.readFailure(error)
+        XCTAssertTrue(directory.contains("没有权限读取同步文件夹"))
+        XCTAssertFalse(directory.contains("写入"))
+        let batch = FolderExchange.readFailure(error, file: URL(fileURLWithPath: "/private/a.jplearnsync"))
+        XCTAssertTrue(batch.contains("a.jplearnsync"))
+        XCTAssertFalse(batch.contains("/private"))
+        XCTAssertFalse(FolderExchange.readFailure(CocoaError(.fileReadCorruptFile)).contains("权限"))
+    }
+
     func testWritePermissionMessageIsDistinctFromStorageFull() {
         let wrapped = NSError(domain: NSCocoaErrorDomain, code: NSFileWriteUnknownError,
                               userInfo: [NSUnderlyingErrorKey: NSError(domain: NSPOSIXErrorDomain, code: Int(EACCES))])

@@ -593,16 +593,26 @@ import LearningCore
             }.value
             // New answers may have been saved while the exchange was running.
             try append(result.events)
-            if let connection = result.connection {
-                defaults.set(connection.bookmark, forKey: "syncBookmark")
-                defaults.set(connection.name, forKey: "folderName")
-                folderName = connection.name
+            switch result.authorization {
+            case .unchanged:
+                break
+            case .oneTime:
+                // Never send records just imported from a newly selected folder
+                // to a previous folder on the next automatic exchange.
+                disconnectFolder()
+            case .saved(let bookmark, let name):
+                defaults.set(bookmark, forKey: "syncBookmark")
+                defaults.set(name, forKey: "folderName")
+                folderName = name
                 perform { try flushRecovery() }
             }
             let time = Date().formatted(date: .omitted, time: .shortened)
             let summary = result.written > 0 ? "已写入 \(result.written) 条记录" : "没有待写入的新记录"
             let pending = result.pendingDownloads > 0 ? "，另有 \(result.pendingDownloads) 个文件等待下载" : ""
             syncMessage = "\(time) 已与文件夹交换，\(summary)\(pending)"
+            if case .oneTime = result.authorization {
+                syncMessage += "\n本次交换已完成，但系统未保存授权。自动同步已关闭，下次请重新选择文件夹。"
+            }
         } catch {
             let status = selectedFolder == nil ? "同步未完成" : "未更改同步设置"
             syncMessage = "\(status)。本机记录保留。\n" + error.localizedDescription
