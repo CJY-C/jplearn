@@ -464,16 +464,21 @@ private struct ReadingCard: View, Equatable {
     @Environment(\.sizeCategory) private var sizeCategory
 
     var body: some View {
+        // Read the answer before the nested layout closures. The passage, fixed
+        // actions and wide column must all render the same selection.
+        let selection = choice
         GeometryReader { geometry in
             let layout = StudyWindowLayout(size: geometry.size, accessibilityText: sizeCategory.isAccessibilityCategory)
             HStack(alignment: .top, spacing: 0) {
-                passage(layout, showAnnotations: showAnnotations)
+                passage(layout, showAnnotations: showAnnotations, choice: selection)
                     .safeAreaInset(edge: .bottom, spacing: 0) {
-                        if layout.answerWidth == nil { stackedActions(limit: layout.stackedAnswerLimit) }
+                        if layout.answerWidth == nil {
+                            stackedActions(limit: layout.stackedAnswerLimit, answered: selection != nil)
+                        }
                     }
                 if let width = layout.answerWidth {
                     Divider()
-                    questionColumn.frame(width: width)
+                    questionColumn(choice: selection).frame(width: width)
                 }
             }
             .frame(maxWidth: layout.answerWidth == nil ? StudyWindowLayout.readingWidth : StudyWindowLayout.spreadWidth)
@@ -508,7 +513,7 @@ private struct ReadingCard: View, Equatable {
         }
     }
 
-    private func passage(_ layout: StudyWindowLayout, showAnnotations: Bool) -> some View {
+    private func passage(_ layout: StudyWindowLayout, showAnnotations: Bool, choice: Int?) -> some View {
         let readiness = ReadingReadiness.assess(reading, pack: model.pack, knowledge: model.readingKnowledge)
         return VStack(spacing: 0) {
             if !layout.scrollHeader { passageHeader(readiness) }
@@ -542,14 +547,19 @@ private struct ReadingCard: View, Equatable {
                     .padding(.horizontal, 18).padding(.vertical, 8)
                 }.frame(maxWidth: .infinity, maxHeight: .infinity)
                     .accessibilityIdentifier("study.readingScroll")
-                    .onChange(of: layout.answerWidth == nil && choice != nil) { showFeedback in
-                        if showFeedback { proxy.scrollTo("reading.feedback", anchor: .top) }
+                    .onChange(of: layout.answerWidth == nil ? choice : nil) { answer in
+                        guard answer != nil else { return }
+                        // Wait for the feedback target and the smaller Continue
+                        // inset to be laid out before positioning the passage.
+                        DispatchQueue.main.async {
+                            proxy.scrollTo("reading.feedback", anchor: .top)
+                        }
                     }
             }
         }
     }
 
-    private var questionColumn: some View {
+    private func questionColumn(choice: Int?) -> some View {
         VStack(spacing: 0) {
             ScrollView {
                 Group {
@@ -598,10 +608,10 @@ private struct ReadingCard: View, Equatable {
         }.fixedSize(horizontal: false, vertical: true)
     }
 
-    private func stackedActions(limit: CGFloat?) -> some View {
+    private func stackedActions(limit: CGFloat?, answered: Bool) -> some View {
         VStack(spacing: 0) {
             Divider().opacity(0.55)
-            if choice != nil {
+            if answered {
                 continueButton.padding(.horizontal, 18).padding(.vertical, 12)
             } else if let limit = limit {
                 ScrollView { answerChoices.padding(.horizontal, 18).padding(.vertical, 12) }
