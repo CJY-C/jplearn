@@ -21,7 +21,7 @@ TABLET_FILES = {
     'App/Views/StudyWindowLayout.swift', 'Tests/JPLearnAppTests/StudyWindowLayoutTests.swift',
     'Tests/JPLearnUITests/TabletLayoutTests.swift',
 }
-VERSION = b'MARKETING_VERSION = 0.23.0\nCURRENT_PROJECT_VERSION = 43\n'
+VERSION = b'MARKETING_VERSION = 0.23.1\nCURRENT_PROJECT_VERSION = 44\n'
 
 
 @lru_cache(maxsize=None)

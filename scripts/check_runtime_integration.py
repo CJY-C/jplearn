@@ -15,6 +15,7 @@ import tarfile
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = '22f3b0d52f6a89c95529ed60347fc5b3cf30ff60'
 HOTFIX = '7c7b41b2baa16ccd8c62c309932ea460b73d590b'
+RELEASE_POLICY = 'a78d6fa76d100fce0074a96ba064b0cb4c4200df'
 WORKFLOW_BASE = 'af4b3fcc9d96652d829004f805ff9ae6bead6c91'
 RESOURCE = 'Sources/LearningCore/Resources/foundation.json'
 RESOURCE_SHA256 = '6d97748d357f7dc67bdd01d668a532175a0d8c3aadbb77b2c30b72674b2bcbfe'
@@ -120,7 +121,7 @@ def check_prior_changes(resource=None, workflow=None):
     check_runtime()
     assert course_source('Version.xcconfig') == version
     live_workflow = historical(checkpoint, '.github/workflows/build.yml') if checkpoint else ((ROOT / '.github/workflows/build.yml').read_bytes() if workflow is None else workflow)
-    assert (ROOT / 'AGENTS.md').read_bytes() == historical(WORKFLOW_BASE, 'AGENTS.md')
+    assert (ROOT / 'AGENTS.md').read_bytes() == historical(RELEASE_POLICY, 'AGENTS.md')
     assert live_workflow == expected_workflow(), 'Content and staged native checks must remain complete'
     for path in COPIED_PATHS:
         assert course_source(path) == historical(HOTFIX, path), ('Hotfix parity changed', path)

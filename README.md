@@ -4,7 +4,9 @@
 
 [GitHub 仓库](https://github.com/CJY-C/jplearn) · [版本与 IPA 下载](https://github.com/CJY-C/jplearn/releases) · [构建记录](https://github.com/CJY-C/jplearn/actions/workflows/build.yml)
 
-**[0.23.0（43）完整课程 IPA](https://github.com/CJY-C/jplearn/releases/download/v0.23.0/JPLearn-0.23.0-build43.ipa)** · [发布说明](https://github.com/CJY-C/jplearn/releases/tag/v0.23.0)。支持 iPhone 和 iPad，最低系统 15.5。升级前建议先导出学习备份。
+**[0.23.1（44）下载 IPA](https://github.com/CJY-C/jplearn/releases/download/v0.23.1/JPLearn-0.23.1-build44.ipa)** · [发布说明](https://github.com/CJY-C/jplearn/releases/tag/v0.23.1) · [升级与同步](docs/UPDATING.md)。修复 iCloud Drive 文件夹授权与首次交换问题。保留完整课程，支持 iPhone 和 iPad，最低系统 15.5。
+
+上一版 **[0.23.0（43）完整课程 IPA](https://github.com/CJY-C/jplearn/releases/download/v0.23.0/JPLearn-0.23.0-build43.ipa)** · [发布说明](https://github.com/CJY-C/jplearn/releases/tag/v0.23.0)。支持 iPhone 和 iPad，最低系统 15.5。升级前建议先导出学习备份。
 
 旧版 **[0.22.0（42）下载 Actions 压缩包](https://github.com/CJY-C/jplearn/actions/runs/51491133496/artifacts/17733023959)**。登录 GitHub 后下载并解压，使用其中的 `JPLearn-0.22.0-build42.ipa`。此包为 arm64 真机版，最低 iOS 15.5。[构建记录](https://github.com/CJY-C/jplearn/actions/runs/51491133496)对应提交 `e79cca4`，共通过 566 项检查。下载有保留期限，未发布为 Release。
 
@@ -114,12 +116,12 @@
 - 用户授权的 iCloud Drive 文件夹交换；按事件合并，支持两机离线后汇合。
 - [覆盖更新与运行时修复](docs/RUNTIME_INTEGRATION.md)：本机恢复副本按记录编号合并、去重，当前设置优先；设置显示版本、构建号和打包来源，IPA附哈希清单并保留旧版。
 - GitHub Actions 的内容检查、Swift 单元测试、iOS 集成测试、设备归档和 IPA 打包。
-- 按当前AGENTS约定，仅在用户要求构建、打包或更新IPA时手动运行工作流；发布时设置`publish_release=true`。检查及归档全部通过后提供Release和Actions artifact，旧版文件保留。
+- 每轮修复或优化完成后，按照[发布约定](AGENTS.md)手动构建并发布 GitHub Release，保留历史版本和安装包。
 
 ## 通过 GitHub 构建
 
 1. 将项目放入自己的 GitHub 仓库，保留 `.github/workflows/build.yml`。
-2. 用户要求构建后，在 **Actions → Validate and build iOS IPA → Run workflow** 手动选择已检查的分支，需要发布时勾选 `publish_release`，只验收时不勾选。仅保留workflow_dispatch，代码、标签、pull request及定时任务不触发。
+2. 在 **Actions → Validate and build iOS IPA → Run workflow** 手动选择已检查的分支。交付修复或优化时勾选 `publish_release`，只验收时不勾选。工作流只接受 `workflow_dispatch`，普通提交和标签不会触发构建。
 3. 工作流通过后，在 **Releases → 对应版本** 下载 `JPLearn-<版本>-build<构建号>.ipa` 和 `release-manifest.json`；同一次运行的 **Artifacts → JPLearn-提交哈希** 也保留压缩包，解压后取得同一IPA。本机可用 `gh run download <运行编号> -n JPLearn-<完整提交哈希> -D build/downloads/actions-<运行编号>` 下载已有产物，此命令不启动构建。
 4. 在已经安装 TrollStore 的兼容设备上打开 IPA 并安装。应用固定 Bundle ID 为 `dev.jplearn.reader`，后续同 ID 更新可保留应用数据。
 
@@ -127,7 +129,7 @@
 
 工作流明确使用 macOS 15、Xcode 16.4 和校验过 SHA-256 的 XcodeGen 2.46.0。XcodeGen 从 `project.yml` 生成 Xcode 工程及 Info.plist，SwiftPM 从根目录 `Package.swift` 加载核心模块。FSRS 依赖固定到提交 `4fbaf20184d62f82a9f44f343337c61a2c5483e9`。
 
-应用版本和构建号统一在 `Version.xcconfig` 设置。准备新版本时修改此文件、补充 `CHANGELOG.md` 并完成本地检查，然后推送代码。用户要求构建或更新IPA后，手动选择已检查的分支并设置 `publish_release=true`；工作流依次执行内容、核心、iOS集成与SE3检查、设备归档和IPA打包，再生成artifact并发布与应用版本一致的Release。未勾选时只保留artifact。旧标签、Release和IPA不覆盖；失败后先检查日志并修复，不盲目重跑。
+应用版本和构建号在 `Version.xcconfig` 设置。发布前同步更新 `scripts/release_runtime.py` 和 `Tests/ContentTests/test_release_runtime.py` 的版本检查，补充 `CHANGELOG.md` 并完成本地检查。推送发布分支后手动运行工作流，设置 `publish_release=true`。内容、核心、iOS 集成和 SE3 检查全部通过后，工作流会归档真机应用、打包并发布。发布后下载并比对 Release 和 Actions 的 IPA，核对提交、课程与清单。保留历史标签、Release 和 IPA。失败后先查日志并修复。
 
 版本标签校验的3项本地回归与工作流actionlint检查通过，覆盖标签／应用版本不一致、缺失或重复版本声明和手动分支运行。
 

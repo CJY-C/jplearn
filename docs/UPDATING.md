@@ -1,5 +1,22 @@
 # 覆盖更新与热修复核对
 
+## 0.23.1（44）
+
+[下载 0.23.1 IPA](https://github.com/CJY-C/jplearn/releases/download/v0.23.1/JPLearn-0.23.1-build44.ipa) · [发布说明](https://github.com/CJY-C/jplearn/releases/tag/v0.23.1)
+
+升级前在“设置 → 备份与恢复”导出学习备份，确认备份文件已经保存。使用 TrollStore 覆盖安装，保留原应用及其数据。打开应用设置，核对版本 0.23.1（44）。包内课程版本仍显示 0.22.0，课程内容与 0.23.0 一致。
+
+如果曾提示没有权限查看文件，在应用设置的“iCloud Drive 同步”中重新选择个人 iCloud Drive 下的专用文件夹。每台设备都需要单独授权。没有记录时，写入验证完成后目录可以为空。答完一道题后点“现在同步”，等待新文件上传，再在另一台设备上同步。
+
+- **无法读取文件夹**时，检查系统“隐私”或“隐私与安全性”中的“文件与文件夹”权限，确认在“文件”中能打开该目录，再重新选择。
+- **无法读取某个同步文件**时，确认该文件已经下载且能访问，保留原件。同步会在发布新记录前停止。
+- **没有写入权限**时，确认该目录允许新增文件。如果是共享目录，请检查是否有编辑权限。
+- **本次交换已完成，但系统未保存授权**时，自动同步会关闭。请下次重新选择文件夹。也可用“导出学习备份”和“合并备份”在设备间手动传递进度。
+
+## 0.23.0（43）
+
+[下载 0.23.0 IPA](https://github.com/CJY-C/jplearn/releases/download/v0.23.0/JPLearn-0.23.0-build43.ipa) · [构建记录](https://github.com/CJY-C/jplearn/actions/runs/52877331560)。提交 `df41647` 包含完整 N5–N2 课程及 iPad 窗口适配。安装包的 SHA-256 为 `002de09bc15cc613562714e8b815d60d85674edfe142b9158fb7ad91b0ec11e3`。
+
 ## 0.22.0（42）
 
 登录 GitHub，下载 [Actions 压缩包](https://github.com/CJY-C/jplearn/actions/runs/51491133496/artifacts/17733023959)，解压后使用 `JPLearn-0.22.0-build42.ipa`。建议先导出学习备份，保留原应用并通过 TrollStore 覆盖安装。打开设置确认版本 0.22.0（42）、提交 `e79cca4` 和课程 0.22.0。IPA 的 SHA-256 为 `2bd2cc72f89afffc37b93fc0768b6db825d52d3c93ee024c3be733b7a5e3deb2`。
@@ -42,4 +59,4 @@ Release和Actions下载的IPA逐字节一致，4535991字节，SHA-256为918b98d
 
 Actions和Release下载均已在本地核对，IPA逐字节相同，大小4529822字节，SHA-256为394412d7ca62c3fe473110b970438af5af4eb9ef1a4e7e7294f870b6250da46f。实际包内版本、构建号及来源正确，设备二进制为arm64，最低iOS15.5。旧版0.21.0的文件大小与SHA-256保持不变。
 
-iOS15.5、16.6真机、TrollStore覆盖安装及双机同步仍需设备验收。按当前AGENTS约定，只有用户要求构建、打包或更新IPA时才运行手动工作流；发布时设置publish_release=true，只验收时设false。工作流只保留workflow_dispatch，旧版本保留。
+iOS15.5、16.6真机、TrollStore覆盖安装及双机同步仍需设备验收。现行发布规则见[构建与发布约定](../AGENTS.md)。

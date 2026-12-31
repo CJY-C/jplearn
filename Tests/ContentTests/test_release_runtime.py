@@ -12,7 +12,7 @@ class ReleaseRuntimeTests(unittest.TestCase):
         self.assertGreater(release.check_runtime(), 0)
         self.assertEqual(release.course_source('Version.xcconfig'),
                          b'MARKETING_VERSION = 0.22.0\nCURRENT_PROJECT_VERSION = 37\n')
-        self.assertEqual(release.VERSION, b'MARKETING_VERSION = 0.23.0\nCURRENT_PROJECT_VERSION = 43\n')
+        self.assertEqual(release.VERSION, b'MARKETING_VERSION = 0.23.1\nCURRENT_PROJECT_VERSION = 44\n')
 
     def test_reading_fix_preserves_the_other_runtime_sources(self):
         for path in release.UPDATED:
